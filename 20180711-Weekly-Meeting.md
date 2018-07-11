@@ -26,7 +26,11 @@ Points that need further discussion:
   * lack of maintenance on mavlink, new ideas do not get in because no one answers
   * how to sync repos (ardupilot/mavlink). There might be breaking changes
   * Need: release cycle, versioning --> can generate updates for language bindings
+  * submodule for message definition
+
 
 ## AI:
 * Hamish: to write documentation section, pointing to external tools
 * Thomas: talk with Lorenz about pymavlink (tools and generator) location/forks
+* Thomas: discuss submodule for message definition in 2nd meeting
+
