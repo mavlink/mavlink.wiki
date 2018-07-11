@@ -8,4 +8,8 @@ Ramon:
 Hamish
 * Versioning support in MAVLink - see if we can progress the discussion in [#795](https://github.com/mavlink/mavlink/issues/795).
 
----- Add more below ----
+
+# Notes
+* Meetings should be scheduled automatically, meeting id same on all pages
+* agenda and meeting notes shoul dbe on wiki
+* Maintainers:When do we do breaking changes?
