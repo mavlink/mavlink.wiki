@@ -11,5 +11,7 @@ Hamish
 
 # Notes Call 1
 * Meetings should be scheduled automatically, meeting id same on all pages
-* agenda and meeting notes shoul dbe on wiki
-* Maintainers:When do we do breaking changes?
+* agenda and meeting notes should be on wiki
+* Maintainers: When do we do breaking changes?
+** who maintains java. Michael volunteered
+** discussions about: https://github.com/dronefleet/mavlink
