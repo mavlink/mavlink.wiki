@@ -19,3 +19,6 @@ Hamish
 * at which stage do external mavlink tools get linked from the mavlink docu? (assuming they adhere the standard)
   * existance of toolchains should be documented, without saying it is validated
   * need validation suite
+
+## AI:
+* Hamish to write documentation section, pointing to external tools
