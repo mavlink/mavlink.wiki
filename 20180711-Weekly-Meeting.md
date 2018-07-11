@@ -24,4 +24,4 @@ Hamish
 
 ## AI:
 * Hamish: to write documentation section, pointing to external tools
-* Thomas: talk with Lorenz about pymavlink location/forks
+* Thomas: talk with Lorenz about pymavlink (tools and generator) location/forks
