@@ -1,4 +1,7 @@
-## Agenda (Proposed)
+## Agenda
+
+General:
+* Update from last call of other group
 
 Ramon:
 * Maintainers, responsibilities and overall project governance.
