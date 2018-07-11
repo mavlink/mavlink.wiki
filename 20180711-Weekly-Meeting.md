@@ -15,4 +15,4 @@ Hamish
 * Maintainers: When do we do breaking changes?
   * who maintains java. Michael volunteered
   * discussions about: https://github.com/dronefleet/mavlink
-  * discussions about smaller chunks of definitions instead of a big set of messages --> goal: have smaller common
+* discussions about smaller chunks of definitions instead of a big set of messages --> goal: have smaller common
