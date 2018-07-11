@@ -16,3 +16,6 @@ Hamish
   * who maintains java. Michael volunteered
   * discussions about: https://github.com/dronefleet/mavlink
 * discussions about smaller chunks of definitions instead of a big set of messages --> goal: have smaller common
+* at which stage do external mavlink tools get linked from the mavlink docu? (assuming they adhere the standard)
+  * existance of toolchains should be documented, without saying it is validated
+  * need validation suite
