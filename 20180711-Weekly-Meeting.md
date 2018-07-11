@@ -16,6 +16,7 @@ Hamish
   * When do we do breaking changes?
   * java: Michael volunteered
   * python: pymavlink is a fork from ardupilot. Need to clear this up.
+    * possibility: split out generator from pymalvink
   * discussions about: https://github.com/dronefleet/mavlink
 * discussions about smaller chunks of definitions instead of a big set of messages --> goal: have smaller common
 * at which stage do external mavlink tools get linked from the mavlink docu? (assuming they adhere the standard)
