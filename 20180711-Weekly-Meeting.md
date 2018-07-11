@@ -12,8 +12,10 @@ Hamish
 # Notes Call 1
 * Meetings should be scheduled automatically, meeting id same on all pages
 * agenda and meeting notes should be on wiki
-* Maintainers: When do we do breaking changes?
-  * who maintains java. Michael volunteered
+* Maintainers:
+  * When do we do breaking changes?
+  * java: Michael volunteered
+  * python: pymavlink is a fork from ardupilot. Need to clear this up.
   * discussions about: https://github.com/dronefleet/mavlink
 * discussions about smaller chunks of definitions instead of a big set of messages --> goal: have smaller common
 * at which stage do external mavlink tools get linked from the mavlink docu? (assuming they adhere the standard)
@@ -21,4 +23,5 @@ Hamish
   * need validation suite
 
 ## AI:
-* Hamish to write documentation section, pointing to external tools
+* Hamish: to write documentation section, pointing to external tools
+* Thomas: talk with Lorenz about pymavlink location/forks
