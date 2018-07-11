@@ -25,6 +25,7 @@ Hamish
 * at which stage do external mavlink tools get linked from the mavlink docu? (assuming they adhere the standard)
   * existance of toolchains should be documented, without saying it is validated
   * need validation suite
+
 Points that need further discussion:
   * lack of maintenance on mavlink, new ideas do not get in because no one answers
   * how to sync repos (ardupilot/mavlink). There might be breaking changes
