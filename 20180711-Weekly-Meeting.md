@@ -38,3 +38,9 @@ Points that need further discussion:
 * Thomas: talk with Lorenz about pymavlink (tools and generator) location/forks
 * Thomas: discuss submodule for message definition in 2nd meeting
 
+
+# Notes Call 2
+* main issue: need maintainers with clear responsibilities
+* idea: committee 7 people, self nominated
+* what is mavlink: is it language definitions or also a reference implementation
+* submodule for message definition: deferred to later when we have maintainers
