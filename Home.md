@@ -6,8 +6,9 @@ This wiki is used primarily for MAVLink collaboration discussions (documentation
 
 ### Upcoming Meetings
 
-* [20180711](20180711-Weekly-Meeting)
+* [20180725](20180725-Weekly-Meeting)
 
 ### Previous Meetings
 
+* [20180711](20180711-Weekly-Meeting)
 
