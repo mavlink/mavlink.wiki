@@ -12,7 +12,8 @@ Hamish
 * Versioning support in MAVLink - see if we can progress the discussion in [#795](https://github.com/mavlink/mavlink/issues/795).
 
 
-# Notes Call 1
+## Notes 
+### Call 1
 * Meetings should be scheduled automatically, meeting id same on all pages
 * agenda and meeting notes should be on wiki
 * Maintainers:
@@ -33,13 +34,13 @@ Points that need further discussion:
   * submodule for message definition
 
 
-## AI:
+#### AI:
 * Hamish: to write documentation section, pointing to external tools
 * Thomas: talk with Lorenz about pymavlink (tools and generator) location/forks
 * Thomas: discuss submodule for message definition in 2nd meeting
 
 
-# Notes Call 2
+## Call 2
 * main issue: need maintainers with clear responsibilities
 * idea: committee 7 people, self nominated
 * what is mavlink: is it language definitions or also a reference implementation
