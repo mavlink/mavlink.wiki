@@ -4,7 +4,7 @@ This wiki is used primarily for MAVLink collaboration discussions (documentation
 
 ## Weekly Meetings/Agendas
 
-[General Co-ordination discussions](#888)
+[General Co-ordination discussions](https://github.com/mavlink/mavlink/issues/888)
 
 ### Upcoming Meetings
 
