@@ -4,7 +4,7 @@ General:
 * Update from last call of other group: [20180711](20180711-Weekly-Meeting)
 
 HamishW:
-* Removing v0.9 messages (inc removing v0.9 support from pymavlink + single pymavlink repo).
+* [Removing v0.9 messages](https://github.com/mavlink/mavlink/pull/835) (inc removing v0.9 support from pymavlink + single pymavlink repo).
 
 Name:
 * [Insert more here ]
