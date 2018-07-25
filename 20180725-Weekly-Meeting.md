@@ -2,6 +2,7 @@
 
 General:
 * Update from last call of other group: [20180711](20180711-Weekly-Meeting)
+* Also add Meeting start time information and meeting link to this page.
 
 HamishW:
 * [Removing v0.9 messages](https://github.com/mavlink/mavlink/pull/835) (inc removing v0.9 support from pymavlink + single pymavlink repo). How do I get pymavlink change in?
