@@ -10,9 +10,9 @@ HamishW:
 * Resurrecting minor version number + release process? - [MAV_SENSOR_ORIENTATION discussion](https://github.com/mavlink/mavlink/pull/953#issuecomment-406477941)
 
 
-Name:
-* [Insert more here ]
-
+AmilcarLucas:
+* Decide if the deprecation method introduced in [deprecation PR](https://github.com/mavlink/mavlink/pull/910) is good enough and can be used.
+* Decide if the WIP method introduced in [WIP PR](https://github.com/mavlink/mavlink/pull/911) is good enough and can be used.
 
 ## Notes 
 ### Call 1
