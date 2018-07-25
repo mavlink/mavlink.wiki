@@ -40,7 +40,7 @@ Name:
    - Change to rename MAV_SENSOR_ORIENTATION properly held back until we have formal release
 * AI (Lorenz): Send meeting members issue number with proposal for message versioning (please update if needed to clarify final proposal)
 * AI (Lorenz/Hamish): Make sure agenda up early enough and we chase people to attend on issues that interest us. 
-
+* AI (Hamish): Work with others to create contribution guidelines to help people make sensible submissions for new messages.
 
 ## Call 2
 
