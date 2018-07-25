@@ -25,11 +25,12 @@ Name:
   - 2 classes of users 
     - Autopilot developers do rapid change/prototyping. Need a flexible method for update
     - Everyone else (consumers). 
-  - We need mechanisms to satisfy both groups. Probably release cycle for everyone else, and per message versioning for others.
+  - We need mechanisms to satisfy both groups. Probably release cycle for everyone else, and per message versioning for autopilots/core.
   - Also discussed options of having GCS handle multiple versions, autopilot just one. General concerns there about maintenance and burden on GCS.
 * Lorenz requested we take time to make sure next meeting Agenda includes PRs/Issues we want to discuss.
   - Let's engage to get the participants present so we can unblock problems. 
 
+* Next week would like to discuss modernizing/maintaining Generator.
 
 #### AI:
 
