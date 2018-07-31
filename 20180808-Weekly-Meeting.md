@@ -1,7 +1,7 @@
 ## Agenda
 
 General:
-* Update from last call [20180725](20180725 Weekly Meeting)
+* Update from last call [20180725](20180725-Weekly-Meeting)
 * Discuss modernizing/maintaining generator.
 
 HamishW:
