@@ -13,9 +13,10 @@ Meetings every 2 weeks on a Wednesday. Events are shown as MAVLink Co-ordination
 
 ### Upcoming Meetings
 
-* [20180725](20180725-Weekly-Meeting)
+* [20180808](20180808-Weekly-Meeting)
 
 ### Previous Meetings
 
+* [20180725](20180725-Weekly-Meeting)
 * [20180711](20180711-Weekly-Meeting)
 
