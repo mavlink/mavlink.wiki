@@ -24,7 +24,7 @@ JamesP
 - @Lorenz Better to remove all links/preferences in sidebar - that way there is no question of bias or of how to extend in future.
 All agreed.
 
-- AI @HamishW to create PR "in coming weeks" with proposed new structure and share with community for review. 
+- AI @HamishW to create PR "in coming weeks" with proposed new structure and share with community for review. **EDITED** (Done) See [#105](https://github.com/mavlink/mavlink-devguide/pull/105)
 
 ##### Versioning
 
@@ -73,7 +73,7 @@ AI @Lorenz to start off an RFC so that that others can engage with the question 
 
 ##### Other AIs
 
-@HamishW Investigate why mavlink.io common.xml slow to load/render
+@HamishW Investigate why mavlink.io common.xml slow to load/render EDIT: Done in [#103](https://github.com/mavlink/mavlink-devguide/issues/103)
 
 @James Follow up on [#861 Local and body frames](https://github.com/mavlink/mavlink/issues/861) - ArduPilot doing some work in this area and may have opinions.
 
