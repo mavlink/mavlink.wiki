@@ -89,6 +89,12 @@ AI @Lorenz to start off an RFC so that that others can engage with the question 
 ## Call 2
 
 [Discussion]
+
+ - Overview of Call 1
+ - versioning discussion continued
+  - idea raised to split and version the microservices separately (param protocol, mission, etc)
+  - overall message version (eg common) would then reference versioning of each included protocol
+
 [Points that need further discussion]
 
 #### AI:
