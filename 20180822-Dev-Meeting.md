@@ -1,7 +1,7 @@
 ## Agenda
 
 General:
-* Update from last call [20180808 ](20180808 Weekly Meeting)
+* Update from last call [20180808 ](20180808-Weekly-Meeting)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/labels/Dev%20Call)
 
 HamishW: WILL BE ABSENT - Flying.
