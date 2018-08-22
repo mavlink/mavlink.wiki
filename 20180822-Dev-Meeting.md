@@ -13,9 +13,12 @@ HamishW: WILL BE ABSENT - Flying.
 
 ## Notes 
 ### Call 1
-
-##### Other AIs
-
+Management discussion: LM to provide project and governance proposal (google doc).
+General:
+MAV_FTP revisit to align to standard practices / non implementation specific common messages.
+PLAY_TUNE single payload field in new message?  Accept for now, look to deprecate and replace.
+New PWM_OUTPUT_STATUS message: restructure as array
+* File formats - should they be part of MAVLink? Yes: discussion and agreement to occur prior to defining reference implementation (mavlink mailing list).
 
 [Discussion]
 [Points that need further discussion]
