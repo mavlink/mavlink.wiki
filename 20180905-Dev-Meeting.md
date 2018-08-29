@@ -9,7 +9,7 @@ HamishW:
 * Would quite like to deprecate mavlink.org and redirect on per-message basis to the new site. Is it to a state where this is acceptable to ArduPilot community?
 * Lorenz - per-message versioning follow up.
 * MAV_FTP, PLAY_TUNE, PWM_OUTPUT_STATUS message: restructure as array, File Formats - who driving forward?
-* Would like to know how ranges are allocated: https://github.com/mavlink/mavlink-devguide/pull/96
+* Would like to know how ranges are allocated for message and enum entry ids in common vs dialects: https://github.com/mavlink/mavlink-devguide/pull/96
 
 
 ## Notes 
