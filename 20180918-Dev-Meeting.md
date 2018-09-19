@@ -15,16 +15,23 @@ HamishW:
 
 ## Notes 
 ### Call 1
-Management discussion: LM to provide project and governance proposal (google doc).
-General:
-
+- Attendees agreed that mavlink.org should redirect to mavlink.io to reduce confusion for end users. 
+- Reviewed and mostly closed tagged **Dev Call** issues
+  - #967 Proper deprecation of DO_DIGICAM_CONFIGURE and DO_DIGICAM_CONTROL - Update to call "fallback" rather than deprecated (is used in ArduPilot production). 
+  - #917 Covariance - Not perfect but acceptable to group. OK but needs to be rebased.
+  - #907 Create BATTERY_INFO to communicate smart battery info. - Closed - not sufficiently "generic"/well thought out.
+  - #861 Local and body frames - good RFC. Team to review for next meeting.
+  - @734  common.xml: added message DEBUG_ARRAY  - Some suggested improvements.
+  - #973 Ideas for working out what messages are supported - No easy solutions, but test suites a step in the right direction - especially for future work.
 
 [Discussion]
 [Points that need further discussion]
 
 #### AI:
-
-
+* AI @Lorenz to redirect mavlink.org to mavlink.io
+* AI @Hamish to fix up #967 to be "fallback" API.
+* AI @ALL - review RFC in #861 "Local and body frames" for next meeting.
+* 
 ## Call 2
 
 [Discussion]
