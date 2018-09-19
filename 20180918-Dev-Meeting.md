@@ -17,21 +17,29 @@ HamishW:
 ### Call 1
 - Attendees agreed that mavlink.org should redirect to mavlink.io to reduce confusion for end users. 
 - Reviewed and mostly closed tagged **Dev Call** issues
-  - #967 Proper deprecation of DO_DIGICAM_CONFIGURE and DO_DIGICAM_CONTROL - Update to call "fallback" rather than deprecated (is used in ArduPilot production). 
+  - #967 Proper deprecation of DO_DIGICAM_CONFIGURE and DO_DIGICAM_CONTROL - Update to call "fallback" rather than deprecated (is used in ArduPilot production). Hamish to do.
   - #917 Covariance - Not perfect but acceptable to group. OK but needs to be rebased.
   - #907 Create BATTERY_INFO to communicate smart battery info. - Closed - not sufficiently "generic"/well thought out.
   - #861 Local and body frames - good RFC. Team to review for next meeting.
   - @734  common.xml: added message DEBUG_ARRAY  - Some suggested improvements.
   - #973 Ideas for working out what messages are supported - No easy solutions, but test suites a step in the right direction - especially for future work.
 
-[Discussion]
-[Points that need further discussion]
+- File Formats were discussed
+  - Agreed that file format should include planned simple command info for complex items (so the a system can execute plan even as fallback even if it doesn't understand the complex definition). Complex info needs to be kept to remain as it is useful for visualising even on systems that can't plan.
+  - Hamish to update this requirement somewhere so it can be discussed. Lorenz to discuss/share with Don.
+
+- Lorenz and James have open AIs/discussion from previous weeks. Aim to try move some of these along for discussion next meeting.
+
+- Lorenz interested in people who might have bandwidth to be involved in test suite specification and implementation.
+
 
 #### AI:
 * AI @Lorenz to redirect mavlink.org to mavlink.io
 * AI @Hamish to fix up #967 to be "fallback" API.
 * AI @ALL - review RFC in #861 "Local and body frames" for next meeting.
-* 
+* AI @Hamish write up requirement for File Formats
+* AI @Lorenz to share File format discussion with Don.
+
 ## Call 2
 
 [Discussion]
