@@ -42,8 +42,10 @@ HamishW:
 
 ## Call 2
 
-[Discussion]
-
-[Points that need further discussion]
+Parameter instances
+Eg: having many estimators running at the same time, all working on the same parameter but different instance
+Proposed solution: Extension field for parameters
 
 #### AI:
+
+* AI @AlexKlimaj to update #907 based on feedback from group
