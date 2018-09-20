@@ -35,9 +35,9 @@ HamishW:
 
 #### AI:
 * AI @Lorenz to redirect mavlink.org to mavlink.io
-* AI @Hamish to fix up #967 to be "fallback" API.
+* AI @Hamish to fix up #967 to be "fallback" API. **Done:** (actually, defined text, but handballed back to Amilicar)
 * AI @ALL - review RFC in #861 "Local and body frames" for next meeting.
-* AI @Hamish write up requirement for File Formats
+* AI @Hamish write up requirement for File Formats: **Done:** [#989](https://github.com/mavlink/mavlink/issues/989)
 * AI @Lorenz to share File format discussion with Don.
 
 ## Call 2
