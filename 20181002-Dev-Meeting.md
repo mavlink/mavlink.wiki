@@ -17,7 +17,7 @@ HamishW:
 
 ## Notes 
 ### Call 1
-
+James/Lorenz attended. No notes.
 
 #### AI:
 
