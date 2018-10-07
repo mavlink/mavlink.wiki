@@ -11,7 +11,8 @@ General:
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/labels/Dev%20Call)
 
 HamishW:
-* Test suite - what are constraints (e.g. language)? "Shape" of proposed design?
+* Test suite - what are constraints (e.g. language)? "Shape" of proposed design - unit tests, clients vs server, what user stories test will meet, how individual libraries should validate. 
+  * FYI https://github.com/ArduPilot/pymavlink/pull/192
 * James had quite a lot of things to check with ArduPilot community. Would be good to know the result. 
 * Lorenz - per-message versioning follow up.
 
