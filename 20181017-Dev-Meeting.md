@@ -18,6 +18,9 @@ HamishW:
 * Standardised altitude naming
 * Getting stuff into ArduPilot/pymavlink
 
+Thomas/Lorenz:
+* RFC 0010: UTM_GLOBAL_POSITION message https://github.com/mavlink/rfcs/pull/10
+
 
 ## Notes 
 ### Call 1
