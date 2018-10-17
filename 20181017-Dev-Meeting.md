@@ -16,6 +16,7 @@ HamishW:
 * James had quite a lot of things to check with ArduPilot community. Would be good to know the result. 
 * Lorenz - per-message versioning follow up.
 * Standardised altitude naming
+* Getting stuff into ArduPilot/pymavlink
 
 
 ## Notes 
