@@ -37,6 +37,8 @@ Thomas/Lorenz:
 
 ## Call 2
 
+Attendees: Julian Oes, Daniel Agar, Ramón Roche
 
 #### AI:
 
+- @All follow up on microservices doc
