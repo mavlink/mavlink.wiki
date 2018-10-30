@@ -11,6 +11,8 @@ HamishW:
   * FYI https://github.com/ArduPilot/pymavlink/pull/192
 * Standardised altitude naming - anything further to add
 
+rroche
+* Mavlink call @ PST time slot got canceled, we agreed to schedule PST calls when needed.
 
 ## Notes 
 ### Call 1
