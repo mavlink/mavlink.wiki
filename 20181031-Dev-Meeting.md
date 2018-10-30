@@ -21,8 +21,3 @@ rroche
 #### AI:
 
 Attendees: 
-## Call 2
-
-Attendees: 
-
-#### AI:
