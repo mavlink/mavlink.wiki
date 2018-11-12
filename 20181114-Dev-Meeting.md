@@ -12,6 +12,11 @@ HamishW:
 * What needs to happen for PX4 and ArduPilot to adopt common parameter and mission protocol specs?
 * WIP support: https://github.com/ArduPilot/pymavlink/pull/234
 
+@JulianO Maybe discuss
+* Command acknowledgement 
+  - request id for absolute acknowledgement? 
+  - reliable transport/retransmission
+
 ## Notes 
 ### Call 1
 
