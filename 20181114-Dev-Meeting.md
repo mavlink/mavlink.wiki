@@ -8,7 +8,8 @@ General:
 * [Pymavlink#237: message CRC checksum is wrong when a mavlink_message_t is converted to a sending buffer](https://github.com/ArduPilot/pymavlink/issues/237)
 
 HamishW:
-* Test suite - what are constraints (e.g. language)? "Shape" of proposed design - unit tests, clients vs server, what user stories test will meet, how individual libraries should validate. 
+* Test suite - what are constraints (e.g. language)? "Shape" of proposed design - unit tests, clients vs server, what user stories test will meet, how individual libraries should validate.
+* What needs to happen for PX4 and ArduPilot to adopt common parameter and mission protocol specs?
 
 ## Notes 
 ### Call 1
