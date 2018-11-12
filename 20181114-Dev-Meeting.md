@@ -10,6 +10,7 @@ General:
 HamishW:
 * Test suite - what are constraints (e.g. language)? "Shape" of proposed design - unit tests, clients vs server, what user stories test will meet, how individual libraries should validate.
 * What needs to happen for PX4 and ArduPilot to adopt common parameter and mission protocol specs?
+* WIP support: https://github.com/ArduPilot/pymavlink/pull/234
 
 ## Notes 
 ### Call 1
