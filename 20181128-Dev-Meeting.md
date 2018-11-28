@@ -45,4 +45,4 @@ CHECK Status (no relevant people present)
 
 ## Attendees: 
 
-? MichaelDuBreuil, JulianOes, HamishWillee, James Pattison, MichaelSchaeuble.
+HamishW, BeatK, Lorenz, JamesP, Stone White
