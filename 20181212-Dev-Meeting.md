@@ -1,0 +1,27 @@
+## Agenda
+
+General:
+* Update from [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
+  * AI @ALL - review RFC in #861 "Local and body frames" for next meeting.
+* Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/labels/Dev%20Call)
+* [Pymavlink#237: message CRC checksum is wrong when a mavlink_message_t is converted to a sending buffer](https://github.com/ArduPilot/pymavlink/issues/237) - quick update.
+
+
+CHECK Status (no relevant people present)
+- @JamesP and @MichaelS (or Lorenz/Thomas) to engage with [Local and body frames](https://github.com/mavlink/mavlink/issues/861) and add comments. Discuss next week.
+- @WickedShell [File format discussion](https://github.com/mavlink/mavlink/issues/989) - Attempt to re-engage in next two weeks.
+- @JulianOes to review and respond to [message CRC checksum is wrong when a mavlink_message_t is converted to a sending buffer](https://github.com/ArduPilot/pymavlink/issues/237) 
+
+
+## Notes 
+### Call 1
+
+
+#### AI:
+
+
+
+
+## Attendees: 
+
+TBD??? HamishW, BeatK, Lorenz, JamesP, Stone White
