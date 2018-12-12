@@ -8,6 +8,7 @@ General:
   * [RC channels RSSI definition does not match prior art #1027](https://github.com/mavlink/mavlink/issues/1027)
   * [common: Add a relative jump command #1033](https://github.com/mavlink/mavlink/pull/1033)
   * [Add rover message to common.xml #1032](https://github.com/mavlink/mavlink/pull/1032)
+  * [Clarify Global Frames #1012](https://github.com/mavlink/mavlink/pull/1012)
 * [Pymavlink#237: message CRC checksum is wrong when a mavlink_message_t is converted to a sending buffer](https://github.com/ArduPilot/pymavlink/issues/237) - quick update.
 
 HamishW
