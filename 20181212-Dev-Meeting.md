@@ -10,6 +10,7 @@ General:
   * [Add rover message to common.xml #1032](https://github.com/mavlink/mavlink/pull/1032)
   * [Clarify Global Frames #1012](https://github.com/mavlink/mavlink/pull/1012)
   * [Proper deprecation of DO_DIGICAM_CONFIGURE and DO_DIGICAM_CONTROL #967](https://github.com/mavlink/mavlink/pull/967)
+  * [add CELLULAR_STATUS message to report cellular network status #932](https://github.com/mavlink/mavlink/pull/932)
 * [Pymavlink#237: message CRC checksum is wrong when a mavlink_message_t is converted to a sending buffer](https://github.com/ArduPilot/pymavlink/issues/237) - quick update.
 
 HamishW
