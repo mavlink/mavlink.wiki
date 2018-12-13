@@ -65,7 +65,7 @@ Tagged issues/PRs:
 - HamishW - [MAVLink battery information #988](https://github.com/mavlink/mavlink/issues/988) - action to engage Pavel for UAVCAN info and generally seek consensus with community (including JeffW)
 - **DONE by Amlicar** : HamishW - get - [Proper deprecation of DO_DIGICAM_CONFIGURE and DO_DIGICAM_CONTROL #967](https://github.com/mavlink/mavlink/pull/967) - merged. 
 - HamishW -  [Add rover message to common.xml #1032](https://github.com/mavlink/mavlink/pull/1032) push towards conclusion.
-- HamishW - [add CELLULAR_STATUS message to report cellular network status #932](https://github.com/mavlink/mavlink/pull/932) - Kick it off again and seek advice from Auterion.
+- **Started [here](https://github.com/mavlink/mavlink/pull/932#issuecomment-446852844)** HamishW - [add CELLULAR_STATUS message to report cellular network status #932](https://github.com/mavlink/mavlink/pull/932) - Kick it off again and seek advice from Auterion.
 - HamishW - [common: Add a relative jump command #1033](https://github.com/mavlink/mavlink/pull/1033) - add notes from meeting to issue. Attempt to get general agreement on this in coming week.
 - HamishW - STATUSTEXT propose message extension as PR.
 
