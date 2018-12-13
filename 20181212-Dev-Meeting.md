@@ -4,13 +4,6 @@ General:
 * Update from [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
   * AI @ALL - review RFC in #861 "Local and body frames" for next meeting.
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/labels/Dev%20Call). A few choice items:
-  * [MAVLink battery information #988](https://github.com/mavlink/mavlink/issues/988)
-  * [RC channels RSSI definition does not match prior art #1027](https://github.com/mavlink/mavlink/issues/1027)
-  * [common: Add a relative jump command #1033](https://github.com/mavlink/mavlink/pull/1033)
-  * [Add rover message to common.xml #1032](https://github.com/mavlink/mavlink/pull/1032)
-  * [Clarify Global Frames #1012](https://github.com/mavlink/mavlink/pull/1012)
-  * [Proper deprecation of DO_DIGICAM_CONFIGURE and DO_DIGICAM_CONTROL #967](https://github.com/mavlink/mavlink/pull/967)
-  * [add CELLULAR_STATUS message to report cellular network status #932](https://github.com/mavlink/mavlink/pull/932)
 * [Pymavlink#237: message CRC checksum is wrong when a mavlink_message_t is converted to a sending buffer](https://github.com/ArduPilot/pymavlink/issues/237) - quick update.
 
 HamishW
@@ -25,12 +18,75 @@ CHECK Status (no relevant people present)
 ## Notes 
 ### Call 1
 
+- @HamishW: Next meeting deferred. We will meet again Jan 9, 6pm AEST.
+- @JamesP: 
+  - Pymavlink has had some work this week in mode handling and multi-vehicle link support. There is still some work to do in pushing through behaviour to DroneKit and testing.
+  - [Pymavlink#237: message CRC checksum is wrong when a mavlink_message_t is converted to a sending buffer](https://github.com/ArduPilot/pymavlink/issues/237) - still no update on what needs to happen to progress. Will chase.
+- HamishW: [Local and body frames](https://github.com/mavlink/mavlink/issues/861)
+  - Needs key players to discuss. Should also keep Rover in mind.
+  - AI on HW to try get this acted on
+Tagged issues/PRs:
+- [common: Add a relative jump command #1033](https://github.com/mavlink/mavlink/pull/1033)
+  - We're happy with the name and proposed implementation
+  - Discussion of what to do in case where mission has multiple tag of same type
+
+- [Clarify Global Frames #1012](https://github.com/mavlink/mavlink/pull/1012)
+  - HamishW - Propose merge as is editorial not content change.
+  - JamesP: Are points are relative to "Home" or EKF origin. 
+  - HamishW - Does not matter because a)Not every system uses EKF, b)This PR is not aiming to redefine message, just make easier to use. c) If people want to redefine the message, that is a more substantial PR. 
+  - HamishW - Plan to merge tomorrow if no comments.
+- [RC channels RSSI definition does not match prior art #1027](https://github.com/mavlink/mavlink/issues/1027)
+  - RSSI field is byte (max 255 decimal). On many systems defined as 0-255 full range. In spec defined as 0-100 as %. 
+  - Generally % easier for GCS but reduces resolution that might be useful for antenna tracker.
+  - Given PX4 is outlier and PX4 implementation appears to be outlier, proposal is to revert spec and  PX4 to same as other systems. AI on HamishW to follow up. 
+- [MAVLink battery information #988](https://github.com/mavlink/mavlink/issues/988)
+  - Discuss whether we can have shared power/battery message. Not clear, but looks like we should have different message for power rails/power monitoring.
+  - Agreed that we need to meet battery->autopilot->GCS scenarios, and also bridge SMBus and UAVCAN smart battery information.
+  - Action to find out what UAVCAN bridging message might need.
+- [Proper deprecation of DO_DIGICAM_CONFIGURE and DO_DIGICAM_CONTROL #967](https://github.com/mavlink/mavlink/pull/967) 
+  - Already agreed in dev meeting, but stalled (by spurious question from Hamish about tooling)
+  - re-engage with Amlicar to get this in within week. AI on HamishW
+- [Add rover message to common.xml #1032](https://github.com/mavlink/mavlink/pull/1032)
+  - looks like progressing well, but might need some pushing along.
+- [add CELLULAR_STATUS message to report cellular network status #932](https://github.com/mavlink/mavlink/pull/932)
+  - This looks relevant. No other messages cover anything but latency. 
+  - Not much expertise on this in group. AI on hamish to see if we can get some thinking on this from Auterion.
+
+
+
+GCS mission
+first one going forwars.
+Direction to GCS to not allow multiples in UI.
+- Attempt to get in in the next week.
+
+
+
+https://github.com/mavlink/mavlink/pull/932
+Is worth engaging. 
+Beyond latency.
+
+
+
+Proposal. 
+For statustext. 
+Why is being abused. HOw can we ask.
+I will create my proposed message for STATU
+Peter Barker on this message.
+
+
 
 #### AI:
 
+- JamesP - [Pymavlink#237: message CRC checksum is wrong when a mavlink_message_t is converted to a sending buffer](https://github.com/ArduPilot/pymavlink/issues/237) - find out ETA/help needed to progress
+- HamishW - merge [Clarify Global Frames #1012](https://github.com/mavlink/mavlink/pull/1012) if no further comments.
+- HamishW - [RC channels RSSI definition does not match prior art #1027](https://github.com/mavlink/mavlink/issues/1027) - attempt revert spec to previous version. Will require PX4 and QGC changes.
+- HamishW - [MAVLink battery information #988](https://github.com/mavlink/mavlink/issues/988) - action to engage Pavel for UAVCAN info and generally seek consensus with community (including JeffW)
+- **DONE by Amlicar** : HamishW - get - [Proper deprecation of DO_DIGICAM_CONFIGURE and DO_DIGICAM_CONTROL #967](https://github.com/mavlink/mavlink/pull/967) - merged. 
+- HamishW -  [Add rover message to common.xml #1032](https://github.com/mavlink/mavlink/pull/1032) push towards conclusion.
+- HamishW - [add CELLULAR_STATUS message to report cellular network status #932](https://github.com/mavlink/mavlink/pull/932) - Kick it off again and seek advice from Auterion.
 
 
 
 ## Attendees: 
 
-TBD??? HamishW, BeatK, Lorenz, JamesP, Stone White
+HamishW, JamesP, JulianO, MichaelDB, ted!
