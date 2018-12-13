@@ -9,7 +9,7 @@ General:
 HamishW
 - We discussed extending STATUSTEXT. Can't find any issue or solution agreed. What are thoughts on this?
 
-CHECK Status (no relevant people present)
+CHECK Status
 - @JamesP and @MichaelS (or Lorenz/Thomas) to engage with [Local and body frames](https://github.com/mavlink/mavlink/issues/861) and add comments. Discuss next week.
 - @WickedShell [File format discussion](https://github.com/mavlink/mavlink/issues/989) - Attempt to re-engage in next two weeks.
 - @JulianOes to review and respond to [message CRC checksum is wrong when a mavlink_message_t is converted to a sending buffer](https://github.com/ArduPilot/pymavlink/issues/237) 
@@ -25,11 +25,16 @@ CHECK Status (no relevant people present)
 - HamishW: [Local and body frames](https://github.com/mavlink/mavlink/issues/861)
   - Needs key players to discuss. Should also keep Rover in mind.
   - AI on HW to try get this acted on
+- HamishW STATUSTEXT discussed previously but no action
+  - JamesP - what is driver for this? Why is it being abused?
+  - HamishW - we're not sure it is being abused or how to stop that. We are sure that 50 chars is too little.
+  - Proposed solution is to add extension field that is additional information. GCS should construct total status from both messages, if present. This is more hassle for users but probably best compromise.
+  - AI HamishW to propose message extension as PR. Invite PeterBarker to contribute
+
 Tagged issues/PRs:
 - [common: Add a relative jump command #1033](https://github.com/mavlink/mavlink/pull/1033)
   - We're happy with the name and proposed implementation
-  - Discussion of what to do in case where mission has multiple tag of same type
-
+  - Discussion of what to do in case where mission has multiple tag of same type. Ideal is disallow, but easier said than done. Decision was to recommend jumping to first discovered in greater numeric mission order. Also recommend GCS disallow. during mission definition.
 - [Clarify Global Frames #1012](https://github.com/mavlink/mavlink/pull/1012)
   - HamishW - Propose merge as is editorial not content change.
   - JamesP: Are points are relative to "Home" or EKF origin. 
@@ -50,30 +55,7 @@ Tagged issues/PRs:
   - looks like progressing well, but might need some pushing along.
 - [add CELLULAR_STATUS message to report cellular network status #932](https://github.com/mavlink/mavlink/pull/932)
   - This looks relevant. No other messages cover anything but latency. 
-  - Not much expertise on this in group. AI on hamish to see if we can get some thinking on this from Auterion.
-
-
-
-GCS mission
-first one going forwars.
-Direction to GCS to not allow multiples in UI.
-- Attempt to get in in the next week.
-
-
-
-https://github.com/mavlink/mavlink/pull/932
-Is worth engaging. 
-Beyond latency.
-
-
-
-Proposal. 
-For statustext. 
-Why is being abused. HOw can we ask.
-I will create my proposed message for STATU
-Peter Barker on this message.
-
-
+  - Not much expertise on this in group. AI on Hamish to see if we can get some thinking on this from Auterion.
 
 #### AI:
 
@@ -84,8 +66,8 @@ Peter Barker on this message.
 - **DONE by Amlicar** : HamishW - get - [Proper deprecation of DO_DIGICAM_CONFIGURE and DO_DIGICAM_CONTROL #967](https://github.com/mavlink/mavlink/pull/967) - merged. 
 - HamishW -  [Add rover message to common.xml #1032](https://github.com/mavlink/mavlink/pull/1032) push towards conclusion.
 - HamishW - [add CELLULAR_STATUS message to report cellular network status #932](https://github.com/mavlink/mavlink/pull/932) - Kick it off again and seek advice from Auterion.
-
-
+- HamishW - [common: Add a relative jump command #1033](https://github.com/mavlink/mavlink/pull/1033) - add notes from meeting to issue. Attempt to get general agreement on this in coming week.
+- HamishW - STATUSTEXT propose message extension as PR.
 
 ## Attendees: 
 
