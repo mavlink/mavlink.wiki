@@ -60,7 +60,7 @@ Tagged issues/PRs:
 #### AI:
 
 - JamesP - [Pymavlink#237: message CRC checksum is wrong when a mavlink_message_t is converted to a sending buffer](https://github.com/ArduPilot/pymavlink/issues/237) - find out ETA/help needed to progress
-- HamishW - merge [Clarify Global Frames #1012](https://github.com/mavlink/mavlink/pull/1012) if no further comments.
+- **[Done (merged)](https://github.com/mavlink/mavlink/pull/1012#issuecomment-447199506):** HamishW - merge [Clarify Global Frames #1012](https://github.com/mavlink/mavlink/pull/1012) if no further comments.
 - HamishW - [RC channels RSSI definition does not match prior art #1027](https://github.com/mavlink/mavlink/issues/1027) - attempt revert spec to previous version. Will require PX4 and QGC changes.
 - **[Doing](https://github.com/mavlink/mavlink/issues/988#issuecomment-446882948):** HamishW - [MAVLink battery information #988](https://github.com/mavlink/mavlink/issues/988) - action to engage Pavel for UAVCAN info and generally seek consensus with community (including JeffW)
 - **DONE by Amlicar** : HamishW - get - [Proper deprecation of DO_DIGICAM_CONFIGURE and DO_DIGICAM_CONTROL #967](https://github.com/mavlink/mavlink/pull/967) - merged. 
