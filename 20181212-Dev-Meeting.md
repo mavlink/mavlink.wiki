@@ -67,7 +67,7 @@ Tagged issues/PRs:
 - **[Doing](https://github.com/mavlink/mavlink/pull/1032/files#r241618515):** HamishW -  [Add rover message to common.xml #1032](https://github.com/mavlink/mavlink/pull/1032) push towards conclusion.
 - **Started [here](https://github.com/mavlink/mavlink/pull/932#issuecomment-446852844)** HamishW - [add CELLULAR_STATUS message to report cellular network status #932](https://github.com/mavlink/mavlink/pull/932) - Kick it off again and seek advice from Auterion.
 - **[Doing](https://github.com/mavlink/mavlink/pull/1033#discussion_r241277491):** HamishW - [common: Add a relative jump command #1033](https://github.com/mavlink/mavlink/pull/1033) - add notes from meeting to issue. Attempt to get general agreement on this in coming week.
-- HamishW - STATUSTEXT propose message extension as PR.
+- **Doing - [Allow bigger STATUSTEXT messages #1038](https://github.com/mavlink/mavlink/pull/1038):** HamishW - STATUSTEXT propose message extension as PR.
 
 ## Attendees: 
 
