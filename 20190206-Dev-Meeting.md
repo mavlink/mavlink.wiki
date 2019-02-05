@@ -7,7 +7,7 @@ General:
 * [Pymavlink#237: message CRC checksum is wrong when a mavlink_message_t is converted to a sending buffer](https://github.com/ArduPilot/pymavlink/issues/237) - quick update.
 
 HamishW
-- [Smart battery messages](https://github.com/mavlink/mavlink/pull/1072)
+- [Smart battery messages](https://github.com/mavlink/mavlink/pull/1072) - additional faults, how does it live in context of BATTERY_STATUS?
 
 
 CHECK Status
