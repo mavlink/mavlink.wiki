@@ -8,6 +8,7 @@ General:
 
 HamishW
 - [Smart battery messages](https://github.com/mavlink/mavlink/pull/1072) - additional faults, how does it live in context of BATTERY_STATUS?
+- [RC RSSI prior art](https://github.com/mavlink/mavlink/issues/1027#issuecomment-460109479)
 
 
 CHECK Status
