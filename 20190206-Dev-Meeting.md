@@ -11,6 +11,7 @@ HamishW
 - [RC RSSI prior art](https://github.com/mavlink/mavlink/issues/1027#issuecomment-460109479)
 - Pymavlink [mavschema: Add default and restricted attributes to params #258](https://github.com/ArduPilot/pymavlink/pull/258)
 - Doc [Mission partial upload/download](https://github.com/mavlink/mavlink-devguide/pull/157)
+- [Add new PWM output message - #926](https://github.com/mavlink/mavlink/pull/926)
 
 CHECK Status
 - @JamesP and @MichaelS (or Lorenz/Thomas) to engage with [Local and body frames](https://github.com/mavlink/mavlink/issues/861) and add comments. Discuss next week.
