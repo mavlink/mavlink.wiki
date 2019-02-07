@@ -51,12 +51,14 @@ CHECK Status
 
 HamishW
 - **DONE:** [Smart battery messages](https://github.com/mavlink/mavlink/pull/1072) - update as discussed and merge.
-- Create PR for [RC channels RSSI definition does not match prior art](https://github.com/mavlink/mavlink/issues/1027#issuecomment-460109479)
+- IN PROG: PRS - [RADIO_STATUS](https://github.com/mavlink/mavlink/pull/1078):  Create PR for [RC channels RSSI definition does not match prior art](https://github.com/mavlink/mavlink/issues/1027#issuecomment-460109479)
 - [IN Prog](http://discuss.px4.io/t/migrade-rust-mavlink-repo-under-dronecode/9463/3): Coordinate meeting with Rust MAVLink team
 - [Add new PWM output message - #926](https://github.com/mavlink/mavlink/pull/926) - Push this along
 - [MOTOR_TEST service updates to common.xml](https://github.com/mavlink/mavlink/pull/1065) - see if can discuss with Daniel
 - **DONE:** [DISTANCE_SENSOR message: Fix covariance field](https://github.com/mavlink/mavlink/pull/1047) - modify as per [here](https://github.com/mavlink/mavlink/pull/1047/files#r254166233)
 - [Radio link information and settings related messages](https://github.com/mavlink/mavlink/pull/1073) - Ask if they know about alternative messages.
+
+
 
 ## Attendees
 
