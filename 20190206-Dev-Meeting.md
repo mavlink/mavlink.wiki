@@ -56,7 +56,7 @@ HamishW
 - [Add new PWM output message - #926](https://github.com/mavlink/mavlink/pull/926) - Push this along
 - [MOTOR_TEST service updates to common.xml](https://github.com/mavlink/mavlink/pull/1065) - see if can discuss with Daniel
 - **DONE:** [DISTANCE_SENSOR message: Fix covariance field](https://github.com/mavlink/mavlink/pull/1047) - modify as per [here](https://github.com/mavlink/mavlink/pull/1047/files#r254166233)
-- [Radio link information and settings related messages](https://github.com/mavlink/mavlink/pull/1073) - Ask if they know about alternative messages.
+- IN PROG: [Radio link information and settings related messages](https://github.com/mavlink/mavlink/pull/1073) - Ask if they know about alternative messages.
 
 
 
