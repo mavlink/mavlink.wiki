@@ -7,6 +7,7 @@ General:
 
 HamishW
 - All components expected to broadcast HEARTBEAT when not faulted OR are only drones expected to broadcast, and ground stations expected to listen and publish after they receive (to [answer this](https://github.com/Dronecode/DronecodeSDK/issues/609#issuecomment-465367645))
+- Meet the Rust Guys - Friday Feb 22  (10am -5pm PST) ?
 - [Support reserved/default params in generated libraries - JamedP](https://github.com/ArduPilot/pymavlink/pull/269)
 - [RC RSSI prior art](https://github.com/mavlink/mavlink/issues/1027#issuecomment-460109479)
 - Doc [Mission partial upload/download](https://github.com/mavlink/mavlink-devguide/pull/157)
