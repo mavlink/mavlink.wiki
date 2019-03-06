@@ -35,4 +35,4 @@ Last week AIs
 
 ## Attendees
 
-? HamishW, LorenzM, JamesP, JulianO, Michael DB, Matthias Grob
+? HamishW, LorenzM, JamesP, JulianO, Michael DB, Matthias Grob, AlessandroS
