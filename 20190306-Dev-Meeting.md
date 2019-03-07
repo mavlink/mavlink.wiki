@@ -48,7 +48,7 @@ Last week AIs
 * HamishW, JamesA [Forwarding of unknown messages in C library not supported #1092](https://github.com/mavlink/mavlink/issues/1092) 
   - **[DONE](https://github.com/mavlink/mavlink/issues/1092#issuecomment-470317347)**: Hamish to summarise issue and requirement and ping James. 
   - James to raise with Tridge for discussion. 
-* HamishW - discuss with GCS vendors what they see as best way to handle lost Drone-originating message in GCS.
+* **[IN PROGRESS](https://github.com/mavlink/mavlink-devguide/issues/171#issuecomment-470353010):**HamishW - discuss with GCS vendors what they see as best way to handle lost Drone-originating message in GCS.
 * Matthias/Alessandro - update [Added fields for RTL and LAND time estimates #995](https://github.com/mavlink/mavlink/pull/995) with message discussed as WIP
 
 ## Attendees
