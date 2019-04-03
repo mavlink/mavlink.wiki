@@ -15,6 +15,7 @@ JamesP [Forwarding of unknown messages in C library not supported #1092](https:/
 - @JamesP and @MichaelS (or Lorenz/Thomas) to engage with [Local and body frames](https://github.com/mavlink/mavlink/issues/861) and add comments. Discuss next week.
 
 HamishW
+- Minimal or fully specified XML? Direction of defaults? https://github.com/mavlink/mavlink/pull/1100
 - MAVLink over secure hardware link - relevance?
 - Doc [Mission partial upload/download](https://github.com/mavlink/mavlink-devguide/pull/157) - I need to update further.
 - [COMMAND_INT/MISSION_ITEM_INT definition danger spot](https://github.com/mavlink/mavlink/issues/1090) - MatthiasG
