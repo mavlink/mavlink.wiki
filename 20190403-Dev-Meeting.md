@@ -59,7 +59,7 @@ CHECK Status
 - JamesP : Review Events interface
 - **DONE** HamishW: Ensure [Added fields for RTL and LAND time estimates](https://github.com/mavlink/mavlink/pull/995) gets merged
 - **Done** Hamish Ping Rust team about progress. - No response at time of writing.
-- HamishW: Follow up on deprecation of MAV_FRAME as discussed above. 
+- HamishW: Follow up on deprecation of MAV_FRAME as discussed above. - **Started [#1112]**(https://github.com/mavlink/mavlink/pull/1112)
 - HamishW: MAV_FRAME - diagrams and match explaining usage
 - HamishW: From last week - Update [message forwarding in C library](https://github.com/mavlink/mavlink/issues/1092#issuecomment-475100521) with next steps.
 
