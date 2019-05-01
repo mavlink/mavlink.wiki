@@ -22,11 +22,18 @@ General:
 ## Notes 
 ### Call 1
 
+- Proposal to rename Dronecode SDK to MAVLink SDK presented by Jonas
+  - Generally considered a good idea if is hosted under MAVLink project, but otherwise is confusing naming
+  - Should focus on MAVLink, and be able to support all MAVLink users, both for common and dialects.
+  - Run like any other project - accept good code with tests. Remove contributed code that isn't be maintained.
+  - Next step is RFC
 
 
 #### AI:
 
+- Jonas to create RFC for proposal to allow broader discussion and capture of information. Should cover reasoning, broad steps, high level goals, expectations of project with MAVLink scope.
+
 
 ## Attendees
 
-? LorenzM, HamishW, JamesP, JulianO, Stefano Alberico, StoneB (silent)
+HamishW, JamesP, Jonas
