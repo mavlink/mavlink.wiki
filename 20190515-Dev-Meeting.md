@@ -2,10 +2,17 @@
 
 General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
-* Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/labels/Dev%20Call).
+* Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/labels/Dev%20Call). Below is subset of the total tagged.
+  - MAVLink SDK RFC: https://github.com/mavlink/rfcs/pull/15
+  - [1134 Feature request: Mission changed broadcast](https://github.com/mavlink/mavlink/pull/1134) + [1136 common: add mission changed broadcast](https://github.com/mavlink/mavlink/pull/1136)
+  - [1133 Proposal for Improving User-fiendliness of Component Handling](https://github.com/mavlink/mavlink/issues/1133)
+  - [1132 Geofence breach status](https://github.com/mavlink/mavlink/issues/1132)
+  - [1130 Deprecate DO_MOUNT_CONTROL_QUAT](https://github.com/mavlink/mavlink/pull/1130)
+  - [1125 Add ISBD_LINK_STATUS in common](https://github.com/mavlink/mavlink/pull/1125)
+  - [1101 mavlink link status](https://github.com/mavlink/mavlink/pull/1101)
 
-Other
-- MAVLink SDK RFC: https://github.com/mavlink/rfcs/pull/15
+
+# opened on Mar 25 by dagar • Approved  
 
 * Status updates
   * Discussion/progress major proposal: [Events Interface]
