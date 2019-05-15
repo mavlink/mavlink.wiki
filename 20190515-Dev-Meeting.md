@@ -12,9 +12,6 @@ General:
   - [1125 Add ISBD_LINK_STATUS in common](https://github.com/mavlink/mavlink/pull/1125)
   - [1101 mavlink link status](https://github.com/mavlink/mavlink/pull/1101)
 
-
-# opened on Mar 25 by dagar • Approved  
-
 * Status updates
   * Discussion/progress major proposal: [Events Interface]
   - @WickedShell [File format discussion](https://github.com/mavlink/mavlink/issues/989) - Attempt to re-engage in next two weeks.
