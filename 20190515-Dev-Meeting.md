@@ -8,6 +8,7 @@ General:
   - [1133 Proposal for Improving User-fiendliness of Component Handling](https://github.com/mavlink/mavlink/issues/1133)
   - [1132 Geofence breach status](https://github.com/mavlink/mavlink/issues/1132)
   - [1130 Deprecate DO_MOUNT_CONTROL_QUAT](https://github.com/mavlink/mavlink/pull/1130)
+  - [1135 Document signs for DO_MOUNT_CONTROL](https://github.com/mavlink/mavlink/pull/1135)
   - [1125 Add ISBD_LINK_STATUS in common](https://github.com/mavlink/mavlink/pull/1125)
   - [1101 mavlink link status](https://github.com/mavlink/mavlink/pull/1101)
 
