@@ -4,7 +4,8 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/labels/Dev%20Call). 
 
-- HamishW: [Clarify RFC process vs PRs](https://github.com/mavlink/mavlink-devguide/issues/185)
+  - [Clarify RFC process vs PRs](https://github.com/mavlink/mavlink-devguide/issues/185)
+  - [Add a constant to MAV_AUTOPILOT for a COEX Pelican charging station #1146](https://github.com/mavlink/mavlink/pull/1146)
 
 * Status updates
   * Discussion/progress major proposal: [Events Interface]
