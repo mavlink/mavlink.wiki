@@ -5,7 +5,15 @@ General:
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/labels/Dev%20Call). 
 
   - [Clarify RFC process vs PRs](https://github.com/mavlink/mavlink-devguide/issues/185)
-  - [Add a constant to MAV_AUTOPILOT for a COEX Pelican charging station #1146](https://github.com/mavlink/mavlink/pull/1146)
+  - [#1147 Manual Control add 4 more joystick axes (channels 5-8)](https://github.com/mavlink/mavlink/pull/1147)
+ opened 3 hours ago by m1kelyons 
+  - [#1146 Add a constant to MAV_AUTOPILOT for a COEX Pelican charging station](https://github.com/mavlink/mavlink/pull/1146)
+  - [#1142 OBSTACLE_DISTANCE: add higher angle resolution and angle offset](https://github.com/mavlink/mavlink/pull/1142)
+  - [#1141 The latest released version is now six years old Dev Call](https://github.com/mavlink/mavlink/pull/1141)
+  - [#1138 common: add ACCELERATION message](https://github.com/mavlink/mavlink/pull/1138)
+
+
+Flight modes?
 
 * Status updates
   * Discussion/progress major proposal: [Events Interface]
