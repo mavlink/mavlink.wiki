@@ -17,6 +17,7 @@ Discuss:
     - CAN/SHOULD we have `REQUEST_MESSAGE` instead of `MAV_CMD_REQUEST_MESSAGE` which can be sent to individual or broadcast (I think so)
     - Can we get commitment to implement this for a subset of existing messages so we can deprecate the specific senders?
     - Open issues around this are [#1155 Common.xml: Clarify MAV_CMD_REQUEST_AUTOPILOT_CAPABILITIES](https://github.com/mavlink/mavlink/pull/1155), [#1154 Common.xml: Clarify Protocol version protocol](https://github.com/mavlink/mavlink/pull/1154)
+- [#1159 Proposal for an opaque, tunnel message](https://github.com/mavlink/mavlink/issues/1159)
 
 Open Issues last week
 - [#714 Add C++11 headers to c_library_v2](https://github.com/mavlink/mavlink/pull/714) - probably better to create a CPP library. AI @Lorenz to create this.
