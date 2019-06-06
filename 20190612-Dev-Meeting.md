@@ -7,7 +7,16 @@ General:
 Discuss:
 - [Common Flight Modes proposal](https://docs.google.com/document/d/1LIcfOL3JrX-EznvXArna1h-sZ7va7LRTteIUzISuD8c/edit)
 - [Add Open Drone ID messages](https://github.com/ArduPilot/mavlink/pull/98) - Upstreaming these messages from ArduPilot
-
+- Generic message responders - best approach + adopting them
+  - We have a bunch of specific commands for requesting specific messages be sent. E.g. `MAV_CMD_REQUEST_AUTOPILOT_CAPABILITIES` sent to get back `AUTOPILOT_VERSION`
+  - We created [MAV_CMD_REQUEST_MESSAGE](https://mavlink.io/en/messages/common.html#MAV_CMD_REQUEST_MESSAGE) as a generic requestor for getting back any message.
+  - Problems are:
+    - commands return an ACK which is not needed (uses bandwidth). Some messages (MAV_CMD_REQUEST_PROTOCOL_VERSION) sent as broadcast but commands are only supposed to be sent as peer to peer (handling multiple acks). 
+    - No one has implemented this.
+  - QUESTIONS: 
+    - CAN/SHOULD we have `REQUEST_MESSAGE` instead of `MAV_CMD_REQUEST_MESSAGE` which can be sent to individual or broadcast (I think so)
+    - Can we get commitment to implement this for a subset of existing messages so we can deprecate the specific senders?
+    - Open issues around this are [#1155 Common.xml: Clarify MAV_CMD_REQUEST_AUTOPILOT_CAPABILITIES](https://github.com/mavlink/mavlink/pull/1155), [#1154 Common.xml: Clarify Protocol version protocol](https://github.com/mavlink/mavlink/pull/1154)
 
 Open Issues last week
 - [#714 Add C++11 headers to c_library_v2](https://github.com/mavlink/mavlink/pull/714) - probably better to create a CPP library. AI @Lorenz to create this.
