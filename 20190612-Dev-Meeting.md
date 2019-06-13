@@ -4,9 +4,16 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/labels/Dev%20Call). 
 
-Discuss:
+Action Items:
+
+- Add routing C++ code example: It is too hard for the average developer to figure out how to do routing without full parsing. Addresses #1092 and action item taken by Julian and Lorenz
+- Open Drone ID: Needs feedback on where the standard is going, welcome in common and upstream
+- Manual control extensions: Need additional fields, but should stay well-defined (#1147)
+- Charging station autopilot type (#1146): Preferred approach is to instead introduce a vehicle type "charging station" which then can be built out generically
+- [Add Open Drone ID messages](https://github.com/ArduPilot/mavlink/pull/98) - Upstreaming these messages is considered welcome on the call.
+
+Discussed:
 - [Common Flight Modes proposal](https://docs.google.com/document/d/1LIcfOL3JrX-EznvXArna1h-sZ7va7LRTteIUzISuD8c/edit)
-- [Add Open Drone ID messages](https://github.com/ArduPilot/mavlink/pull/98) - Upstreaming these messages from ArduPilot
 - Generic message responders - best approach + adopting them
   - We have a bunch of specific commands for requesting specific messages be sent. E.g. `MAV_CMD_REQUEST_AUTOPILOT_CAPABILITIES` sent to get back `AUTOPILOT_VERSION`
   - We created [MAV_CMD_REQUEST_MESSAGE](https://mavlink.io/en/messages/common.html#MAV_CMD_REQUEST_MESSAGE) as a generic requestor for getting back any message.
