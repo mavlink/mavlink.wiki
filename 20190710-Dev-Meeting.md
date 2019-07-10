@@ -4,6 +4,7 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/labels/Dev%20Call).
 
+  - [#1171 Mission checksum package](https://github.com/mavlink/mavlink/issues/1171)
   - [#1169 Support for a component version](https://github.com/mavlink/mavlink/issues/1169)
   - [#1168 PARAM_EXT_SET and PARAM_EXT_VALUE not correctly truncated](https://github.com/mavlink/mavlink/issues/1168)
   - [#1167 Add OpenDroneID messages](https://github.com/mavlink/mavlink/issues/1167)
