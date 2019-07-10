@@ -3,7 +3,7 @@
 General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/labels/Dev%20Call).
-
+  - [#1178 Add PROTOCOL_VERSION and friends to minimal.xml](https://github.com/mavlink/mavlink/issues/1178)
   - [#1171 Mission checksum package](https://github.com/mavlink/mavlink/issues/1171)
   - [#1176 COMPONENT_INFORMATION](https://github.com/mavlink/mavlink/issues/1176) - Julian
   - [#1169 Support for a component version](https://github.com/mavlink/mavlink/issues/1169)
