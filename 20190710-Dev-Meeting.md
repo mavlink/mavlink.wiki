@@ -95,4 +95,4 @@ See above!
 
 ## Attendees
 
-? HamishW, JamesP, JonasV, JulianO, Lorenz, Stone, Mike Lyons, MatejF
+HamishW, JamesP,  JulianO, Lorenz, Stone, @holmnikolaj !
