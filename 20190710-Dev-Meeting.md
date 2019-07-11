@@ -33,8 +33,8 @@ Discussed:
 
 - [#1168 PARAM_EXT_SET and PARAM_EXT_VALUE not correctly truncated](https://github.com/mavlink/mavlink/issues/1168)
   - JulianO Yes, not well designed, but already too late to just change.
-  - General point that for cases we know about this will not be swallowing up the whole bandwidth - or if it is you have bigger problems that fixing this message will not fix.
-  - We hope that this will get fixed by next iteration of param protocol. 
+  - For camera case where this is mostly used there is a good link. So in real cases it will not be swallowing up the whole bandwidth - or if it is you have bigger problems that fixing this message will not fix.
+  - We hope that this will get fixed by next iteration of param protocol. Will not do anything about it now.
 
 
 Did not address these agenda items. :
