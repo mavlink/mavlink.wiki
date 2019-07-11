@@ -20,6 +20,7 @@ Discussed:
     - Common.xml. A set of messages/services that people are expected to target, but that have not been broadly adopted and might still change. 
   - We'd like many message to move from Common to Standard, tidy up common to remove "cruft", minimal should be a subset of standard. This should be managed using public process.
   - AI HamishW to create issue around which we can discuss this. 
+  - This particular item can be merged.
 
 - [#1176 COMPONENT_INFORMATION](https://github.com/mavlink/mavlink/issues/1176) and [#1169 Support for a component version](https://github.com/mavlink/mavlink/issues/1169)
   - Considered a good idea, but not yet fully reviewed/discussed by Julian
