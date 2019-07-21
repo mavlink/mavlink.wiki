@@ -4,6 +4,7 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/labels/Dev%20Call).
 
+  - [#1182 Clarify use of multiple batteries](https://github.com/mavlink/mavlink/issues/1182)
   - [#1090 COMMAND_INT/MISSION_ITEM_INT definition danger spot](https://github.com/mavlink/mavlink/issues/1090)
   - [#1166 Add helper function for routing](https://github.com/mavlink/mavlink/issues/1166)
   - [#1159 Proposal for an opaque, tunnel message](https://github.com/mavlink/mavlink/issues/1159)
@@ -13,7 +14,7 @@ General:
   - [#1130 Deprecate DO_MOUNT_CONTROL_QUAT](https://github.com/mavlink/mavlink/issues/1130)
 
 
-<--
+<!--
 Discussed:
 - [#1171 Mission checksum package](https://github.com/mavlink/mavlink/issues/1171)
   - Idea and implementation good in theory, but problematic because new command will be rejected by existing firmware, and the solution of using a compatibility bit is not really scalable.
