@@ -4,6 +4,40 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/labels/Dev%20Call).
 
+
+## Notes 
+### Call 1
+Discussed the following issues
+
+- [#880 add ESTIMATOR msgs, MAV_FIELD and MAV_SENSOR_TYPE enum](https://github.com/mavlink/mavlink/issues/880)
+  - Seems like a reasonable enough idea but it has been sitting around for a while with no real champion, and no indication that there is a plan to implement. Agreed to close. Can be reopened if someone actually wants to work on something that uses this.
+- [#1182 Clarify use of multiple batteries](https://github.com/mavlink/mavlink/issues/1182)
+  - JamesP concerned about how "aggregated battery status" will scale and how it is better than ArduPilot "let user decide what battery to present. Is to present this view in PR.
+  - HamishW [summarised view in PR](https://github.com/mavlink/mavlink/pull/1182#issuecomment-514904209). 
+- JamesP to push PeterB on reviewing the MAVLink bugs [339](https://github.com/ArduPilot/pymavlink/pull/339) and [338](https://github.com/ArduPilot/pymavlink/pull/338). If 338 is a technically better solution, HamishW to help get it to a mergable state.
+- [#1167 Add OpenDroneID messages ](https://github.com/mavlink/mavlink/pull/1167)
+  - Søren Friis joined to discuss status. Will join again next meeting to discuss with Lorenz. Summary of discussion [here](https://github.com/mavlink/mavlink/pull/1167#issuecomment-514911083)
+- [#1179 Message SCALED_IMU - magnetic field](https://github.com/mavlink/mavlink/pull/1179)
+  - Message appears to use incorrect units
+  - AI JulianOes to verify what PX4 does - **DONE** See comments down from [here](https://github.com/mavlink/mavlink/issues/1179#issuecomment-514540244)
+- [#1169 Support for a component version](https://github.com/mavlink/mavlink/issues/1169)
+  - Julian explained logic. Hamish *somewhat* convinced that this will do no harm. Hamish to do PR.
+- [#1180 Deprecate MAV_CMD_REQUEST_* in favor of MAV_CMD_REQUEST_MESSAGE](https://github.com/mavlink/mavlink/pull/1180)
+  - Ask Ollie if he wants to do PR.
+- Gimbal messages - Gus and Julian had a fruitful discussion on the limitations of the current API proposal. Julian to integrate changes. 
+
+
+#### AI:
+
+See above!
+
+## Attendees
+
+HamishW, JamesP,  JonasV, JulianO, Stone, Søren Friis, GusG.
+
+
+<!--
+List from 20190725
   - [#727 Extend EXTENDED_SYS_STATE message to include flight stage and safety switch status](https://github.com/mavlink/mavlink/issues/727)
   - [#880 add ESTIMATOR msgs, MAV_FIELD and MAV_SENSOR_TYPE enum](https://github.com/mavlink/mavlink/issues/880)
   - [#1182 Clarify use of multiple batteries](https://github.com/mavlink/mavlink/issues/1182)
@@ -16,7 +50,6 @@ General:
   - [#1130 Deprecate DO_MOUNT_CONTROL_QUAT](https://github.com/mavlink/mavlink/issues/1130)
 
 
-<!--
 Discussed:
 - [#1171 Mission checksum package](https://github.com/mavlink/mavlink/issues/1171)
   - Idea and implementation good in theory, but problematic because new command will be rejected by existing firmware, and the solution of using a compatibility bit is not really scalable.
@@ -63,19 +96,3 @@ Discussed [Common Flight Modes proposal](https://docs.google.com/document/d/1LIc
   - [SET/GET message interval clarifications](https://github.com/mavlink/mavlink-devguide/issues/173) - persistence, what stream?
   - Ways to resolve conflicts in requests from multiple sources - GCS, Developer APIs, etc. Both different telemetry rates and safety critical systems. 
 -->
-
-
-## Notes 
-### Call 1
-Discussed the following issues
-
-
-
-
-#### AI:
-
-See above!
-
-## Attendees
-
-?HamishW, JamesP,  JulianO, Lorenz, Stone, @holmnikolaj !
