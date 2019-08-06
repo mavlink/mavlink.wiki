@@ -7,7 +7,9 @@ General:
   - [#1189 OPTICAL_FLOW.flow_comp_m_(x/y) units to m/s](https://github.com/mavlink/mavlink/issues/1189) - James - OK?
   - [#1188 Clarify MAV_TYPE usage](https://github.com/mavlink/mavlink/issues/1188) - All OK?
   - [#1184 Reserving component IDs for private components](https://github.com/mavlink/mavlink/issues/1184) - any objection
-
+  - [#1182 Clarify use of multiple batteries](https://github.com/mavlink/mavlink/issues/1182) 
+    - SYS_STATUS/HIGH_LATENCY2 - stuck between those who think a compromise safe case can be defined for 2 batteries and those who think either you can't or it is pointless to do so (and we should move to just recommending using BATTERY_STATUS or SMART_BATTERY_STATUS to properly reflect battery behaviour and failsafe).
+    - Options (a) leave up to autopilot, (b) make reflect most empty battery, (c) make match a real battery (set by id), (d) make match a real battery (set by user). e) deprecate - can be whatever but marked as "use BATTERY_STATUS/SMART_BATTERY_STATUS instead.
 
 
 ## Notes 
@@ -17,9 +19,7 @@ Last call ...
 
 - [#880 add ESTIMATOR msgs, MAV_FIELD and MAV_SENSOR_TYPE enum](https://github.com/mavlink/mavlink/issues/880)
   - Seems like a reasonable enough idea but it has been sitting around for a while with no real champion, and no indication that there is a plan to implement. Agreed to close. Can be reopened if someone actually wants to work on something that uses this.
-- [#1182 Clarify use of multiple batteries](https://github.com/mavlink/mavlink/issues/1182)
-  - JamesP concerned about how "aggregated battery status" will scale and how it is better than ArduPilot "let user decide what battery to present. Is to present this view in PR.
-  - HamishW [summarised view in PR](https://github.com/mavlink/mavlink/pull/1182#issuecomment-514904209). 
+
 - JamesP to push PeterB on reviewing the MAVLink bugs [339](https://github.com/ArduPilot/pymavlink/pull/339) and [338](https://github.com/ArduPilot/pymavlink/pull/338). If 338 is a technically better solution, HamishW to help get it to a mergable state.
 
 - [#1179 Message SCALED_IMU - magnetic field](https://github.com/mavlink/mavlink/pull/1179)
