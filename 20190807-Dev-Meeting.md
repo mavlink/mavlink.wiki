@@ -6,6 +6,7 @@ General:
   - [#1167 Add OpenDroneID messages ](https://github.com/mavlink/mavlink/pull/1167) - Søren Friis here to discuss with Lorenz. Summary of discussion [here](https://github.com/mavlink/mavlink/pull/1167#issuecomment-514911083)
   - [#1189 OPTICAL_FLOW.flow_comp_m_(x/y) units to m/s](https://github.com/mavlink/mavlink/issues/1189) - James - OK?
   - [#1188 Clarify MAV_TYPE usage](https://github.com/mavlink/mavlink/issues/1188) - All OK?
+  - [#1184 Reserving component IDs for private components](https://github.com/mavlink/mavlink/issues/1184) - any objection
 
 
 
