@@ -10,6 +10,7 @@ General:
   - [#1182 Clarify use of multiple batteries](https://github.com/mavlink/mavlink/issues/1182) 
     - SYS_STATUS/HIGH_LATENCY2 - stuck between those who think a compromise safe case can be defined for 2 batteries and those who think either you can't or it is pointless to do so (and we should move to just recommending using BATTERY_STATUS or SMART_BATTERY_STATUS to properly reflect battery behaviour and failsafe).
     - Options (a) leave up to autopilot, (b) make reflect most empty battery, (c) make match a real battery (set by id), (d) make match a real battery (set by user). e) deprecate - can be whatever but marked as "use BATTERY_STATUS/SMART_BATTERY_STATUS instead.
+  - [#1194 Opaque tunnel message](https://github.com/mavlink/mavlink/issues/1194) PR
 
 
 ## Notes 
@@ -48,7 +49,6 @@ List from 20190725
   - [#1182 Clarify use of multiple batteries](https://github.com/mavlink/mavlink/issues/1182)
   - [#1090 COMMAND_INT/MISSION_ITEM_INT definition danger spot](https://github.com/mavlink/mavlink/issues/1090)
   - [#1166 Add helper function for routing](https://github.com/mavlink/mavlink/issues/1166)
-  - [#1159 Proposal for an opaque, tunnel message](https://github.com/mavlink/mavlink/issues/1159)
   - [#1147 Manual Control add 4 more joystick axes (channels 5-8)](https://github.com/mavlink/mavlink/issues/1147)
   - [#1146 Add a constant to MAV_AUTOPILOT for a COEX Pelican charging station](https://github.com/mavlink/mavlink/issues/1146)
   - [#1132 Geofence breach status missing](https://github.com/mavlink/mavlink/issues/1132)
