@@ -4,8 +4,7 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/labels/Dev%20Call).
   - [#1189 OPTICAL_FLOW.flow_comp_m_(x/y) units to m/s](https://github.com/mavlink/mavlink/issues/1189)
-  - [#1167 Add OpenDroneID messages ](https://github.com/mavlink/mavlink/pull/1167)
-  - Søren Friis here to discuss with Lorenz. Summary of discussion [here](https://github.com/mavlink/mavlink/pull/1167#issuecomment-514911083)
+  - [#1167 Add OpenDroneID messages ](https://github.com/mavlink/mavlink/pull/1167) - Søren Friis here to discuss with Lorenz. Summary of discussion [here](https://github.com/mavlink/mavlink/pull/1167#issuecomment-514911083)
 
 
 ## Notes 
