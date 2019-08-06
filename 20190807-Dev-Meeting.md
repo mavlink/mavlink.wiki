@@ -11,6 +11,7 @@ General:
     - SYS_STATUS/HIGH_LATENCY2 - stuck between those who think a compromise safe case can be defined for 2 batteries and those who think either you can't or it is pointless to do so (and we should move to just recommending using BATTERY_STATUS or SMART_BATTERY_STATUS to properly reflect battery behaviour and failsafe).
     - Options (a) leave up to autopilot, (b) make reflect most empty battery, (c) make match a real battery (set by id), (d) make match a real battery (set by user). e) deprecate - can be whatever but marked as "use BATTERY_STATUS/SMART_BATTERY_STATUS instead.
   - [#1194 Opaque tunnel message](https://github.com/mavlink/mavlink/issues/1194) PR
+  - [#1165 Common Flight mode architecture next steps](https://github.com/mavlink/mavlink/issues/1165) Docs
 
 
 ## Notes 
