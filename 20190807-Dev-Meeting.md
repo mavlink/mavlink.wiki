@@ -12,27 +12,20 @@ General:
     - Options (a) leave up to autopilot, (b) make reflect most empty battery, (c) make match a real battery (set by id), (d) make match a real battery (set by user). e) deprecate - can be whatever but marked as "use BATTERY_STATUS/SMART_BATTERY_STATUS instead.
   - [#1194 Opaque tunnel message](https://github.com/mavlink/mavlink/issues/1194) PR
   - [#1165 Common Flight mode architecture next steps](https://github.com/mavlink/mavlink/issues/1165) Docs
+  - [#1179 Message SCALED_IMU - magnetic field](https://github.com/mavlink/mavlink/pull/1179) - confirm status and next steps. 
 
+Other - Julian "MAVLink connection semantics"
 
 ## Notes 
 ### Call 1
 
 Last call ...
 
-- [#880 add ESTIMATOR msgs, MAV_FIELD and MAV_SENSOR_TYPE enum](https://github.com/mavlink/mavlink/issues/880)
-  - Seems like a reasonable enough idea but it has been sitting around for a while with no real champion, and no indication that there is a plan to implement. Agreed to close. Can be reopened if someone actually wants to work on something that uses this.
-
 - JamesP to push PeterB on reviewing the MAVLink bugs [339](https://github.com/ArduPilot/pymavlink/pull/339) and [338](https://github.com/ArduPilot/pymavlink/pull/338). If 338 is a technically better solution, HamishW to help get it to a mergable state.
 
-- [#1179 Message SCALED_IMU - magnetic field](https://github.com/mavlink/mavlink/pull/1179)
-  - Message appears to use incorrect units
-  - AI JulianOes to verify what PX4 does - **DONE** See comments down from [here](https://github.com/mavlink/mavlink/issues/1179#issuecomment-514540244)
-- [#1169 Support for a component version](https://github.com/mavlink/mavlink/issues/1169)
-  - Julian explained logic. Hamish *somewhat* convinced that this will do no harm. Hamish to do PR.
 - [#1180 Deprecate MAV_CMD_REQUEST_* in favor of MAV_CMD_REQUEST_MESSAGE](https://github.com/mavlink/mavlink/pull/1180)
   - Ask Ollie if he wants to do PR.
 - Gimbal messages - Gus and Julian had a fruitful discussion on the limitations of the current API proposal. Julian to integrate changes. 
-
 
 #### AI:
 
@@ -40,7 +33,7 @@ See above!
 
 ## Attendees
 
-HamishW, JamesP,  JonasV, JulianO, Stone, Søren Friis, GusG.
+? HamishW, JamesP,  JonasV, JulianO, Stone, Søren Friis, GusG.
 
 
 <!--
@@ -52,7 +45,6 @@ List from 20190725
   - [#1166 Add helper function for routing](https://github.com/mavlink/mavlink/issues/1166)
   - [#1147 Manual Control add 4 more joystick axes (channels 5-8)](https://github.com/mavlink/mavlink/issues/1147)
   - [#1146 Add a constant to MAV_AUTOPILOT for a COEX Pelican charging station](https://github.com/mavlink/mavlink/issues/1146)
-  - [#1132 Geofence breach status missing](https://github.com/mavlink/mavlink/issues/1132)
   - [#1130 Deprecate DO_MOUNT_CONTROL_QUAT](https://github.com/mavlink/mavlink/issues/1130)
 
 
