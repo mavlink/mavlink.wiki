@@ -14,10 +14,12 @@ General:
   - [#1165 Common Flight mode architecture next steps](https://github.com/mavlink/mavlink/issues/1165) Docs
   - [#1179 Message SCALED_IMU - magnetic field](https://github.com/mavlink/mavlink/pull/1179) - confirm status and next steps. 
 
-Other - Julian "MAVLink connection semantics"
+
 
 ## Notes 
 ### Call 1
+
+- Other - Julian "MAVLink connection semantics" - to diagram and explain 2 weeks. 
 
 Last call ...
 
