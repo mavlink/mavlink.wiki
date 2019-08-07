@@ -10,7 +10,7 @@ General:
   - [#1182 Clarify use of multiple batteries](https://github.com/mavlink/mavlink/issues/1182) 
     - SYS_STATUS/HIGH_LATENCY2 - stuck between those who think a compromise safe case can be defined for 2 batteries and those who think either you can't or it is pointless to do so (and we should move to just recommending using BATTERY_STATUS or SMART_BATTERY_STATUS to properly reflect battery behaviour and failsafe).
     - Options (a) leave up to autopilot, (b) make reflect most empty battery, (c) make match a real battery (set by id), (d) make match a real battery (set by user). e) deprecate - can be whatever but marked as "use BATTERY_STATUS/SMART_BATTERY_STATUS instead.
-  - [#1194 Opaque tunnel message](https://github.com/mavlink/mavlink/issues/1194) PR
+
   - [#1165 Common Flight mode architecture next steps](https://github.com/mavlink/mavlink/issues/1165) Docs
   - [#1179 Message SCALED_IMU - magnetic field](https://github.com/mavlink/mavlink/pull/1179) - confirm status and next steps. 
 
@@ -19,15 +19,15 @@ General:
 ## Notes 
 ### Call 1
 
-- Other - Julian "MAVLink connection semantics" - to diagram and explain 2 weeks. 
+- JulianOes will discuss "MAVLink connection semantics" at next meeting. Expects to provide an overview to JamesP well before the meeting (next week).
+- JamesP to continue to push PeterB on reviewing the MAVLink bugs [339](https://github.com/ArduPilot/pymavlink/pull/339) and [338](https://github.com/ArduPilot/pymavlink/pull/338).
+  - HamishW to address suggestions against his PR.
+- [#1194 Opaque tunnel message](https://github.com/mavlink/mavlink/issues/1194) 
+  - Some concern that it might be abused, and questions about why no sequence number (now addressed by OlliW)
+  - Agreed to merge as WIP. HamishW to follow up.
 
-Last call ...
+STILL IN PROGRESS OF BEING UPDATED
 
-- JamesP to push PeterB on reviewing the MAVLink bugs [339](https://github.com/ArduPilot/pymavlink/pull/339) and [338](https://github.com/ArduPilot/pymavlink/pull/338). If 338 is a technically better solution, HamishW to help get it to a mergable state.
-
-- [#1180 Deprecate MAV_CMD_REQUEST_* in favor of MAV_CMD_REQUEST_MESSAGE](https://github.com/mavlink/mavlink/pull/1180)
-  - Ask Ollie if he wants to do PR.
-- Gimbal messages - Gus and Julian had a fruitful discussion on the limitations of the current API proposal. Julian to integrate changes. 
 
 #### AI:
 
@@ -35,10 +35,16 @@ See above!
 
 ## Attendees
 
-? HamishW, JamesP,  JonasV, JulianO, Stone, Søren Friis, GusG.
+HamishW, JamesP,  JulianO
 
 
 <!--
+
+- [#1180 Deprecate MAV_CMD_REQUEST_* in favor of MAV_CMD_REQUEST_MESSAGE](https://github.com/mavlink/mavlink/pull/1180)
+  - Ask Ollie if he wants to do PR.
+- Gimbal messages - Gus and Julian had a fruitful discussion on the limitations of the current API proposal. Julian to integrate changes. 
+
+
 List from 20190725
   - [#727 Extend EXTENDED_SYS_STATE message to include flight stage and safety switch status](https://github.com/mavlink/mavlink/issues/727)
   - [#880 add ESTIMATOR msgs, MAV_FIELD and MAV_SENSOR_TYPE enum](https://github.com/mavlink/mavlink/issues/880)
