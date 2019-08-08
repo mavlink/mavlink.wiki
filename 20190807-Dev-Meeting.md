@@ -25,8 +25,8 @@ General:
 - [#1179 Message SCALED_IMU - magnetic field](https://github.com/mavlink/mavlink/pull/1179) - Agreed to use milligaus and add an extension for the battery ID. Action on Hamish
   - Created [#1199 SCALED_IMUn: x,y,zmag units from mT to mgauss](https://github.com/mavlink/mavlink/pull/1199) and [#1200 RAW_IMU: Add id extension to support multiple IMU](https://github.com/mavlink/mavlink/pull/1200) to action this.
 
-- [#1188 Clarify MAV_TYPE usage](https://github.com/mavlink/mavlink/issues/1188) - Agreed makes sense. Merge. Action on Hamish
-- [#1189 OPTICAL_FLOW.flow_comp_m_(x/y) units to m/s](https://github.com/mavlink/mavlink/issues/1189) - James no familiarity with this message but says ArduPilot uses radians, incidating that they probably use the other variant of the message. JulianO says code doc for the component that uses it says velocity. Hamish says let's merge - clearly incorrect. 
+- **MERGED** [#1188 Clarify MAV_TYPE usage](https://github.com/mavlink/mavlink/issues/1188) - Agreed makes sense. Merge. Action on Hamish
+- **MERGED** [#1189 OPTICAL_FLOW.flow_comp_m_(x/y) units to m/s](https://github.com/mavlink/mavlink/issues/1189) - James no familiarity with this message but says ArduPilot uses radians, incidating that they probably use the other variant of the message. JulianO says code doc for the component that uses it says velocity. Hamish says let's merge - clearly incorrect. 
 
 
 STILL IN PROGRESS OF BEING UPDATED
