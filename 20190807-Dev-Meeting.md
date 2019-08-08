@@ -3,11 +3,9 @@
 General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
-  - [#1167 Add OpenDroneID messages ](https://github.com/mavlink/mavlink/pull/1167) - Søren Friis here to discuss with Lorenz. Summary of discussion [here](https://github.com/mavlink/mavlink/pull/1167#issuecomment-514911083)
   - [#1189 OPTICAL_FLOW.flow_comp_m_(x/y) units to m/s](https://github.com/mavlink/mavlink/issues/1189) - James - OK?
   - [#1188 Clarify MAV_TYPE usage](https://github.com/mavlink/mavlink/issues/1188) - All OK?
-  - [#1184 Reserving component IDs for private components](https://github.com/mavlink/mavlink/issues/1184) - any objection
-  - [#1182 Clarify use of multiple batteries](https://github.com/mavlink/mavlink/issues/1182) 
+    - [#1182 Clarify use of multiple batteries](https://github.com/mavlink/mavlink/issues/1182) 
     - SYS_STATUS/HIGH_LATENCY2 - stuck between those who think a compromise safe case can be defined for 2 batteries and those who think either you can't or it is pointless to do so (and we should move to just recommending using BATTERY_STATUS or SMART_BATTERY_STATUS to properly reflect battery behaviour and failsafe).
     - Options (a) leave up to autopilot, (b) make reflect most empty battery, (c) make match a real battery (set by id), (d) make match a real battery (set by user). e) deprecate - can be whatever but marked as "use BATTERY_STATUS/SMART_BATTERY_STATUS instead.
 
@@ -28,6 +26,9 @@ General:
 - [#1165 Common Flight mode architecture next steps](https://github.com/mavlink/mavlink/issues/1165) and [docs](https://github.com/mavlink/mavlink-devguide/pull/196)
   - JamesP - Flight modes messages/structure reflects PX4 internals, not necessarily best public interface for sharing and setting the information. JulianO agreed. James to comment the spec (Done)
   - JamesP - would prefer to start with a small set of non-contentious flight modes. [Commented here](https://github.com/mavlink/mavlink-devguide/pull/196#issuecomment-518986782)
+  - **MERGED** [#1167 Add OpenDroneID messages ](https://github.com/mavlink/mavlink/pull/1167) - Would like to include in own dialect but mavgen support still pending. Approve merging in common.xml as WIP to allow further testing.
+- [#1184 Reserving component IDs for private components](https://github.com/mavlink/mavlink/issues/1184) - All agreed to merge. Action on Hamish
+
 
 
 STILL IN PROGRESS OF BEING UPDATED
