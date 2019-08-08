@@ -3,9 +3,7 @@
 General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
-  - [#1182 Clarify use of multiple batteries](https://github.com/mavlink/mavlink/issues/1182) 
-    - SYS_STATUS/HIGH_LATENCY2 - stuck between those who think a compromise safe case can be defined for 2 batteries and those who think either you can't or it is pointless to do so (and we should move to just recommending using BATTERY_STATUS or SMART_BATTERY_STATUS to properly reflect battery behaviour and failsafe).
-    - Options (a) leave up to autopilot, (b) make reflect most empty battery, (c) make match a real battery (set by id), (d) make match a real battery (set by user). e) deprecate - can be whatever but marked as "use BATTERY_STATUS/SMART_BATTERY_STATUS instead.
+
 
 
 ## Notes 
@@ -23,13 +21,11 @@ General:
   - **MERGED** [#1167 Add OpenDroneID messages ](https://github.com/mavlink/mavlink/pull/1167) - Would like to include in own dialect but mavgen support still pending. Approve merging in common.xml as WIP to allow further testing.
 - **MERGED** [#1184 Reserving component IDs for private components](https://github.com/mavlink/mavlink/issues/1184) - All agreed to merge. Action on Hamish
 - [#1179 Message SCALED_IMU - magnetic field](https://github.com/mavlink/mavlink/pull/1179) - Agreed to use milligaus and add an extension for the battery ID. Action on Hamish
-  - Created [#1199 SCALED_IMUn: x,y,zmag units from mT to mgauss](https://github.com/mavlink/mavlink/pull/1199) and [#1200 RAW_IMU: Add id extension to support multiple IMU](https://github.com/mavlink/mavlink/pull/1200) to action this.
+  - Created **MERGED** [#1199 SCALED_IMUn: x,y,zmag units from mT to mgauss](https://github.com/mavlink/mavlink/pull/1199) and [#1200 RAW_IMU: Add id extension to support multiple IMU](https://github.com/mavlink/mavlink/pull/1200) to action this.
 
 - **MERGED** [#1188 Clarify MAV_TYPE usage](https://github.com/mavlink/mavlink/issues/1188) - Agreed makes sense. Merge. Action on Hamish
 - **MERGED** [#1189 OPTICAL_FLOW.flow_comp_m_(x/y) units to m/s](https://github.com/mavlink/mavlink/issues/1189) - James no familiarity with this message but says ArduPilot uses radians, incidating that they probably use the other variant of the message. JulianO says code doc for the component that uses it says velocity. Hamish says let's merge - clearly incorrect. 
-
-
-STILL IN PROGRESS OF BEING UPDATED
+- [#1182 Clarify use of multiple batteries](https://github.com/mavlink/mavlink/issues/1182) Agreed that SYS_STATUS/HIGH_LATENCY2 battery related fields should reflect single real battery, where battery is autopilot dependent, but expected likely to be settable using parameter. Action Hamish to update PR appropriately.
 
 
 #### AI:
