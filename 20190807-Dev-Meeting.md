@@ -10,10 +10,6 @@ General:
     - Options (a) leave up to autopilot, (b) make reflect most empty battery, (c) make match a real battery (set by id), (d) make match a real battery (set by user). e) deprecate - can be whatever but marked as "use BATTERY_STATUS/SMART_BATTERY_STATUS instead.
 
 
-  - [#1179 Message SCALED_IMU - magnetic field](https://github.com/mavlink/mavlink/pull/1179) - confirm status and next steps. 
-
-
-
 ## Notes 
 ### Call 1
 
@@ -28,7 +24,7 @@ General:
   - JamesP - would prefer to start with a small set of non-contentious flight modes. [Commented here](https://github.com/mavlink/mavlink-devguide/pull/196#issuecomment-518986782)
   - **MERGED** [#1167 Add OpenDroneID messages ](https://github.com/mavlink/mavlink/pull/1167) - Would like to include in own dialect but mavgen support still pending. Approve merging in common.xml as WIP to allow further testing.
 - [#1184 Reserving component IDs for private components](https://github.com/mavlink/mavlink/issues/1184) - All agreed to merge. Action on Hamish
-
+- [#1179 Message SCALED_IMU - magnetic field](https://github.com/mavlink/mavlink/pull/1179) - Agreed to use milligaus and add an extension for the baterry ID. Action on Hamish
 
 
 STILL IN PROGRESS OF BEING UPDATED
