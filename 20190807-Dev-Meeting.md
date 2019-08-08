@@ -11,7 +11,7 @@ General:
     - SYS_STATUS/HIGH_LATENCY2 - stuck between those who think a compromise safe case can be defined for 2 batteries and those who think either you can't or it is pointless to do so (and we should move to just recommending using BATTERY_STATUS or SMART_BATTERY_STATUS to properly reflect battery behaviour and failsafe).
     - Options (a) leave up to autopilot, (b) make reflect most empty battery, (c) make match a real battery (set by id), (d) make match a real battery (set by user). e) deprecate - can be whatever but marked as "use BATTERY_STATUS/SMART_BATTERY_STATUS instead.
 
-  - [#1165 Common Flight mode architecture next steps](https://github.com/mavlink/mavlink/issues/1165) Docs
+
   - [#1179 Message SCALED_IMU - magnetic field](https://github.com/mavlink/mavlink/pull/1179) - confirm status and next steps. 
 
 
@@ -22,9 +22,13 @@ General:
 - JulianOes will discuss "MAVLink connection semantics" at next meeting. Expects to provide an overview to JamesP well before the meeting (next week).
 - JamesP to continue to push PeterB on reviewing the MAVLink bugs [339](https://github.com/ArduPilot/pymavlink/pull/339) and [338](https://github.com/ArduPilot/pymavlink/pull/338).
   - HamishW to address suggestions against his PR.
-- [#1194 Opaque tunnel message](https://github.com/mavlink/mavlink/issues/1194) 
+- **MERGED** [#1194 Opaque tunnel message](https://github.com/mavlink/mavlink/issues/1194) 
   - Some concern that it might be abused, and questions about why no sequence number (now addressed by OlliW)
   - Agreed to merge as WIP. HamishW to follow up.
+- [#1165 Common Flight mode architecture next steps](https://github.com/mavlink/mavlink/issues/1165) and [docs](https://github.com/mavlink/mavlink-devguide/pull/196)
+  - JamesP - Flight modes messages/structure reflects PX4 internals, not necessarily best public interface for sharing and setting the information. JulianO agreed. James to comment the spec (Done)
+  - JamesP - would prefer to start with a small set of non-contentious flight modes. [Commented here](https://github.com/mavlink/mavlink-devguide/pull/196#issuecomment-518986782)
+
 
 STILL IN PROGRESS OF BEING UPDATED
 
