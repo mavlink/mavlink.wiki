@@ -23,8 +23,11 @@ General:
   - JamesP - Flight modes messages/structure reflects PX4 internals, not necessarily best public interface for sharing and setting the information. JulianO agreed. James to comment the spec (Done)
   - JamesP - would prefer to start with a small set of non-contentious flight modes. [Commented here](https://github.com/mavlink/mavlink-devguide/pull/196#issuecomment-518986782)
   - **MERGED** [#1167 Add OpenDroneID messages ](https://github.com/mavlink/mavlink/pull/1167) - Would like to include in own dialect but mavgen support still pending. Approve merging in common.xml as WIP to allow further testing.
-- [#1184 Reserving component IDs for private components](https://github.com/mavlink/mavlink/issues/1184) - All agreed to merge. Action on Hamish
-- [#1179 Message SCALED_IMU - magnetic field](https://github.com/mavlink/mavlink/pull/1179) - Agreed to use milligaus and add an extension for the baterry ID. Action on Hamish
+- **MERGED** [#1184 Reserving component IDs for private components](https://github.com/mavlink/mavlink/issues/1184) - All agreed to merge. Action on Hamish
+- [#1179 Message SCALED_IMU - magnetic field](https://github.com/mavlink/mavlink/pull/1179) - Agreed to use milligaus and add an extension for the battery ID. Action on Hamish
+  - Created [#1199 SCALED_IMUn: x,y,zmag units from mT to mgauss](https://github.com/mavlink/mavlink/pull/1199) and [#1200 RAW_IMU: Add id extension to support multiple IMU](https://github.com/mavlink/mavlink/pull/1200) to action this.
+
+
 
 
 STILL IN PROGRESS OF BEING UPDATED
