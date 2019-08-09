@@ -26,6 +26,7 @@ General:
 - **MERGED** [#1188 Clarify MAV_TYPE usage](https://github.com/mavlink/mavlink/issues/1188) - Agreed makes sense. Merge. Action on Hamish
 - **MERGED** [#1189 OPTICAL_FLOW.flow_comp_m_(x/y) units to m/s](https://github.com/mavlink/mavlink/issues/1189) - James no familiarity with this message but says ArduPilot uses radians, incidating that they probably use the other variant of the message. JulianO says code doc for the component that uses it says velocity. Hamish says let's merge - clearly incorrect. 
 - [#1182 Clarify use of multiple batteries](https://github.com/mavlink/mavlink/issues/1182) Agreed that SYS_STATUS/HIGH_LATENCY2 battery related fields should reflect single real battery, where battery is autopilot dependent, but expected likely to be settable using parameter. Action Hamish to update PR appropriately.
+  - **Arrrgggg** Further discussion/holes pointed out. [Discussion continues](https://github.com/mavlink/mavlink/pull/1182#issuecomment-519700945). 
 
 
 #### AI:
