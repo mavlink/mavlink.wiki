@@ -20,8 +20,8 @@ General:
   - JamesP - would prefer to start with a small set of non-contentious flight modes. [Commented here](https://github.com/mavlink/mavlink-devguide/pull/196#issuecomment-518986782)
   - **MERGED** [#1167 Add OpenDroneID messages ](https://github.com/mavlink/mavlink/pull/1167) - Would like to include in own dialect but mavgen support still pending. Approve merging in common.xml as WIP to allow further testing.
 - **MERGED** [#1184 Reserving component IDs for private components](https://github.com/mavlink/mavlink/issues/1184) - All agreed to merge. Action on Hamish
-- [#1179 Message SCALED_IMU - magnetic field](https://github.com/mavlink/mavlink/pull/1179) - Agreed to use milligaus and add an extension for the battery ID. Action on Hamish
-  - Created **MERGED** [#1199 SCALED_IMUn: x,y,zmag units from mT to mgauss](https://github.com/mavlink/mavlink/pull/1199) and [#1200 RAW_IMU: Add id extension to support multiple IMU](https://github.com/mavlink/mavlink/pull/1200) to action this.
+- **DONE** [#1179 Message SCALED_IMU - magnetic field](https://github.com/mavlink/mavlink/pull/1179) - Agreed to use milligaus and add an extension for the battery ID. Action on Hamish
+  - Created **MERGED** [#1199 SCALED_IMUn: x,y,zmag units from mT to mgauss](https://github.com/mavlink/mavlink/pull/1199) and **MERGED** [#1200 RAW_IMU: Add id extension to support multiple IMU](https://github.com/mavlink/mavlink/pull/1200) to action this.
 
 - **MERGED** [#1188 Clarify MAV_TYPE usage](https://github.com/mavlink/mavlink/issues/1188) - Agreed makes sense. Merge. Action on Hamish
 - **MERGED** [#1189 OPTICAL_FLOW.flow_comp_m_(x/y) units to m/s](https://github.com/mavlink/mavlink/issues/1189) - James no familiarity with this message but says ArduPilot uses radians, incidating that they probably use the other variant of the message. JulianO says code doc for the component that uses it says velocity. Hamish says let's merge - clearly incorrect. 
