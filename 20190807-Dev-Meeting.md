@@ -10,8 +10,8 @@ General:
 ### Call 1
 
 - JulianOes will discuss "MAVLink connection semantics" at next meeting. Expects to provide an overview to JamesP well before the meeting (next week).
-- JamesP to continue to push PeterB on reviewing the MAVLink bugs [339](https://github.com/ArduPilot/pymavlink/pull/339) and [338](https://github.com/ArduPilot/pymavlink/pull/338).
-  - HamishW to address suggestions against his PR.
+- JamesP to continue to push PeterB on reviewing the MAVLink bugs (Ollie) [339](https://github.com/ArduPilot/pymavlink/pull/339) and (Hamish) [338](https://github.com/ArduPilot/pymavlink/pull/338).
+  - **UPDATED** HamishW to address suggestions against his PR.
 - **MERGED** [#1194 Opaque tunnel message](https://github.com/mavlink/mavlink/issues/1194) 
   - Some concern that it might be abused, and questions about why no sequence number (now addressed by OlliW)
   - Agreed to merge as WIP. HamishW to follow up.
