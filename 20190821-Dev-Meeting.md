@@ -1,3 +1,5 @@
+MINUTES INCOMPLETE/IN PROGRESS
+
 ## Agenda
 
 General:
@@ -5,18 +7,22 @@ General:
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
   - [#1182 Clarify use of multiple batteries](https://github.com/mavlink/mavlink/issues/1182) - Reopened due to further discussion. New proposals https://github.com/mavlink/mavlink/pull/1182#issuecomment-522792523 and https://github.com/mavlink/mavlink/pull/1182#issuecomment-520660936
-  - JulianOes will discuss "MAVLink connection semantics"
-  - Common Flight modes: JamesP - would prefer to start with a small set of non-contentious flight modes. [#1165 Common Flight mode architecture next steps](https://github.com/mavlink/mavlink/issues/1165) and [docs](https://github.com/mavlink/mavlink-devguide/pull/196)
   - JamesP to continue to push PeterB on reviewing the MAVLink bugs [339](https://github.com/ArduPilot/pymavlink/pull/339) 
-  - [#1205 Allow IMU's to convey their temperature](https://github.com/mavlink/mavlink/issues/1205)
-  - [#1212 Proposal for AIS message](https://github.com/mavlink/mavlink/issues/1212)
-  - [#1201 common.xml:GPS_GLOBAL_ORIGIN clarify when emitted](https://github.com/mavlink/mavlink/issues/1201)
+  
 
 ## Notes 
 ### Call 1
 
-
-
+- **MERGED** [#1201 common.xml:GPS_GLOBAL_ORIGIN clarify when emitted](https://github.com/mavlink/mavlink/issues/1201) - All agree to merge. Action HamishW.
+- **UPDATED** [#1205 Allow IMU's to convey their temperature](https://github.com/mavlink/mavlink/issues/1205) - Agreed good to provide temp, and IMU should be able to indicate not supported. Standard way to indicate not supported is use max value. This is a known risk for systems that have not updated. We think OK, but if not, propose new message (silly to jump through hoops on extensions). Action HamishW to update issue with this info.
+- [#1212 Proposal for AIS message](https://github.com/mavlink/mavlink/issues/1212) - Good idea. Update poster with "Create a PR for evaluation" and provide links. 
+- Common Flight modes: 
+  - JamesP 
+    - Perception in ArduPilot community that 
+      - PX4 flight modes and PX4 flight mode architecture being pushed as standard into interface. These are not best ways for mavlink interfaces.
+      - This is not as discussed previously: a small set of truly common modes like takeoff, land, position that are set/got though simple high level mode call along with simple mechanism for specifying autopilot specific modes.
+      - Pushing this into standard not be implemented by ArduPilot.
+  - HamishW - Lorenz needs to discuss his intention in person because this is likely miscommunication.
 
 #### AI:
 
@@ -24,9 +30,13 @@ See above!
 
 ## Attendees
 
-?HamishW, JamesP,  JulianO
+HamishW, JamesP,  JulianO
 
 <!--
+
+  - JulianOes will discuss "MAVLink connection semantics
+
+
 
 - [#1180 Deprecate MAV_CMD_REQUEST_* in favor of MAV_CMD_REQUEST_MESSAGE](https://github.com/mavlink/mavlink/pull/1180)
   - Ask Ollie if he wants to do PR.
