@@ -21,7 +21,7 @@ General:
     - Perception in ArduPilot community that 
       - PX4 flight modes and PX4 flight mode architecture being pushed as standard into interface. These are not best ways for mavlink interfaces.
       - This is not as discussed previously: a small set of truly common modes like takeoff, land, position that are set/got though simple high level mode call along with simple mechanism for specifying autopilot specific modes.
-      - Pushing this into standard not be implemented by ArduPilot.
+      - Pushing this into standard will not be implemented by ArduPilot. Might Fork.
   - HamishW - Lorenz needs to discuss his intention in person because this is likely miscommunication.
 
 #### AI:
