@@ -10,7 +10,7 @@ General:
   - JamesP to continue to push PeterB on reviewing the MAVLink bugs [339](https://github.com/ArduPilot/pymavlink/pull/339) 
   - [#1205 Allow IMU's to convey their temperature](https://github.com/mavlink/mavlink/issues/1205)
   - [#1212 Proposal for AIS message](https://github.com/mavlink/mavlink/issues/1212)
-
+  - [#1201 common.xml:GPS_GLOBAL_ORIGIN clarify when emitted](https://github.com/mavlink/mavlink/issues/1201)
 
 ## Notes 
 ### Call 1
