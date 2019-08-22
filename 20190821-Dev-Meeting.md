@@ -6,7 +6,8 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-  - [#1182 Clarify use of multiple batteries](https://github.com/mavlink/mavlink/issues/1182) - Reopened due to further discussion. New proposals https://github.com/mavlink/mavlink/pull/1182#issuecomment-522792523 and https://github.com/mavlink/mavlink/pull/1182#issuecomment-520660936
+  
+   
   - JamesP to continue to push PeterB on reviewing the MAVLink bugs [339](https://github.com/ArduPilot/pymavlink/pull/339) 
   
 
@@ -23,6 +24,9 @@ General:
       - This is not as discussed previously: a small set of truly common modes like takeoff, land, position that are set/got though simple high level mode call along with simple mechanism for specifying autopilot specific modes.
       - Pushing this into standard will not be implemented by ArduPilot. Might Fork.
   - HamishW - Lorenz needs to discuss his intention in person because this is likely miscommunication.
+- [#1182 Clarify use of multiple batteries](https://github.com/mavlink/mavlink/issues/1182) - See two comments here: https://github.com/mavlink/mavlink/pull/1182#issuecomment-523746942
+- JulianOes did not discuss "MAVLink connection semantics
+
 
 #### AI:
 
@@ -32,9 +36,10 @@ See above!
 
 HamishW, JamesP,  JulianO
 
+
 <!--
 
-  - JulianOes will discuss "MAVLink connection semantics
+ 
 
 
 
