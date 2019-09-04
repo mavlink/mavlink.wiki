@@ -11,7 +11,7 @@ General:
 - HamishW: Note: JamesP to continue to push PeterB on reviewing the MAVLink bugs [339](https://github.com/ArduPilot/pymavlink/pull/339)
 - [#1182 Clarify use of multiple batteries](https://github.com/mavlink/mavlink/issues/1182) - See two comments here: https://github.com/mavlink/mavlink/pull/1182#issuecomment-523746942
 - JulianOes did not discuss "MAVLink connection semantics
-
+- [#929 No way to transmit airspeed reference](https://github.com/mavlink/mavlink/issues/929)
 ## Notes 
 ### Call 1
 
