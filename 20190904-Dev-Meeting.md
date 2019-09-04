@@ -4,27 +4,19 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
+  - Lorenz cannot attend.
   - [Routing with redundant links](https://groups.google.com/forum/#!msg/mavlink/7cZYSgguwNI/n4lkSWaQBQAJ) - are there issues?
+- [#1171 Mission checksum package / Microservices protocol](https://github.com/mavlink/mavlink/issues/1171#issuecomment-510442177)
 
+- HamishW: Note: JamesP to continue to push PeterB on reviewing the MAVLink bugs [339](https://github.com/ArduPilot/pymavlink/pull/339)
+- [#1182 Clarify use of multiple batteries](https://github.com/mavlink/mavlink/issues/1182) - See two comments here: https://github.com/mavlink/mavlink/pull/1182#issuecomment-523746942
+- JulianOes did not discuss "MAVLink connection semantics
 
 ## Notes 
 ### Call 1
 
 
-<!--
-- **UPDATED** [#1205 Allow IMU's to convey their temperature](https://github.com/mavlink/mavlink/issues/1205) - Agreed good to provide temp, and IMU should be able to indicate not supported. Standard way to indicate not supported is use max value. This is a known risk for systems that have not updated. We think OK, but if not, propose new message (silly to jump through hoops on extensions). Action HamishW to update issue with this info.
-- [#1212 Proposal for AIS message](https://github.com/mavlink/mavlink/issues/1212) - Good idea. Update poster with "Create a PR for evaluation" and provide links. 
-- Common Flight modes: 
-  - JamesP 
-    - Perception in ArduPilot community that 
-      - PX4 flight modes and PX4 flight mode architecture being pushed as standard into interface. These are not best ways for mavlink interfaces.
-      - This is not as discussed previously: a small set of truly common modes like takeoff, land, position that are set/got though simple high level mode call along with simple mechanism for specifying autopilot specific modes.
-      - Pushing this into standard will not be implemented by ArduPilot. Might Fork.
-  - HamishW - Lorenz needs to discuss his intention in person because this is likely miscommunication.
-- [#1182 Clarify use of multiple batteries](https://github.com/mavlink/mavlink/issues/1182) - See two comments here: https://github.com/mavlink/mavlink/pull/1182#issuecomment-523746942
-- JulianOes did not discuss "MAVLink connection semantics
-- JamesP to continue to push PeterB on reviewing the MAVLink bugs [339](https://github.com/ArduPilot/pymavlink/pull/339)
--->
+
 
 #### AI:
 
@@ -36,10 +28,6 @@ See above!
 
 
 <!--
-
- 
-
-
 
 - [#1180 Deprecate MAV_CMD_REQUEST_* in favor of MAV_CMD_REQUEST_MESSAGE](https://github.com/mavlink/mavlink/pull/1180)
   - Ask Ollie if he wants to do PR.
@@ -58,8 +46,7 @@ List from 20190725
 
 
 Discussed:
-- [#1171 Mission checksum package](https://github.com/mavlink/mavlink/issues/1171)
-  - Idea and implementation good in theory, but problematic because new command will be rejected by existing firmware, and the solution of using a compatibility bit is not really scalable.
+
   - Proposal is that we implement the [MAVLink Microservices Versioning protocol](https://docs.google.com/document/u/1/d/1zK_JcJbhtbRA3W0MgnXSNWMUxOcBu6vXocrjZVMXki4/edit) - argument being that this is what it was designed for and will allow us to solve these sorts of problems "as a class". Mission hash is a good test case as mission hash is worthwhile, and this sort of use was not what compatibility bit was designed for.
   - JamesP suggested that he'd like to see prototype of versioning before we could fully commit. Also concerned that ArduPilot might not feel it worthwhile to implement. 
   - JamesP Also that ArduPilot supports partial and dynamic mission waypoint generation - so implementing this might be resisted by some users. Lorenz pointed out that they don't have to implement this feature - that is a benefit of the protocol - using system can check whether flight stack supports it.
