@@ -9,7 +9,7 @@ General:
 ### Call 1
 
 - **MERGED** [#1201 common.xml:GPS_GLOBAL_ORIGIN clarify when emitted](https://github.com/mavlink/mavlink/issues/1201) - All agree to merge. Action HamishW.
-- **UPDATED** [#1205 Allow IMU's to convey their temperature](https://github.com/mavlink/mavlink/issues/1205) - Agreed good to provide temp, and IMU should be able to indicate not supported. Standard way to indicate not supported is use max value. This is a known risk for systems that have not updated. We think OK, but if not, propose new message (silly to jump through hoops on extensions). Action HamishW to update issue with this info.
+- **MERGED** [#1205 Allow IMU's to convey their temperature](https://github.com/mavlink/mavlink/issues/1205) - Agreed good to provide temp, and IMU should be able to indicate not supported. Standard way to indicate not supported is use max value. This is a known risk for systems that have not updated. We think OK, but if not, propose new message (silly to jump through hoops on extensions). Action HamishW to update issue with this info.
 - [#1212 Proposal for AIS message](https://github.com/mavlink/mavlink/issues/1212) - Good idea. Update poster with "Create a PR for evaluation" and provide links. 
 - Common Flight modes: 
   - JamesP 
