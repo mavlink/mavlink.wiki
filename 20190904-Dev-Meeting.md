@@ -4,19 +4,23 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-  - Lorenz cannot attend.
-  - [Routing with redundant links](https://groups.google.com/forum/#!msg/mavlink/7cZYSgguwNI/n4lkSWaQBQAJ) - are there issues?
-- [#1171 Mission checksum package / Microservices protocol](https://github.com/mavlink/mavlink/issues/1171#issuecomment-510442177)
 
-- HamishW: Note: JamesP to continue to push PeterB on reviewing the MAVLink bugs [339](https://github.com/ArduPilot/pymavlink/pull/339)
-- [#1182 Clarify use of multiple batteries](https://github.com/mavlink/mavlink/issues/1182) - See two comments here: https://github.com/mavlink/mavlink/pull/1182#issuecomment-523746942
-- JulianOes did not discuss "MAVLink connection semantics
-- [#929 No way to transmit airspeed reference](https://github.com/mavlink/mavlink/issues/929)
 ## Notes 
 ### Call 1
 
+- Brief discussion of Gimbal messages
+- [#1182 Clarify use of multiple batteries](https://github.com/mavlink/mavlink/issues/1182) - Hamish to get the uncontroversion fixes in.
+- [#1171 Mission checksum package / Microservices protocol](https://github.com/mavlink/mavlink/issues/1171#issuecomment-510442177)
+  - JulianO to evaluate at [microservices proposal](https://docs.google.com/document/d/1zK_JcJbhtbRA3W0MgnXSNWMUxOcBu6vXocrjZVMXki4/edit). 
+- [#929 No way to transmit airspeed reference](https://github.com/mavlink/mavlink/issues/929)
+  - JamesP: ArduPilot does not use `NAV_CONTROLLER_OUTPUT`, so will need to investigate how it sends this information in order to surface possible options. 
+- [#339 CRCS and lengths for multiple inclusion levels](https://github.com/ArduPilot/pymavlink/pull/339)
+  - Need to get this or #338 in. Really need Peter to assess 338. Hamish to Nag.
+- MAVLink [Fuzz testing PRS](https://github.com/ArduPilot/pymavlink/pulls/julianoes) from JulianO: James to chase Tridge for revies.
 
-
+Did not discuss:
+- JulianOes did not discuss "MAVLink connection semantics
+- [Routing with redundant links](https://groups.google.com/forum/#!msg/mavlink/7cZYSgguwNI/n4lkSWaQBQAJ) - HamishW wanted to understand what response meant.
 
 #### AI:
 
@@ -24,7 +28,8 @@ See above!
 
 ## Attendees
 
-? HamishW, JamesP,  JulianO
+- HamishW, JamesP,  JulianO
+- LorenzM unable to attend (@Interdrone)
 
 
 <!--
