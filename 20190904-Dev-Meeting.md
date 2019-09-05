@@ -9,7 +9,7 @@ General:
 ### Call 1
 
 - Brief discussion of Gimbal messages
-- [#1182 Clarify use of multiple batteries](https://github.com/mavlink/mavlink/issues/1182) - Hamish to get the uncontroversion fixes in.
+- [#1182 Clarify use of multiple batteries](https://github.com/mavlink/mavlink/issues/1182) - Hamish to get the uncontroversion fixes in. Done in https://github.com/mavlink/mavlink/pull/1229 and https://github.com/mavlink/mavlink/pull/1230
 - [#1171 Mission checksum package / Microservices protocol](https://github.com/mavlink/mavlink/issues/1171#issuecomment-510442177)
   - JulianO to evaluate at [microservices proposal](https://docs.google.com/document/d/1zK_JcJbhtbRA3W0MgnXSNWMUxOcBu6vXocrjZVMXki4/edit). 
 - [#929 No way to transmit airspeed reference](https://github.com/mavlink/mavlink/issues/929)
