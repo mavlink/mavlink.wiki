@@ -4,37 +4,47 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-- [#207 Document Tunnel protocol](https://github.com/mavlink/mavlink-devguide/pull/207)
-  - [#1233 Register 10 tunnel payload codes for STorM32](https://github.com/mavlink/mavlink/issues/1233)
-  - [#1232 Add component ID for a TUNNEL node](https://github.com/mavlink/mavlink/issues/1232)
-- Brief discussion of Gimbal messages
-
-- [#1234 Add messages for power regulation and temperature status reporting](https://github.com/mavlink/mavlink/issues/1234)
-- [#1231 common.xml: NMEA 0183 passthrough message](https://github.com/mavlink/mavlink/issues/1231)
-- [#1228 common.xml: add AIS message](https://github.com/mavlink/mavlink/issues/1228)
-- [#1216 SET_POSITION_HOME: Add frame for local coordinates](https://github.com/mavlink/mavlink/issues/1216)
-- [#1206 Ardupilot downstream changes](https://github.com/mavlink/mavlink/issues/1206)
-
-
-   - [Routing with redundant links](https://groups.google.com/forum/#!msg/mavlink/7cZYSgguwNI/n4lkSWaQBQAJ) - HamishW wanted to understand what response meant.
-   - JulianO to discuss [microservices proposal](https://docs.google.com/document/d/1zK_JcJbhtbRA3W0MgnXSNWMUxOcBu6vXocrjZVMXki4/edit). 
-- [#1182 Clarify use of multiple batteries](https://github.com/mavlink/mavlink/issues/1182) - Hamish to get the uncontroversion fixes in. Done in https://github.com/mavlink/mavlink/pull/1229 and https://github.com/mavlink/mavlink/pull/1230
-
-- [#929 No way to transmit airspeed reference](https://github.com/mavlink/mavlink/issues/929)
-  - JamesP: ArduPilot does not use `NAV_CONTROLLER_OUTPUT`, so will need to investigate how it sends this information in order to surface possible options. 
-- [#339 CRCS and lengths for multiple inclusion levels](https://github.com/ArduPilot/pymavlink/pull/339)
-  - Need to get this or #338 in. Really need Peter to assess 338. Hamish to Nag.
-
-
 ## Notes 
 ### Call 1
 
-
-
-
+- [Common Flight Modes Microservices](https://docs.google.com/document/d/1LIcfOL3JrX-EznvXArna1h-sZ7va7LRTteIUzISuD8c/edit)
+  - Lorenz 
+    - Discussion of broad goals. Note that this is scratchpad - in no way defines mechanism, just first broad suggestion of approach that might work. 
+    - Aim of first discussion mostly to get agreement that this is something that we want to be able to do
+    - Should be able to add a new mode to flight stack without having to recompile the groundstation to support it.
+  - Hamish: Also nice to have easy mechanisms to set/get modes without having to do logs of setup - e.g. takeoff should not require user to think about arming. Lorenz agreed but is orthogonal problem.
+  - JamesP - we should start with small set of non controversial modes.
+  - JamesP - modes have same name on different flight stacks and vehicles. Do we go something truly common or do we have a full set and then choose.
+  - JamesP - Camera API seen as complicated due to XML compared to the old messages
+    - Lorenz noted that the complicated bits are optional 
+      - you have a basic API for simple camera API that is similar to old camera messages.
+      - XML file is optional, but allows complicated scenario to be supplied by the vehicle. 
+      - We want something that captures this same idea for flight modes - simple methods for what is common, with optional flexible methods for extensions.
+    - JamesP - Perhaps also flight-stack-definable modes that can be part of the basic API too. 
+  - General agreement that any XML format would be optional part of the spec.
+  - Action on Lorenz to do first evolution of spec/requirements.
+- [#207 Document Tunnel protocol](https://github.com/mavlink/mavlink-devguide/pull/207)
+  - Lorenz interested in providing a generic end to end tunnel that implementers can use without having to think about the encoding or anything else.
+  - No particular objection to way ids for tunnel encoding formats are being reserved. Just waiting on Julian to complete discussion.
+  - Some objection to enabling support for documenting opaque tunnel encoding formats; we don't like tunnels, so we think they should be rare and publishing encoding format not needed. 
+  - Action on HamishW to document this for:
+    - [#1233 Register 10 tunnel payload codes for STorM32](https://github.com/mavlink/mavlink/issues/1233)
+    - [#1232 Add component ID for a TUNNEL node](https://github.com/mavlink/mavlink/issues/1232)
+      - Lorenz OK with this if it is effectively required to provide a heartbeat for a router.
+- **[DONE](https://github.com/mavlink/mavlink/pull/1231#issuecomment-532916771)** [#1231 common.xml: NMEA 0183 passthrough message](https://github.com/mavlink/mavlink/issues/1231)
+  - Strong opposition - either messages are useful in MAVLink context or they are not. So lets see whether the set does as needed. Action on Hamish to share that info. 
+  - In particular, NMEA is a pretty common standard that might be useful to capture in MAVLink.
+- [#1228 common.xml: add AIS message](https://github.com/mavlink/mavlink/issues/1228)
+  - Action: JamesP to do due diligence and confirm these are sane.
+- James managed to get the two fuzz testing PRs in, but still working on the multiple-level includ PRe. Not likely to be in immediate future.
 
 Did not discuss:
 - JulianOes Absent did not discuss "MAVLink connection semantics
+- [#929 No way to transmit airspeed reference](https://github.com/mavlink/mavlink/issues/929)
+  - JamesP: ArduPilot does not use `NAV_CONTROLLER_OUTPUT`, so will need to investigate how it sends this information in order to surface possible options. 
+- [#1234 Add messages for power regulation and temperature status reporting](https://github.com/mavlink/mavlink/issues/1234)
+- [#1216 SET_POSITION_HOME: Add frame for local coordinates](https://github.com/mavlink/mavlink/issues/1216)
+- JulianO to discuss [microservices proposal](https://docs.google.com/document/d/1zK_JcJbhtbRA3W0MgnXSNWMUxOcBu6vXocrjZVMXki4/edit). 
 
 #### AI:
 
@@ -42,12 +52,14 @@ See above!
 
 ## Attendees
 
-- ?HamishW, JamesP,  
-- LorenzM, JulianO unable to attend
+- HamishW, JamesP, DennisM (stifael), 
+- JulianO unable to attend
 
 
 <!--
+- [#1206 Ardupilot downstream changes](https://github.com/mavlink/mavlink/issues/1206)
 
+- [Routing with redundant links](https://groups.google.com/forum/#!msg/mavlink/7cZYSgguwNI/n4lkSWaQBQAJ) - HamishW wanted to understand what response meant.
 - [#1171 Mission checksum package / Microservices protocol](https://github.com/mavlink/mavlink/issues/1171#issuecomment-510442177)
 
 - [#1180 Deprecate MAV_CMD_REQUEST_* in favor of MAV_CMD_REQUEST_MESSAGE](https://github.com/mavlink/mavlink/pull/1180)
