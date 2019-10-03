@@ -4,7 +4,26 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-- MAVLink "3" stuff. 
+
+
+
+## Notes 
+### Call 1
+
+- **MERGED** [#1239 Update OpenDroneId messages to match version 0.8 of the specification](https://github.com/mavlink/mavlink/pull/1239)
+  - AO HamishW agree to merge as WIP but requests additional information be added on expected usage patterns before WIP removed
+   - Lorenz discussed concerns around authentication being defined end to end, that for practical use range requirement is needed, asked about whether Wifi/Bluetooth can still be used for other purposes while acting as transponder.
+   - Lorenz/Gabriel/Soren to connect via email.
+- **MERGED** [#1243 MAV_CMD_COMPONENT_ARM_DISARM: Clarify forced arm/disarm](https://github.com/mavlink/mavlink/issues/1243)
+  - Confirmed interpretation of requirement and Merged.
+- Stefano Alberico outlined new chip for end/end encryption to see where might fit into ecosystem.
+  - Not particularly a MAVLink discussion (other than being an option for users who need encrypted comms on MAVLink 2)
+  - Lorenz provided product-positioning guidance; in particular that setup and pairing need to be seamless for end user.
+- MAVLink 3 Discussion
+  - Hamish presented pre-draft of discussion doc. Comments welcome.
+
+
+Not discussed:
 - [Common Flight Modes Microservices](https://docs.google.com/document/d/1LIcfOL3JrX-EznvXArna1h-sZ7va7LRTteIUzISuD8c/edit)
   - Action on Lorenz to do first evolution of spec/requirements.
 - [#1228 common.xml: add AIS message](https://github.com/mavlink/mavlink/issues/1228)
@@ -14,16 +33,8 @@ General:
   - JamesP: ArduPilot does not use `NAV_CONTROLLER_OUTPUT`, so will need to investigate how it sends this information in order to surface possible options. 
 - [#1216 SET_POSITION_HOME: Add frame for local coordinates](https://github.com/mavlink/mavlink/issues/1216)
 - JulianO to discuss [microservices proposal](https://docs.google.com/document/d/1zK_JcJbhtbRA3W0MgnXSNWMUxOcBu6vXocrjZVMXki4/edit). 
-
 - [#1234 Add messages for power regulation and temperature status reporting](https://github.com/mavlink/mavlink/issues/1234)
-- [#1243 MAV_CMD_COMPONENT_ARM_DISARM: Clarify forced arm/disarm ](https://github.com/mavlink/mavlink/issues/1243)
 - [#1206 ArduPilot downstream changes](https://github.com/mavlink/mavlink/pull/1206#discussion_r327630936)
-
-
-
-## Notes 
-### Call 1
-
 
 
 #### AI:
@@ -32,8 +43,9 @@ See above!
 
 ## Attendees
 
-?- HamishW, JamesP, DennisM (stifael), 
-?- JulianO unable to attend
+HamishW, JamesP, Søren Friis, LorenzM, Stefano Alberico, JulianOes
+
+JamesP unable to attend
 
 
 <!--
