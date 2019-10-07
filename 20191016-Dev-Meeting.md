@@ -49,9 +49,7 @@ See above!
 
 ## Attendees
 
-HamishW, JamesP, Søren Friis, LorenzM, Stefano Alberico, JulianOes
-
-JamesP unable to attend
+? HamishW, JamesP, Søren Friis, LorenzM, Stefano Alberico, JulianOes, JamesP
 
 
 <!--
