@@ -4,6 +4,8 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
+   - [#1247 VFR_HUD / ATTITUDE_QUATERNION extension for correct display of attitude with tailsitters](https://github.com/mavlink/mavlink/pull/1247)
+
    - [Should recipient drop packets with a *source* system or component id = 0](https://github.com/mavlink/mavlink-devguide/pull/215). This is invalid id as a source, and might have unexpected effects.
 
 
