@@ -4,22 +4,6 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-   - [#1247 VFR_HUD / ATTITUDE_QUATERNION extension for correct display of attitude with tailsitters](https://github.com/mavlink/mavlink/pull/1247)
-
-   - [Should recipient drop packets with a *source* system or component id = 0](https://github.com/mavlink/mavlink-devguide/pull/215). This is invalid id as a source, and might have unexpected effects.
-
-
-  - [Common Flight Modes Microservices](https://docs.google.com/document/d/1LIcfOL3JrX-EznvXArna1h-sZ7va7LRTteIUzISuD8c/edit)
-    - Action on Lorenz to do first evolution of spec/requirements.
-  - [#1228 common.xml: add AIS message](https://github.com/mavlink/mavlink/issues/1228)
-    - Action: JamesP to do due diligence and confirm these are sane.
-  - JulianOes Absent did not discuss "MAVLink connection semantics
-  - [#929 No way to transmit airspeed reference](https://github.com/mavlink/mavlink/issues/929)
-    - JamesP: ArduPilot does not use `NAV_CONTROLLER_OUTPUT`, so will need to investigate how it sends this information in order to surface possible options. 
-  - [#1216 SET_POSITION_HOME: Add frame for local coordinates](https://github.com/mavlink/mavlink/issues/1216)
-  - JulianO to discuss [microservices proposal](https://docs.google.com/document/d/1zK_JcJbhtbRA3W0MgnXSNWMUxOcBu6vXocrjZVMXki4/edit). 
-  - [#1234 Add messages for power regulation and temperature status reporting](https://github.com/mavlink/mavlink/issues/1234)
-  - [#1206 ArduPilot downstream changes](https://github.com/mavlink/mavlink/pull/1206#discussion_r327630936)
 
 
 <!--
@@ -42,8 +26,41 @@ General:
 ## Notes 
 ### Call 1
 
+- **DONE** [Should recipient drop packets with a *source* system or component id = 0](https://github.com/mavlink/mavlink-devguide/pull/215). This is invalid id as a source, and might have unexpected effects.
+  - QGC was sending 0 component source id for some camera-related calls. This is fixed but obviously not accepting/dropping packets means not supporting older QGC in this respect.
+  - Docs updated to state value of 0 must not be used.
+  - In future, dropping such packets recommended in order to make issue clear during testing.
+  - Action: HamishW to make above clear (Done - decided warning against strong enough).
+- [#1247 VFR_HUD / ATTITUDE_QUATERNION extension for correct display of attitude with tailsitters](https://github.com/mavlink/mavlink/pull/1247)
+  - Concern why need rates in a VFR_HUD message. Want to ask what is purpose
+  - If rates not needed and this really is for HUD then probably use VFR_HUD. If rates are needed propose new message VFR_HUD_2 with all the fields.
+  - Action: HamishW ask for clarification. 
+- [#1228 common.xml: add AIS message](https://github.com/mavlink/mavlink/issues/1228)
+  - Action: JamesP still hoping to do due diligence and confirm these are sane.
+- [#929 No way to transmit airspeed reference](https://github.com/mavlink/mavlink/issues/929)
+  - JamesP: ArduPilot investigated. ArduPilot DO use `NAV_CONTROLLER_OUTPUT`. We will discuss options again when he is fully present in 2 weeks. 
 
+- [Microservices proposal](https://docs.google.com/document/d/1zK_JcJbhtbRA3W0MgnXSNWMUxOcBu6vXocrjZVMXki4/edit?usp=sharing).
+  - Discussed improvements in terms of handshaking and getting all supported versions.
+  - Hamish had comments but plans to accept most of them.
+  - Action: HamishW to iterate
+- [#1206 ArduPilot downstream changes](https://github.com/mavlink/mavlink/pull/1206#discussion_r327630936)
+  - This had problematic downstream changes. JamesP agreed to follow up.
 
+- [#1234 Add messages for power regulation and temperature status reporting](https://github.com/mavlink/mavlink/issues/1234)
+  - JulianOes to review in coming weeks. James to test if has any constraints in terms of implementation.
+
+- [#1248 Pl clarify targets in stream/request messages](https://github.com/mavlink/mavlink/issues/1248)
+  - Dev team sees as edge case given that most messages are broadcast, so you have to broadcast, and generally for the other cases the intent is obvious.
+  -  Also that that setting to a direct target for high rate streaming not particularly helpful because the messages are still sent/received on all systems. Also setting the interval only applies to current channel.
+  - But acknowledge there are potential cases where user might choose to set this. So lets do so. 
+  - Action: HamishW to create PR
+
+Did not discuss:
+- [Common Flight Modes Microservices](https://docs.google.com/document/d/1LIcfOL3JrX-EznvXArna1h-sZ7va7LRTteIUzISuD8c/edit)
+  - Action on Lorenz to do first evolution of spec/requirements.
+- JulianOes discuss "MAVLink connection semantics
+- [#1216 SET_POSITION_HOME: Add frame for local coordinates](https://github.com/mavlink/mavlink/issues/1216)
 
 #### AI:
 
@@ -51,19 +68,15 @@ See above!
 
 ## Attendees
 
-? HamishW, JamesP, Søren Friis, LorenzM, Stefano Alberico, JulianOes, JamesP
+HamishW, JamesP, JulianOes, Jonas
 
 
 <!--
-- [#1206 Ardupilot downstream changes](https://github.com/mavlink/mavlink/issues/1206)
-
 - [Routing with redundant links](https://groups.google.com/forum/#!msg/mavlink/7cZYSgguwNI/n4lkSWaQBQAJ) - HamishW wanted to understand what response meant.
 - [#1171 Mission checksum package / Microservices protocol](https://github.com/mavlink/mavlink/issues/1171#issuecomment-510442177)
-
 - [#1180 Deprecate MAV_CMD_REQUEST_* in favor of MAV_CMD_REQUEST_MESSAGE](https://github.com/mavlink/mavlink/pull/1180)
   - Ask Ollie if he wants to do PR.
 - Gimbal messages - Gus and Julian had a fruitful discussion on the limitations of the current API proposal. Julian to integrate changes. 
-
 
 List from 20190725
   - [#727 Extend EXTENDED_SYS_STATE message to include flight stage and safety switch status](https://github.com/mavlink/mavlink/issues/727)
@@ -76,21 +89,10 @@ List from 20190725
   - [#1130 Deprecate DO_MOUNT_CONTROL_QUAT](https://github.com/mavlink/mavlink/issues/1130)
 
 
-Discussed:
-
-  - Proposal is that we implement the [MAVLink Microservices Versioning protocol](https://docs.google.com/document/u/1/d/1zK_JcJbhtbRA3W0MgnXSNWMUxOcBu6vXocrjZVMXki4/edit) - argument being that this is what it was designed for and will allow us to solve these sorts of problems "as a class". Mission hash is a good test case as mission hash is worthwhile, and this sort of use was not what compatibility bit was designed for.
-  - JamesP suggested that he'd like to see prototype of versioning before we could fully commit. Also concerned that ArduPilot might not feel it worthwhile to implement. 
-  - JamesP Also that ArduPilot supports partial and dynamic mission waypoint generation - so implementing this might be resisted by some users. Lorenz pointed out that they don't have to implement this feature - that is a benefit of the protocol - using system can check whether flight stack supports it.
-  - AI JonasV and JulianO to start looking at this in 4 weeks, and plan to deliver prototype versioning protocol in 3 months. 
-
-- [#1178 Add PROTOCOL_VERSION and friends to minimal.xml](https://github.com/mavlink/mavlink/issues/1178)
-
 
 -->
 
 <!-- Actions to fully close out from previous weeks
-- [Common Flight Modes proposal](https://docs.google.com/document/d/1LIcfOL3JrX-EznvXArna1h-sZ7va7LRTteIUzISuD8c/edit)
-- [#1159 Proposal for an opaque, tunnel message](https://github.com/mavlink/mavlink/issues/1159)
 - Add routing C++ code example: It is too hard for the average developer to figure out how to do routing without full parsing. Addresses #1092 and action item taken by Julian and Lorenz
 - Manual control extensions: Need additional fields, but should stay well-defined (#1147)
 - Charging station autopilot type (#1146): Preferred approach is to instead introduce a vehicle type "charging station" which then can be built out generically
@@ -99,15 +101,6 @@ Discussed:
 - [#714 Add C++11 headers to c_library_v2](https://github.com/mavlink/mavlink/pull/714) - probably better to create a CPP library. AI @Lorenz to create this.
 - [#1138 common: add ACCELERATION message](https://github.com/mavlink/mavlink/pull/1138) - @Lorenz propose LOCAL_POSITION_NED_COV as alternative.
 - [#1146 Add a constant to MAV_AUTOPILOT for a COEX Pelican charging station](https://github.com/mavlink/mavlink/pull/1146) - Needs more detailed discussion in dev call. [Invited them to attend](https://github.com/mavlink/mavlink/pull/1146#issuecomment-496816265)
-
-* Status updates
-
-Discussed [Common Flight Modes proposal](https://docs.google.com/document/d/1LIcfOL3JrX-EznvXArna1h-sZ7va7LRTteIUzISuD8c/edit)
-- Proposal is pre-alpha/early thinking
-- Idea is that:
-  - there are a few common flight modes across every stack - mission, position hold, loiter. We would like to make these part of the spec so that a GCS could implement them without having to know anything about the flight stack. 
-  - Custom modes could be defined in an definition file (like camera API) so that a GCS could provide a UI without having to understand the semantics.
-  - Hope to further refine the idea in the next call. 
 
   * Discussion/progress major proposal: [Events Interface]
   - @WickedShell [File format discussion](https://github.com/mavlink/mavlink/issues/989) - Attempt to re-engage in next two weeks.
