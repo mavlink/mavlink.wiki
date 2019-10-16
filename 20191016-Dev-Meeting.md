@@ -50,7 +50,7 @@ General:
 - [#1234 Add messages for power regulation and temperature status reporting](https://github.com/mavlink/mavlink/issues/1234)
   - JulianOes to review in coming weeks. James to test if has any constraints in terms of implementation.
 
-- [#1248 Pl clarify targets in stream/request messages](https://github.com/mavlink/mavlink/issues/1248)
+- **[DONE](https://github.com/mavlink/mavlink/pull/1249)** [#1248 Pl clarify targets in stream/request messages](https://github.com/mavlink/mavlink/issues/1248)
   - Dev team sees as edge case given that most messages are broadcast, so you have to broadcast, and generally for the other cases the intent is obvious.
   -  Also that that setting to a direct target for high rate streaming not particularly helpful because the messages are still sent/received on all systems. Also setting the interval only applies to current channel.
   - But acknowledge there are potential cases where user might choose to set this. So lets do so. 
