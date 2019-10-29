@@ -31,7 +31,7 @@ General:
   - Docs updated to state value of 0 must not be used.
   - In future, dropping such packets recommended in order to make issue clear during testing.
   - Action: HamishW to make above clear (Done - decided warning against strong enough).
-- [#1247 VFR_HUD / ATTITUDE_QUATERNION extension for correct display of attitude with tailsitters](https://github.com/mavlink/mavlink/pull/1247)
+- **DONE/MERGED** [#1247 VFR_HUD / ATTITUDE_QUATERNION extension for correct display of attitude with tailsitters](https://github.com/mavlink/mavlink/pull/1247)
   - Concern why need rates in a VFR_HUD message. Want to ask what is purpose
   - If rates not needed and this really is for HUD then probably use VFR_HUD. If rates are needed propose new message VFR_HUD_2 with all the fields.
   - Action: HamishW ask for clarification. 
