@@ -4,8 +4,21 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-Items to discuss/from previous weeks. 
+## Notes 
+### Call 1
+
 - [Microservices proposal](https://docs.google.com/document/d/1zK_JcJbhtbRA3W0MgnXSNWMUxOcBu6vXocrjZVMXki4/edit?usp=sharing).
+  - Discussed efficiency/flexibly of message set - decided this needed if we want to have new drones work with old GCS.
+  - Discussed rules for what microservice support means, and [some guidance](https://docs.google.com/document/d/1zK_JcJbhtbRA3W0MgnXSNWMUxOcBu6vXocrjZVMXki4/edit?pli=1#heading=h.eserhgylvjgs). Essentially comes down to "Supported is what docs say it means. By default we assume that support means you do everything documented, or the service must create mechanisms to allow you to determine what is supported.
+  - Wen through some real examples.
+
+
+
+
+
+
+Not discussed:
+
 - [#1228 common.xml: add AIS message](https://github.com/mavlink/mavlink/issues/1228)
   - Action: JamesP still hoping to do due diligence and confirm these are sane.
 - [#929 No way to transmit airspeed reference](https://github.com/mavlink/mavlink/issues/929)
@@ -19,20 +32,13 @@ Items to discuss/from previous weeks.
 - JulianOes discuss "MAVLink connection semantics
 - [#1216 SET_POSITION_HOME: Add frame for local coordinates](https://github.com/mavlink/mavlink/issues/1216)
 
-
-## Notes 
-### Call 1
-
-
-
-
 #### AI:
 
 See above!
 
 ## Attendees
 
-? HamishW, JamesP, JulianOes, Jonas
+HamishW, JulianOes, Jonas, Kjar... (sorry, lost record)
 
 
 <!--
