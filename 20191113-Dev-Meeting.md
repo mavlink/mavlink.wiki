@@ -15,8 +15,10 @@ General:
 - JulianOes discuss "MAVLink connection semantics
 - [#1216 SET_POSITION_HOME: Add frame for local coordinates](https://github.com/mavlink/mavlink/issues/1216)
 - [Microservices proposal](https://docs.google.com/document/d/1zK_JcJbhtbRA3W0MgnXSNWMUxOcBu6vXocrjZVMXki4/edit?usp=sharing).
-  - Discus efficiency/flexibly of message set - decided this needed if we want to have new drones work with old GCS.
-  - Update on microservices support
+  - Independent services can exist for fence, rally, missions. The fact they use the same workflow and sequences is an implementation detail that might change in future. This allows for us to say that if fence protocol is supported, then it is supported end to end. It also allows us to change the subsets of what supported means for each of them independently - e.g. Adding a new fence message should not require update of the mission protocol. 
+  - There is still a need to support a way of checking options validity. For example consider a system that supports the rally protocol but only supports multicopter. This system would reasonably not support a new type of rally point that is dedicated to FW - e.g. FW-Landing_Rally_Point. We could just reject the mission on upload, but better to have a way to work out that a particular feature set is not supported on startup. Ideas? 
+
+
 
 ## Notes 
 ### Call 1
