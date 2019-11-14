@@ -21,7 +21,7 @@ Under construction
 
 - [#929 No way to transmit airspeed reference](https://github.com/mavlink/mavlink/issues/929)
   - James P thinks that the specific message is useful. But only low rate one.
-  - AI HamishW to propose PR to un-stall this one
+  - AI HamishW to propose PR to un-stall this one. Following up with DanielA.
 
 - **DONE** [#1234 Add messages for power regulation and temperature status reporting](https://github.com/mavlink/mavlink/issues/1234)
   - AI JamesP to review and comment. Ie get this moving again.
