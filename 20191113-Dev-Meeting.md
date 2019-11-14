@@ -4,27 +4,41 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-- [#1264 More support for ICE monitoring](https://github.com/mavlink/mavlink/issues/1264)
-- [#1228 common.xml: add AIS message](https://github.com/mavlink/mavlink/issues/1228)
-  - Action: JamesP still hoping to do due diligence and confirm these are sane.
-- [#929 No way to transmit airspeed reference](https://github.com/mavlink/mavlink/issues/929)
-  - JamesP: ArduPilot investigated. ArduPilot DO use `NAV_CONTROLLER_OUTPUT`. We will discuss options again when he is fully present in 2 weeks. 
-- [#1234 Add messages for power regulation and temperature status reporting](https://github.com/mavlink/mavlink/issues/1234)
-  - JulianOes to review in coming weeks. James to test if has any constraints in terms of implementation.
-- [Common Flight Modes Microservices](https://docs.google.com/document/d/1LIcfOL3JrX-EznvXArna1h-sZ7va7LRTteIUzISuD8c/edit)
-  - Action on Lorenz to do first evolution of spec/requirements.
-- JulianOes discuss "MAVLink connection semantics
-- [#1216 SET_POSITION_HOME: Add frame for local coordinates](https://github.com/mavlink/mavlink/issues/1216)
-- [Microservices proposal](https://docs.google.com/document/d/1zK_JcJbhtbRA3W0MgnXSNWMUxOcBu6vXocrjZVMXki4/edit?usp=sharing).
-  - Independent services can exist for fence, rally, missions. The fact they use the same workflow and sequences is an implementation detail that might change in future. This allows for us to say that if fence protocol is supported, then it is supported end to end. It also allows us to change the subsets of what supported means for each of them independently - e.g. Adding a new fence message should not require update of the mission protocol. 
-  - There is still a need to support a way of checking options validity. For example consider a system that supports the rally protocol but only supports multicopter. This system would reasonably not support a new type of rally point that is dedicated to FW - e.g. FW-Landing_Rally_Point. We could just reject the mission on upload, but better to have a way to work out that a particular feature set is not supported on startup. Ideas? 
 
 
 
 ## Notes 
 ### Call 1
 
+Under construction
 
+- **DONE** [#1264 More support for ICE monitoring](https://github.com/mavlink/mavlink/issues/1264)
+  - JamesP provided links to info about messages and work done in ArduPilot on this topic.
+  - AI HamishW to post into issue.
+
+- [#1228 common.xml: add AIS message](https://github.com/mavlink/mavlink/issues/1228)
+  - James reviewed and approved. This is waiting on a PR to support cdeg/s field type used by AIS.
+
+- [#929 No way to transmit airspeed reference](https://github.com/mavlink/mavlink/issues/929)
+  - James P thinks that the specific message is useful. But only low rate one.
+  - AI HamishW to propose PR to un-stall this one
+
+- **DONE** [#1234 Add messages for power regulation and temperature status reporting](https://github.com/mavlink/mavlink/issues/1234)
+  - AI JamesP to review and comment. Ie get this moving again.
+
+- [Microservices proposal](https://docs.google.com/document/d/1zK_JcJbhtbRA3W0MgnXSNWMUxOcBu6vXocrjZVMXki4/edit?usp=sharing).
+  - Big discussion on whether this is too heavyweight. JamesP "why is this better than properly versioning mavlink - e.g. just publishing a git hash vs changed functionality.
+  - Hamish because that lets you integrate with known systems but not unknown ones. James - should you really do that from a safety perspective. Hamish - Yes.
+  - Julian - we have a number of cases where this makes lots of sense from management perspective.
+  - James: Concerns about costs of tooling changes. HamishW Only tooling change is to add support in XSD to allow the XML to appear. Rest of stuff doesn't get built into library. This is all metadata.
+  - JamesP; ArduPilot lives with this all the time. There are other solutions. 
+  - HamishW: Late AI to add compare and contrast to doc.
+
+Not Discussed:
+- [Common Flight Modes Microservices](https://docs.google.com/document/d/1LIcfOL3JrX-EznvXArna1h-sZ7va7LRTteIUzISuD8c/edit)
+  - Action on Lorenz to do first evolution of spec/requirements.
+- JulianOes discuss "MAVLink connection semantics
+- [#1216 SET_POSITION_HOME: Add frame for local coordinates](https://github.com/mavlink/mavlink/issues/1216)
 
 
 #### AI:
@@ -33,7 +47,7 @@ See above!
 
 ## Attendees
 
-? HamishW, JulianOes, Jonas, 
+- HamishW, JulianOes, Jonas, JamesP
 
 
 <!--
