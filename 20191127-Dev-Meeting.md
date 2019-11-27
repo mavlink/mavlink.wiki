@@ -5,6 +5,24 @@ General:
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
 
+Follow Up
+- [#1264 More support for ICE monitoring](https://github.com/mavlink/mavlink/issues/1264)
+  - Asked poster to take PR. As a point of interest, what is trigger to accept vs update dialect message?
+
+- [#929 No way to transmit airspeed reference](https://github.com/mavlink/mavlink/issues/929)
+  - Propose to close - see comment. 
+
+- [#1234 Add messages for power regulation and temperature status reporting](https://github.com/mavlink/mavlink/issues/1234)
+  - FYI, Edwin no longer working on this. Do we close, or wait to see if gets picked up?
+
+- [Microservices proposal](https://docs.google.com/document/d/1zK_JcJbhtbRA3W0MgnXSNWMUxOcBu6vXocrjZVMXki4/edit?usp=sharing).
+
+
+- [Common Flight Modes Microservices](https://docs.google.com/document/d/1LIcfOL3JrX-EznvXArna1h-sZ7va7LRTteIUzISuD8c/edit)
+  - Action on Lorenz to do first evolution of spec/requirements.
+- JulianOes discuss "MAVLink connection semantics
+- [#1216 SET_POSITION_HOME: Add frame for local coordinates](https://github.com/mavlink/mavlink/issues/1216)
+
 
 ## Notes 
 ### Call 1
