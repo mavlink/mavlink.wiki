@@ -5,7 +5,26 @@ General:
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
 
-Follow Up
+## Notes 
+### Call 1
+
+- RomanLigocki - Discuss possibility of integrating authentication/encryption into MAVLink 2
+  - Essentially adding support for public key infrastructure, and packet-payload level encryption.
+  - Lorenz queried proposal - what sort of timeframes looking at.
+  - [PX4/Firmware#13538: Secure communication in PX4 (Diploma thesis)](https://github.com/PX4/Firmware/issues/13538) - proposal from Roman - team to read to see if there is synergy.
+
+- [Microservices proposal](https://docs.google.com/document/d/1zK_JcJbhtbRA3W0MgnXSNWMUxOcBu6vXocrjZVMXki4/edit?usp=sharing).
+  - JamesP concerned that proposed mechanism is overly complex/intrusive to toolchain, and that similar result can be achieved using proper MAVLink versioning and existing mechanisms, possibly with better management of service-level XML.
+  - General discussion on how this might work. At the end:
+    - HamishW does not understand how mavlink versioning can deliver what microservices versioning does
+    - JamesP still not convinced there "isn't a better way"
+    - Lorenz very open to other way that achieves same goals. Happy to meet with JamesP to discuss further.
+  - ACTION: HamishW to think about this further and raise further options with James next week. 
+
+- [#1176 COMPONENT_INFORMATION](https://github.com/mavlink/mavlink/pull/1176) - brief diversion into this. Explained that it is a generic way of getting high-level component information and dynamically generating configuration UI. Orthogonal to microservices versioning.
+
+
+Did not cover
 - [#1264 More support for ICE monitoring](https://github.com/mavlink/mavlink/issues/1264)
   - Asked poster to take PR. As a point of interest, what is trigger to accept vs update dialect message?
 
@@ -15,18 +34,10 @@ Follow Up
 - [#1234 Add messages for power regulation and temperature status reporting](https://github.com/mavlink/mavlink/issues/1234)
   - FYI, Edwin no longer working on this. Do we close, or wait to see if gets picked up?
 
-- [Microservices proposal](https://docs.google.com/document/d/1zK_JcJbhtbRA3W0MgnXSNWMUxOcBu6vXocrjZVMXki4/edit?usp=sharing).
-
-
 - [Common Flight Modes Microservices](https://docs.google.com/document/d/1LIcfOL3JrX-EznvXArna1h-sZ7va7LRTteIUzISuD8c/edit)
   - Action on Lorenz to do first evolution of spec/requirements.
 - JulianOes discuss "MAVLink connection semantics
 - [#1216 SET_POSITION_HOME: Add frame for local coordinates](https://github.com/mavlink/mavlink/issues/1216)
-
-
-## Notes 
-### Call 1
-
 
 
 #### AI:
@@ -35,7 +46,7 @@ See above!
 
 ## Attendees
 
-? - HamishW, JulianOes, Jonas, JamesP
+- HamishW, JulianOes, Jonas, JamesP, Lorenz, RomanLigocki
 
 
 <!--
