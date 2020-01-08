@@ -10,9 +10,12 @@ General:
 - [Add a constant to MAV_AUTOPILOT for a COEX Pelican charging station #1146](https://github.com/mavlink/mavlink/pull/1146)
 - [MAVLinkFTP: Require support of compressed (text) files #1275](https://github.com/mavlink/mavlink/issues/1275) - update on progress
 
+- [Microservices proposal](https://docs.google.com/document/d/1zK_JcJbhtbRA3W0MgnXSNWMUxOcBu6vXocrjZVMXki4/edit?usp=sharing) - just note we had discussion on checking "what is supported" last [meeting](https://github.com/mavlink/mavlink/wiki/20191211-Dev-Meeting), that is worth going back to.
 
+- Events interface progress?
 
-Discussions not covered.
+- Gimbal interface progress?
+Discussions not covered last time
 - [#1264 More support for ICE monitoring](https://github.com/mavlink/mavlink/issues/1264)
   - Asked poster to take PR. As a point of interest, what is trigger to accept vs update dialect message?
 
@@ -28,18 +31,12 @@ Discussions not covered.
 - JulianOes discuss "MAVLink connection semantics
 - [#1216 SET_POSITION_HOME: Add frame for local coordinates](https://github.com/mavlink/mavlink/issues/1216)
 
-- - [Microservices proposal](https://docs.google.com/document/d/1zK_JcJbhtbRA3W0MgnXSNWMUxOcBu6vXocrjZVMXki4/edit?usp=sharing) - just note we had discussion on checking "what is supported" last time, that is worth going back to. 
-
-- Events interface progress?
-
-- Gimbal interface progress?
-
+ 
 
 
 
 ## Notes 
 ### Call 1
-
 
 
 
