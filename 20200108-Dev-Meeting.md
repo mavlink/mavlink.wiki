@@ -5,42 +5,48 @@ General:
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
 
-- HamishW: RSSI defn "rssi	uint8_t		Receive signal strength indicator in device-dependent units/scale. Values: [0-254], 255: invalid/unknown."
-
-- [Add a constant to MAV_AUTOPILOT for a COEX Pelican charging station #1146](https://github.com/mavlink/mavlink/pull/1146)
-- [MAVLinkFTP: Require support of compressed (text) files #1275](https://github.com/mavlink/mavlink/issues/1275) - update on progress
-
-- [Microservices proposal](https://docs.google.com/document/d/1zK_JcJbhtbRA3W0MgnXSNWMUxOcBu6vXocrjZVMXki4/edit?usp=sharing) - just note we had discussion on checking "what is supported" last [meeting](https://github.com/mavlink/mavlink/wiki/20191211-Dev-Meeting), that is worth going back to.
-
-- Events interface progress?
-
-- Gimbal interface progress?
-Discussions not covered last time
-- [#1264 More support for ICE monitoring](https://github.com/mavlink/mavlink/issues/1264)
-  - Asked poster to take PR. As a point of interest, what is trigger to accept vs update dialect message?
-
-- [#929 No way to transmit airspeed reference](https://github.com/mavlink/mavlink/issues/929)
-  - Propose to close - see comment. 
-
-- [#1234 Add messages for power regulation and temperature status reporting](https://github.com/mavlink/mavlink/issues/1234)
-  - FYI, Edwin no longer working on this. Do we close, or wait to see if gets picked up?
-
-- [Common Flight Modes Microservices](https://docs.google.com/document/d/1LIcfOL3JrX-EznvXArna1h-sZ7va7LRTteIUzISuD8c/edit)
-  - Action on Lorenz to do first evolution of spec/requirements.
-
-- JulianOes discuss "MAVLink connection semantics
-- [#1216 SET_POSITION_HOME: Add frame for local coordinates](https://github.com/mavlink/mavlink/issues/1216)
-
- 
-
-
-
 ## Notes 
 ### Call 1
 
+- HamishW: RSSI defn
+  - `rssi` fields are in *device-dependent units/scale* which makes hard for GSC to present.
+  - For GCS to usefully display needs to either be predictable, or message needs to provide the scale used. Former puts burden on sender to parse into desired format. Latter, buts burden on GCS to do conversions.
+  - Dev team not sure that we can improve this without more expertise.
+  - Requested Don act as [stakeholder](https://github.com/mavlink/qgroundcontrol/issues/7917#issuecomment-572322838).
 
+- [MAVLinkFTP: Require support of compressed (text) files #1275](https://github.com/mavlink/mavlink/issues/1275)
+  - Julian suggested can use .gz format for compressed files.
+  - HamishW prompted for next steps, which should probably be prototype in QGC.
+  
+- Gimbal interface progress discussions
+  - Has been submitted to Gremsy for discussion.
+  - JamesP: Don't deprecate old messages (worried about old messages being deleted early). HamishW suggested what we actually need is not deprecate tag but superseded or obsolete - essentially a tag to indicate the upgrade path without indicating imminent removal. 
+  - JulianO hopes to merge new messages as WIP in coming weeks. Will also do initial protocol docs.
 
+- [#1264 More support for ICE monitoring](https://github.com/mavlink/mavlink/issues/1264)
+  - HamishW raised that this is ardupilot message set that may be needed for common.
+  - Result is that this issue has been closed for now. The messages are being iterated in ArduPilot. If there is interest in having them in common again we will discuss with new stakeholder.
 
+- [Microservices proposal](https://docs.google.com/document/d/1zK_JcJbhtbRA3W0MgnXSNWMUxOcBu6vXocrjZVMXki4/edit?usp=sharing) 
+  - Very brief discussion. James indicated that perhaps a component information file listing and prototcol bit would be sufficient from his side.
+  - I pointed out that we're talking versions not features. So for protocol bits to be used, people would need to be willing for us to have a protocol bit like "mission_protocol_version_3_supported". That is quite different than how protocol capabilities are done now.
+
+- Events interface progress
+  - Still considered desirable but next step (prototyping) keeps getting pushed back.
+  - Hamish to chase with Beart to get status.
+
+- [Common Flight Modes Microservices](https://docs.google.com/document/d/1LIcfOL3JrX-EznvXArna1h-sZ7va7LRTteIUzISuD8c/edit)
+  - This has been waiting on Lorenz to do first evolution of spec/requirements.
+  - James would like to progress this (and other) large open architectural questions.
+ 
+Discussions not covered:
+- [Add a constant to MAV_AUTOPILOT for a COEX Pelican charging station #1146](https://github.com/mavlink/mavlink/pull/1146)
+- JulianOes discuss "MAVLink connection semantics
+- [#1216 SET_POSITION_HOME: Add frame for local coordinates](https://github.com/mavlink/mavlink/issues/1216)
+- [#929 No way to transmit airspeed reference](https://github.com/mavlink/mavlink/issues/929)
+  - Propose to close - see comment. 
+- [#1234 Add messages for power regulation and temperature status reporting](https://github.com/mavlink/mavlink/issues/1234)
+  - FYI, Edwin no longer working on this. Waiting on team member to pick up.
 
 #### AI:
 
@@ -48,7 +54,7 @@ See above!
 
 ## Attendees
 
-? - HamishW, JulianOes, Jonas, RomanLigocki, OllieW
+- HamishW, JulianOes, JonasV, JamesP
 
 
 <!--
