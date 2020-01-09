@@ -8,6 +8,9 @@ General:
 ## Notes 
 ### Call 1
 
+- [Proposal: Deprecate all non MISSION_*_INT usage with a breaking change #1285](https://github.com/mavlink/mavlink/issues/1285)
+  - JamesP not sure of the value. Hamish to re-read and comment. 
+
 - HamishW: RSSI defn
   - `rssi` fields are in *device-dependent units/scale* which makes hard for GSC to present.
   - For GCS to usefully display needs to either be predictable, or message needs to provide the scale used. Former puts burden on sender to parse into desired format. Latter, buts burden on GCS to do conversions.
