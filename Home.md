@@ -10,10 +10,11 @@ Meetings are held every 2 weeks on a Wednesday -  [schedule here](https://mavlin
 
 ### Upcoming Meetings
 
-* [20200129](20200129-Dev-Meeting)
+* [20200205](20200205-Dev-Meeting)
 
 ### Previous Meetings
 
+* [20200129](20200129-Dev-Meeting)
 * [20200122](20200122-Dev-Meeting)
 * [20200108](20200108-Dev-Meeting)
 * [20191211](20191211-Dev-Meeting)
