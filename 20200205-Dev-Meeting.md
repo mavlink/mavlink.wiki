@@ -24,7 +24,7 @@ General:
     - If persistent then can easily be implemented by direct translation to parameter
     - Mission commands reasonably should persist during mission. Ideally should be "cancellable".
   - General agreement to spec with a persistent flag in the second parameter (only mode supported). 
-  - AI HamishW to make it happen.
+  - **IN PROGRESS** - AI HamishW to make it happen.
 
 - [Proposal: Support for optional values in MISSION_ITEM_INT.](https://github.com/mavlink/mavlink/issues/1286)
   - Agreed we should do this. 
