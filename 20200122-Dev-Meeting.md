@@ -1,19 +1,6 @@
-## Agenda
-
-General:
-* Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
-* Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
-
-- JulianOes: [New gimbal messages #1174](https://github.com/mavlink/mavlink/pull/1174)
-- [common: Set mission yaw mode command #1297](https://github.com/mavlink/mavlink/pull/1297)
-- [common.xml: add chunks for statustext #1295](https://github.com/mavlink/mavlink/pull/1295)
-
-- [Proposal: Support for optional values in MISSION_ITEM_INT.](https://github.com/mavlink/mavlink/issues/1286) - James any reason why not?
-- [Proposal: Deprecate all non MISSION_*_INT usage with a breaking change](https://github.com/mavlink/mavlink/issues/1285) - James, you actively opposed or just not all that interested?
-
-
-## Notes 
-### Call 1
-
-
-- Attendees: ?
+- Microservice versioning discussion:	
+  JamesP: Microservice versioning is doing two things: Discovery and versioning and neither very well	- Attendees: ?
+  - Discovery: Needs to work with multiple XML-versions	
+  - Versioning: Needs to account for "optional" messages	
+  - Message level resolution: We need to ensure that we have the right granularity to make the discovery well-defined, but also not force adopters to implement a lot of messages and logic that are technically not needed.	
+- WIP messages: Replace "deprecated" with "superseded"
