@@ -28,7 +28,7 @@ General:
 
 - [Proposal: Support for optional values in MISSION_ITEM_INT.](https://github.com/mavlink/mavlink/issues/1286)
   - Agreed we should do this. 
-  - AI HamishW to make it happen
+  - AI HamishW to make it happen - [Progressing](https://github.com/mavlink/mavlink/issues/1286#issuecomment-582679516)
 - [Proposal: Deprecate all non MISSION_*_INT usage with a breaking change](https://github.com/mavlink/mavlink/issues/1285) - James, you actively opposed or just not all that interested?
   - Agreed we should do this. 
   - AI HamishW to make it happen
