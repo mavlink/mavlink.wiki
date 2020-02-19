@@ -10,6 +10,7 @@ General:
   - Common Flight Actions
   - Microservices - discovery
 
+[Feature: Offboard Altitude + Attitude + Yaw-rate #1302](https://github.com/mavlink/mavlink/issues/1302)
 
 ## Notes 
 ### Call 1
