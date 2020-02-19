@@ -10,12 +10,19 @@ General:
   - Common Flight Actions
   - Microservices - discovery
 
-[Feature: Offboard Altitude + Attitude + Yaw-rate #1302](https://github.com/mavlink/mavlink/issues/1302)
+
 
 ## Notes 
 ### Call 1
 
+- DennisM : [Feature: Offboard Altitude + Attitude + Yaw-rate #1302](https://github.com/mavlink/mavlink/issues/1302)
+  - Prefer extensions over new messages. Recommend try extension.
+  - Option 1 no good as not possible to guarantee sync of the messages/that they will both be sent at required rates.
+- [ROI supported message #1304](https://github.com/mavlink/mavlink/issues/1304) - Julian thinks gimbal API does what needed, but does not support no gimbal case. He is going to propose something around the gimbal API.
+- [Proposal: Prearm check handling](https://github.com/mavlink/mavlink/issues/1305)
+  - Right way to handle this is Events interface. JulianO to share this with OllieW.
+- Quick update from RomanG on status of his project.
+- General discussion on common vs standard vs pixhawk. Action for JamesP to see if can get nested inclusion merged.
 
 
-
-- Attendees: DennisMannhart, JulianO, HamishW, JonasV, Romangligoki, JamesP
+Attendees: DennisMannhart, JulianO, HamishW, JonasV, Romangligoki, JamesP
