@@ -18,4 +18,4 @@ General:
 
 
 
-- Attendees: ???? - JulianO, HamishW, JonasV, LorenzM, JamesP
+- Attendees: DennisMannhart, JulianO, HamishW, JonasV, Romangligoki, JamesP
