@@ -9,10 +9,10 @@ General:
 ### Call 1
 
 - [Add documentation for Open Drone ID messages #220](https://github.com/mavlink/mavlink-devguide/pull/220) -component/type ids
- - Soren says others have implemented, but not clear how.
- - At this point assume will not need component ID or MAV_TYPE for this. 
- - AO: SorenF to chase up Tom to get a real implementation (and discuss hardware). Aim to get both Network and BT version. 
- - **DONE** AO: HW to merge the [current docs](https://github.com/mavlink/mavlink-devguide/pull/220) with WIP tag.
+  - Soren says others have implemented, but not clear how.
+  - At this point assume will not need component ID or MAV_TYPE for this. 
+  - AO: SorenF to chase up Tom to get a real implementation (and discuss hardware). Aim to get both Network and BT version. 
+  - **DONE** AO: HW to merge the [current docs](https://github.com/mavlink/mavlink-devguide/pull/220) with WIP tag.
 
 - Discussion around larger address space
   - James: Needs to be done "properly" but will be very disruptive. Might be an intermediate solution. E.g. Dynamic allocation of system IDs in network so they are more efficiently allocated.
