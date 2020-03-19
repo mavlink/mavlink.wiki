@@ -20,6 +20,8 @@ General:
   - JulianO: We tried using uuids rather than sysids but that only works well for Autopilots (not everything has a UUID). So would be good to have problem solved.
   - AO: Lorenz will design for a non-hacky solution that meets BazookaJoe reuirements in coming 2 weeks. Not a full solution to the long term problem but not hack either. Joe will have to do implementation. 
 
+- AO: James to keep chasing PeterB re nested inclusion.
+
 - Discussions around Microservices versioning and common flight modes taken offline.
 
 Attendees: JulianO, JamesP, HamishW, JonasVautherin, RomanLigocki, Lorenz, SorenFriis, BazookaJoe, Garfield, Superware.
