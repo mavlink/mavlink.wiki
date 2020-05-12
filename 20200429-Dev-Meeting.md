@@ -7,7 +7,7 @@ General:
 ## Notes 
 ### Call 1
 
-- [Set and Get WiFi configuration, adding new fields and enums in the pr… #1362](https://github.com/mavlink/mavlink/pull/1362)
+- **DONE** [Set and Get WiFi configuration, adding new fields and enums in the pr… #1362](https://github.com/mavlink/mavlink/pull/1362)
   - We're OK with changes, but need to make sure that extensions default to 0, and that 0 is a valid entry meaning do nothing if sent by a system that does not understand the new message and received by one that does. Also sending password in plaintext. [Commented](https://github.com/mavlink/mavlink/pull/1362)
 - Apologies to Joe - Lorenz not present. Joe will need to proceed with hacky solution on the large number of vehicles.
 - XML Schema Issue
