@@ -18,11 +18,13 @@ General:
   - AI HamishW - Update message to generalise. Silvan just wants to be "allowed" to send something other than IAS. This is what is already done. 
 - **DONE** [Added yaw to CMD_DO_SET_HOME #1364](https://github.com/mavlink/mavlink/pull/1364)
   - James says is OK by ardupilot. AI Hamish to Merge.
-- [#1377 TAKEOFF - clarify behaviour on VTOL](https://github.com/mavlink/mavlink/pull/1377)
+- **DONE** [#1377 TAKEOFF - clarify behaviour on VTOL](https://github.com/mavlink/mavlink/pull/1377)
   - Agreed that VTOL should obey this message, as it is considered a "generic takeoff message"
   - Some concern that this should be rejected - vehicle should do the "safest thing" which is to take off in MC. Lorenz pointed out that on boot though it should be in MC mode, so if someone wants to then manually put it into FW mode that is their choice.
   - AI Hamish: Merge and notify Silvan to put in protections to make sure on boot it is in MC mode.
 - **DONE** [CMD_NAV_VTOL_TAKEOFF: Clarify only for VTOL #1379](https://github.com/mavlink/mavlink/pull/1379) - VTOL_TAKEOFF should be ignored by non-vtol vehicles. AI hamish to fix up the message to say that.
+- **DONE** [Add illuminator message #1272](https://github.com/mavlink/mavlink/pull/1272)
+  - AI Hamish to close with useful message.
 - AI Hamish: Follow up with Julian on Frames change.
 
 Attendees: HamishW, JulianO, Lorenz, JamesP, SilvanF
