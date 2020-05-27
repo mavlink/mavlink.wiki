@@ -28,7 +28,9 @@ General:
   - AI: Silvan to create diagram.
 - Joe/Lorenz - MAVLink and NAT.
   - AI: Lorenz to create pointers for Joe. Not full story, but ideas that might seed a spec. Others will need this
-
+- Nuno [common: add MAV_CMD_DO_UPGRADE command #1382](https://github.com/mavlink/mavlink/pull/1382)
+  - No prior art. We'll allow it to merge.
+  - AI: Hamish to comment. 
 
 
 
