@@ -5,6 +5,10 @@ General:
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
 - When do we reserve enum values vs deprecate - [see this](https://github.com/mavlink/mavlink/pull/1381#issuecomment-631840029)
+  - Do we need supersede?
+- Using Component Information to query autopilot support - JulianOes to update on status - changes to message, commands, don proposal.
+  - [Using COMPONENT_INFORMATION to obtain vehicle metadata #1346](https://github.com/mavlink/mavlink/issues/1346)
+  - [Protocol-level discovery which mission items / commands are supported by an autopilot #1339](https://github.com/mavlink/mavlink/issues/1339)
 
 ## Notes 
 ### Call 1
