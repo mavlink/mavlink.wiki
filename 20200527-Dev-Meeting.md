@@ -4,14 +4,6 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-- When do we reserve enum values vs deprecate - [see this](https://github.com/mavlink/mavlink/pull/1381#issuecomment-631840029)
-  - Do we need supersede?
-- Using Component Information to query autopilot support - JulianOes to update on status - changes to message, commands, don proposal.
-  - [Using COMPONENT_INFORMATION to obtain vehicle metadata #1346](https://github.com/mavlink/mavlink/issues/1346)
-  - [Protocol-level discovery which mission items / commands are supported by an autopilot #1339](https://github.com/mavlink/mavlink/issues/1339)
-- Julian, do all the gimbal* [issues](https://github.com/mavlink/mavlink/issues) need to be open.
-- [common: add MAV_CMD_DO_UPGRADE command](https://github.com/mavlink/mavlink/pull/1382) - Nuno?
-
 ## Notes 
 ### Call 1
 
@@ -32,7 +24,15 @@ General:
   - No prior art. We'll allow it to merge.
   - AI: Hamish to comment/re-review against progress spec.
 
+- When do we reserve enum values vs deprecate - [see this](https://github.com/mavlink/mavlink/pull/1381#issuecomment-631840029)
+  - Values are deprecated first, then "reserved" later.
+  - Reserving is used in enum values to keep the auto-generated order of items. For messages/commands, the items can just be rmeoved
+  - Do we need supersede? Answer is no - this means the same as deprecate.
 
+- Using Component Information to query autopilot support
+  - Julian updated - mission stuff OK
+  - Commands and modes more of a concern. Propose to separate commands/mission schemea
+  - Add mission schema to the repo and explain what it in docs.
 
 
 
