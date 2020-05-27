@@ -9,6 +9,8 @@ General:
 - Using Component Information to query autopilot support - JulianOes to update on status - changes to message, commands, don proposal.
   - [Using COMPONENT_INFORMATION to obtain vehicle metadata #1346](https://github.com/mavlink/mavlink/issues/1346)
   - [Protocol-level discovery which mission items / commands are supported by an autopilot #1339](https://github.com/mavlink/mavlink/issues/1339)
+- Julian, do all the gimbal* [issues](https://github.com/mavlink/mavlink/issues) need to be open.
+- [common: add MAV_CMD_DO_UPGRADE command](https://github.com/mavlink/mavlink/pull/1382) - Nuno?
 
 ## Notes 
 ### Call 1
