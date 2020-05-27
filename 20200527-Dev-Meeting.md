@@ -15,5 +15,11 @@ General:
 ## Notes 
 ### Call 1
 
+- **Done** [Add image count field to CAMERA_CAPTURE_STATUS message. #1385](https://github.com/mavlink/mavlink/pull/1385)
+  - Dev team agree this make sense. Guide needs to be updated.
+  - AI: Hamish to merge
+
+
+
 
 Attendees: ? HamishW, JulianO, Lorenz, JamesP, SilvanF
