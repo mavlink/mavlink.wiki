@@ -34,6 +34,6 @@ General:
   - Commands and modes more of a concern. Propose to separate commands/mission schemea
   - Add mission schema to the repo and explain what it in docs.
 
-
+FYI, added docs [Command: Clarify progress reporting](https://github.com/mavlink/mavlink-devguide/pull/243)
 
 Attendees: HamishW, JulianO, Lorenz, JamesP, SilvanF, Matej, Jonas, BazookaJoe
