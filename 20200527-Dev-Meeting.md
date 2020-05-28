@@ -22,7 +22,7 @@ General:
   - AI: Lorenz to create pointers for Joe. Not full story, but ideas that might seed a spec. Others will need this
 - Nuno [common: add MAV_CMD_DO_UPGRADE command #1382](https://github.com/mavlink/mavlink/pull/1382)
   - No prior art. We'll allow it to merge.
-  - AI: Hamish to comment/re-review against progress spec.
+  - **DONE/Merged** AI: Hamish to comment/re-review against progress spec and merge if possible
 
 - When do we reserve enum values vs deprecate - [see this](https://github.com/mavlink/mavlink/pull/1381#issuecomment-631840029)
   - Values are deprecated first, then "reserved" later.
