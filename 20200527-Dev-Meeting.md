@@ -11,7 +11,7 @@ General:
 - **Done** Matej: [Add image count field to CAMERA_CAPTURE_STATUS message. #1385](https://github.com/mavlink/mavlink/pull/1385)
   - Dev team agree this make sense. Guide needs to be updated.
   - AI: Hamish to merge
-- Silvan [MAV_CMD_NAV_LOITER_TIME: add Heading Required field](https://github.com/mavlink/mavlink/pull/1383)
+- **Done** (Merged) Silvan [MAV_CMD_NAV_LOITER_TIME: add Heading Required field](https://github.com/mavlink/mavlink/pull/1383)
   - This maps behaviour in MAV_CMD_NAV_LOITER_ALT for MAV_CMD_NAV_LOITER_TIME
   - Some lack of clarity on what heading is used, and what the track is.
   - Lorenz: General problem that need images for this. 
