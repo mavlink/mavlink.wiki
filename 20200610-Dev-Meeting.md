@@ -21,6 +21,10 @@ General:
 
 - Joe/Lorenz - MAVLink and NAT. Where was this published?
 
+- [Deprecate all non MISSION_*_INT usage #1389](https://github.com/mavlink/mavlink/pull/1389) - FYI will be progressing this.
+
+- [Common Flight Modes](https://docs.google.com/document/d/1LIcfOL3JrX-EznvXArna1h-sZ7va7LRTteIUzISuD8c/edit) - let's do this
+
 
 ## Notes 
 ### Call 1
