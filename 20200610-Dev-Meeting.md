@@ -45,5 +45,6 @@ General:
 
 - Not discussed:
   - [Deprecate all non MISSION_*_INT usage #1389](https://github.com/mavlink/mavlink/pull/1389) - FYI will be progressing this.
+  - FOR NEXT Week - check out [Ardupilot Alerts](https://docs.google.com/document/d/1vLX0uRuPjPImEvvol0YnI2afBFTTNbcackr2JBIw_yc/edit#heading=h.e11al7ek8xy8)
 
 Attendees: HamishW, JulianO, Lorenz, JamesP, Jonas, BazookaJoe,
