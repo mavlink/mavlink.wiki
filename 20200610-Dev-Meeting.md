@@ -17,7 +17,7 @@ General:
   - Propose: Cancel long operations.  Use same command to cancel by preference. No concurrency. No restart - so must cancel to start operation again.
   - Note, affects [common: add MAV_CMD_DO_UPGRADE command #1382](https://github.com/mavlink/mavlink/pull/1382)
   - Lorenz - use another message to cancel, add message id to cancel.
-  - AI Hamish to push through.
+  - AI Hamish to push through. **IN PROGRESS**: https://github.com/mavlink/mavlink/pull/1401
 
 - Nicolas de Palezieux [COMPONENT_INFORMATION: add actual_compid field #1394](https://github.com/mavlink/mavlink/pull/1394) - How to get component metadata for non-MAVLink components.
   - julian - General problem will come up again - e.g. integrated Gimbal/camera should emit messages from both component IDs, but mavlink sequence numbers behaviour doesn't support this. 
@@ -28,7 +28,6 @@ General:
   - Don going to create PR.
   - Agree command/mission metadata can be same BUT split the definitions.
   - Json definitions to be in mavlink tree.
-
 
 - Xtrack - propose remove the specific yaw/System yaw so only have centre>centre and tangent > centre. Other options make no sense for FW: (discussion here: [MAV_CMD_NAV_LOITER_TIME: add Heading Required field](https://github.com/mavlink/mavlink/pull/1383#issuecomment-637952305))
   - JamesP suggests Xtrack angle from loiter radius to track between centres. NaN means "system do whatever it wants".
