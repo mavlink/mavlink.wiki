@@ -22,7 +22,7 @@ General:
 - Nicolas de Palezieux [COMPONENT_INFORMATION: add actual_compid field #1394](https://github.com/mavlink/mavlink/pull/1394) - How to get component metadata for non-MAVLink components.
   - julian - General problem will come up again - e.g. integrated Gimbal/camera should emit messages from both component IDs, but mavlink sequence numbers behaviour doesn't support this. 
   - Doing it via component information metadata will take a long time, and is likely too heavyweight for them to implement. [and doesn't solve the big picture problem]
-  - Agree to accept PR for now. It's WIP. But we should keep metadata solution as an option going forward.
+  - Agree to accept PR for now. It's WIP. But we should keep metadata solution as an option going forward. HW added comment https://github.com/mavlink/mavlink/pull/1394
 
 - Julian - Using Component Information to query autopilot support
   - Don going to create PR.
