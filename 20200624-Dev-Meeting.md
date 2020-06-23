@@ -12,6 +12,7 @@ Agenda
 - FYI only Xtrack - work in progess
 - Hamish [Separate repository for XML files #934](https://github.com/mavlink/mavlink/issues/934) - hot or not?
 - Check out [Ardupilot Alerts](https://docs.google.com/document/d/1vLX0uRuPjPImEvvol0YnI2afBFTTNbcackr2JBIw_yc/edit#heading=h.e11al7ek8xy8)
+- Hamish [MAV_CMD_NAV_LOITER_TIME: xtrack, improve definition #1402](https://github.com/mavlink/mavlink/pull/1402) - can we make MAV_CMD_NAV_LOITER_TO_ALT consistent?
 
 ## Notes 
 ### Call 1
