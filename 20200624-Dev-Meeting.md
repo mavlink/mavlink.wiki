@@ -15,12 +15,12 @@ General:
 - Hamish [Separate repository for XML files #934](https://github.com/mavlink/mavlink/issues/934) - 
   - AI to create issue on ardupilot Pymavlink asking Amlicar if we can move it into mavlink/mavlink to make it easier for a generator to import. 
 - Hamish [MAV_CMD_NAV_LOITER_TIME: xtrack, improve definition #1402](https://github.com/mavlink/mavlink/pull/1402) - can we make MAV_CMD_NAV_LOITER_TO_ALT consistent?
-  - AI Hamish to contact Michael Oborne and Michael DuBr to find out if they can manage this impact. 
-- Hamish [MAV_PROTOCOL_CAPABILITY_TERRAIN - to mean "supports frame type"](https://github.com/mavlink/mavlink/issues/1339#issuecomment-648521089)?
+  - AI Hamish to [contact](https://github.com/mavlink/mavlink/pull/1402#discussion_r444725103) Michael Oborne and Michael DuBr to find out if they can manage this impact. 
+- **DONE** Hamish [MAV_PROTOCOL_CAPABILITY_TERRAIN - to mean "supports frame type"](https://github.com/mavlink/mavlink/issues/1339#issuecomment-648521089)?
   - Lets not change the meaning.
   - Suggest use the frame support for this. Only applies on boot. 
   - Or we add mechanism to notify of change. 
-  - AI Hamish to raise with Don.
+  - AI Hamish to [raise with Don](https://github.com/mavlink/mavlink/issues/1339#issuecomment-648678163).
 - Hamish [Message range for private networks]
   - Decided not a problem that needs resolving.
   - AI Hamish to close issue with note
