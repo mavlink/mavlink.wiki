@@ -13,17 +13,12 @@ General:
 - Gimbal update?
 - FYI only [Command Protocol Cancellation/Long running commands](https://mavlink.io/en/services/command.html#long_running_commands) docs complete.
 - FYI [MAV_PROTOCOL_CAPABILITY_TERRAIN - to mean "supports frame type"](https://github.com/mavlink/mavlink/issues/1339#issuecomment-648521089) - we agreed not, but Don really wants to reuse this capability. Chasing up with James offline.
-
+- Check out [Ardupilot Alerts](https://docs.google.com/document/d/1vLX0uRuPjPImEvvol0YnI2afBFTTNbcackr2JBIw_yc/edit#heading=h.e11al7ek8xy8)
+- Hamish [using with pymavlink with dialects](https://github.com/mavlink/mavlink-devguide/pull/252#issuecomment-646725978)
 
 ## Notes 
 
-- Julian - Gimbal Update 
-  - Still some issues with specific deconfliction cases. Decided to put intent in place rather than priorities. This puts some onus on Gimbal to provide interface to set priorities of intent. 
-- Hamish [Command: Clarify progress reporting](https://github.com/mavlink/mavlink-devguide/pull/243) - "How to handle missed ACK"
-  - Agreed timeout. Not quite as "robust" as being able to re-request status, but has been used in existing cases and is much less work for end users.
-- Component information 
-- Check out [Ardupilot Alerts](https://docs.google.com/document/d/1vLX0uRuPjPImEvvol0YnI2afBFTTNbcackr2JBIw_yc/edit#heading=h.e11al7ek8xy8)
-- Hamish [using with pymavlink with dialects](https://github.com/mavlink/mavlink-devguide/pull/252#issuecomment-646725978)
+
 
 
 Attendees: ?HamishW, JulianO, JamesP, RicardoM,
