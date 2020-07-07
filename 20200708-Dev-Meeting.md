@@ -5,6 +5,9 @@ General:
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
 
+- Jae #Cellular modem config 
+  - [#1421 Define cellular config messages for configuring Modems](https://github.com/mavlink/mavlink/pull/1421)
+  - [#1323 Improve cellular status mavlink message](https://github.com/mavlink/mavlink/pull/1323)
 - Hamish [#1414 Add auxiliary actuator commands](https://github.com/mavlink/mavlink/pull/1414#issuecomment-652144533) 
   - Proposed replacement for DO_SET_SERVO command - actuators mapped to arbitrary actuators using normalised values (not PWM) via flight stack mechanism (e.g. params)
   - Is this the right message? 
@@ -17,8 +20,6 @@ General:
 - Hamish [using with pymavlink with dialects](https://github.com/mavlink/mavlink-devguide/pull/252#issuecomment-646725978)
 
 ## Notes 
-
-
 
 
 Attendees: ?HamishW, JulianO, JamesP, RicardoM,
