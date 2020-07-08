@@ -15,6 +15,7 @@ General:
 - COMPONENT_INFORMATION - implementation, anyone? Did the version stuff go back in Julian?
 - Gimbal update?
 - [BATTERY_STATUS.voltage: 10 cells to 12 cells #1412](https://github.com/mavlink/mavlink/pull/1412)
+- [Add ESC_INFO and ESC_STATUS mavlink messages #1322](https://github.com/mavlink/mavlink/pull/1322) - Beat any reason not to have address and index aligned. Any other issues?
 - FYI only [Command Protocol Cancellation/Long running commands](https://mavlink.io/en/services/command.html#long_running_commands) docs complete.
 - FYI [MAV_PROTOCOL_CAPABILITY_TERRAIN - to mean "supports frame type"](https://github.com/mavlink/mavlink/issues/1339#issuecomment-648521089) - we agreed not, but Don really wants to reuse this capability. Chasing up with James offline.
 - Check out [Ardupilot Alerts](https://docs.google.com/document/d/1vLX0uRuPjPImEvvol0YnI2afBFTTNbcackr2JBIw_yc/edit#heading=h.e11al7ek8xy8)
