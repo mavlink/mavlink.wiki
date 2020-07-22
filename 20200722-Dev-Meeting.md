@@ -6,6 +6,9 @@ General:
 
 - [extend param_ext protocol by adding messages to start and commit a parameter transaction #1428](https://github.com/mavlink/mavlink/pull/1428)
 - [mavgen.py: correct handling of includes (updated) #436](https://github.com/ArduPilot/pymavlink/pull/436) - allow nesting. Needs review. 
+- [FTP protocol extension in ardupilot](https://github.com/ArduPilot/ardupilot/blob/master/libraries/AP_Filesystem/README.md#ftp-protocol-extension) 
+  > "To facilitate more efficient file transfer over commonly used SiK radios I have added an extension to the ftp burst protocol where the 'size' field in the burst read request sets the block size of the burst replies. This helps as SiK radios do badly with very large packets. I have found that the best results with SiK radios is achieved with a burst read size of 110. If the size field is set to zero then the default of the max size (239) is used."
+  - Can we get more info on this, so we can formalise into the spec? Note the burst protocol not properly documented.
 - [#1166 Add helper function for routing](https://github.com/mavlink/mavlink/issues/1166#issuecomment-506345902) - Ollie Points
   - Incompatibility flags to indicate target address field presence (and remove from payload). - why/costs/benefits? 
   - Can we separate out CRC somehow into valid message vs corrupt message?
