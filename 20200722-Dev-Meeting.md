@@ -4,7 +4,7 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-
+- [extend param_ext protocol by adding messages to start and commit a parameter transaction #1428](https://github.com/mavlink/mavlink/pull/1428)
 - [mavgen.py: correct handling of includes (updated) #436](https://github.com/ArduPilot/pymavlink/pull/436) - allow nesting. Needs review. 
 - [#1166 Add helper function for routing](https://github.com/mavlink/mavlink/issues/1166#issuecomment-506345902) - Ollie Points
   - Incompatibility flags to indicate target address field presence (and remove from payload). - why/costs/benefits? 
