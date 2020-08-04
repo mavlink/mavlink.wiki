@@ -6,6 +6,7 @@ General:
 
 Agenda
 
+- File-based protocols for params, missions, etc
 - Do we need standardised parameters? Parameter ext
 - Julian [Gimbal manager extension: add status of a tracked object #1418](https://github.com/mavlink/mavlink/pull/1418/files)
 - [FTP protocol extension in ardupilot](https://github.com/ArduPilot/ardupilot/blob/master/libraries/AP_Filesystem/README.md#ftp-protocol-extension) 
