@@ -6,7 +6,7 @@ General:
 
 Agenda
 
-
+- Do we need standardised parameters? Parameter ext
 - Julian [Gimbal manager extension: add status of a tracked object #1418](https://github.com/mavlink/mavlink/pull/1418/files)
 - [FTP protocol extension in ardupilot](https://github.com/ArduPilot/ardupilot/blob/master/libraries/AP_Filesystem/README.md#ftp-protocol-extension) 
   > "To facilitate more efficient file transfer over commonly used SiK radios I have added an extension to the ftp burst protocol where the 'size' field in the burst read request sets the block size of the burst replies. This helps as SiK radios do badly with very large packets. I have found that the best results with SiK radios is achieved with a burst read size of 110. If the size field is set to zero then the default of the max size (239) is used."
