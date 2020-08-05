@@ -23,4 +23,4 @@ Agenda
 
 
 
-Attendees: ?HamishW, JulianO, JamesP, Lorenz, DanieleP
+Attendees: HamishW, JulianO, JamesP, Lorenz, DanieleP, JonasV
