@@ -9,6 +9,7 @@ Agenda
 - [PARAM_EXT_TRIMMED: supported or not, how to know and what to do #1449](https://github.com/mavlink/mavlink/issues/1449)
   - Add protocol bit - upgrade path from old param system too
   - Say no to adding "TRIMMED" read methods. 
+- Deprecate old camera control and do camera trigger messages and use new API. Comes out of https://github.com/PX4/px4_user_guide/pull/781/files#r469053481
 
 <!--  Last week stuff 
 - Long discussion about transport protocol alternatives; this was somewhat unintentional, falling out of discussion about needs for reliable protocols, which in turn came out of reasons why we're doing a number of other changes (e.g. using parameters for LTE settings rather than specific messages).
