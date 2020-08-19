@@ -6,9 +6,10 @@ General:
 
 Agenda
 
-- [PARAM_EXT_TRIMMED: supported or not, how to know and what to do #1449](https://github.com/mavlink/mavlink/issues/1449)
+- [PARAM_EXT_TRIMMED: supported or not, how to know and what to do #1449](https://github.com/mavlink/mavlink/issues/1449) and [PARAM_EXT_TRIMMED: move fields to even more optimize for zero byte truncation #1447](https://github.com/mavlink/mavlink/pull/1447)
   - Add protocol bit - upgrade path from old param system too
-  - Say no to adding "TRIMMED" read methods. 
+  - Say no to adding "TRIMMED" read methods.
+  - Further reorder
 - Deprecate old camera control and do camera trigger messages and use new API. Comes out of https://github.com/PX4/px4_user_guide/pull/781/files#r469053481
 
 <!--  Last week stuff 
