@@ -10,7 +10,7 @@ Agenda
   - Add protocol bit - upgrade path from old param system too
   - Say no to adding "TRIMMED" read methods.
   - Further reorder
-- Deprecate old camera control and do camera trigger messages and use new API. Comes out of https://github.com/PX4/px4_user_guide/pull/781/files#r469053481
+- Deprecate old camera control and do camera trigger messages and use new API. Comes out of https://github.com/PX4/px4_user_guide/pull/781/files#r469053481 - also discussion from Don on slack: https://px4.slack.com/archives/C52DXKYLV/p1597784756109500
 
 <!--  Last week stuff 
 - Long discussion about transport protocol alternatives; this was somewhat unintentional, falling out of discussion about needs for reliable protocols, which in turn came out of reasons why we're doing a number of other changes (e.g. using parameters for LTE settings rather than specific messages).
@@ -50,4 +50,4 @@ Did not cover
 
 
 
-Attendees: HamishW, JulianO, JamesP, Lorenz, DanieleP, JonasV
+Attendees: ?HamishW, JulianO, JamesP, Lorenz, DanieleP, JonasV
