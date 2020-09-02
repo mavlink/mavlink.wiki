@@ -8,6 +8,7 @@ General:
   - Note, nesting works (thanks PeterB/JamesP). Common import minimal PR in place
   - What about the MAV_CMDS in minimal
   - Everyone OK if I add includes in-line in dialect pages? Increases page size, but makes more useful.
+- SMART BATTERY [suggestions from Don](https://github.com/mavlink/mavlink/pull/1456#issuecomment-683161168)
 - [Initiating Terrain upload from GCS #1459](https://github.com/mavlink/mavlink/issues/1459) - maybe progress before this.
 - File-based protocols for params, missions, etc - Next steps Lorenz?
 - PARAM_EXT_TRIMMED - what next?
