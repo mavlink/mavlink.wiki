@@ -4,9 +4,11 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-- [Initiating Terrain upload from GCS #1459](https://github.com/mavlink/mavlink/issues/1459) - maybe progress before this.
 - Mavlink standard.xml vs common vs profiles ... - [discussion doc on how to proceed](https://docs.google.com/document/d/1Bb0qF_ldeqGpy3OqtECclrKm00TB1rjZNXCmRopgmio/edit)
   - Note, nesting works (thanks PeterB/JamesP). Common import minimal PR in place
+  - What about the MAV_CMDS in minimal
+  - Everyone OK if I add includes in-line in dialect pages? Increases page size, but makes more useful.
+- [Initiating Terrain upload from GCS #1459](https://github.com/mavlink/mavlink/issues/1459) - maybe progress before this.
 - File-based protocols for params, missions, etc - Next steps Lorenz?
 - PARAM_EXT_TRIMMED - what next?
 - Hamish [using with pymavlink with dialects](https://github.com/mavlink/mavlink-devguide/pull/252#issuecomment-646725978)
