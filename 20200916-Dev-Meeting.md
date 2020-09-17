@@ -18,7 +18,7 @@ Agenda
 - [MAV_CMD_NAV_FENCE_RETURN_POINT](https://mavlink.io/en/messages/common.html#MAV_CMD_NAV_FENCE_RETURN_POINT) - how is it supposed to work?
     - MichaelO - predates rally points. Doesn't make much sense now but should not be removed because is used by ArduPilot Chinese users who will never update.
     - Lorenz points out that deprecating it without removing at least provides clear direction of the desired alternative.
-    - AI HamishW Do deprecation.
+    - **[DONE](https://github.com/mavlink/mavlink/pull/1480):** AI HamishW Do deprecation.
 
 - Geofence Actions - should these be standardised so GCS can query/set them without having to know flight stack (currently would have to know the params used)
   - James P - already is standard set [FENCE_ACTION](https://mavlink.io/en/messages/common.html#FENCE_ACTION) but this is directly assigned to an ArduPilot param so no way to generically set it.
