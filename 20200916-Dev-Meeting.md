@@ -24,6 +24,7 @@ Agenda
 - Geofence Actions - should these be standardised so GCS can query/set them without having to know flight stack (currently would have to know the params used)
   - James P - already is standard set [FENCE_ACTION](https://mavlink.io/en/messages/common.html#FENCE_ACTION) but this is directly assigned to an ArduPilot param so no way to generically set it.
   - Proposal is to create a command that can be uploaded in a fence definition, and that allows a GF action per fence. If not defined then fallback to system value.
+  - STARTED [Command to allow geofence action to be set per-fence](https://github.com/mavlink/mavlink/pull/1482)
 
 - [Add some "missing" fields to AUTOPILOT_VERSION, CAMERA_INFORMATION #1469](https://github.com/mavlink/mavlink/pull/1469#discussion_r488288358) - does this make sense?
   - This isn't the way we would do it now, and the change makes sense from a consistency point of view.
