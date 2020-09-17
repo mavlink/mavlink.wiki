@@ -14,6 +14,7 @@ Agenda
     - Cell imbalance fault - Claudio to provide words.
   - A smart battery can have modes like "storage mode". While this should never be used intentionally in flight, we can see a case where it might switch in flight and cause crash - an end user would want to know this. 
   - AI HamishW. We will change the enum from "Fault" to status/state, allowing non-fault states. This allows us to add storage mode, and potentially other states that might be needed for notification.
+  - **NOTE** Approach proved hard to do in a satisfying way. Have just added mode for this and am discussing.
 
 - [MAV_CMD_NAV_FENCE_RETURN_POINT](https://mavlink.io/en/messages/common.html#MAV_CMD_NAV_FENCE_RETURN_POINT) - how is it supposed to work?
     - MichaelO - predates rally points. Doesn't make much sense now but should not be removed because is used by ArduPilot Chinese users who will never update.
