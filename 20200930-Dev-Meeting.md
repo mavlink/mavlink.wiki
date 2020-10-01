@@ -16,7 +16,7 @@ General:
     - Having new functions kept in separate protocols might  make it easier for them to share etc.
     - Think about ways of encouraging standarisation - that was the intent of "common" - libraries for re-use.
 - [Command to allow geofence action to be set per-fence](https://github.com/mavlink/mavlink/pull/1482) - [FENCE_ACTION](https://mavlink.io/en/messages/common.html#FENCE_ACTION)
-  - AI Hamish Update to just build on top of existing ArduPilot options. 
+  - **DONE** AI Hamish Update to just build on top of existing ArduPilot options. 
 - New instance xml markup. Good feature - was Don looped in?
   - No - appeared without particular notice. 
   - Similarly some things appeared in common that were not properly shared. Makes coordination difficult.
