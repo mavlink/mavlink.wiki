@@ -11,6 +11,7 @@ Agenda
 - [Introduce image groups to allow for correlating images with surveys #1500](https://github.com/mavlink/mavlink/pull/1500)
 - [common: Add 'Inclusion Group' to fence for 'OR' fences #1510](https://github.com/mavlink/mavlink/pull/1510)
 - [common: add MAV_CMD to process custom actions on a waypoint #1516](https://github.com/mavlink/mavlink/pull/1516)
+- [component_information: fix parameter.schema.json array type #1519](https://github.com/mavlink/mavlink/pull/1519) - James please look at it.
 
 
 ## Notes
