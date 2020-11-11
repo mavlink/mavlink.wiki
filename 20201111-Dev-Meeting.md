@@ -7,11 +7,10 @@ General:
 Agenda
 
 
-- [common: Add 'Inclusion Group' to fence for 'OR' fences #1510](https://github.com/mavlink/mavlink/pull/1510)
-- [Introduce image groups to allow for correlating images with surveys #1500](https://github.com/mavlink/mavlink/pull/1500)
+
 - [NAV_CONTROLLER_OUTPUT: add airspeed setpoint field](https://github.com/mavlink/mavlink/pull/1518)
-- [Introduce image groups to allow for correlating images with surveys #1500](https://github.com/mavlink/mavlink/pull/1500)
-- [add pseudo oblique function to 206 CAM_TRIGG_DIST - 1508](https://github.com/mavlink/mavlink/pull/1508)
+
+
 
 
 
@@ -23,7 +22,12 @@ Agenda
   - AO James to get Tridge to evaluate this (not a job for PeterB)
 - [Proposal for extending COMMAND_LONG to allow for arbitrary param types #1523](https://github.com/mavlink/mavlink/issues/1523) Ollie idea for tagging intended data type.
   - Very interesting! Idea needs more thought. Julian is going to try do that thought over coming weeks. [Response to Ollie added here](https://github.com/mavlink/mavlink/issues/1523#issuecomment-725675018).
-
+- [add pseudo oblique function to 206 CAM_TRIGG_DIST - 1508](https://github.com/mavlink/mavlink/pull/1508)
+  - **[DONE](https://github.com/mavlink/mavlink/pull/1508#issuecomment-725679174)** AO Hamish to let Igor know we are happy with this, but need confirmation that implementation is approved or in flight stack before we will merge.
+- [common: Add 'Inclusion Group' to fence for 'OR' fences #1510](https://github.com/mavlink/mavlink/pull/1510)
+  - James pointed out that this is likely to fill need in future to ease aviation authorities specifying safe flight zones, and interworking them with user flight zones. The approach works well with [Introduce image groups to allow for correlating images with surveys #1500](https://github.com/mavlink/mavlink/pull/1500)
+  - Hamish not as certain - aren't authorities more likely to be interested in exclusion zones, which do not need this? 
+  - AO Hamish, update issue and get Lorenz to review.
 
 
 Not discussed: 
