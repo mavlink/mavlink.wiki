@@ -5,7 +5,7 @@ General:
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
 Agenda
-- [Move MAV_CMD_DO_AUTOTUNE_ENABLE to common #1525](https://github.com/mavlink/mavlink/pull/1525) - No reason not to do this, but I would like to understand the current message flow.
+
 - [Proposal for extending COMMAND_LONG to allow for arbitrary param types #1523](https://github.com/mavlink/mavlink/issues/1523) Ollie idea for tagging intended data type.
 - [common: Add 'Inclusion Group' to fence for 'OR' fences #1510](https://github.com/mavlink/mavlink/pull/1510)
 - [generator: mavlink_channel_t with correct length #473](https://github.com/ArduPilot/pymavlink/pull/473) - Julian/James
@@ -34,6 +34,8 @@ Do these ones form last week need a push?
 
 ## Notes
 
+- [Move MAV_CMD_DO_AUTOTUNE_ENABLE to common #1525](https://github.com/mavlink/mavlink/pull/1525) - No reason not to do this, but I would like to understand the current message flow.
+  - AO Hamish to merge. MichaelO to try find out how ArduPilot knows that autotune is finished.
 
 
 
@@ -48,4 +50,4 @@ Not discussed:
 - Specific case - COMMAND_ACK extension fields WIP: https://mavlink.io/en/messages/common.html#COMMAND_ACK
 - 
 
-Attendees: ? HamishW, JamesP, JulianO, LorenzM, Nuno Marques, Michael Oborne, Philip Rowse, Curious Alien
+Attendees: HamishW, JamesP, JulianO, Michael Oborne, Philip Rowse. Apologies from Lorenz.
