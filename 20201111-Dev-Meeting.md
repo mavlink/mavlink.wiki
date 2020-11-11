@@ -6,6 +6,7 @@ General:
 
 Agenda
 
+- [Proposal for extending COMMAND_LONG to allow for arbitrary param types #1523](https://github.com/mavlink/mavlink/issues/1523) Ollie idea for tagging intended data type.
 - [generator: mavlink_channel_t with correct length #473](https://github.com/ArduPilot/pymavlink/pull/473) - Julian/James
 - [NAV_CONTROLLER_OUTPUT: add airspeed setpoint field](https://github.com/mavlink/mavlink/pull/1518)
 - [Introduce image groups to allow for correlating images with surveys #1500](https://github.com/mavlink/mavlink/pull/1500)
