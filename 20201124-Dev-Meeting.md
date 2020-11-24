@@ -7,6 +7,7 @@ General:
 Agenda
 - Why so many issues in this list?
 - [Added mission checksum message #1172](https://github.com/mavlink/mavlink/pull/1172) and [common: add new_mission extension to MISSION_COUNT message #1527](https://github.com/mavlink/mavlink/pull/1527) - lets get them in. 
+- MAV_CMD_REQUEST_MESSAGE back into common.xml?
 - [Change EFI_STATUS flow units from g to cm^3 #1526](https://github.com/mavlink/mavlink/pull/1526) - Any objections?
 - [Move MAV_CMD_DO_AUTOTUNE_ENABLE to common #1525](https://github.com/mavlink/mavlink/pull/1525) - Michael/James - were you able to work out how completion is detected?
 - [Proposal for extending COMMAND_LONG to allow for arbitrary param types #1523](https://github.com/mavlink/mavlink/issues/1523) - Julian, any further thinking on this?
