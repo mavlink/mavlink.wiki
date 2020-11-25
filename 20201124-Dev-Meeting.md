@@ -7,6 +7,7 @@ General:
 
 ## Notes
 
+- travis-ci.org shuts down 31 December. ArduPilot is transferring some of our relevant CI to github actions, as we haven't got confirmation from travis regarding FOSS credits.  We've included Mavlink in our analysis of the problem scope, and will pr a github action upstream to mavlink/mavlink for consideration
 - [Added mission checksum message #1172](https://github.com/mavlink/mavlink/pull/1172) and [common: add new_mission extension to MISSION_COUNT message #1527](https://github.com/mavlink/mavlink/pull/1527)
   - Use checksum but iterated to use a hash and to have separate hash for each plan type
   - Close [common: add new_mission extension to MISSION_COUNT message #1527](https://github.com/mavlink/mavlink/pull/1527)
