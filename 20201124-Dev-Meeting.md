@@ -19,6 +19,7 @@ General:
   - JamesP pointed out that this handshake not used by ArduPilot - reflects "a documented approach" not "the standard".
   - AO JamesP to find out how ArduPilot does handshake (for docs)
   - AO HamishW to update docs to point out that the approach is more "tutorial" than "the way"
+    - Hamish: Waiting on info from James so I only have to look at the doc update once
   - [**DONE**](https://github.com/mavlink/mavlink/pull/1528) AO HamishW to move `MAV_CMD_REQUEST_MESSAGE` back into common.xml
 - [Change EFI_STATUS flow units from g to cm^3 #1526](https://github.com/mavlink/mavlink/pull/1526)
   - Not used by PX4. James still confirming it won't impact existing known users.
