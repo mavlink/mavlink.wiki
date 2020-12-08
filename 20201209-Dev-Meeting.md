@@ -58,4 +58,4 @@ Not discussed
 --->
 
 
-Attendees: HamishW, JamesP, Michael Oborne, Philip Rowse, kunle Kunle, Ji . Apologies from Julian.
+Attendees: ? HamishW, JamesP, Michael Oborne, Philip Rowse, kunle Kunle, Ji .Julian.
