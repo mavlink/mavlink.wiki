@@ -6,7 +6,7 @@ General:
 
 - When to hold next meeting? 23 Dec scheduled (I can do). HW away on 6th.
 - [Adding STorM32 dialect](https://github.com/mavlink/mavlink/pull/1537) - what's the model here, can we support it?
-- Travis-ci.org shuts down 31 December. ArduPilot is transferring some of our relevant CI to github actions ... [is this on track/any other actions for us as team?]
+- Travis-ci.org shuts down 31 December. ArduPilot is transferring some of our relevant CI to github actions ... [is this on track/any other actions for us as team?] - Does this cover generation of the c libraries?
 
 ## Notes
 
