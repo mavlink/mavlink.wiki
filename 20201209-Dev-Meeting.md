@@ -35,7 +35,8 @@ General:
   - Lorenz 
     - dialects made sense when we were still evolving common standard, not so much now.
     - examples given of what people want to do "independently" actually should be done within standard
-    - Upshot, we don't want to support dialects within mavlink unless they have lots of momentum and are evolving towards a standard, but we don't want to prevent people from interworking with the standard. Upshot, we can work with reserving ranges etc.
+    - We don't want to support dialects within mavlink unless they have lots of momentum and are evolving towards a standard, but we don't want to prevent people from interworking with the standard. Upshot, we can work with reserving ranges etc.
+  - Call got broken early. Hoping Ollie can attend next time to discuss further.
 
 - [Mission checksum message](https://github.com/mavlink/mavlink/pull/1172#issuecomment-741526478)
   - Hamish to update to use CRC32. Julian to help with wording.
