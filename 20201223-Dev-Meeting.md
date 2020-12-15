@@ -1,0 +1,23 @@
+## Agenda
+
+General:
+* Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
+* Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
+
+Agenda:
+
+- [FLIGHT_INFORMATION stream specifies ms not us](https://github.com/PX4/PX4-Autopilot/issues/16393) - also UUID 
+- [MAVlink Governance Policy](https://docs.google.com/document/d/1Bb0qF_ldeqGpy3OqtECclrKm00TB1rjZNXCmRopgmio/edit) - Updates?
+- [add messages for events interface #1531](https://github.com/mavlink/mavlink/pull/1531) - James any progress on review? Ditto for component info? Do we need to arrange meeting with Beat again to talk about this with ArduPilot devcall?
+- Lorenz did you do Travis fix? Thanks 
+
+Maybe/TBD
+- [Mission checksum message](https://github.com/mavlink/mavlink/pull/1172#issuecomment-741526478)
+- [Fix CRC](https://github.com/ArduPilot/pymavlink/pull/481) - James to follow up getting docs update to CRC merged in generator. i.e. this is not change to code, but to make clear what the CRC we use actually is.
+
+## Notes
+
+TBD
+
+
+Attendees: ? HamishW, JamesP, JulianO, Beat, Lorenz, Oliver Waldmann
