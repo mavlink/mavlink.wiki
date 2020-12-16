@@ -6,6 +6,10 @@ General:
 
 Agenda:
 
+- Criteria for inclusion into [supported language list](https://mavlink.io/en/#supported_languages) as [discussed here](https://github.com/mavlink/mavlink-devguide/pull/190#issuecomment-745649507). 
+  - IMO must support MAVLink 2. What about test suites column. Getting started guide? etc.
+  - Any criteria for removal?
+  - Aim is that anything in this list is usable and useful
 - [FLIGHT_INFORMATION stream specifies ms not us](https://github.com/PX4/PX4-Autopilot/issues/16393) - also UUID 
 - [MAVlink Governance Policy](https://docs.google.com/document/d/1Bb0qF_ldeqGpy3OqtECclrKm00TB1rjZNXCmRopgmio/edit) - Updates?
 - [add messages for events interface #1531](https://github.com/mavlink/mavlink/pull/1531) - James any progress on review? Ditto for component info? Do we need to arrange meeting with Beat again to talk about this with ArduPilot devcall?
