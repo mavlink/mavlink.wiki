@@ -6,6 +6,7 @@ General:
 
 Agenda:
 
+- [Correct image transmission documentation #299](https://github.com/mavlink/mavlink-devguide/pull/299) - sanity check please
 - Criteria for inclusion into [supported language list](https://mavlink.io/en/#supported_languages) as [discussed here](https://github.com/mavlink/mavlink-devguide/pull/190#issuecomment-745649507). 
   - IMO must support MAVLink 2. What about test suites column. Getting started guide? etc.
   - Any criteria for removal?
