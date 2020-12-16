@@ -16,6 +16,7 @@ Agenda:
 - [add messages for events interface #1531](https://github.com/mavlink/mavlink/pull/1531) - James any progress on review? Ditto for component info? Do we need to arrange meeting with Beat again to talk about this with ArduPilot devcall?
 - Lorenz did you do Travis fix for building C libraries?
 - [Doc outdated: Camera Protocol #298](https://github.com/mavlink/mavlink-devguide/issues/298#issuecomment-742179198) - generic request message - can we drop support for existing cameras. Can I add a protocol bit for this?
+- [Ollie - role of dialects in standardisation](https://github.com/mavlink/mavlink/pull/1537#issuecomment-742350596)
 
 Maybe/TBD
 - [Mission checksum message](https://github.com/mavlink/mavlink/pull/1172#issuecomment-741526478)
