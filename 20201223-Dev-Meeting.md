@@ -5,7 +5,7 @@ General:
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
 Agenda:
-
+- [FTP protocol incompatibilities](https://github.com/mavlink/mavlink-devguide/issues/301#issuecomment-747106646) - append vs overwrite + upload in fewest steps question
 - [Correct image transmission documentation #299](https://github.com/mavlink/mavlink-devguide/pull/299) - sanity check please
 - Criteria for inclusion into [supported language list](https://mavlink.io/en/#supported_languages) as [discussed here](https://github.com/mavlink/mavlink-devguide/pull/190#issuecomment-745649507). 
   - IMO must support MAVLink 2. What about test suites column. Getting started guide? etc.
