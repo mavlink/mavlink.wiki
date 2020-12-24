@@ -7,6 +7,7 @@ General:
 
 ## Notes
 
+- Next meeting scheduled for January 20th 2020 6pm AEST.
 - [FTP protocol incompatibilities](https://github.com/mavlink/mavlink-devguide/issues/301#issuecomment-747106646) - append vs overwrite + upload in fewest steps question
   - Spec modified as discussed [here](https://github.com/mavlink/mavlink-devguide/issues/301#issuecomment-750007207) to match [opengroup FTP spec](https://pubs.opengroup.org/onlinepubs/9699919799/functions/creat.html). 
   - Changes to bring PX4 compatible with this [here](https://github.com/PX4/PX4-Autopilot/pull/16442).
