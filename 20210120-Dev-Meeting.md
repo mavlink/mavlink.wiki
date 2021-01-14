@@ -6,6 +6,7 @@ General:
 
 Agenda
 - [Proposal for more robust COMMAND_LONG response #1558](https://github.com/mavlink/mavlink/issues/1558) - command response might be an information type.
+- [1556 Move docs into mavlink/mavlink repo](https://github.com/mavlink/mavlink/issues/1556) - any opinions. I don't see a strong need, but not opposed either.
 - Component information - progress!
 - [add messages for events interface #1531](https://github.com/mavlink/mavlink/pull/1531) - James any progress on review? Ditto for component info? Do we need to arrange meeting with Beat again to talk about this with ArduPilot devcall?
 - Lorenz did you do Travis fix for building C libraries?
