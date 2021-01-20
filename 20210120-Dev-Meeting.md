@@ -32,7 +32,7 @@ Agenda
   - ArduPilot makes heavy use of mission updates from companion computer, so AP will have to find some way to turn this off in certain networks/devices. But, notes that this is done for historical reasons, and is probably not the "right" way to do these kinds of things
   - OK with this to proceed. First implementations will provide a better idea of what works/does not.
   - AO James to do final check.
-  - AO Hamish to update issue. 
+  - **DONE** AO Hamish to update [issue](https://github.com/mavlink/mavlink/pull/1172#issuecomment-764006398) with "please proceed". 
 - Lorenz did you do Travis fix for building C libraries?
   - No
   - [**DONE**](https://github.com/mavlink/mavlink/issues/1560) AO HamishW to add issue. 
