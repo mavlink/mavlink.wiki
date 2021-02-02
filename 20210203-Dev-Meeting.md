@@ -8,6 +8,7 @@ Agenda
 - Start cleanup of common.xml (the easy ones?)
   - Recreate standard by moving common so we get git history?
 - UAVCAN/MAVLink integration - Lorenz
+- [Make static and inline prefixes optional #1563](https://github.com/mavlink/mavlink/issues/1563) - something we want to support, and if so, in what way?
 
 
 ## Notes
