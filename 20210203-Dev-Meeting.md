@@ -6,8 +6,9 @@ General:
 
 Agenda
 - Start cleanup of common.xml (the easy ones?)
-  - UTM message added by ThomasGubler in [this commit](https://github.com/ArduPilot/mavlink/pull/183#issuecomment-763247027) (2018) not supported in QGC and presumably not anywhere. Shouldn't be in common maybe?
   - Recreate standard by moving common so we get git history?
+- UAVCAN/MAVLink integration - Lorenz
+
 
 ## Notes
 
