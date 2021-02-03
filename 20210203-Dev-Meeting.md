@@ -10,6 +10,8 @@ Agenda
 - UAVCAN/MAVLink integration - Lorenz
 - [Make static and inline prefixes optional #1563](https://github.com/mavlink/mavlink/issues/1563) - something we want to support, and if so, in what way?
 - [ack waypoints may violate no-fly zone #1566](https://github.com/mavlink/mavlink/pull/1566) - problem for a GCS?
+- [Adding external dialects (such as STorM32.xml or OpenHD.xml)](https://github.com/mavlink/mavlink/pull/1537#issuecomment-772104812) - Minor points/can we sign off?
+
 
 
 ## Notes
