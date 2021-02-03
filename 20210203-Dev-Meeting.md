@@ -13,6 +13,7 @@ Agenda
 - [Adding external dialects (such as STorM32.xml or OpenHD.xml)](https://github.com/mavlink/mavlink/pull/1537#issuecomment-772104812) - Minor points/can we sign off?
 - [Doc outdated: Camera Protocol #298](https://github.com/mavlink/mavlink-devguide/issues/298#issuecomment-742179198) - Any progress Lorenz? (as discussed I added a [note here](https://github.com/mavlink/mavlink-devguide/issues/298#issuecomment-763966863) and in [slack here](https://px4.slack.com/archives/C52DXKYLV/p1611179035012500)).
 - [FTP protocol incompatibilities](https://github.com/mavlink/mavlink-devguide/issues/301#issuecomment-747106646) - James confirm this now aligned (issue was closed)
+- [common.xml: Do not deprecate MAV_CMD_NAV_FENCE_RETURN_POINT. it is he… #1539](https://github.com/mavlink/mavlink/pull/1539) - Impact of this on ArduPilot?
 
 
 ## Notes
