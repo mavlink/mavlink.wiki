@@ -4,21 +4,46 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-Agenda
-- Start cleanup of common.xml (the easy ones?)
-  - Recreate standard by moving common so we get git history?
-- UAVCAN/MAVLink integration - Lorenz
-  - [Component info](https://github.com/mavlink/mavlink-devguide/pull/311) - anything to add/ hosting of files/ Feedback from Beat.
-- [Make static and inline prefixes optional #1563](https://github.com/mavlink/mavlink/issues/1563) - something we want to support, and if so, in what way?
-- [ack waypoints may violate no-fly zone #1566](https://github.com/mavlink/mavlink/pull/1566) - problem for a GCS?
-- [Adding external dialects (such as STorM32.xml or OpenHD.xml)](https://github.com/mavlink/mavlink/pull/1537#issuecomment-772104812) - Minor points/can we sign off?
-- [Doc outdated: Camera Protocol #298](https://github.com/mavlink/mavlink-devguide/issues/298#issuecomment-742179198) - Any progress Lorenz? (as discussed I added a [note here](https://github.com/mavlink/mavlink-devguide/issues/298#issuecomment-763966863) and in [slack here](https://px4.slack.com/archives/C52DXKYLV/p1611179035012500)).
-- [FTP protocol incompatibilities](https://github.com/mavlink/mavlink-devguide/issues/301#issuecomment-747106646) - James confirm this now aligned (issue was closed)
-- [common.xml: Do not deprecate MAV_CMD_NAV_FENCE_RETURN_POINT. it is he… #1539](https://github.com/mavlink/mavlink/pull/1539) - Impact of this on ArduPilot?
-
 
 
 ## Notes
 
+Agenda
 
-Attendees: ?HamishW, JamesP, Lorenz, JonasV
+- UAVCAN/MAVLink integration via Component ID
+  - Waiting on more discussion within respective development teams. Discuss again next meeting.
+- [Component info](https://github.com/mavlink/mavlink-devguide/pull/311) Hosting of component definition files
+  - Requirement is that devices are not bricked/unusable if manufacturer ceases operation. Either devices must be able to function without files, devices must host their own files, or these must be hosted somewhere that is considered reliable. 
+  - JamesP suggested on Github (in new mavlink sub repo). We consider this "reliable". 
+  - Lorenz suggested can we have manufacturer first, with github fallback? AO Hamish to ask Beat thoughts on that.
+  - Will require some com structure - e.g. and all files should move here. 
+  - AO Hamish to create repo PR. 
+- [ack waypoints may violate no-fly zone #1566](https://github.com/mavlink/mavlink/pull/1566) 
+  - The suggestion is cool but has a problematic edge case - upload of plan from a GCS?
+  - Need testing and discussion with GCS to understand the impact.
+  - **[DONE](https://github.com/mavlink/mavlink/pull/1566#issuecomment-772887051)** :AO HamishW to ask about testing/options
+- Github Action to create C mavlink lib repos for MAVLink 1 and Mavlink 2.
+  - **DONE** AO JulianO to take care of (transferred from Lorenz)
+- [Make static and inline prefixes optional #1563](https://github.com/mavlink/mavlink/issues/1563) - do we want to support
+  - James to talk to PeterB re way forward here. Probably suggest that they write a Julia implementation.
+- [If I define a message with NO field, the generated source file would have mistakes in compile. #1567](https://github.com/mavlink/mavlink/issues/1567) 
+  - not a defect. 
+  - **DONE** AO HamishW to close
+- [Adding external dialects (such as STorM32.xml or OpenHD.xml)](https://github.com/mavlink/mavlink/pull/1537#issuecomment-772104812) - can we sign off?
+  - Yes. This looks pretty good and is "as discussed". Agree might not be as welcoming as it could be. Let's get it in and modify if that proves to be a problem.
+  - **[DONE](https://github.com/mavlink/mavlink/pull/1537#issuecomment-772893479)** AO HamishW - post this to issue.
+
+- [Doc outdated: Camera Protocol #298](https://github.com/mavlink/mavlink-devguide/issues/298#issuecomment-742179198) - 
+  - Discussion not held. Carrying over. (as discussed I added a [note here](https://github.com/mavlink/mavlink-devguide/issues/298#issuecomment-763966863) and in [slack here](https://px4.slack.com/archives/C52DXKYLV/p1611179035012500)).
+- [FTP protocol incompatibilities](https://github.com/mavlink/mavlink-devguide/issues/301#issuecomment-747106646) 
+  - PX4 and ArduPilot now appear aligned, but this is not testable as FTP UI removed while being updated.
+  - **DONE** AO JulianO to align MAVSDK.
+- [common.xml: Do not deprecate MAV_CMD_NAV_FENCE_RETURN_POINT. it is he… #1539](https://github.com/mavlink/mavlink/pull/1539) 
+  - James. Please remove deprecation but update description on how/where it should be used. 
+  - AO HamishW to take care of that. 
+
+Not covered from Agenda:
+- Start cleanup of common.xml (the easy ones?)
+  - Recreate standard by moving common so we get git history?
+
+Attendees: HamishW, JamesP, Lorenz, JulianO, MattiasG
