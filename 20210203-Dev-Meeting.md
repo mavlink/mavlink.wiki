@@ -11,16 +11,14 @@ Agenda
 - [Make static and inline prefixes optional #1563](https://github.com/mavlink/mavlink/issues/1563) - something we want to support, and if so, in what way?
 - [ack waypoints may violate no-fly zone #1566](https://github.com/mavlink/mavlink/pull/1566) - problem for a GCS?
 - [Adding external dialects (such as STorM32.xml or OpenHD.xml)](https://github.com/mavlink/mavlink/pull/1537#issuecomment-772104812) - Minor points/can we sign off?
+- [Doc outdated: Camera Protocol #298](https://github.com/mavlink/mavlink-devguide/issues/298#issuecomment-742179198) - Any progress Lorenz? (as discussed I added a [note here](https://github.com/mavlink/mavlink-devguide/issues/298#issuecomment-763966863) and in [slack here](https://px4.slack.com/archives/C52DXKYLV/p1611179035012500)).
 
 
 
 ## Notes
 
 <!--
-- [Doc outdated: Camera Protocol #298](https://github.com/mavlink/mavlink-devguide/issues/298#issuecomment-742179198) - generic request message - can we drop support for existing cameras. Can I add a protocol bit for this? If not, revert/add note to docs?
-  - JamesP does not impact APM but likely it is worth making the break.
-  - Lorenz, probably this is amenable to fixing. 
-  - **DONE** AO Hamish to ping Lorenz and Gus to find a way forward (added a [note here](https://github.com/mavlink/mavlink-devguide/issues/298#issuecomment-763966863) and in [slack here](https://px4.slack.com/archives/C52DXKYLV/p1611179035012500))
+
 - [Proposal for more robust COMMAND_LONG response #1558](https://github.com/mavlink/mavlink/issues/1558) - command response might be an information type.
   - Not an acceptable solution as every single command requires bespoke handling.
   - The problem of possibly dropping messages is a direct consequence of the fact that MAVLink is deliberately not a reliable transport.
