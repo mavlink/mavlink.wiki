@@ -40,7 +40,7 @@ Agenda
   - **DONE** AO JulianO to align MAVSDK.
 - [common.xml: Do not deprecate MAV_CMD_NAV_FENCE_RETURN_POINT. it is he… #1539](https://github.com/mavlink/mavlink/pull/1539) 
   - James. Please remove deprecation but update description on how/where it should be used. 
-  - AO HamishW to take care of that. 
+  - **[DONE](https://github.com/mavlink/mavlink/pull/1573)** AO HamishW to take care of that. 
 
 Not covered from Agenda:
 - Start cleanup of common.xml (the easy ones?)
