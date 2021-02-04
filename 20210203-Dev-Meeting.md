@@ -46,7 +46,9 @@ Agenda
   - This should therefore become part of the MAVLink 3 "mix" along with other discussion items (like others, discussed [here](https://github.com/mavlink/mavlink/wiki/20190612-Dev-Meeting).)
 - Move call from Zoom to Jitsi
   - AO Hamish To ask Ramon
-
+- [Routing helper function](https://github.com/mavlink/mavlink/issues/1166) - can we move it along?
+  - **DONE(( AO Hamish to add call to action on slack.
+  
 Not covered from Agenda:
 - Start cleanup of common.xml (the easy ones?)
   - Recreate standard by moving common so we get git history?
