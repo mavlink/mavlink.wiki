@@ -40,7 +40,12 @@ Agenda
   - **DONE** AO JulianO to align MAVSDK.
 - [common.xml: Do not deprecate MAV_CMD_NAV_FENCE_RETURN_POINT. it is he… #1539](https://github.com/mavlink/mavlink/pull/1539) 
   - James. Please remove deprecation but update description on how/where it should be used. 
-  - **[DONE](https://github.com/mavlink/mavlink/pull/1573)** AO HamishW to take care of that. 
+  - **[DONE](https://github.com/mavlink/mavlink/pull/1573)** AO HamishW to take care of that.
+- [Proposal for extending COMMAND_LONG to allow for arbitrary param types #1523](https://github.com/mavlink/mavlink/issues/1523) - can we progress this.
+  - Generally we can't see this being done without significant break. We love the thinking through.
+  - This should therefore become part of the MAVLink 3 "mix" along with other discussion items (like others, discussed [here](https://github.com/mavlink/mavlink/wiki/20190612-Dev-Meeting).)
+- Move call from Zoom to Jitsi
+  - AO Hamish To ask Ramon
 
 Not covered from Agenda:
 - Start cleanup of common.xml (the easy ones?)
