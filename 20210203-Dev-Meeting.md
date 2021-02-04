@@ -18,6 +18,7 @@ Agenda
   - Lorenz suggested can we have manufacturer first, with github fallback? AO Hamish to ask Beat thoughts on that.
   - Will require some com structure - e.g. and all files should move here. 
   - AO Hamish to create repo PR. 
+  - AO to ask about need for the XZ compression library. Note, Beat says everything is done for PX4 at build time, so this not something in the autopilot.
 - [ack waypoints may violate no-fly zone #1566](https://github.com/mavlink/mavlink/pull/1566) 
   - The suggestion is cool but has a problematic edge case - upload of plan from a GCS?
   - Need testing and discussion with GCS to understand the impact.
