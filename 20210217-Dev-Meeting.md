@@ -10,6 +10,7 @@ Agenda
 - [Component Info](https://mavlink.io/en/services/component_information.html)
   - FYI new docs
   - Let's not manage files through MAVLink. Mandate "softly" that they use independent github hosting. 
+- [Introduce image groups to allow for correlating images with surveys #1500](https://github.com/mavlink/mavlink/pull/1500#issuecomment-719012383) - can we progress this?
 
 
 <!--
