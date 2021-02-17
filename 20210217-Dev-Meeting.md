@@ -7,6 +7,7 @@ General:
 
 Agenda
 
+- [Discussion: COMPONENT_INFORMATION extension #1588](https://github.com/mavlink/mavlink/issues/1588)
 - [Component Info](https://mavlink.io/en/services/component_information.html)
   - FYI new docs
   - Let's not manage files through MAVLink. Mandate "softly" that they use independent github hosting. 
