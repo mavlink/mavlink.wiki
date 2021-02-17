@@ -13,7 +13,7 @@ Agenda
 - [Introduce image groups to allow for correlating images with surveys #1500](https://github.com/mavlink/mavlink/pull/1500#issuecomment-719012383) - can we progress this?
 - [GPS_RTCM_DATA microservice is not documented](https://github.com/mavlink/mavlink/issues/1557) - anyone know anything about this?
 - [Support for 2 airspeed sensors](https://github.com/mavlink/mavlink/issues/1584)
-- [Add MAV_VTOL_STATE_QC field #1569](https://github.com/mavlink/mavlink/pull/1569)
+- [Add MAV_VTOL_STATE_QC field #1569](https://github.com/mavlink/mavlink/pull/1569) - Easy but perhaps confusing?
 
 
 <!--
