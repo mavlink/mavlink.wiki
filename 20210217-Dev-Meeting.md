@@ -40,4 +40,4 @@ Not covered from Agenda:
 
 
 
-Attendees: ?HamishW, JamesP, Lorenz, JulianO, MattiasG
+Attendees: HamishW, JulianO, Robert, Beat (apologies JamesP, Lorenz)
