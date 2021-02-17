@@ -11,6 +11,7 @@ Agenda
   - FYI new docs
   - Let's not manage files through MAVLink. Mandate "softly" that they use independent github hosting. 
 - [Introduce image groups to allow for correlating images with surveys #1500](https://github.com/mavlink/mavlink/pull/1500#issuecomment-719012383) - can we progress this?
+- [GPS_RTCM_DATA microservice is not documented](https://github.com/mavlink/mavlink/issues/1557) - anyone know anything about this?
 
 
 <!--
