@@ -33,15 +33,13 @@ General:
   - QuadChute is basically turning on multicopter rotors to use as a parachute (in FW flight or transition). Would be used before failsafe parachute as a less severe reaction to failure conditions.
   - Answer from team is "depends on whether quadchute is a real discrete mode with specific handling, or it is just enabling MC mode". If the former then a new state is appropriate, if the later then simply forcing the MC transition is more appropriate.
   - Discussion is that they just need this to happen, so adding a force bit makes sense. 
-  - AO hamish to add this comment. 
+  - **[DONE](https://github.com/mavlink/mavlink/pull/1569#issuecomment-780984738)** :AO hamish to add this comment. 
+- [Add battery faults flags for wrong firmware and battery models #1577](https://github.com/mavlink/mavlink/pull/1577) 
+  - Those present OK with this. AO hamish to do final review and merge..
 
-
-
-- [Add battery faults flags for wrong firmware and battery models #1577](https://github.com/mavlink/mavlink/pull/1577) - all OK with this?
-- [ack waypoints may violate no-fly zone #1566](https://github.com/mavlink/mavlink/pull/1566) - FYI probably IMO a bad idea.
-- [Doc outdated: Camera Protocol #298](https://github.com/mavlink/mavlink-devguide/issues/298#issuecomment-742179198) - Carry over
-- Start cleanup of common.xml (the easy ones?)
-  - Recreate standard by moving common so we get git history?
+- [MAV_COMPONENT IDs for Smart Battery #1589](https://github.com/mavlink/mavlink/issues/1589)
+  - Yes, for MAVLink completeness we need the two ids and also MAV_TYPE_BATTERY.
+  - HamishW should document the use of MAV_TYPE etc.
 
 
 Not covered from Agenda:
@@ -49,6 +47,9 @@ Not covered from Agenda:
 - [MAV_CMD_NAV_FENCE_RETURN_POINT](https://github.com/mavlink/mavlink/pull/1573) - Remind James to review. HamishW self merging as "no brainer".
 - [Make static and inline prefixes optional #1563](https://github.com/mavlink/mavlink/issues/1563) - reminder James to chat to Peter
 - [Introduce image groups to allow for correlating images with surveys #1500](https://github.com/mavlink/mavlink/pull/1500#issuecomment-719012383) - can we progress this?
-
+- [ack waypoints may violate no-fly zone #1566](https://github.com/mavlink/mavlink/pull/1566) - FYI probably IMO a bad idea.
+- [Doc outdated: Camera Protocol #298](https://github.com/mavlink/mavlink-devguide/issues/298#issuecomment-742179198) - Carry over
+- Start cleanup of common.xml (the easy ones?)
+  - Recreate standard by moving common so we get git history?
 
 Attendees: HamishW, JulianO, Robert, Beat (apologies JamesP, Lorenz)
