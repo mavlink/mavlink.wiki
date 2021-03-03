@@ -6,6 +6,7 @@ General:
 
 Agenda
 
+- FENCE_STATUS - what do we need for the geofence "running" protocol? https://px4.slack.com/archives/C52DXKYLV/p1614729704024500?thread_ts=1614698238.024000&cid=C52DXKYLV
 
 - [Discussion: COMPONENT_INFORMATION extension #1588](https://github.com/mavlink/mavlink/issues/1588)
   - A number of options discussed - info captured in [this comment](https://github.com/mavlink/mavlink/issues/1588).
