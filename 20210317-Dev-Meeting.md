@@ -9,7 +9,7 @@ General:
   - More generally, what is workflow we are recommending for developers while we wait for development etc to be setup/approved.
   - and BTW, how is that going?
 
-- [Discussion: COMPONENT_INFORMATION extension #1588](https://github.com/mavlink/mavlink/issues/1588) - Beat: update / anything else needed before we start?
+-  [COMPONENT_INFORMATION extension and rework #1610](https://github.com/mavlink/mavlink/pull/1610) (how relate to [Discussion: COMPONENT_INFORMATION extension #1588](https://github.com/mavlink/mavlink/issues/1588)?) - Beat: update / anything else needed before we start?
 - Events Interface: Beat - confirm next steps/approval
 
 - [Doc outdated: Camera Protocol #298](https://github.com/mavlink/mavlink-devguide/issues/298#issuecomment-742179198) - Carry over
