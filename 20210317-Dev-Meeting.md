@@ -15,7 +15,7 @@ General:
 
 - [Doc outdated: Camera Protocol #298](https://github.com/mavlink/mavlink-devguide/issues/298#issuecomment-742179198) - Carry over
 - Start cleanup of common.xml (the easy ones?)   - Recreate standard by moving common so we get git history?
-
+- [Add MAVLINK_INCOMPAT_FLAGS to minimal.xml #1593](https://github.com/mavlink/mavlink/pull/1593) or protocol.xml. Ie generally does it make sense to have protocol stuff in the XML?
 
 ## Notes
 
@@ -33,6 +33,8 @@ General:
 
 - [Introduce image groups to allow for correlating images with surveys #1500](https://github.com/mavlink/mavlink/pull/1500#issuecomment-719012383)
   - AO post comment about next steps/invite to meeting.
+
+- 
 
 Not covered
 
