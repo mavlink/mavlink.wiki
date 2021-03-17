@@ -18,6 +18,9 @@ General:
 - Start cleanup of common.xml (the easy ones?)   - Recreate standard by moving common so we get git history?
 - [Add MAVLINK_INCOMPAT_FLAGS to minimal.xml #1593](https://github.com/mavlink/mavlink/pull/1593) or protocol.xml. Ie generally does it make sense to have protocol stuff in the XML?
 
+- [Resolution of GPS / position values #1608](https://github.com/mavlink/mavlink/issues/1608) -  Progress
+- [Reduced Bandwidth, Telemetry Optimized Messages  #1605](https://github.com/mavlink/mavlink/issues/1605) - are we interested in a project to update messages? More I should have said?
+
 ## Notes
 
 <!--
