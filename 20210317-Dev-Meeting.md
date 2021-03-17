@@ -4,6 +4,7 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
+- [common.xml: added WiFi network info message #1601](https://github.com/mavlink/mavlink/pull/1601) - any questions? (Kirill Shilov)
 - [Added mission checksum message #1172](https://github.com/mavlink/mavlink/pull/1172)
   - Can we merge, as we all plan on implementing?
   - More generally, what is workflow we are recommending for developers while we wait for development etc to be setup/approved.
