@@ -13,7 +13,13 @@ General:
   - James to propose possible alternative message including computed values.
 
 - [Doc outdated: Camera Protocol #298](https://github.com/mavlink/mavlink-devguide/issues/298#issuecomment-742179198) - Lorenz says bring Daniele in to discuss technical aspects.
-  - AO - hamish will add a note. 
+  - AO - hamish will add a note.
+
+- Component Information and Events Service
+  - There are no blockers on these proceeding. Please make it so. - Lorenz and James
+  - Beat would appreciate feedback.
+  - [COMPONENT_INFORMATION extension and rework #1610](https://github.com/mavlink/mavlink/pull/1610) makes some modifications. 
+    - We discussed possible alternatives to the two URLS in message.
 
 In progress (notes not added yet)
 
@@ -23,8 +29,7 @@ In progress (notes not added yet)
   - More generally, what is workflow we are recommending for developers while we wait for development etc to be setup/approved.
   - and BTW, how is that going?
 
--  [COMPONENT_INFORMATION extension and rework #1610](https://github.com/mavlink/mavlink/pull/1610) (how relate to [Discussion: COMPONENT_INFORMATION extension #1588](https://github.com/mavlink/mavlink/issues/1588)?) - Beat: update / anything else needed before we start?
-- Events Interface: Beat - confirm next steps/approval
+
 
 
 - Start cleanup of common.xml (the easy ones?)   - Recreate standard by moving common so we get git history?
@@ -34,26 +39,6 @@ In progress (notes not added yet)
 - [Reduced Bandwidth, Telemetry Optimized Messages  #1605](https://github.com/mavlink/mavlink/issues/1605) - are we interested in a project to update messages? More I should have said?
 
 
-<!--
-- FENCE_STATUS - what do we need for the geofence "running" protocol? 
-  - Is used in ArduPlane but not really seen as essential/part of core protocol. Essentially geofence protocol defines what can be uploaded (form of a plan) and there is an assumption that the fence will act according to those instructions, but how it acts is defined by the flight stack. 
-  - AO hamish to update https://px4.slack.com/archives/C52DXKYLV/p1614729704024500?thread_ts=1614698238.024000&cid=C52DXKYLV
-
-- [Support for 2 airspeed sensors](https://github.com/mavlink/mavlink/issues/1584)
-  - Design of message covered.
-  - [DONE](https://github.com/mavlink/mavlink/pull/1602) AO hamish to post PR.
-
-- [Make static and inline prefixes optional #1563](https://github.com/mavlink/mavlink/issues/1563)
-  - AO update close message. 
-
-- [Introduce image groups to allow for correlating images with surveys #1500](https://github.com/mavlink/mavlink/pull/1500#issuecomment-719012383)
-  - AO post comment about next steps/invite to meeting.
-
-- 
-
-Not covered
-
--->
 
 
 
