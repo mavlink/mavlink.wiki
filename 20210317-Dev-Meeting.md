@@ -20,6 +20,7 @@ General:
   - Beat would appreciate feedback.
   - [COMPONENT_INFORMATION extension and rework #1610](https://github.com/mavlink/mavlink/pull/1610) makes some modifications. 
     - We discussed possible alternatives to the two URLS in message.
+  - Component info should provide fallback location for data. Beat to consider.
 
 In progress (notes not added yet)
 
