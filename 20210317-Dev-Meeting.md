@@ -35,20 +35,16 @@ General:
   - No. Compatibility cost for little gain on something that works for very broad majority
   - **[DONE](https://github.com/mavlink/mavlink/issues/1605)** AO: Hamish to make note.
 
-
-
-In progress (notes not added yet)
-
 - [common.xml: added WiFi network info message #1601](https://github.com/mavlink/mavlink/pull/1601) - any questions? (Kirill Shilov)
+  - Makes sense, but we need James to comment (not here). 
+  - AO for Hamish to get James to comment.
+
 - [Added mission checksum message #1172](https://github.com/mavlink/mavlink/pull/1172)
-  - Can we merge, as we all plan on implementing?
-  - More generally, what is workflow we are recommending for developers while we wait for development etc to be setup/approved.
-  - and BTW, how is that going?
+  - AO hamish to move this to development.xml to ease migration.
 
 
-
-
-- Start cleanup of common.xml (the easy ones?)   - Recreate standard by moving common so we get git history?
+- Start cleanup of common.xml (the easy ones?)
+  - See above. We'll start with getting develpoment.xml infrastructure in place.
 
 
 
