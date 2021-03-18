@@ -26,6 +26,15 @@ General:
   - No perceived benefit for current use cases. 
   - Close with reasons (obviously if a use case exists that needs this we can revisit).
 
+- [Add MAVLINK_INCOMPAT_FLAGS to minimal.xml #1593](https://github.com/mavlink/mavlink/pull/1593) or protocol.xml. Ie generally does it make sense to have protocol stuff in the XML?
+  - Reasonable concept but fair bit of work. Needs implementation for at least the main languages - C, Java, Python.
+  - If someone wants to do the work then sounds reasonable, but we're not able to resource.
+  - **[DONE](https://github.com/mavlink/mavlink/pull/1593#issuecomment-801606893)** - AO Hamish to ask OllieW if he wants to do the work (or close)
+
+- [Reduced Bandwidth, Telemetry Optimized Messages  #1605](https://github.com/mavlink/mavlink/issues/1605) - are we interested in a project to update messages? More I should have said?
+
+
+
 In progress (notes not added yet)
 
 - [common.xml: added WiFi network info message #1601](https://github.com/mavlink/mavlink/pull/1601) - any questions? (Kirill Shilov)
@@ -38,10 +47,9 @@ In progress (notes not added yet)
 
 
 - Start cleanup of common.xml (the easy ones?)   - Recreate standard by moving common so we get git history?
-- [Add MAVLINK_INCOMPAT_FLAGS to minimal.xml #1593](https://github.com/mavlink/mavlink/pull/1593) or protocol.xml. Ie generally does it make sense to have protocol stuff in the XML?
 
 
-- [Reduced Bandwidth, Telemetry Optimized Messages  #1605](https://github.com/mavlink/mavlink/issues/1605) - are we interested in a project to update messages? More I should have said?
+
 
 
 
