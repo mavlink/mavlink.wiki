@@ -31,7 +31,9 @@ General:
   - If someone wants to do the work then sounds reasonable, but we're not able to resource.
   - **[DONE](https://github.com/mavlink/mavlink/pull/1593#issuecomment-801606893)** - AO Hamish to ask OllieW if he wants to do the work (or close)
 
-- [Reduced Bandwidth, Telemetry Optimized Messages  #1605](https://github.com/mavlink/mavlink/issues/1605) - are we interested in a project to update messages? More I should have said?
+- [Reduced Bandwidth, Telemetry Optimized Messages  #1605](https://github.com/mavlink/mavlink/issues/1605) - are we interested in a project to update messages? 
+  - No. Compatibility cost for little gain on something that works for very broad majority
+  - **[DONE](https://github.com/mavlink/mavlink/issues/1605)** AO: Hamish to make note.
 
 
 
