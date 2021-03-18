@@ -22,6 +22,10 @@ General:
     - We discussed possible alternatives to the two URLS in message.
   - Component info should provide fallback location for data. Beat to consider.
 
+- [Resolution of GPS / position values #1608](https://github.com/mavlink/mavlink/issues/1608) - Progress?
+  - No perceived benefit for current use cases. 
+  - Close with reasons (obviously if a use case exists that needs this we can revisit).
+
 In progress (notes not added yet)
 
 - [common.xml: added WiFi network info message #1601](https://github.com/mavlink/mavlink/pull/1601) - any questions? (Kirill Shilov)
@@ -30,9 +34,7 @@ In progress (notes not added yet)
   - More generally, what is workflow we are recommending for developers while we wait for development etc to be setup/approved.
   - and BTW, how is that going?
 
-- [Resolution of GPS / position values #1608](https://github.com/mavlink/mavlink/issues/1608) - Progress?
-  - No perceived benefit for current use cases. 
-  - Close with reasons (obviously if a use case exists that needs this we can revisit).
+
 
 
 - Start cleanup of common.xml (the easy ones?)   - Recreate standard by moving common so we get git history?
