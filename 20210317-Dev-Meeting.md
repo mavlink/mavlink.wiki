@@ -4,7 +4,16 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-- [Common.xml: AIRSPEED_RAW message #1602](https://github.com/mavlink/mavlink/issues/1584) - anything else to add (two new fields)
+
+## Notes
+
+- [AO JamesP](https://github.com/mavlink/mavlink/pull/1602#issuecomment-801588871): [Common.xml: AIRSPEED_RAW message #1602](https://github.com/mavlink/mavlink/issues/1584) - anything else to add (two new fields)
+  - sideslip/angleattack are computed/not from raw sensor. So if they are added to the message a new name must be proposed - it can't be `AIRSPEED_RAW`.
+  - There is potential value in a message for these computed values.
+  - James to propose possible alternative message including computed values. 
+
+In progress (notes not added yet)
+
 - [common.xml: added WiFi network info message #1601](https://github.com/mavlink/mavlink/pull/1601) - any questions? (Kirill Shilov)
 - [Added mission checksum message #1172](https://github.com/mavlink/mavlink/pull/1172)
   - Can we merge, as we all plan on implementing?
@@ -21,7 +30,6 @@ General:
 - [Resolution of GPS / position values #1608](https://github.com/mavlink/mavlink/issues/1608) -  Progress
 - [Reduced Bandwidth, Telemetry Optimized Messages  #1605](https://github.com/mavlink/mavlink/issues/1605) - are we interested in a project to update messages? More I should have said?
 
-## Notes
 
 <!--
 - FENCE_STATUS - what do we need for the geofence "running" protocol? 
@@ -44,4 +52,8 @@ Not covered
 
 -->
 
-Attendees: ?HamishW, JulianO, MertAskin, JamesP, Lorenz
+
+
+
+
+Attendees: HamishW, JulianO, Beatk, JamesP, Lorenz, Kirill Shilov
