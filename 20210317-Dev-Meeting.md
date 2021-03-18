@@ -41,6 +41,7 @@ General:
 
 - [Added mission checksum message #1172](https://github.com/mavlink/mavlink/pull/1172)
   - AO hamish to move this to development.xml to ease migration.
+  - [DONE](https://github.com/mavlink/mavlink/pull/1611)
 
 
 - Start cleanup of common.xml (the easy ones?)
