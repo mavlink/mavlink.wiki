@@ -10,7 +10,10 @@ General:
 - [AO JamesP](https://github.com/mavlink/mavlink/pull/1602#issuecomment-801588871): [Common.xml: AIRSPEED_RAW message #1602](https://github.com/mavlink/mavlink/issues/1584) - anything else to add (two new fields)
   - sideslip/angleattack are computed/not from raw sensor. So if they are added to the message a new name must be proposed - it can't be `AIRSPEED_RAW`.
   - There is potential value in a message for these computed values.
-  - James to propose possible alternative message including computed values. 
+  - James to propose possible alternative message including computed values.
+
+- [Doc outdated: Camera Protocol #298](https://github.com/mavlink/mavlink-devguide/issues/298#issuecomment-742179198) - Lorenz says bring Daniele in to discuss technical aspects.
+  - AO - hamish will add a note. 
 
 In progress (notes not added yet)
 
@@ -23,7 +26,7 @@ In progress (notes not added yet)
 -  [COMPONENT_INFORMATION extension and rework #1610](https://github.com/mavlink/mavlink/pull/1610) (how relate to [Discussion: COMPONENT_INFORMATION extension #1588](https://github.com/mavlink/mavlink/issues/1588)?) - Beat: update / anything else needed before we start?
 - Events Interface: Beat - confirm next steps/approval
 
-- [Doc outdated: Camera Protocol #298](https://github.com/mavlink/mavlink-devguide/issues/298#issuecomment-742179198) - Carry over
+
 - Start cleanup of common.xml (the easy ones?)   - Recreate standard by moving common so we get git history?
 - [Add MAVLINK_INCOMPAT_FLAGS to minimal.xml #1593](https://github.com/mavlink/mavlink/pull/1593) or protocol.xml. Ie generally does it make sense to have protocol stuff in the XML?
 
