@@ -1,0 +1,23 @@
+## Agenda
+
+General:
+* Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
+* Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
+
+- [AO JamesP](https://github.com/mavlink/mavlink/pull/1602#issuecomment-801588871): [Common.xml: AIRSPEED_RAW message #1602](https://github.com/mavlink/mavlink/issues/1584) - anything else to add (two new fields)
+  - Alternative James? 
+
+- [Doc outdated: Camera Protocol #298](https://github.com/mavlink/mavlink-devguide/issues/298#issuecomment-742179198) - Lorenz says bring Daniele in to discuss technical aspects.
+  - Any further thinking [Hamish summarise?]
+
+- [Added Android example #1587](https://github.com/mavlink/mavlink/pull/1587) - Port of mavlink_udp.c linux exmaple to Android
+  - Needs CI (we think)
+  - Mavlink or own repo?
+  - How resource
+
+## Notes
+
+
+
+
+Attendees: ?HamishW, JulianO, Beatk, JamesP, Lorenz, Kirill Shilov
