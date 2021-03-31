@@ -24,6 +24,7 @@ General:
   - Two parts - command to set system, mission items to set next fence (same MAV_CMD). Commitment to do both.
   - If we're interested I would move to development.xml. IF not, we close.
 
+- [New CERTIFICATE message for new encryption system #1334](https://github.com/mavlink/mavlink/pull/1334) - Anyone have interest in this? Not sure of value of sharing certificate if rest of infrastructure not agreed and committed by key stakeholders.
 
 ## Notes
 
