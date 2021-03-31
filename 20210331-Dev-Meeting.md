@@ -26,6 +26,8 @@ General:
 
 - [New CERTIFICATE message for new encryption system #1334](https://github.com/mavlink/mavlink/pull/1334) - Anyone have interest in this? Not sure of value of sharing certificate if rest of infrastructure not agreed and committed by key stakeholders.
 
+- [MOTOR_TEST service updates to common.xml #1065](https://github.com/mavlink/mavlink/pull/1065) - Sanity check on this. Just want to 
+
 ## Notes
 
 
