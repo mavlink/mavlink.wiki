@@ -19,6 +19,11 @@ General:
 
 - FYI Development.xml dev build: https://github.com/PX4/PX4-Autopilot/pull/17158
 
+- [Command to allow geofence action to be set per-fence #1482](https://github.com/mavlink/mavlink/pull/1482)
+  - No longer blocked.
+  - Two parts - command to set system, mission items to set next fence (same MAV_CMD). Commitment to do both.
+  - If we're interested I would move to development.xml. IF not, we close.
+
 
 ## Notes
 
