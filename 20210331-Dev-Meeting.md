@@ -28,6 +28,9 @@ General:
 
 - [MOTOR_TEST service updates to common.xml #1065](https://github.com/mavlink/mavlink/pull/1065) - Sanity check on this. Just want to 
 
+- [Add a constant to MAV_AUTOPILOT for a COEX Pelican charging station #1146](https://github.com/mavlink/mavlink/pull/1146) - been around forever. Merge as new autopilot type as they have suggested or close?
+
+
 ## Notes
 
 
