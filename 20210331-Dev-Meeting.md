@@ -15,6 +15,9 @@ General:
   - Mavlink or own repo?
   - How resource
 
+- FYI Development.xml dev build: https://github.com/PX4/PX4-Autopilot/pull/17158
+
+
 ## Notes
 
 
