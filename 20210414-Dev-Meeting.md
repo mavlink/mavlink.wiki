@@ -4,25 +4,29 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
-
-- Common Flight modes, Events Protocol, Component Info, any big picture things we want to progress?
-
-- FYI [Add 'invalid' attribute to messages for invalid, unknown, to be not used, etc, fields #1614](https://github.com/mavlink/mavlink/pull/1614) - OllieW proposal to explicitly identify the "not supported" value for a field/param using attribute.
-- [AO JamesP](https://github.com/mavlink/mavlink/pull/1602#issuecomment-801588871): [Common.xml: AIRSPEED_RAW message #1602](https://github.com/mavlink/mavlink/issues/1584) - anything else to add (two new fields)
-  - Alternative James? 
-
-- FYI Development.xml dev build: https://github.com/PX4/PX4-Autopilot/pull/17158
-- [Command to allow geofence action to be set per-fence #1482](https://github.com/mavlink/mavlink/pull/1482)
-  - No longer blocked.
-  - Two parts - command to set system, mission items to set next fence (same MAV_CMD). Commitment to do both.
-  - If we're interested I would move to development.xml. IF not, we close.
-
-- [MOTOR_TEST service updates to common.xml #1065](https://github.com/mavlink/mavlink/pull/1065) - Sanity check on this. Just want to merge fixes.
-- [Add a constant to MAV_AUTOPILOT for a COEX Pelican charging station #1146](https://github.com/mavlink/mavlink/pull/1146) - been around forever. Merge as new autopilot type as they have suggested or close?
-- [Doc outdated: Camera Protocol #298](https://github.com/mavlink/mavlink-devguide/issues/298#issuecomment-742179198) - Lorenz says bring Daniele in to discuss technical aspects.
-  - Any further thinking?
 
 ## Notes
 
-? Attendees: HamishW, Lorenz, Marek Suma. Apologies: JulianO, JamesP, 
+- [Add a constant to MAV_AUTOPILOT for a COEX Pelican charging station #1146](https://github.com/mavlink/mavlink/pull/1146) - been around forever. 
+  - Right MAVLink way is to use a MAV_TYPE, for which MAV_TYPE_CHARGING_STATION exists. The reason for approach was problems with QGC, but the solution is to fix QGC.
+  - [**Done**](https://github.com/mavlink/mavlink/pull/1146#issuecomment-819953140) Action HamishW to close issue and notify.
+
+- [Common.xml: AIRSPEED message #1602](https://github.com/mavlink/mavlink/issues/1584)
+  - It is worth adding a more up to date message than [SCALED_PRESSURE](https://mavlink.io/en/messages/common.html#SCALED_PRESSURE) and friends
+  - Make it airspeed (rather than raw) and include information to allow accuracy/error to be calculated. We decided to allow systems to do this in one of two ways - via enum indicating the "type" of sensor, and via an error value in m/s.
+  - **DONE** AO HamishW to update message and give people chance to comment.
+
+- [Add 'invalid' attribute to messages for invalid, unknown, to be not used, etc, fields #1614](https://github.com/mavlink/mavlink/pull/1614)
+  - FYI only. Generally seen as a very good thing.
+  - Lorenz emphasizes need for care in review of PR. Hamish says will get Julian to do final review when detail resolved.
+
+- [Doc outdated: Camera Protocol #298](https://github.com/mavlink/mavlink-devguide/issues/298#issuecomment-742179198)
+  - Julian - this impacts MAVSDK. We'd like to do this right way.
+  - AO Julian to take away and assess whether it is worth using as test case for prototyping microservices implementation.
+
+
+- [Command to allow geofence action to be set per-fence #1482](https://github.com/mavlink/mavlink/pull/1482)
+  - No longer blocked.
+  - AO HamishW - move into development.xml
+
+Attendees: HamishW, Lorenz, JulianO, JamesP, 
