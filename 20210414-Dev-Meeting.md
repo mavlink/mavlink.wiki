@@ -27,6 +27,6 @@ General:
 
 - [Command to allow geofence action to be set per-fence #1482](https://github.com/mavlink/mavlink/pull/1482)
   - No longer blocked.
-  - AO HamishW - move into development.xml
+  - **[DONE](https://github.com/mavlink/mavlink/pull/1482#issuecomment-820015992)** AO HamishW - move into development.xml
 
 Attendees: HamishW, Lorenz, JulianO, JamesP, 
