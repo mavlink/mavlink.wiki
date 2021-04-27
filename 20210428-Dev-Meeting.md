@@ -21,4 +21,4 @@ General:
 
 
 
-Attendees: HamishW, Lorenz, JulianO, JamesP, 
+Attendees: ? HamishW, Lorenz, JulianO, JamesP, 
