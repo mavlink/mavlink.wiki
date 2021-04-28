@@ -8,7 +8,7 @@ General:
 - [MAVLink signature check in C library does not check signing_streams's link_id when creating new stream #1619](https://github.com/mavlink/mavlink/issues/1619) - can I get a technical review please?
 -[add messages for events interface #1531](https://github.com/mavlink/mavlink/pull/1531) - update? PeterB was reviewing.
 
-[Geofence action command per-fence](https://github.com/mavlink/mavlink/pull/1482) - merged into development.xml. Action to get it into flight stacks?
+- [Geofence action command per-fence](https://github.com/mavlink/mavlink/pull/1482) - merged into development.xml. Action to get it into flight stacks?
 
 <!-- 
 
