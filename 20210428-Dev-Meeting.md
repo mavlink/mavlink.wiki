@@ -17,9 +17,10 @@ General:
   - Careful review done. Final check requested from Julian.
   - Only concern for me is slightly ambiguous meaning of invalid "not supported by system" vs "data we are sending now is invalid". 
 
+Which [dialects are alive](https://github.com/mavlink/mavlink/tree/master/message_definitions/v1.0)? Specifically - matrixpilot, ualberta, paparazzi have no contact details.
 
 ## Notes
 
 
 
-Attendees: ? HamishW, Lorenz, JulianO, JamesP, 
+Attendees: ? HamishW, Lorenz, JulianO, Apologies: JamesP
