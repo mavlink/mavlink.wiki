@@ -10,12 +10,11 @@ General:
 
 - [Geofence action command per-fence](https://github.com/mavlink/mavlink/pull/1482) - merged into development.xml. Action to get it into flight stacks?
 
-<!-- 
 
 - [Add 'invalid' attribute to messages for invalid, unknown, to be not used, etc, fields #1614](https://github.com/mavlink/mavlink/pull/1614)
   - FYI only. Generally seen as a very good thing.
-  - Lorenz emphasizes need for care in review of PR. Hamish says will get Julian to do final review when detail resolved.
--->
+  - Careful review done. Final check requested from Julian.
+  - Only concern for me is slightly ambiguous meaning of invalid "not supported by system" vs "data we are sending now is invalid". 
 
 
 ## Notes
