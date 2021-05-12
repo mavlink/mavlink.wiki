@@ -5,7 +5,8 @@ General:
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
 - [Add simple FSM support to ORBIT_EXECUTION_STATUS message in common.xml #1622](https://github.com/mavlink/mavlink/pull/1622) - happy with proposal?
-- Something weird going on with mavlink GitHub PR display - [#1622](https://github.com/mavlink/mavlink/pull/1622), [c1618](https://github.com/mavlink/mavlink/pull/1618) - missing fields etc
+  - I would like to add better value than NaN for default Position - this adds to COMMAND LONG/INT confusion. What is valid?
+
 - Get things into flight stacks: 
   - [Geofence action command per-fence](https://github.com/mavlink/mavlink/pull/1482) - merged into development.xml. 
   - [MISSION_CHECKSUM](https://github.com/mavlink/mavlink/pull/1611#issuecomment-833111006) - ArduPilot implementation. PX4? Good to have QGC in place at least.
