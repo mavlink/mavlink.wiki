@@ -21,7 +21,9 @@ General:
       - For standard modes the info would include the standard id as per mavlink and presumably the base mode (Not sure what else). Point is, if you have this information you can use SET_MODE to set the mode in the normal way without having to know anything else about the system.
       - For other modes the info would have the id value of the custom mode and the base mode (again, point being that you don't need to change anything else to use this). In addition they would have a name for the mode (which could not be a standard mode), and maybe a URL for a link to a description, maybe a short description? Anything else.
 
-
+- Enum bugs:
+  - Propose: Enums are no longer allowed to auto-allocate enum values because potential for nasty bugs.
+  - ...
 
 - Get things into flight stacks: 
   - [Geofence action command per-fence](https://github.com/mavlink/mavlink/pull/1482) - merged into development.xml. 
