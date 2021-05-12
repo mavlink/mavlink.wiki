@@ -7,6 +7,8 @@ General:
 - [Add simple FSM support to ORBIT_EXECUTION_STATUS message in common.xml #1622](https://github.com/mavlink/mavlink/pull/1622) - happy with proposal?
   - I would like to add better value than NaN for default Position - this adds to COMMAND LONG/INT confusion. What is valid?
 
+- [common: make PARACHUTE_ACTION enum consistent #1633](https://github.com/mavlink/mavlink/pull/1633) - OK to merge. Minor cleanup.
+
 - Get things into flight stacks: 
   - [Geofence action command per-fence](https://github.com/mavlink/mavlink/pull/1482) - merged into development.xml. 
   - [MISSION_CHECKSUM](https://github.com/mavlink/mavlink/pull/1611#issuecomment-833111006) - ArduPilot implementation. PX4? Good to have QGC in place at least.
