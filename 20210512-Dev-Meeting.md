@@ -12,7 +12,7 @@ General:
   - Lorenz: intelligent systems may be better suited to using more "primitive" message. E.g. separate out "getting to the location" from "orbiting". Discussion with James about this and potential for synergy with the circle modes.
   - **[DONE](https://github.com/mavlink/mavlink/pull/1634)** AO Hamish: Remove the ORBIT_EXECUTION_STATUS changes and update MAV_COMMAND_DO_ORBIT as discussed. Merge.
   - **[DONE](https://github.com/mavlink/mavlink/pull/1634)** AO Hamish: Add note in COMMAND_INT (to match MISSION_ITEM_INT) on the NaN/INT32_MAX options for defaults.
-  - AO Hamish: Add new command progress notification message in development.xml
+  - **[DONE](https://github.com/mavlink/mavlink/pull/1635)** AO Hamish: Add new command progress notification message in development.xml
   - **DONE** AO Hamish: Remind James about Circle mode/orbit discussion so he can review offline.
 
 - [common: make PARACHUTE_ACTION enum consistent #1633](https://github.com/mavlink/mavlink/pull/1633) - agree reject. Can break some things like scripts silently/in-the-field. Not worth the risk.
