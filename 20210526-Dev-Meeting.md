@@ -8,6 +8,9 @@ General:
   - This is a precondition to development.xml working properly.
   - Can we get it reviewed. Perhaps architecture can be better, but this proves that the old way is broken, and seems to work reliably.
 
+- [Replace IDX with simple ifndef to remove build order dependencies #537](https://github.com/ArduPilot/pymavlink/pull/537) - attempts to remove (what looks like) unnecessary code that makes the order of building dialects matter.
+  - This seems sane to me, but fails tests. Can I get some advice on this from someone technical.
+
 - [COMMAND_PROGRESS message proposal #1635](https://github.com/mavlink/mavlink/pull/1635) 
   - Proposed as generic solution to notifying status/progress of a command while executing (in response to [#1622](https://github.com/mavlink/mavlink/pull/1622))
   - Discussion basically ended up as "long running commands already do this", and more clearly/efficiently
