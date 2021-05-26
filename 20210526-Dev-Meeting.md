@@ -4,6 +4,10 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
+- [Fix up enum generation](https://github.com/ArduPilot/pymavlink/pull/544) - this is a "fix" to the broken enum. Includes [This ZIP contains current and fixed up generated libraries](https://github.com/ArduPilot/pymavlink/files/6514393/comparison.zip) that shows old mechanism is clearly broken (compare common files when generated from common.xml and when generated from ardupilotmega.xml). It shows the new library generates consistent enums irrespective of generation order.
+  - This is a precondition to development.xml working properly.
+  - Can we get it reviewed. Perhaps architecture can be better, but this proves that the old way is broken, and seems to work reliably.
+
 - [COMMAND_PROGRESS message proposal #1635](https://github.com/mavlink/mavlink/pull/1635) 
   - Proposed as generic solution to notifying status/progress of a command while executing (in response to [#1622](https://github.com/mavlink/mavlink/pull/1622))
   - Discussion basically ended up as "long running commands already do this", and more clearly/efficiently
@@ -16,9 +20,7 @@ General:
    - Benefit of `COMMAND_PROGRESS` is that it might replaces LR commands without having to change existing implementations and state machine. Downside (also of proper LRCommand) is implementation detail of notifying the end of the command - this happens somewhere that is decoupled from the state machine.
    - Action - discuss - can we get will together to discuss the LRCommands. PeterB seemed interested in being in this chat.
 
-- [Fix up enum generation](https://github.com/ArduPilot/pymavlink/pull/544) - this is a "fix" to the broken enum. Includes [This ZIP contains current and fixed up generated libraries](https://github.com/ArduPilot/pymavlink/files/6514393/comparison.zip) that shows old mechanism is clearly broken (compare common files when generated from common.xml and when generated from ardupilotmega.xml). It shows the new library generates consistent enums irrespective of generation order.
-  - This is a precondition to development.xml working properly.
-  - Can we get it reviewed. Perhaps architecture can be better, but this proves that the old way is broken, and seems to work reliably.
+
 
 - [MAVLink signature check in C library does not check signing_streams's link_id when creating new stream #1619](https://github.com/mavlink/mavlink/issues/1619) - can I get a technical review please?
 
