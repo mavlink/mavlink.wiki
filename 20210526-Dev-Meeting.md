@@ -40,7 +40,7 @@ AO: JamesP to chase up review.
 
 
 - [MAVLink signature check in C library does not check signing_streams's link_id when creating new stream #1619](https://github.com/mavlink/mavlink/issues/1619) - can I get a technical review please?
-  - JamesP possible duplicate of something in ArduPilot - suggest cross post.
+  - JamesP possible duplicate of bug in Pymavlink - suggest cross post.
 
 
 Not covered:
