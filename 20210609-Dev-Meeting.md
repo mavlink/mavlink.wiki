@@ -4,6 +4,9 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
+- [add a new message about atmosphere #1646](https://github.com/mavlink/mavlink/pull/1646) - CUAV/hygrometer data seems to be related to UAVCAN data. "hygrometer is use to detect other sensor's running status.". 
+  - Not sure on this one. We measure temp in multiple ways. We don't have any other measures of humidity. But I don't see why/how that is useful. Also if it is used to detect other sensor running status kind of think you'd just report those other sensors as faulted.
+
 - [Add doc on payload control options #362](https://github.com/mavlink/mavlink-devguide/pull/362)
   - [MAV_CMD_PAYLOAD_CONTROL_DEPLOY](https://mavlink.io/en/messages/common.html#MAV_CMD_PAYLOAD_CONTROL_DEPLOY), [MAV_CMD_PAYLOAD_PREPARE_DEPLOY](https://mavlink.io/en/messages/common.html#MAV_CMD_PAYLOAD_PREPARE_DEPLOY), [MAV_CMD_NAV_PAYLOAD_PLACE](https://mavlink.io/en/messages/common.html#MAV_CMD_NAV_PAYLOAD_PLACE) (at least some added in [PR](https://github.com/mavlink/mavlink/pull/235)) - are they implemented anywhere? and if so, how are they supposed to work)
     - These are a bit like the orbit - "non-primitive" type messages. Not clear what payload is. We might now do as separate goto and payload messages.
