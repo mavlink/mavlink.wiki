@@ -4,6 +4,8 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
+- MAVLink router - official repo is https://github.com/mavlink-router/mavlink-router - can we get review resource in there?
+
 - [add a new message about atmosphere #1646](https://github.com/mavlink/mavlink/pull/1646) - CUAV/hygrometer data seems to be related to UAVCAN data. "hygrometer is use to detect other sensor's running status.". 
   - Not sure on this one. We measure temp in multiple ways. We don't have any other measures of humidity. But I don't see why/how that is useful. Also if it is used to detect other sensor running status kind of think you'd just report those other sensors as faulted.
 
