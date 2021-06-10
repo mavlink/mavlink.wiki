@@ -33,7 +33,7 @@ General:
   - [MAV_CMD_PAYLOAD_CONTROL_DEPLOY](https://mavlink.io/en/messages/common.html#MAV_CMD_PAYLOAD_CONTROL_DEPLOY), [MAV_CMD_PAYLOAD_PREPARE_DEPLOY](https://mavlink.io/en/messages/common.html#MAV_CMD_PAYLOAD_PREPARE_DEPLOY), [MAV_CMD_NAV_PAYLOAD_PLACE](https://mavlink.io/en/messages/common.html#MAV_CMD_NAV_PAYLOAD_PLACE) (at least some added in [PR](https://github.com/mavlink/mavlink/pull/235)) - are they implemented anywhere? and if so, how are they supposed to work)
     - These are a bit like the orbit - "non-primitive" type messages. Not clear what payload is. We might now do as separate goto and payload messages.
     - Are they kruft/can the be deprecated and removed?
-    - AO HamishW - propose deprecate and get confirmation from Lorenz
+    - AO HamishW - propose deprecate and get confirmation from Lorenz - see https://github.com/mavlink/mavlink/pull/1648
 
 - [COMMAND_PROGRESS message proposal #1635](https://github.com/mavlink/mavlink/pull/1635) 
   - Was discussed as possible way forward to "rationalise things". Can we agree a way forward for this. Are we going to far with current protocol - should we instead to COMMAND protocol v2.
