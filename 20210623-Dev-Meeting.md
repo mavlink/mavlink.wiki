@@ -13,6 +13,7 @@ General:
 - [HYGROMETER message](https://github.com/mavlink/mavlink/pull/1646) - measures temp and humidity. Intent is for heat control of airspeed sensor. The command part is via UAVCAN
 - [HIGH LATENCY](https://github.com/mavlink/mavlink-devguide/pull/368) - opinions?
 - [TIMESYNC](https://github.com/mavlink/mavlink/pull/1650) - all OK with a new message?
+- VTOL Safe Area: Introduce what it is and explain how it could be handled as part of rally points in mavlink
 
 Lower priority cleanup
 - [Added enums HIGHRES_IMU_UPDATED_FLAGS and HIL_SENSOR_UPDATED_FLAGS](https://github.com/mavlink/mavlink/pull/1643)
