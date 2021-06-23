@@ -10,6 +10,7 @@ General:
 - James, did you get these looked at [Fix up enum generation](https://github.com/ArduPilot/pymavlink/pull/544) and [Replace IDX with simple ifndef to remove build order dependencies #537](https://github.com/ArduPilot/pymavlink/pull/537).
 - Confirm with Lorenz about [MAV_CMD_PAYLOAD_CONTROL_DEPLOY](https://mavlink.io/en/messages/common.html#MAV_CMD_PAYLOAD_CONTROL_DEPLOY), [MAV_CMD_PAYLOAD_PREPARE_DEPLOY](https://mavlink.io/en/messages/common.html#MAV_CMD_PAYLOAD_PREPARE_DEPLOY), [MAV_CMD_NAV_PAYLOAD_PLACE](https://mavlink.io/en/messages/common.html#MAV_CMD_NAV_PAYLOAD_PLACE) whether https://github.com/mavlink/mavlink/pull/1648 can go in.
 - Development messages to allow arbitrary sensor data - "policy"? My take is that we could add these "permanently" for development. But if you want one for real then you use common message. Cite Hygrometer and Airspeed sensors.
+- [HYGROMETER message](https://github.com/mavlink/mavlink/pull/1646) - measures temp and humidity. Intent is for heat control of airspeed sensor. The command part is via UAVCAN
 - [HIGH LATENCY](https://github.com/mavlink/mavlink-devguide/pull/368) - opinions?
 - [TIMESYNC](https://github.com/mavlink/mavlink/pull/1650) - all OK with a new message?
 
