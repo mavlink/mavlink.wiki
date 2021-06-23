@@ -6,6 +6,8 @@ General:
 
 ## Notes
 
+- Next meeting JulianO and HamishW will be on holiday.
+
 - [VTOL Safe Area](https://docs.google.com/document/d/1h7nk1NU4Yvdk_voEHpV8AKr3J8-rSS9BHOi2SsJEGtg/edit?usp=sharing) - RomanB
   - Rally points for VTOLs - with additional information about save areas to land and appropriate exit/entry. 
   - Love the concept - better to be able to define safe landing at multiple places rather than the "use mission landing" approach that only works for one destination.
