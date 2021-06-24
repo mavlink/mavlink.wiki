@@ -11,7 +11,8 @@ General:
 - [VTOL Safe Area](https://docs.google.com/document/d/1h7nk1NU4Yvdk_voEHpV8AKr3J8-rSS9BHOi2SsJEGtg/edit?usp=sharing) - RomanB
   - Rally points for VTOLs - with additional information about save areas to land and appropriate exit/entry. 
   - Love the concept - better to be able to define safe landing at multiple places rather than the "use mission landing" approach that only works for one destination.
-  - Dev call recommends new command for defining the type of "point". Dev call not clear on whether it is still considered a "rally point" and stored in rally point data area (HamishW - I am, IMO it is conceptually a rally point. Don't care where it is stored but would be stored via same mechanisms).
+  - Dev call recommends "Option2" new mission type.  
+    - HamishW - On re-reading I am not sure I agree. It's a rally type, and conceptually seems better to me to keep with other rally types. The rules can just as easily be handled with just a new rally command.
   - Dev call recommends getting more input from other VTOL vendors.
   - AO RomanB to create issue and link this - as area for discussion. Link in MichaelDb (@WickedShell). Share with team/James.
   - AO JamesP attempt to get feedback other VTOL vendors in ArduPilot community.
