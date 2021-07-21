@@ -7,6 +7,7 @@ General:
 ## Agenda
 
 - [Fence Altitude and Entry / Exit Times](https://github.com/mavlink/mavlink/issues/1657) - Discuss
+- [commom.xml: add FUEL_TANK #1659](https://github.com/mavlink/mavlink/pull/1659) - anything else we can add?
 - [Is COMPONENT_INFORMATION still WIP ? #1656](https://github.com/mavlink/mavlink/issues/1656) - what is outstanding? OK to remove tagging. 
 - [MAV_CMD_PAYLOAD_CONTROL_DEPLOY](https://mavlink.io/en/messages/common.html#MAV_CMD_PAYLOAD_CONTROL_DEPLOY), [MAV_CMD_PAYLOAD_PREPARE_DEPLOY](https://mavlink.io/en/messages/common.html#MAV_CMD_PAYLOAD_PREPARE_DEPLOY), [MAV_CMD_NAV_PAYLOAD_PLACE](https://mavlink.io/en/messages/common.html#MAV_CMD_NAV_PAYLOAD_PLACE) confirm whether https://github.com/mavlink/mavlink/pull/1648 can go in.
 - [Fix up enum generation](https://github.com/ArduPilot/pymavlink/pull/544) - reminder
