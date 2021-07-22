@@ -15,7 +15,7 @@ General:
 - [Fix up enum generation](https://github.com/ArduPilot/pymavlink/pull/544) - reminder. James still considering best way forward for this, but understands its importance.
 - [HYGROMETER message](https://github.com/mavlink/mavlink/pull/1646)
   - We don't love the name. However as long as the fields are updated to be bigger we can merge into development.xml.
-  - AO: HamishW to update. 
+  - **Done** AO: HamishW to update requirement (and merge once changes are made) 
 - [commom.xml: add FUEL_TANK #1659](https://github.com/mavlink/mavlink/pull/1659) - anything else we can add?
   - ArduPilot addressed this use case with a fuel level sensor that mapped to a battery message: https://github.com/ArduPilot/ardupilot/pull/11951. It was recognised that this wasn't as intuitive for users as a FUEL message but made the code a whole lot easier.
   - More discussion required in PX4 community to see if this is desired - might be similar workaround would be better.
