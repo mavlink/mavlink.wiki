@@ -19,7 +19,7 @@ General:
 - [commom.xml: add FUEL_TANK #1659](https://github.com/mavlink/mavlink/pull/1659) - anything else we can add?
   - ArduPilot addressed this use case with a fuel level sensor that mapped to a battery message: https://github.com/ArduPilot/ardupilot/pull/11951. It was recognised that this wasn't as intuitive for users as a FUEL message but made the code a whole lot easier.
   - More discussion required in PX4 community to see if this is desired - might be similar workaround would be better.
-  - AO hamish to follow up.
+  - **[DONE](https://github.com/mavlink/mavlink/pull/1659#issuecomment-884576647)** AO hamish to follow up.
 
 
 Not discussed:
