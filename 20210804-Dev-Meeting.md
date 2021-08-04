@@ -11,6 +11,8 @@ General:
 - [MAV_CMD_PAYLOAD_CONTROL_DEPLOY](https://mavlink.io/en/messages/common.html#MAV_CMD_PAYLOAD_CONTROL_DEPLOY), [MAV_CMD_PAYLOAD_PREPARE_DEPLOY](https://mavlink.io/en/messages/common.html#MAV_CMD_PAYLOAD_PREPARE_DEPLOY), [MAV_CMD_NAV_PAYLOAD_PLACE](https://mavlink.io/en/messages/common.html#MAV_CMD_NAV_PAYLOAD_PLACE) confirm whether https://github.com/mavlink/mavlink/pull/1648 can go in.
 - Common calibration protocol(s)? https://github.com/mavlink/mavlink/issues/1660#issuecomment-888046086
 
+- param FTP 
+https://github.com/ArduPilot/ardupilot/issues/3685
 
 A few follow ups
 
