@@ -24,4 +24,4 @@ A few follow ups
 
 
 
-Attendees: ?JulianOes, JamesP, Seb, HamishW,
+Attendees: JulianOes, JamesP, Seb, HamishW, ClaudioM
