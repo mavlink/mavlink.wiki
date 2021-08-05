@@ -31,11 +31,15 @@ Follow ups
 - [TIMESYNC](https://github.com/mavlink/mavlink/pull/1650) -
   - Julian is going to add creating new message to his list.
 - [Fix up enum generation](https://github.com/ArduPilot/pymavlink/pull/544) - reminder. James still considering best way forward for this, but understands its importance.
+- Common calibration protocol(s)? https://github.com/mavlink/mavlink/issues/1660#issuecomment-888046086
+  - Generally "yes this would be good to have". Daniel started discussion at some point.
+  - Not sure what appetite there would be to actually make the changes though.
+  - AO hamish to gather more information on what different stacks can do and re-raise for further discussion.
 
 ## Not discussed
 
 - [MAV_CMD_PAYLOAD_CONTROL_DEPLOY](https://mavlink.io/en/messages/common.html#MAV_CMD_PAYLOAD_CONTROL_DEPLOY), [MAV_CMD_PAYLOAD_PREPARE_DEPLOY](https://mavlink.io/en/messages/common.html#MAV_CMD_PAYLOAD_PREPARE_DEPLOY), [MAV_CMD_NAV_PAYLOAD_PLACE](https://mavlink.io/en/messages/common.html#MAV_CMD_NAV_PAYLOAD_PLACE) confirm whether https://github.com/mavlink/mavlink/pull/1648 can go in.
-- Common calibration protocol(s)? https://github.com/mavlink/mavlink/issues/1660#issuecomment-888046086
+
 
 
 Attendees: JulianOes, JamesP, Seb, HamishW, ClaudioM
