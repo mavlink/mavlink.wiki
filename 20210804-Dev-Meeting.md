@@ -23,6 +23,10 @@ General:
   - HamishW: Bar for inclusion is same as anything else. 
   - JulianO: Awesome. Might solve a lot of problems, e.g. [MISSION_CHECKSUM](https://github.com/mavlink/mavlink/pull/1611#issuecomment-833111006) not particularly needed if you use this approach.
 
+- Discussion of stuff happening in MAVSDK re plugins that allow autopilot-side implementations and "shims"
+  - Servers is not a great name!
+  - Julian to create basic docs and cross link. Seb hopes to provide detail towards end of his project.
+
 Follow ups
 
 - [VTOL Safe Area](https://docs.google.com/document/d/1h7nk1NU4Yvdk_voEHpV8AKr3J8-rSS9BHOi2SsJEGtg/edit?usp=sharing) - RomanB
