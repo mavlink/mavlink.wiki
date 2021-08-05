@@ -12,6 +12,7 @@ General:
     - James - that is not a justification: the measurement is not calibrated, so can't be used for certification, even if reported.
     - James - not opposed (not using it). Option is to use bitfield to indicate a value is negative.
   - As WIP it can be broken in theory but this is a compatibility break for ROS. Contact ROS and original author to let them know.
+  - HamishW. Post meeting change of opinion from me here: https://github.com/mavlink/mavlink/pull/1663#pullrequestreview-722842830
 
 - [add MAV_CMD_DO_ADSB_OUT_IDENT #1662](https://github.com/mavlink/mavlink/pull/1662) - thoughts?
 - [MAV_CMD_PAYLOAD_CONTROL_DEPLOY](https://mavlink.io/en/messages/common.html#MAV_CMD_PAYLOAD_CONTROL_DEPLOY), [MAV_CMD_PAYLOAD_PREPARE_DEPLOY](https://mavlink.io/en/messages/common.html#MAV_CMD_PAYLOAD_PREPARE_DEPLOY), [MAV_CMD_NAV_PAYLOAD_PLACE](https://mavlink.io/en/messages/common.html#MAV_CMD_NAV_PAYLOAD_PLACE) confirm whether https://github.com/mavlink/mavlink/pull/1648 can go in.
