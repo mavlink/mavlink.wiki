@@ -15,21 +15,27 @@ General:
   - HamishW. Post meeting change of opinion from me here: https://github.com/mavlink/mavlink/pull/1663#pullrequestreview-722842830
 
 - [add MAV_CMD_DO_ADSB_OUT_IDENT #1662](https://github.com/mavlink/mavlink/pull/1662) - thoughts?
-- [MAV_CMD_PAYLOAD_CONTROL_DEPLOY](https://mavlink.io/en/messages/common.html#MAV_CMD_PAYLOAD_CONTROL_DEPLOY), [MAV_CMD_PAYLOAD_PREPARE_DEPLOY](https://mavlink.io/en/messages/common.html#MAV_CMD_PAYLOAD_PREPARE_DEPLOY), [MAV_CMD_NAV_PAYLOAD_PLACE](https://mavlink.io/en/messages/common.html#MAV_CMD_NAV_PAYLOAD_PLACE) confirm whether https://github.com/mavlink/mavlink/pull/1648 can go in.
-- Common calibration protocol(s)? https://github.com/mavlink/mavlink/issues/1660#issuecomment-888046086
+  - It's a message to trigger ADSB functionality from GCS. No particular change other than "Empty" should be "Reserved" for unused params.
+  - AO HamishW - merge: https://github.com/mavlink/mavlink/pull/1662#issuecomment-893079765
 
-- param FTP 
-https://github.com/ArduPilot/ardupilot/issues/3685
+- [param FTP](https://github.com/ArduPilot/ardupilot/issues/3685) 
+  - JamesP: Heads up that ArduPilot is planning to PR a MAVFTP-based mechanism for updating parameters into MAVLink.
+  - HamishW: Bar for inclusion is same as anything else. 
+  - JulianO: Awesome. Might solve a lot of problems, e.g. [MISSION_CHECKSUM](https://github.com/mavlink/mavlink/pull/1611#issuecomment-833111006) not particularly needed if you use this approach.
 
-A few follow ups
+Follow ups
 
 - [VTOL Safe Area](https://docs.google.com/document/d/1h7nk1NU4Yvdk_voEHpV8AKr3J8-rSS9BHOi2SsJEGtg/edit?usp=sharing) - RomanB
-  - Check romanB created issue. Also JamesP was to follow up with ArduPilot to get more feedback. 
-- [TIMESYNC](https://github.com/mavlink/mavlink/pull/1650) - Follow up with Julian - Old PR closed - did you plan on opening new one to follow up?
+  - JamesP - Roman did not follow up with issue yet. Raised in ArduPilot - not much impact yet. 
+  - Discuss once Roman raises issue. Hamish to ping. 
+- [TIMESYNC](https://github.com/mavlink/mavlink/pull/1650) -
+  - Julian is going to add creating new message to his list.
 - [Fix up enum generation](https://github.com/ArduPilot/pymavlink/pull/544) - reminder. James still considering best way forward for this, but understands its importance.
--  [MISSION_CHECKSUM](https://github.com/mavlink/mavlink/pull/1611#issuecomment-833111006) - ArduPilot implementation on the way, Julian asked to look at this.
 
+## Not discussed
 
+- [MAV_CMD_PAYLOAD_CONTROL_DEPLOY](https://mavlink.io/en/messages/common.html#MAV_CMD_PAYLOAD_CONTROL_DEPLOY), [MAV_CMD_PAYLOAD_PREPARE_DEPLOY](https://mavlink.io/en/messages/common.html#MAV_CMD_PAYLOAD_PREPARE_DEPLOY), [MAV_CMD_NAV_PAYLOAD_PLACE](https://mavlink.io/en/messages/common.html#MAV_CMD_NAV_PAYLOAD_PLACE) confirm whether https://github.com/mavlink/mavlink/pull/1648 can go in.
+- Common calibration protocol(s)? https://github.com/mavlink/mavlink/issues/1660#issuecomment-888046086
 
 
 Attendees: JulianOes, JamesP, Seb, HamishW, ClaudioM
