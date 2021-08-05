@@ -18,7 +18,7 @@ General:
   - It's a message to trigger ADSB functionality from GCS. No particular change other than "Empty" should be "Reserved" for unused params.
   - AO HamishW - merge: https://github.com/mavlink/mavlink/pull/1662#issuecomment-893079765
 
-- [param FTP](https://github.com/ArduPilot/ardupilot/issues/3685) 
+- [param FTP](https://github.com/ArduPilot/ardupilot/issues/3685) - also see https://github.com/ArduPilot/ardupilot/pull/13911
   - JamesP: Heads up that ArduPilot is planning to PR a MAVFTP-based mechanism for updating parameters into MAVLink.
   - HamishW: Bar for inclusion is same as anything else. 
   - JulianO: Awesome. Might solve a lot of problems, e.g. [MISSION_CHECKSUM](https://github.com/mavlink/mavlink/pull/1611#issuecomment-833111006) not particularly needed if you use this approach.
