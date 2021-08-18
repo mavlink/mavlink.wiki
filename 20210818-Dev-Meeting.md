@@ -6,6 +6,7 @@ General:
 
 ## Agenda
 
+- [Add additional axis to Manual control, support additional buttons. #1674](https://github.com/mavlink/mavlink/pull/1674)
 - [all.xml follow up from Jae](https://github.com/mavlink/mavlink/pull/1453#issuecomment-900033321) - if present
 - [move HYGROMETER_SENSOR from development.xml to common.xml #1672](https://github.com/mavlink/mavlink/pull/1672) - what else do we need?
 - [represent BASE_MODE field in messages SET_MODE and MAV_CMD_DO_SET_MODE #1673](https://github.com/mavlink/mavlink/pull/1673) - what could this break?
