@@ -17,7 +17,7 @@ General:
 
 - [all.xml follow up from Jae](https://github.com/mavlink/mavlink/pull/1453#issuecomment-900033321) - if present
   - Jae misunderstood the purpose of all.xml. He thought it was for use by GCS: that is desirable, but the main purpose is to make it easier to prevent id collisions across dialects.
-  - AO hamish to document this.
+  - AO hamish to document this - Done in https://github.com/mavlink/mavlink/pull/1676
   - Jae wants to understand best way to migrate dialect into all.xml with clashes, in particular for message that needs to be in the mavlink 1 range. James to send Jae an unused ardupilot range id for that message. Jae to move the rest and create a PR for the dialect.
 
 - [represent BASE_MODE field in messages SET_MODE and MAV_CMD_DO_SET_MODE #1673](https://github.com/mavlink/mavlink/pull/1673) - what could this break?
