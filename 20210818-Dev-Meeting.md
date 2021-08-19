@@ -6,6 +6,9 @@ General:
 
 ## Notes
 
+- Update docs to note that C# supports mavlink 2 (James)
+  - AO hamish to do: Done: https://github.com/mavlink/mavlink-devguide/pull/377
+
 - [move HYGROMETER_SENSOR from development.xml to common.xml #1672](https://github.com/mavlink/mavlink/pull/1672) - what else do we need?
   - Looks OK but there are some minor typos and we need removal of the WIP
   - HamishW to comment (was going to merge but this injects a CI error).
