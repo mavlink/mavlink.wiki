@@ -10,6 +10,7 @@ General:
 - [Common.xml - WIP message review #1669](https://github.com/mavlink/mavlink/issues/1669)
 
 - [MAV_CMD_PAYLOAD_CONTROL_DEPLOY](https://mavlink.io/en/messages/common.html#MAV_CMD_PAYLOAD_CONTROL_DEPLOY), [MAV_CMD_PAYLOAD_PREPARE_DEPLOY](https://mavlink.io/en/messages/common.html#MAV_CMD_PAYLOAD_PREPARE_DEPLOY), [MAV_CMD_NAV_PAYLOAD_PLACE](https://mavlink.io/en/messages/common.html#MAV_CMD_NAV_PAYLOAD_PLACE) confirm whether https://github.com/mavlink/mavlink/pull/1648 can go in.
+
 Follow up:
 - [common: allow negative temperatures for ESC_INFO message #1663](https://github.com/mavlink/mavlink/pull/1663) - ClaudioM
 - [Add additional axis to Manual control, support additional buttons. #1674](https://github.com/mavlink/mavlink/pull/1674) - JamesP
