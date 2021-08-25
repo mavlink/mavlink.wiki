@@ -6,8 +6,9 @@ General:
 
 ## Agenda
 
-- [common.xml: Set/get local position in FRD, FRU frames #1685](https://github.com/mavlink/mavlink/pull/1685)
+- [common.xml: Set/get local position in FRD, FRU frames #1685](https://github.com/mavlink/mavlink/pull/1685) - Hamish
 - [Common.xml - WIP message review #1669](https://github.com/mavlink/mavlink/issues/1669)
+- [Add Mission Manager Component ID #1671](https://github.com/mavlink/mavlink/pull/1671) - Matej - Mission gets managed via companion rather than flight stack. This provides target. Is architecture sane?
 
 - [MAV_CMD_PAYLOAD_CONTROL_DEPLOY](https://mavlink.io/en/messages/common.html#MAV_CMD_PAYLOAD_CONTROL_DEPLOY), [MAV_CMD_PAYLOAD_PREPARE_DEPLOY](https://mavlink.io/en/messages/common.html#MAV_CMD_PAYLOAD_PREPARE_DEPLOY), [MAV_CMD_NAV_PAYLOAD_PLACE](https://mavlink.io/en/messages/common.html#MAV_CMD_NAV_PAYLOAD_PLACE) confirm whether https://github.com/mavlink/mavlink/pull/1648 can go in.
 
