@@ -6,6 +6,7 @@ General:
 
 ## Agenda
 
+- [Integrated Camera/Gimbal Systems Documentation #1678](https://github.com/mavlink/mavlink/issues/1678) and [#1306](https://github.com/mavlink/mavlink/issues/1306) - extend common camera keys.
 - [common.xml: Set/get local position in FRD, FRU frames #1685](https://github.com/mavlink/mavlink/pull/1685) - Hamish
 - [Common.xml - WIP message review #1669](https://github.com/mavlink/mavlink/issues/1669)
 - [Add Mission Manager Component ID #1671](https://github.com/mavlink/mavlink/pull/1671) - Matej - Mission gets managed via companion rather than flight stack. This provides target. Is architecture sane?
