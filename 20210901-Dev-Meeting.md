@@ -4,12 +4,13 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
+## Notes
 
 - [Add additional axis to Manual control, support additional buttons. #1674](https://github.com/mavlink/mavlink/pull/1674) - Seems to have converged on interim solution that has no cost if extra features are not used. Any comments?
 - [Integrated Camera/Gimbal Systems Documentation #1678](https://github.com/mavlink/mavlink/issues/1678) and [#1306](https://github.com/mavlink/mavlink/issues/1306) - extend common camera keys.
 - [common.xml: Set/get local position in FRD, FRU frames #1685](https://github.com/mavlink/mavlink/pull/1685) - Hamish
 - [Common.xml - WIP message review #1669](https://github.com/mavlink/mavlink/issues/1669)
+  - [**DONE**](https://github.com/mavlink/mavlink/pull/1690): AO HamishW: Move MISSION_CHANGED to development.xml (useful message, but should not be present without implementation
 - [Add Mission Manager Component ID #1671](https://github.com/mavlink/mavlink/pull/1671) - Matej - Mission gets managed via companion rather than flight stack. This provides target. Is architecture sane?
 
 - [MAV_CMD_PAYLOAD_CONTROL_DEPLOY](https://mavlink.io/en/messages/common.html#MAV_CMD_PAYLOAD_CONTROL_DEPLOY), [MAV_CMD_PAYLOAD_PREPARE_DEPLOY](https://mavlink.io/en/messages/common.html#MAV_CMD_PAYLOAD_PREPARE_DEPLOY), [MAV_CMD_NAV_PAYLOAD_PLACE](https://mavlink.io/en/messages/common.html#MAV_CMD_NAV_PAYLOAD_PLACE) confirm whether https://github.com/mavlink/mavlink/pull/1648 can go in.
@@ -24,4 +25,4 @@ Follow up:
 - Common calibration protocol(s)? https://github.com/mavlink/mavlink/issues/1660#issuecomment-888046086 - AO Hamish to get more info [NOT DONE]
 
 
-Attendees: ? JamesP, Seb, HamishW, ClaudioM, JaeLim
+Attendees: JamesP, Seb, HamishW, Julian, Lorenz
