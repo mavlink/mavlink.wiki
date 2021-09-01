@@ -12,7 +12,6 @@ General:
 - [Common.xml - WIP message review #1669](https://github.com/mavlink/mavlink/issues/1669)
   - [**DONE**](https://github.com/mavlink/mavlink/pull/1690): AO HamishW: Move MISSION_CHANGED to development.xml (useful message, but should not be present without implementation
   - [*DONE*](https://github.com/mavlink/mavlink/pull/1691): AO HamishW: Remove WIP from RAW_RPM - has implementations.
-- [Add Mission Manager Component ID #1671](https://github.com/mavlink/mavlink/pull/1671) - Matej - Mission gets managed via companion rather than flight stack. This provides target. Is architecture sane?
 
 - [MAV_CMD_PAYLOAD_CONTROL_DEPLOY](https://mavlink.io/en/messages/common.html#MAV_CMD_PAYLOAD_CONTROL_DEPLOY), [MAV_CMD_PAYLOAD_PREPARE_DEPLOY](https://mavlink.io/en/messages/common.html#MAV_CMD_PAYLOAD_PREPARE_DEPLOY), [MAV_CMD_NAV_PAYLOAD_PLACE](https://mavlink.io/en/messages/common.html#MAV_CMD_NAV_PAYLOAD_PLACE) confirm whether https://github.com/mavlink/mavlink/pull/1648 can go in.
 
