@@ -11,7 +11,9 @@ General:
 - [common.xml: Set/get local position in FRD, FRU frames #1685](https://github.com/mavlink/mavlink/pull/1685) - Hamish
 - [Common.xml - WIP message review #1669](https://github.com/mavlink/mavlink/issues/1669)
   - [**DONE**](https://github.com/mavlink/mavlink/pull/1690): AO HamishW: Move MISSION_CHANGED to development.xml (useful message, but should not be present without implementation
-  - [*DONE*](https://github.com/mavlink/mavlink/pull/1691): AO HamishW: Remove WIP from RAW_RPM - has implementations.
+  - [**DONE**](https://github.com/mavlink/mavlink/pull/1691): AO HamishW: Remove WIP from RAW_RPM - has implementations.
+  - [**DONE**](https://github.com/mavlink/mavlink/pull/1693): AO HamishW: Move param protocol stuff to development.xml.
+
 
 - [MAV_CMD_PAYLOAD_CONTROL_DEPLOY](https://mavlink.io/en/messages/common.html#MAV_CMD_PAYLOAD_CONTROL_DEPLOY), [MAV_CMD_PAYLOAD_PREPARE_DEPLOY](https://mavlink.io/en/messages/common.html#MAV_CMD_PAYLOAD_PREPARE_DEPLOY), [MAV_CMD_NAV_PAYLOAD_PLACE](https://mavlink.io/en/messages/common.html#MAV_CMD_NAV_PAYLOAD_PLACE) confirm whether https://github.com/mavlink/mavlink/pull/1648 can go in.
 
