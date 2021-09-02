@@ -7,6 +7,10 @@ General:
 ## Notes
 
 - [Add additional axis to Manual control, support additional buttons. #1674](https://github.com/mavlink/mavlink/pull/1674) - Seems to have converged on interim solution that has no cost if extra features are not used. Any comments?
+  - Looks good. can be merged. There are changes we might suggest if we could go back in time, but not now.
+  - In future may be good to have new messages that split out the button presses and handle them as MAV_CMDs from the GCS. 
+  - [**DONE**](https://github.com/mavlink/mavlink/issues/1694): AO HamishW to create an issue so that is recorded/remembered. 
+
 - [Integrated Camera/Gimbal Systems Documentation #1678](https://github.com/mavlink/mavlink/issues/1678) and [#1306](https://github.com/mavlink/mavlink/issues/1306) - extend common camera keys.
 - [common.xml: Set/get local position in FRD, FRU frames #1685](https://github.com/mavlink/mavlink/pull/1685) - Hamish
 - [Common.xml - WIP message review #1669](https://github.com/mavlink/mavlink/issues/1669)
