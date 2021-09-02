@@ -12,7 +12,15 @@ General:
   - [**DONE**](https://github.com/mavlink/mavlink/issues/1694): AO HamishW to create an issue so that is recorded/remembered. 
 
 - [Integrated Camera/Gimbal Systems Documentation #1678](https://github.com/mavlink/mavlink/issues/1678) and [#1306](https://github.com/mavlink/mavlink/issues/1306) - extend common camera keys.
+  - AO Julian to look at this docs. Get back to us in couple of weeks. 
+
 - [common.xml: Set/get local position in FRD, FRU frames #1685](https://github.com/mavlink/mavlink/pull/1685) - Hamish
+  - The set of frames has grown weed-like through improvements/more consistent naming, and replacement by better names. However where the frames were used was not correspondingly updated.
+  - The changes were driven primarily by conceptual concerns. No one was proposing to actually start emitting these messages.
+  - Julian indicates that he has been bitten already by regressions cause by this. [to add notes to the issue]
+  - A GCS for example will report unknown frame if it has not explicitly been updated.
+  - Clearly there are observers on the message. A lot more testing would be required before this change was made.
+
 - [Common.xml - WIP message review #1669](https://github.com/mavlink/mavlink/issues/1669)
   - [**DONE**](https://github.com/mavlink/mavlink/pull/1690): AO HamishW: Move MISSION_CHANGED to development.xml (useful message, but should not be present without implementation
   - [**DONE**](https://github.com/mavlink/mavlink/pull/1691): AO HamishW: Remove WIP from RAW_RPM - has implementations.
