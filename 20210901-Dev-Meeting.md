@@ -13,14 +13,31 @@ General:
   - [**DONE**](https://github.com/mavlink/mavlink/pull/1690): AO HamishW: Move MISSION_CHANGED to development.xml (useful message, but should not be present without implementation
   - [**DONE**](https://github.com/mavlink/mavlink/pull/1691): AO HamishW: Remove WIP from RAW_RPM - has implementations.
   - [**DONE**](https://github.com/mavlink/mavlink/pull/1693): AO HamishW: Move param protocol stuff to development.xml.
+  - Camera/Gimbal protocol stuff to be looked at by Julian. Need docs on combined gimbal/camera implementations, and more generally need to be better integrated. Will discuss WIP after that.
 
+- Docs need to be revisited in terms of structure 
+  - things like payloads etc. buried in microservices, where they might not be found
+  - OK if you know how things work, not so good if you want to know what is available and how to get started.
+  - AO hamish to review/discuss.
 
 - [MAV_CMD_PAYLOAD_CONTROL_DEPLOY](https://mavlink.io/en/messages/common.html#MAV_CMD_PAYLOAD_CONTROL_DEPLOY), [MAV_CMD_PAYLOAD_PREPARE_DEPLOY](https://mavlink.io/en/messages/common.html#MAV_CMD_PAYLOAD_PREPARE_DEPLOY), [MAV_CMD_NAV_PAYLOAD_PLACE](https://mavlink.io/en/messages/common.html#MAV_CMD_NAV_PAYLOAD_PLACE) confirm whether https://github.com/mavlink/mavlink/pull/1648 can go in.
+  - Lorenz. Probably created early in protocol development to seed discussion. Can be marked deprecated as not used
+  - The use case is worth discussing, but needs involvement of more people with cargo delivery expertise to make sure we get it right.
+  - AO HamishW: Deprecate messages. 
 
-- [MAV_LANDED_STATE: add state for preparing for take off #1688](https://github.com/mavlink/mavlink/pull/1688) - adds state prep for takeoff while motors are spooling up but before actually leaving ground. Reflects ArduPilot. Ollie thinks this is a useful two seconds (ish) for doing gimbal stuff that requires a stable platform before taking off (I guess arming etc no good for this?)
+- [MAV_LANDED_STATE: add state for preparing for take off #1688](https://github.com/mavlink/mavlink/pull/1688) - adds state before takeoff while motors are spooling up but before actually leaving ground. Useful as a stable state for doing gimbal calibration etc.
+  - This might be done by monitoring for ARMED and not flying flags. 
+  - Generally flight stacks will have this state internally - certainly ArduPilot and PX4 do.
+  - It is good to expose states if possible. Generally we think this would be nice to do.
+  - Concern is that this is affecting core API and while we don't expect any second order effects needs testing.
+  - Prototype should be provided by interested party - i.e. Ollie.
 
-Follow up:
-- [common: allow negative temperatures for ESC_INFO message #1663](https://github.com/mavlink/mavlink/pull/1663) - ClaudioM
+- Version control
+  - Brief discussion that fundamental changes like MAV_LANDED_STATE need better way to inform community. The obvious way is to have version control, but that has been stumped at various points. General agreement that this is worth revisiting. Probably use the existing mechanisms and a low release cadence. 
+  - Add to agenda for next week?
+
+Did not address
+- [common: allow negative temperatures for ESC_INFO message #1663](https://github.com/mavlink/mavlink/pull/1663) - ClaudioM - Done, but we need motor messages.
 - [VTOL Safe Area](https://docs.google.com/document/d/1h7nk1NU4Yvdk_voEHpV8AKr3J8-rSS9BHOi2SsJEGtg/edit?usp=sharing) - RomanB
 - [TIMESYNC](https://github.com/mavlink/mavlink/pull/1650) - Julian is going to add creating new message to his list.
 - [Fix up enum generation](https://github.com/ArduPilot/pymavlink/pull/544) - reminder. James still considering best way forward for this, but understands its importance.
