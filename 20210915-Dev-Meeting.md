@@ -7,6 +7,7 @@ General:
 ## Agenda
 
 - [Mission item grouping commands and messages #1687](https://github.com/mavlink/mavlink/pull/1687) - Matej / James discuss concerns
+- [Pl add VIDFPS and VIDFOV to Common Camera Parameters #130](https://github.com/mavlink/mavlink/issues/1306#issuecomment-915771666) - do we need separate common messages? Matej/Julian
 - Version control - cadence, process, notification
 - Mission run sequence if no takeoff item or non-zero start item - using [MAV_CMD_MISSION_START](http://mavlink.io/en/messages/common.html#MAV_CMD_MISSION_START) for discussion:
   - if landed, should vehicle arm when it gets command?
