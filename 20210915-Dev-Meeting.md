@@ -9,9 +9,7 @@ General:
 - [Mission item grouping commands and messages #1687](https://github.com/mavlink/mavlink/pull/1687) - Matej / James discuss concerns
 - [Pl add VIDFPS and VIDFOV to Common Camera Parameters #130](https://github.com/mavlink/mavlink/issues/1306#issuecomment-915771666) - do we need separate common messages? Matej/Julian
 - Version control - cadence, process, notification
-- Mission run sequence if no takeoff item or non-zero start item - using [MAV_CMD_MISSION_START](http://mavlink.io/en/messages/common.html#MAV_CMD_MISSION_START) for discussion:
-  - if landed, should vehicle arm when it gets command?
-  - What if the first item is not a "takeoff" (either not present, or "skipped"). PX4 auto-inserts takeoff for MC and VTOL - but hovers to first item. Not sure on FW/other vehicles.
+
 - [Common.xml - WIP message review #1669](https://github.com/mavlink/mavlink/issues/1669) 
   - any more we know we can un-WIP?
   - FYI moved MISSION_CHANGED, MISSION_CHECKSUM, PARAM_TRANSACTIONS to development.xml. Added back command for per-fence action.
@@ -31,6 +29,13 @@ Other:
 - [TIMESYNC](https://github.com/mavlink/mavlink/pull/1650) - Julian is going to add creating new message to his list.
 - [Fix up enum generation](https://github.com/ArduPilot/pymavlink/pull/544) - reminder. James still considering best way forward for this, but understands its importance.
 - Common calibration protocol(s)? https://github.com/mavlink/mavlink/issues/1660#issuecomment-888046086 - AO Hamish to get more info [NOT DONE]
+
+## Notes
+
+In progress
+
+- [MAV_CMD_MISSION_START](http://mavlink.io/en/messages/common.html#MAV_CMD_MISSION_START) for discussion "can we be more explicit about behaviour"
+  - AO HamishW create PR for discussion - Done [MAV_CMD_MISSION_START - more explicit about takeoff](https://github.com/mavlink/mavlink/pull/1699)
 
 <!--
 ## Notes
