@@ -44,7 +44,8 @@ Other:
     - There is nothing to stop you having separate parameters for video/still. This discussion is just whether those are marked common.
     - we would revisit this if someone had a camera and use case where they needed separate values, and was willing to prototype end to end.
       But we don't want to change this as an abstract exercise.
-   - EDITED: HamishW. Not quite ready to give up on this. In discussion.
+   - EDITED: HamishW. Not quite ready to give up on this. In discussion. 
+   - Add https://github.com/mavlink/mavlink/issues/1306#issuecomment-920546037
 - [Mission item grouping commands and messages #1687](https://github.com/mavlink/mavlink/pull/1687) - Matej / James discuss concerns
   - Agreed this is OK in principle. Needs to be moved into development.xml and validated.
   - Note added about this https://github.com/mavlink/mavlink/pull/1687#issuecomment-920498191
