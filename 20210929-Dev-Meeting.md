@@ -13,7 +13,7 @@ General:
 - [common: add gimbal device joing angles extension #1704](https://github.com/mavlink/mavlink/pull/1704) - sanity check
 - [Mission item grouping commands and messages #1687](https://github.com/mavlink/mavlink/pull/1687) - Matej / James discuss concerns
   - All ready to go but the fields changed a bit and we'd like to understand the intent.
-
+- [Add additional common camera parameters #395](https://github.com/mavlink/mavlink-devguide/pull/395) - Matej - review?
 
 <!--
 
