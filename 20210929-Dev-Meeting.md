@@ -21,21 +21,7 @@ General:
   - Good progress. Main push done for now - no need to pursue immediately.
 
 - Version control - cadence, process, notification
-  - AO Hamish to create issue with initial proposal.
-
-- [Pl add VIDFPS and VIDFOV to Common Camera Parameters #130](https://github.com/mavlink/mavlink/issues/1306#issuecomment-915771666) - do we need separate common messages for camera and video? Matej/Julian
-  - There are lots of camera implementations. Currently none of them have needed separate values for these kinds of settings for video and camera, so there has been no issue so far.
-  - There are cases where separate values would be useful.
-  - This would makes it easier for the camera implementer if needed
-  - This would be more complicated potentially for the GCS.
-  - The "summary" of discussion is that we don't want to add the specific video/still variants to the common set right now. 
-    - We're there would not be unintended consequences of this - for example that there might need to be even more variants for different modes.
-    - Evidence is that what we have now works for a lot of camera.
-    - There is nothing to stop you having separate parameters for video/still. This discussion is just whether those are marked common.
-    - we would revisit this if someone had a camera and use case where they needed separate values, and was willing to prototype end to end.
-      But we don't want to change this as an abstract exercise.
-   - EDITED: HamishW. Not quite ready to give up on this. In discussion. 
-   - Add https://github.com/mavlink/mavlink/issues/1306#issuecomment-920546037
+  - AO Hamish to create issue with initial proposal
 
 
 - [MAV_CMD_MISSION_START](http://mavlink.io/en/messages/common.html#MAV_CMD_MISSION_START) for discussion "can we be more explicit about behaviour"
