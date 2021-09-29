@@ -15,7 +15,7 @@ General:
 
 - [common: add gimbal device joing angles extension #1704](https://github.com/mavlink/mavlink/pull/1704) 
   - Concern that this might be a "tip of the iceberg" indicating other missing information or flaws in the design.
-  - Suggest separate message to allow easy iteration.
+  - Suggest separate message to allow easy iteration/prototyping. 
   - AO on Julian - DONE: https://github.com/mavlink/mavlink/pull/1708
 
 ## Agenda
