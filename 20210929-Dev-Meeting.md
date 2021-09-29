@@ -11,11 +11,12 @@ General:
 
 - [MAV_FRAME - better match descriptions to RFC #1700](https://github.com/mavlink/mavlink/pull/1700)
   - Use of "BODY" for vehicle-fixed origin in local frame is clearly a big problem. Can we perhaps declare duplicate enum values with the same meanings and a better conventions. James suggested AHRS or IMU might be options (better than COG).
-  - Dev call assessment - merge as it is as this improves clarity significantly. Open issue/PR to further discuss the use of "BODY" as origin.
+  - Dev call assessment - merge as it is (DONE) as this improves clarity significantly. Open issue/PR to further discuss the use of "BODY" as origin.
 
 - [common: add gimbal device joing angles extension #1704](https://github.com/mavlink/mavlink/pull/1704) 
-  - Concern there might be more features we can add, and that putting these here complicates things.
-  - Suggest separate message. AO on Julian.
+  - Concern that this might be a "tip of the iceberg" indicating other missing information or flaws in the design.
+  - Suggest separate message to allow easy iteration.
+  - AO on Julian - DONE: https://github.com/mavlink/mavlink/pull/1708
 
 ## Agenda
 
