@@ -4,17 +4,25 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
+## Notes
 
 - [common: allow any compid to be rebooted #1706](https://github.com/mavlink/mavlink/pull/1706) - better design, removes WIP.
+  - Agree merge. Done.
+
 - [MAV_FRAME - better match descriptions to RFC #1700](https://github.com/mavlink/mavlink/pull/1700)
   - Use of "BODY" for vehicle-fixed origin in local frame is clearly a big problem. Can we perhaps declare duplicate enum values with the same meanings and a better conventions. James suggested AHRS or IMU might be options (better than COG).
+  - Lorenz will scan at lunch. We will then consider further updates. Better than it was.
 
-- [common: add gimbal device joing angles extension #1704](https://github.com/mavlink/mavlink/pull/1704) - sanity check
+- [common: add gimbal device joing angles extension #1704](https://github.com/mavlink/mavlink/pull/1704) 
+  - Concern there might be more features we can add, and that putting these here complicates things.
+  - Suggest separate message. AO on Julian.
+
+## Agenda
+
 - [Mission item grouping commands and messages #1687](https://github.com/mavlink/mavlink/pull/1687) - Matej / James discuss concerns
   - All ready to go but the fields changed a bit and we'd like to understand the intent.
 - [Add additional common camera parameters #395](https://github.com/mavlink/mavlink-devguide/pull/395) - Matej - review?
-
+- MISSION_CHECKSUM
 <!--
 
 - [Common.xml - WIP message review #1669](https://github.com/mavlink/mavlink/issues/1669) 
@@ -49,4 +57,4 @@ Not covered
 -->
 
 
-Attendees: JamesP, Seb, HamishW, Julian, Matej, JonasH, AntinasB
+Attendees: JamesP, Seb, HamishW, JulianO, Matej, Lorenz
