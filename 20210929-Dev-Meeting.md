@@ -11,6 +11,9 @@ General:
   - Use of "BODY" for vehicle-fixed origin in local frame is clearly a big problem. Can we perhaps declare duplicate enum values with the same meanings and a better conventions. James suggested AHRS or IMU might be options (better than COG).
 
 - [common: add gimbal device joing angles extension #1704](https://github.com/mavlink/mavlink/pull/1704) - sanity check
+- [Mission item grouping commands and messages #1687](https://github.com/mavlink/mavlink/pull/1687) - Matej / James discuss concerns
+  - All ready to go but the fields changed a bit and we'd like to understand the intent.
+
 
 <!--
 
@@ -33,9 +36,7 @@ General:
       But we don't want to change this as an abstract exercise.
    - EDITED: HamishW. Not quite ready to give up on this. In discussion. 
    - Add https://github.com/mavlink/mavlink/issues/1306#issuecomment-920546037
-- [Mission item grouping commands and messages #1687](https://github.com/mavlink/mavlink/pull/1687) - Matej / James discuss concerns
-  - Agreed this is OK in principle. Needs to be moved into development.xml and validated.
-  - Note added about this https://github.com/mavlink/mavlink/pull/1687#issuecomment-920498191
+
 
 - [MAV_CMD_MISSION_START](http://mavlink.io/en/messages/common.html#MAV_CMD_MISSION_START) for discussion "can we be more explicit about behaviour"
   - AO HamishW create PR for discussion - Done [MAV_CMD_MISSION_START - more explicit about takeoff](https://github.com/mavlink/mavlink/pull/1699)
