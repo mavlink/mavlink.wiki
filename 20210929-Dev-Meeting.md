@@ -6,6 +6,7 @@ General:
 
 ## Agenda
 
+- [common: allow any compid to be rebooted #1706](https://github.com/mavlink/mavlink/pull/1706) - better design, removes WIP.
 - [MAV_FRAME - better match descriptions to RFC #1700](https://github.com/mavlink/mavlink/pull/1700)
   - Use of "BODY" for vehicle-fixed origin in local frame is clearly a big problem. Can we perhaps declare duplicate enum values with the same meanings and a better conventions. James suggested AHRS or IMU might be options (better than COG).
 
