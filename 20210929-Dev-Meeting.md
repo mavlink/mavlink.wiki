@@ -18,10 +18,23 @@ General:
   - Suggest separate message to allow easy iteration/prototyping. 
   - AO on Julian - DONE: https://github.com/mavlink/mavlink/pull/1708
 
+- [Mission item grouping commands and messages #1687](https://github.com/mavlink/mavlink/pull/1687)
+  - Are group ids are globally unique or mission-unique, how will they be used, why do they need to be so big, how avoid clashes?
+    - Matej - envisaging globally unique large ids mapped to locations via database that could be accessed by multiple GCS. We use a big ID to reduce the chance of clashes, but accept them if they happen.
+    - Lorenz - A group indicates a feature of the mission. How you get to that feature matters - the same feature in another mission is a different group. In other words, group ids are mission specific. Also not happy to live with clashes.
+  - Result: 
+    - Group ids are mission specific.
+    - They should be allocated sequentially but do not have to be.
+    - They are the size limited based on the max size of parameter in associated setter command - which is much bigger than it needs to be since most missions should have at most "tens" of features.
+    - Mapping of group ids to features via mission can be achieved using `MISSION_CHECKSUM`. 
+      - Lorenz - `MISSION_CHECKSUM` design perhaps not optimal if it forces flight stack to generate the checksum. [is that avoidable if you have partial updates?]. But the approach can live with a mission item setting mission checksum so we can go ahead with it.
+    - The group start/end message can include the associated mission checksum too.
+  - AO Matej to add checksum and any docs to clarify usage. Will need to implement checksum.
+
+
 ## Agenda
 
-- [Mission item grouping commands and messages #1687](https://github.com/mavlink/mavlink/pull/1687) - Matej / James discuss concerns
-  - All ready to go but the fields changed a bit and we'd like to understand the intent.
+
 - [Add additional common camera parameters #395](https://github.com/mavlink/mavlink-devguide/pull/395) - Matej - review?
 - MISSION_CHECKSUM
 <!--
