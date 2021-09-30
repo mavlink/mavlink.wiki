@@ -31,20 +31,17 @@ General:
     - The group start/end message can include the associated mission checksum too.
   - AO Matej to add checksum and any docs to clarify usage. Will need to implement checksum.
 
+- [Add additional common camera parameters #395](https://github.com/mavlink/mavlink-devguide/pull/395) 
+   - Matej - has agreed to review
 
-## Agenda
 
 
-- [Add additional common camera parameters #395](https://github.com/mavlink/mavlink-devguide/pull/395) - Matej - review?
-- MISSION_CHECKSUM
 <!--
-
 - [Common.xml - WIP message review #1669](https://github.com/mavlink/mavlink/issues/1669) 
   - Good progress. Main push done for now - no need to pursue immediately.
 
 - Version control - cadence, process, notification
   - AO Hamish to create issue with initial proposal
-
 
 - [MAV_CMD_MISSION_START](http://mavlink.io/en/messages/common.html#MAV_CMD_MISSION_START) for discussion "can we be more explicit about behaviour"
   - AO HamishW create PR for discussion - Done [MAV_CMD_MISSION_START - more explicit about takeoff](https://github.com/mavlink/mavlink/pull/1699)
