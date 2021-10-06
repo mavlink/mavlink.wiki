@@ -19,7 +19,7 @@ General:
 
 
 
-<--
+<!--
 
 - MAV_FRAME - propose alternative names
   - Follows on from [MAV_FRAME - better match descriptions to RFC #1700](https://github.com/mavlink/mavlink/pull/1700)
