@@ -12,8 +12,11 @@ General:
   - If not, options for external dialects
     - move to main folder, remove altogether, state that we don't build them?
 
-- Enum problem not yet fixed. Possible solution is to simplify things my modifying the C generator to build header similar to Python lib - a single top level dialect.
-  - Is this feasible - costs, risks, benefits?
+- Enum problem not yet fixed. 
+  - Possible solution is to simplify things my modifying the C generator to build header similar to Python lib - a single top level dialect.
+    - Is this feasible - costs, risks, benefits?
+  - IDX bug fixed but needs review
+
 
 
 <--
