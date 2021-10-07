@@ -17,7 +17,10 @@ General:
     - Is this feasible - costs, risks, benefits?
   - IDX bug fixed but needs review
 
-
+- Mission feasibility checking + atomic mission uploads 
+  - discussion [comes from here](https://github.com/mavlink/mavlink/pull/1710). Essentially there is no non-hacky way to validate the parts of a plan against each other without atomic upload of the whole plan. Do/can we support that?
+  - What about in-flight uploads?
+  - More generally, some feasibility testing makes sense only at flight time - so need to consider best ways to report pre-flight feasbility separate to upload.
 
 <!--
 
