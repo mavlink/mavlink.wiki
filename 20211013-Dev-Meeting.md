@@ -46,7 +46,7 @@ General:
 - [Common.xml - WIP message review #1669](https://github.com/mavlink/mavlink/issues/1669) - do some more cleanup
   - [**DONE**](https://github.com/mavlink/mavlink/pull/1719) AO HamishW to remove WIP on MAV_CMD_SET_CAMERA_ZOOM,  MAV_CMD_SET_CAMERA_FOCUS
   - **DONE** Chase [common: add motor_info message #1695](https://github.com/mavlink/mavlink/pull/1695)  as this is precondition for ESC_INFO
-  - Review [MAV_CMD_DO_UPGRADE](https://mavlink.io/en/messages/common.html#MAV_CMD_DO_UPGRADE) usage for WIP.
+  - Review [MAV_CMD_DO_UPGRADE](https://mavlink.io/en/messages/common.html#MAV_CMD_DO_UPGRADE) usage for WIP. HamishW: opened https://github.com/mavlink/mavlink/pull/1720 to discuss
 
 <!--
 
