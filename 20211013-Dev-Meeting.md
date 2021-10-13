@@ -4,6 +4,8 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
+
+- [specify invalid value for MAV_CMD_NAV_VTOL_LAND.param7 (ground altitude) #1716](https://github.com/mavlink/mavlink/pull/1716)
 - How validate "companion" messages like Cellular Status that don't quite fit into the "must be in 2 flight stacks" governance.
 
 - External dialects - more problems than they are work?
