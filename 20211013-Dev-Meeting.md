@@ -4,25 +4,44 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
+# Notes
+
+- Enum IDX bug fixed but not reviewed
+  - James notes that this is part of bigger problem that will be looked at all together.
+  - Hamish requests James ask Peter to look at the PR anyway, because it is trivial and will unblock certain builds.
+  - AO James to ask for review from Peter. 
+
+- External dialects - don't build
+  - James wants to know root cause - what is the problem that is causing this so we can assess scope of problem and whether it can be fixed in another way. Also to verify it is not a build config issue.
+  - AO David Jablonski to find more info.
+    - DONE - [context here and in comment above](https://github.com/ArduPilot/pymavlink/pull/578#issuecomment-942759183). 
+    - In summary this is a real issue from building pymavlink library that is affecting other scripts like ROS (it isn't misuse). The PR proposed fixes setup.py and attempts to explicitly rather than implicitly support building a dialect.
+  - Discussion may be raised again next meeting.
 
 - [specify invalid value for MAV_CMD_NAV_VTOL_LAND.param7 (ground altitude) #1716](https://github.com/mavlink/mavlink/pull/1716)
+  - OK to add NaN value. Remove the "ground truth" comment because it might imply that the value should be ignored for systems with a distance sensor (generally distance sensor is for final landing "tuning" - this will still be useful in that case). 
+  - **DONE** AO Hamish to merge
+
 - How validate "companion" messages like Cellular Status that don't quite fit into the "must be in 2 flight stacks" governance.
+  - Some things are harder to validate. For example the cellular status is in a companion and a ground station. The companion code may well not be open source but the functionality is needed to be common for a GCS for multiple systems.
+  - The concern/goals here is that things must only go into common if actually common. There must be verification of some kind of implementation and use in multiple stacks.
+  - [Governance doc](https://docs.google.com/document/d/1Bb0qF_ldeqGpy3OqtECclrKm00TB1rjZNXCmRopgmio/edit) should guide us here.
+  - Upshot, keep this in mind next time we have something similar to integrate to make sure the governance rules can be applied properly.
 
-- External dialects - more problems than they are work?
-  - hard to [implement as per this](https://github.com/ArduPilot/pymavlink/pull/578#issuecomment-935287060)
-  - is there value in supporting folder structure (external or nested). What? I.e. is this work worth the cost anyway. 
-  - If not, options for external dialects
-    - move to main folder, remove altogether, state that we don't build them?
-
-- Enum problem not yet fixed. 
-  - Possible solution is to simplify things my modifying the C generator to build header similar to Python lib - a single top level dialect.
-    - Is this feasible - costs, risks, benefits?
-  - IDX bug fixed but needs review
-
-- Mission feasibility checking + atomic mission uploads 
-  - discussion [comes from here](https://github.com/mavlink/mavlink/pull/1710). Essentially there is no non-hacky way to validate the parts of a plan against each other without atomic upload of the whole plan. Do/can we support that?
-  - What about in-flight uploads?
-  - More generally, some feasibility testing makes sense only at flight time - so need to consider best ways to report pre-flight feasbility separate to upload.
+- Mission feasibility checking + atomic mission uploads ([discussion comes from here](https://github.com/mavlink/mavlink/pull/1710)). 
+  - It is not currently possible to guarantee successful upload and validation of a "whole plan" (mission + geofence + rally points) because each part of the plan is uploaded and accepted separately. Therefore any part can only be validated against the other parts that are currently on the vehicle, and if any part fails, the whole plan may be inconsistent.
+    - Particularly serious if a mission that contains a landing pattern is invalidated.
+  - The approaches used across flight stacks to notify GCS of unfeasible missions (e.g. pre takeoff) are not standardized. It would be useful for a GCS to have a common notification mechanism so that they could implement common behaviour (i.e. marking mission as not executable using the events interface).
+  - Whole-mission validation on upload is a potentially expensive operation for flight stacks that keep the mission in memory, as all parts of the plan need to be kept in memory until validated rather than just the part being uploaded
+    - How significant this is depends on the size of the plan vs just the size of part of the plan.
+    - There are also processor costs to this validation.
+  - Some flight stacks support partial mission uploads, which may have other validation requirements
+  - Some systems commonly fly with an "invalid" mission so it must be possible to force the mission to fly despite certain types of failures in the validity (but possibly not others). For example, when a mission is dynamically updated, and only a partial mission executes at a time.
+  - Broad consensus:
+    - Support for atomic upload of whole plan is needed
+    - Common way to report and run feasibility check on plan is desirable.
+    - Even if a feasibility check is failed, it should still be possible to force a mission to run.
+  - We won't resolve this now. Let's defer.
 
 <!--
 
@@ -31,8 +50,6 @@ General:
   - After resolved, look at [common.xml: Set/get local position in FRD, FRU frames #1685](https://github.com/mavlink/mavlink/pull/1685)
 
 - [dev: debug gimbal device joing angles extension #1708](https://github.com/mavlink/mavlink/pull/1708) - need any help to progress
-
-- [Mission item grouping commands and messages #1687](https://github.com/mavlink/mavlink/pull/1687) - merged, but might want to chase up with Matej
 
 - [Common.xml - WIP message review #1669](https://github.com/mavlink/mavlink/issues/1669) 
   - Good progress. Main push done for now - no need to pursue immediately.
@@ -50,7 +67,6 @@ General:
   - James to add additional feedback.
   - Hamish noted that pushing motor stuff to development.xml while this impacts common due to ESC stuff might be "irritating". James to confirm whether the motor stuff needs to go to dev.
 
-
 Not covered
 - [20210901](20210901-Dev-Meeting) Docs need to be revisited in terms of structure - HamishW - not done
 - [MAV_LANDED_STATE: add state for preparing for take off #1688](https://github.com/mavlink/mavlink/pull/1688) - any open actions on this?
@@ -61,4 +77,4 @@ Not covered
 -->
 
 
-Attendees: ?JamesP, Seb, HamishW, JulianO, Matej, Lorenz
+Attendees: David Jablonski, JamesP, Seb, HamishW, JulianO
