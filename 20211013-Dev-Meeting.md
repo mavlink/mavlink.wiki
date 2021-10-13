@@ -43,6 +43,11 @@ General:
     - Even if a feasibility check is failed, it should still be possible to force a mission to run.
   - We won't resolve this now. Let's defer.
 
+- [Common.xml - WIP message review #1669](https://github.com/mavlink/mavlink/issues/1669) - do some more cleanup
+  - [**DONE**](https://github.com/mavlink/mavlink/pull/1719) AO HamishW to remove WIP on MAV_CMD_SET_CAMERA_ZOOM,  MAV_CMD_SET_CAMERA_FOCUS
+  - **DONE** Chase [common: add motor_info message #1695](https://github.com/mavlink/mavlink/pull/1695)  as this is precondition for ESC_INFO
+  - Review [MAV_CMD_DO_UPGRADE](https://mavlink.io/en/messages/common.html#MAV_CMD_DO_UPGRADE) usage for WIP.
+
 <!--
 
 - MAV_FRAME - propose alternative names
@@ -50,9 +55,6 @@ General:
   - After resolved, look at [common.xml: Set/get local position in FRD, FRU frames #1685](https://github.com/mavlink/mavlink/pull/1685)
 
 - [dev: debug gimbal device joing angles extension #1708](https://github.com/mavlink/mavlink/pull/1708) - need any help to progress
-
-- [Common.xml - WIP message review #1669](https://github.com/mavlink/mavlink/issues/1669) 
-  - Good progress. Main push done for now - no need to pursue immediately.
 
 - Version control - cadence, process, notification
   - AO Hamish to create issue with initial proposal
