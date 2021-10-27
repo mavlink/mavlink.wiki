@@ -6,6 +6,8 @@ General:
 
 # Agenda
 
+Insufficient people to hold meeting. Cancelled.
+
 - [common: add target for SERIAL_CONTROL #1725](https://github.com/mavlink/mavlink/pull/1725) - any last minute comments?
 - [dev: add new message for component capability #1724](https://github.com/mavlink/mavlink/pull/1724#issuecomment-952385856) - component info by any other name would smell so sweet.
 - [External dialects discussion continued](https://github.com/ArduPilot/pymavlink/pull/578#issuecomment-942759183) - this is a problem with building pymavlink. The C library _appears_ to build fine BUT that is lucky happenstance. The PR address both issues - makes building external dialects explicit (which while not accompanied by much testing is likely to be safer) and building pymavlink.
@@ -77,4 +79,4 @@ Not covered
 -->
 
 
-Attendees: ? David Jablonski, JamesP, Seb, HamishW, JulianO
+Attendees: HamishW <!-- ? David Jablonski, JamesP, Seb, , JulianO -->
