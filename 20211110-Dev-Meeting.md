@@ -9,7 +9,7 @@ General:
 - [WIP tags in enums #1732](https://github.com/mavlink/mavlink/issues/1732) - Wip deprecation? 
   - My feeling was that might be useful to do this while we haven't got enum nesting working properly (i.e. to allow us to mark everything as WIP for changed APIs).
   - What about dialect-specific use of WIP like `OBSTACLE_DISTANCE_3D` in ardupilot. Are they useful in this case?
-- [DISCUSS: MAV_FRAME_BODY_ to MAV_FRAME_MAV_](https://github.com/mavlink/mavlink/pull/1737)
+- [DISCUSS: MAV_FRAME_BODY_ to MAV_FRAME_MAV_](https://github.com/mavlink/mavlink/pull/1737) - better origin indicator than BODY
 
 - [dev: add new message for component capability #1724](https://github.com/mavlink/mavlink/pull/1724#issuecomment-952385856) - component info by any other name would smell so sweet.
 - [External dialects discussion continued](https://github.com/ArduPilot/pymavlink/pull/578#issuecomment-942759183) - this is a problem with building pymavlink. The C library _appears_ to build fine BUT that is lucky happenstance. The PR address both issues - makes building external dialects explicit (which while not accompanied by much testing is likely to be safer) and building pymavlink.
