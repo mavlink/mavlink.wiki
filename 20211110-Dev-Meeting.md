@@ -6,6 +6,7 @@ General:
 
 # Agenda
 
+- [Component information: add actuators #1729](https://github.com/mavlink/mavlink/pull/1729) - discussion/questions - how to proceed this.
 - [WIP tags in enums #1732](https://github.com/mavlink/mavlink/issues/1732) - Wip deprecation? 
   - My feeling was that might be useful to do this while we haven't got enum nesting working properly (i.e. to allow us to mark everything as WIP for changed APIs).
   - What about dialect-specific use of WIP like `OBSTACLE_DISTANCE_3D` in ardupilot. Are they useful in this case?
