@@ -4,20 +4,40 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-# Agenda
+# Notes
 
-- [Component information: add actuators #1729](https://github.com/mavlink/mavlink/pull/1729) - discussion/questions - how to proceed this.
+- [add actuator test and configuration commands #1738](https://github.com/mavlink/mavlink/pull/1738) 
+  - Some discussion captured here https://github.com/mavlink/mavlink/pull/1738#issuecomment-965854704
+  - In summary, approved once discussion of precise names settles.
+
+- [Component information: add actuators #1729](https://github.com/mavlink/mavlink/pull/1729)
+  - Hamish argues this is in line with current practice for components and is of utility for both PX4 and ArduPilot.
+  - discussions around file formats and alternatives that are out of scope for this particular case. James/Lorenz to take offline.
+  - JamesP OK for this to go in
+  - Beat doing a few more minor detail changes - to ping hamish for merge.
+
+- [dev: add new message for component capability #1724](https://github.com/mavlink/mavlink/pull/1724#issuecomment-952385856)
+  - Component info lost when we moved to using it as component metadata.
+  - Broadly happy with this approach as it a low cost way of adding a heap of capabilities. While microservices protocol might do this, that is likely to take too long to agree.
+  - AO Julian to add back component info lost when we moved to metatdata files. Rest of team to review in timely manner.
+
+- Flight modes - discussion as to whether fields in custom flight mode buffer can be used for standard modes.
+  - Requirement is for consistent and simple way to set standard modes for testing and core flight modes. Must not break existing stuff.
+  - JamesP and Lorenz to discuss offline and propose.
+
+
+Pushed to next week
+
 - [WIP tags in enums #1732](https://github.com/mavlink/mavlink/issues/1732) - Wip deprecation? 
   - My feeling was that might be useful to do this while we haven't got enum nesting working properly (i.e. to allow us to mark everything as WIP for changed APIs).
   - What about dialect-specific use of WIP like `OBSTACLE_DISTANCE_3D` in ardupilot. Are they useful in this case?
   - Just did it https://github.com/ArduPilot/pymavlink/pull/592 - but WIP should still turn off 
 - [DISCUSS: MAV_FRAME_BODY_ to MAV_FRAME_MAV_](https://github.com/mavlink/mavlink/pull/1737) - better origin indicator than BODY
-
-- [dev: add new message for component capability #1724](https://github.com/mavlink/mavlink/pull/1724#issuecomment-952385856) - component info by any other name would smell so sweet.
 - [External dialects discussion continued](https://github.com/ArduPilot/pymavlink/pull/578#issuecomment-942759183) - this is a problem with building pymavlink. The C library _appears_ to build fine BUT that is lucky happenstance. The PR address both issues - makes building external dialects explicit (which while not accompanied by much testing is likely to be safer) and building pymavlink.
   - How do we proceed?
 - Enum IDX bug fixed but not reviewed - nag.
 - Better way to detect packet loss than sequence number (router issues)? Still good for detecting old messages.
+
 
 <!-- 
 
@@ -51,9 +71,6 @@ General:
 -->
 <!--
 
-- MAV_FRAME - propose alternative names
-  - Follows on from [MAV_FRAME - better match descriptions to RFC #1700](https://github.com/mavlink/mavlink/pull/1700)
-  - After resolved, look at [common.xml: Set/get local position in FRD, FRU frames #1685](https://github.com/mavlink/mavlink/pull/1685)
 
 - [dev: debug gimbal device joing angles extension #1708](https://github.com/mavlink/mavlink/pull/1708) - need any help to progress
 
