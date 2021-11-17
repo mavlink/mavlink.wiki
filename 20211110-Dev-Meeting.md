@@ -10,6 +10,8 @@ General:
 - Flight modes proposal - any progress - how about?
 
 - [DISCUSS: MAV_FRAME_BODY_ to MAV_FRAME_MAV_](https://github.com/mavlink/mavlink/pull/1737) - better origin indicator than BODY
+- PX4/QGC - fix autotune usage to not poll: https://github.com/mavlink/qgroundcontrol/pull/9904#issuecomment-965810396 
+
 
 
 <!-- 
