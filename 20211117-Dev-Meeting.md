@@ -11,8 +11,11 @@ General:
 
 - [DISCUSS: MAV_FRAME_BODY_ to MAV_FRAME_MAV_](https://github.com/mavlink/mavlink/pull/1737) - better origin indicator than BODY
 - PX4/QGC - fix autotune usage to not poll: https://github.com/mavlink/qgroundcontrol/pull/9904#issuecomment-965810396 
-  - Poling for status not supported by the protocol. As discussed in https://github.com/mavlink/mavlink-devguide/pull/405 progress is broadcast.
-    Polling is risky because you can easily restart the autotune if you poll at the wrong time.
+  - Polling for status not supported by the protocol - it is risky because you could easily restart the autotune if you poll at the wrong time.
+    As discussed in https://github.com/mavlink/mavlink-devguide/pull/405 progress is broadcast and long running requests must be cancelled.
+  - Clarifying this in https://github.com/mavlink/mavlink-devguide/pull/408
+  - AUTOTUNE is already implemented in a different and incompatible way by ArduPilot
+  - Would like this to be done with a new command and proper long running implementation 
 
 
 
