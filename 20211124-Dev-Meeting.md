@@ -12,7 +12,7 @@ General:
 
 - [Add MAV_CMD_SELECT_TRIGG_CAM command. #1749](https://github.com/mavlink/mavlink/pull/1749) - selecting current camera in a mission.
 
-- Flight modes proposal - any progress - how about?
+- [Proposal: Support for common flight modes #1750](https://github.com/mavlink/mavlink/pull/1750) - how about?
 
 - [DISCUSS: MAV_FRAME_BODY_ to MAV_FRAME_MAV_](https://github.com/mavlink/mavlink/pull/1737) - better origin indicator than BODY
 - PX4/QGC - fix autotune usage to not poll: https://github.com/mavlink/qgroundcontrol/pull/9904#issuecomment-965810396 
