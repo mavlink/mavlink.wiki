@@ -15,22 +15,21 @@ General:
 - [AP: common: added voltage and current multipliers to BATTERY_STATUS #233](https://github.com/ArduPilot/mavlink/pull/233) and [16-cell support #1747](https://github.com/mavlink/mavlink/pull/1747)
   - Needs a lot more thought - this is already a heavyweight message on systems with many batteries
   - Lorenz - let's propose ambitious redesign that can co-exist for a short period. We keep on having to extend it, so we should think about future proofing.
-  - AO next week this is high on list of discussion points.
+  - AO next meeting to discuss design options.
 
 - [dev: add new message for component capability #1724](https://github.com/mavlink/mavlink/pull/1724#issuecomment-952385856)
-  - Agree this meets requirements. AO HamishW to merge.
+  - Agree this meets requirements.
+  - **DONE** AO HamishW to merge.
 
 - [Add MAV_CMD_SELECT_TRIGG_CAM command. #1749](https://github.com/mavlink/mavlink/pull/1749) - selecting current camera in a mission.
 
 - [Proposal: Support for common flight modes #1750](https://github.com/mavlink/mavlink/pull/1750) - how about?
 
+
+Not covered.
 - [DISCUSS: MAV_FRAME_BODY_ to MAV_FRAME_MAV_](https://github.com/mavlink/mavlink/pull/1737) - better origin indicator than BODY
 - PX4/QGC - fix autotune usage to not poll: https://github.com/mavlink/qgroundcontrol/pull/9904#issuecomment-965810396 
-  - Polling for status not supported by the protocol - it is risky because you could easily restart the autotune if you poll at the wrong time.
-    As discussed in https://github.com/mavlink/mavlink-devguide/pull/405 progress is broadcast and long running requests must be cancelled.
-  - Clarifying this in https://github.com/mavlink/mavlink-devguide/pull/408
-  - AUTOTUNE is already implemented in a different and incompatible way by ArduPilot
-  - Would like this to be done with a new command and proper long running implementation 
+  - New message?
 
 
 
