@@ -4,7 +4,13 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-- [new message radio_status_extensions in development #1748](https://github.com/mavlink/mavlink/pull/1748) - thoughts?
+## Notes
+
+- [new message radio_status_extensions in development #1748](https://github.com/mavlink/mavlink/pull/1748)
+  - We don't know enough about the subset of data suggested - what is provided by the API for their radio. What about other radios
+  - What about multiple radios or MIMO radios that support multiple channels? Ids
+  - Need more expert technical review
+  - AO comment to ask more questions: HamishW - [DONE](https://github.com/mavlink/mavlink/pull/1748#issuecomment-978606993)
 
 - [AP: common: added voltage and current multipliers to BATTERY_STATUS #233](https://github.com/ArduPilot/mavlink/pull/233) and [16-cell support #1747](https://github.com/mavlink/mavlink/pull/1747) - options?
 - [dev: add new message for component capability #1724](https://github.com/mavlink/mavlink/pull/1724#issuecomment-952385856)
