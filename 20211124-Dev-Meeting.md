@@ -12,9 +12,13 @@ General:
   - Need more expert technical review
   - AO comment to ask more questions: HamishW - [DONE](https://github.com/mavlink/mavlink/pull/1748#issuecomment-978606993)
 
-- [AP: common: added voltage and current multipliers to BATTERY_STATUS #233](https://github.com/ArduPilot/mavlink/pull/233) and [16-cell support #1747](https://github.com/mavlink/mavlink/pull/1747) - options?
+- [AP: common: added voltage and current multipliers to BATTERY_STATUS #233](https://github.com/ArduPilot/mavlink/pull/233) and [16-cell support #1747](https://github.com/mavlink/mavlink/pull/1747)
+  - Needs a lot more thought - this is already a heavyweight message on systems with many batteries
+  - Lorenz - let's propose ambitious redesign that can co-exist for a short period. We keep on having to extend it, so we should think about future proofing.
+  - AO next week this is high on list of discussion points.
+
 - [dev: add new message for component capability #1724](https://github.com/mavlink/mavlink/pull/1724#issuecomment-952385856)
-  - Julian updated - comments please. 
+  - Agree this meets requirements. AO HamishW to merge.
 
 - [Add MAV_CMD_SELECT_TRIGG_CAM command. #1749](https://github.com/mavlink/mavlink/pull/1749) - selecting current camera in a mission.
 
