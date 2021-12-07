@@ -16,12 +16,13 @@ General:
   - I also want to add and document camera v1 so we can have a clear story about the bits left over.
 
 - [new message radio_status_extensions in development #1748](https://github.com/mavlink/mavlink/pull/1748)
-  - Feedback provided. Need more expertise to progress.
+  - Feedback provided. Suggestion about component_status?
+  - More suggestions coming from MartinaR (Auterion)
 
 - [AP: common: added voltage and current multipliers to BATTERY_STATUS #233](https://github.com/ArduPilot/mavlink/pull/233) and [16-cell support #1747](https://github.com/mavlink/mavlink/pull/1747)
   - From last meeting "AO next meeting to discuss design options."
 
-- Using the last status bit for parachute etc.
+- FYI only Using the last status bit for parachute etc.
 
 
 - [Add MAV_CMD_SELECT_TRIGG_CAM command. #1749](https://github.com/mavlink/mavlink/pull/1749) - selecting current camera in a mission.
