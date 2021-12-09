@@ -4,30 +4,38 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
+## Notes
 
 - [RFC 0016 - Mavlink Standard Modes](https://github.com/mavlink/rfcs/pull/17) - update to [Proposal: Support for common flight modes #1750](https://github.com/mavlink/mavlink/pull/1750) 
-  - Any feedback.
-  - Specific feelings on using heartbeat, enumerating custom modes etc?
-  
-- Component support flags should be versioned? (originates here [Component Information Basics: add camera cap flag #1752](https://github.com/mavlink/mavlink/pull/1752)  )
-  - Component support flags say "supports params", "supports gimbal". Since we don't have microservice versioning, should we make these versioned?
-  - If so, I want to add version numbers for events, camera v1 v2 - is that OK?
-  - I also want to add and document camera v1 so we can have a clear story about the bits left over.
+  - Generally supportive.
+  - Some concerns about heartbeat addition - mode isn't relevant to components and shouldn't be there - are we making it harder for ourselves by adding now.
+  - Concern that the return mode is too general - to a user a rally point return looks like a flyaway. Splitting into own mode allows the GCS to inform the user something different might be happening.
+  - Discussion about possible options - e.g. what is cost of using custom mode to infer standard mode so we don't update heartbeat.
+  - Aim to move this forward so we can move to acceptance in next meeting.
+  - [DONE](https://github.com/mavlink/rfcs/pull/17#issuecomment-989433536) AO HamishW to update RFC.
+
+- Component status information discussion
+  - James 
+    > We can generically query static info about a component using the component information service. 
+      However it feels like we keep on reinventing the wheel on having generic status update - i.e we create gimbal status, radio status,
+      Should we be looking at a generic component based mechanism to allow the vehicle to publish status about components - e.g. a component status definition file.
+   - Julian takes view that this just changes where we do standardisation, and hence serves no purpose. It would not serve the same purpose as component info, which is to expose genuinely internal and highly configurable behaviour in a standard way
+  - End result was that the conclusion is Events interface is the standard way of reporting non-standard status.
 
 - [new message radio_status_extensions in development #1748](https://github.com/mavlink/mavlink/pull/1748)
-  - Feedback provided. Suggestion about component_status?
-  - More suggestions coming from MartinaR (Auterion)
+  - We're waiting on more suggestions from MartinaR (Auterion)
 
+- Component support flags should be versioned? (originates here [Component Information Basics: add camera cap flag #1752](https://github.com/mavlink/mavlink/pull/1752)  )
+  - HamishW - we keep on adding support flags to things for the reason that we don't have "microservice versioning protocol".
+  - We don't have to have that protocol, but we do need to clearly identify how we work with flags 'n'such. 
+  - Propose we continue to use flags but we always number them. 
+  - Briefly discussed holes in story for camera - need to work out what the old messages are used for/where and document as v1.
+
+Did not discuss. 
 - [AP: common: added voltage and current multipliers to BATTERY_STATUS #233](https://github.com/ArduPilot/mavlink/pull/233) and [16-cell support #1747](https://github.com/mavlink/mavlink/pull/1747)
   - From last meeting "AO next meeting to discuss design options."
-
-- FYI only Using the last status bit for parachute etc.
-
-
 - [Add MAV_CMD_SELECT_TRIGG_CAM command. #1749](https://github.com/mavlink/mavlink/pull/1749) - selecting current camera in a mission.
   - Any more to do here?
-
 - [DISCUSS: MAV_FRAME_BODY_ to MAV_FRAME_MAV_](https://github.com/mavlink/mavlink/pull/1737) - better origin indicator than BODY
 - PX4/QGC - fix autotune usage to not poll: https://github.com/mavlink/qgroundcontrol/pull/9904#issuecomment-965810396 
   - New message?
