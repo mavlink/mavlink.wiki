@@ -4,8 +4,22 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
+## Notes
 
 - [DISCUSS: MAV_FRAME_BODY_ to MAV_FRAME_MAV_](https://github.com/mavlink/mavlink/pull/1737) - better origin indicator than BODY
+
+  - Not sure that changing body helps - users have to read the description to be sure how things work. 
+  - Either way `MAV_FRAME_BODY_FRD` is problematic. 
+    - Description means the "FRD _tangent frame_ with origin centered on the vehicle". So this is like NED aligned with the front of the vehicle.
+    - But FRD "really" commonly means body post aligned.
+    - And we need frames for both FRD as it is now defined and FRD that is body aligned - what do we call them?
+    - We can't use RPY as in the RFC because the things that use these frames don't specify angles. 
+  - AO Two paths ON team.
+    - Find an existing standard for frames and use that naming
+    - Agree convention for body aligned.
+  - AO HamishW ask for thoughts on issue itself. [DONE](https://github.com/mavlink/mavlink/pull/1737#issuecomment-999912611)
+    
+NOT RECORDED YET
 
 - [RFC 0016 - Mavlink Standard Modes](https://github.com/mavlink/rfcs/pull/17) - update to [Proposal: Support for common flight modes #1750](https://github.com/mavlink/mavlink/pull/1750) 
   - What now?
