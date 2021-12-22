@@ -22,15 +22,25 @@ General:
     - Agree convention for body aligned.
   - AO HamishW ask for thoughts on issue itself. [DONE](https://github.com/mavlink/mavlink/pull/1737#issuecomment-999912611)
    
+- [RFC 0016 - Mavlink Standard Modes](https://github.com/mavlink/rfcs/pull/17) - update to [Proposal: Support for common flight modes #1750](https://github.com/mavlink/mavlink/pull/1750)
+  - HamishW: 
+    - Design is better if current standard mode is broadcast, either in heartbeat or in new separate message. Trying to infer from standard modes can be done, but makes things painful for implementers.
+    - Heartbeat would be consistent place for that. There is some argument that heartbeat was always the wrong place for mode info, and we should move towards separate message anyway.
+    - We can set the mode (standard/custom) in one message. It's just that it would have to be a new message. This does not preclude using old message to set a standard mode via a mapped custom mode.
+  - James not yet had enough feedback from ArduPilot/Tridge to confirm next steps.
 
-- [RFC 0016 - Mavlink Standard Modes](https://github.com/mavlink/rfcs/pull/17) - update to [Proposal: Support for common flight modes #1750](https://github.com/mavlink/mavlink/pull/1750) 
 
+- [Autotuning](https://github.com/mavlink/qgroundcontrol/pull/9904#issuecomment-965810396) PX4 and ArduPilot do different implementations. Is this a problem? Can GCS implement "standard" behaviour?
+  - [MAV_CMD_DO_AUTOTUNE_ENABLE](https://mavlink.io/en/messages/common.html#MAV_CMD_DO_AUTOTUNE_ENABLE) is minimally specified as a command that enables/disables tuning. Result is that different flight stacks implement differently. 
+    - [PX4 implements](http://docs.px4.io/master/en/config/autotune.html#auto-tuning) this as a long running command in the current altitude controlled/stabilized mode for both MC and FW. The flight stack injects appropriate movement and then tunes. Process is more or less fixed in length and ends (by default) with test for FW and in flight application of new params, and landing for MC where values then applied.
+    - [ArduPilot implements](https://ardupilot.org/plane/docs/automatic-tuning-with-autotune.html#automatic-tuning-with-autotune) as a FW mode (only). The user flies in the mode and inject steps. The tuning system steadily improves the flight characteristics. When user is happy that flight is good they exit the mode. 
+    - Both stacks allow a single axis RPY to be tuned, but do this via parameters.
+  - AO Hamish to propose a message update to allow GCS to be more general.
 
-- PX4/QGC - fix autotune usage to not poll: https://github.com/mavlink/qgroundcontrol/pull/9904#issuecomment-965810396 
-  - New message?
+Not discussed 
 
 - [new message radio_status_extensions in development #1748](https://github.com/mavlink/mavlink/pull/1748)
-  - We're waiting on more suggestions from MartinaR (Auterion)
+  - Messages won't be updated until next year.
 
 - Component support flags should be versioned? (originates here [Component Information Basics: add camera cap flag #1752](https://github.com/mavlink/mavlink/pull/1752)  )
   - HamishW - we keep on adding support flags to things for the reason that we don't have "microservice versioning protocol".
