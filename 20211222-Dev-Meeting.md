@@ -35,7 +35,7 @@ General:
     - [PX4 implements](http://docs.px4.io/master/en/config/autotune.html#auto-tuning) this as a long running command in the current altitude controlled/stabilized mode for both MC and FW. The flight stack injects appropriate movement and then tunes. Process is more or less fixed in length and ends (by default) with test for FW and in flight application of new params, and landing for MC where values then applied.
     - [ArduPilot implements](https://ardupilot.org/plane/docs/automatic-tuning-with-autotune.html#automatic-tuning-with-autotune) as a FW mode (only). The user flies in the mode and inject steps. The tuning system steadily improves the flight characteristics. When user is happy that flight is good they exit the mode. 
     - Both stacks allow a single axis RPY to be tuned, but do this via parameters.
-  - AO Hamish to propose a message update to allow GCS to be more general.
+  - AO Hamish to propose a message update to allow GCS to be more general. [DONE/In discussion](https://github.com/mavlink/mavlink/pull/1759)
 
 Not discussed 
 
