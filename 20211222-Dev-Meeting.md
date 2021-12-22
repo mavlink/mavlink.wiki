@@ -6,6 +6,9 @@ General:
 
 ## Notes
 
+- Meeting schedule is Jan 5 and Jan 19. James and Julian may be away for 5th (may be able to come). Hamish away for 19th.
+  - We will confirm Jan 3 if next meeting going ahead.  
+
 - [DISCUSS: MAV_FRAME_BODY_ to MAV_FRAME_MAV_](https://github.com/mavlink/mavlink/pull/1737) - better origin indicator than BODY
 
   - Not sure that changing body helps - users have to read the description to be sure how things work. 
@@ -18,11 +21,10 @@ General:
     - Find an existing standard for frames and use that naming
     - Agree convention for body aligned.
   - AO HamishW ask for thoughts on issue itself. [DONE](https://github.com/mavlink/mavlink/pull/1737#issuecomment-999912611)
-    
-NOT RECORDED YET
+   
 
 - [RFC 0016 - Mavlink Standard Modes](https://github.com/mavlink/rfcs/pull/17) - update to [Proposal: Support for common flight modes #1750](https://github.com/mavlink/mavlink/pull/1750) 
-  - What now?
+
 
 - PX4/QGC - fix autotune usage to not poll: https://github.com/mavlink/qgroundcontrol/pull/9904#issuecomment-965810396 
   - New message?
