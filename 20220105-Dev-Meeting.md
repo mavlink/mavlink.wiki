@@ -23,7 +23,7 @@ General:
 - PeterB - external dialects into internal? https://github.com/mavlink/mavlink/pull/1761
   - What are concerns?
 
-- [Extend WINCH_STATUS_FLAG and WINCH_ACTION #1766](https://github.com/mavlink/mavlink/pull/1761) - any objections
+- [Extend WINCH_STATUS_FLAG and WINCH_ACTION #1766](https://github.com/mavlink/mavlink/pull/1766) - any objections
 
 - [PUNCTUAL WAYPOINTS](https://github.com/mavlink/mavlink/pull/1763) - any point in a condition_wait_until?
 
