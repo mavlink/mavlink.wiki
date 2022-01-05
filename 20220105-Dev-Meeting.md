@@ -24,7 +24,7 @@ Notes
 
 - Autotuning:
   - now allows axis to be specified. 
-  - AO Hamish to create bug reports in flight stacks.
+  - AO Hamish to create bug reports in flight stacks - https://github.com/PX4/PX4-Autopilot/issues/18959 and https://github.com/ArduPilot/ardupilot/issues/19702
 
 - PeterB - external dialects into internal? https://github.com/mavlink/mavlink/pull/1761
   - This would allow Pymavlink to include all.xml dialects (currently broken).
