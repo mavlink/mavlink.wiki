@@ -19,7 +19,8 @@ Notes
   - AO Hamish to delete. We can always restore from history if needed.
 
 - [MAV_PROTOCOL_CAPABILITY_MISSION_FLOAT - deprecate #1768](https://github.com/mavlink/mavlink/pull/1768)
-  - This can be deprecated (PR merged) but cannot be removed.
+  - This can be deprecated (PR merged) but bit cannot be removed.
+  - Hamish - revisited. Discussion continues in PR 
 
 - Autotuning:
   - now allows axis to be specified. 
