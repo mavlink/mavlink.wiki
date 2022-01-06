@@ -14,6 +14,7 @@ Notes
     - This is the case for the current description of FW POSITION_HOLD. What this does is hold the current track of the vehicle when sticks released: with that name it should loiter.
     - If we want to use one name for both MC and FW we need to change the name so that it is sensible for both cases
     - Perhaps better to keep this mode but have separate modes for FW. This allows explicit commanding in FW mode.
+    - Update discussed in https://github.com/mavlink/rfcs/pull/17#issuecomment-1006204197
 
 - What is https://github.com/mavlink/mavlink/tree/master/cmake for - can we delete it? https://github.com/mavlink/mavlink/pull/1760
   - AO Hamish to delete. We can always restore from history if needed.
