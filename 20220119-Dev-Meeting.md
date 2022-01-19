@@ -19,7 +19,9 @@ Notes (by Julian, incomplete, best effort)
   - Julian: what about custom modes are still carried, supported for a bit
   - Lorenz: all modes can now also be transmitted with the string value. Subset (common) is for the broader industry that's explicitly listed. Can be used, does not have to.
 
-- Thomas Stastny proposal?
+- Thomas Stastny question:
+  - Can we use NAN instead of 0 for unknown values in https://mavlink.io/en/messages/common.html#FOLLOW_TARGET? How do we deal with this in general?
+
 - Component information
   - https://github.com/mavlink/mavlink/pull/1785
   - https://github.com/mavlink/mavlink/pull/1786
