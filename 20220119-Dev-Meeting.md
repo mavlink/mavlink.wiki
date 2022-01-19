@@ -21,10 +21,20 @@ Notes (by Julian, incomplete, best effort)
 
 - Thomas Stastny question:
   - Can we use NAN instead of 0 for unknown values in https://mavlink.io/en/messages/common.html#FOLLOW_TARGET? How do we deal with this in general?
+  - ArduPilot does not use the message.
+  - PX4 does. Handling of NAN not clear.
+  - MAVSDK actually uses NAN.
+  - How do we deal with this in general?
+    - We could break the message but that would be incompatible.
+    - We could make a new one but that adds craft.
+    - We would need some sort of versioning
+  - We could also use a GLOBAL_POSITION_INT.
+  - Takeaway: we might consider changing it because it is likely not used and won't cause bad effects.
 
 - Component information
   - https://github.com/mavlink/mavlink/pull/1785
+    - We should not remove the WIP tag just because it has been implemented and release. We would prefer a demo/walkthrough of it and some usage over time to convince us that it's good to go.
   - https://github.com/mavlink/mavlink/pull/1786
+    - We decided this makes sense and merged it.
 
-
-Attendees: LorenzM, JamesP, JulianO, ThomasS
+Attendees: LorenzM, JamesP, JulianO, ThomasS, Manash, Alfred
