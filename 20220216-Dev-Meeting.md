@@ -21,6 +21,7 @@ Notes:
 - [COMPONENT_INFORMATION: dynamic updates #1790](https://github.com/mavlink/mavlink/pull/1790) adds support for component information dynamic updates
   - General discussion about the particular use case - [SMART_BATTERY_INFO](https://mavlink.io/en/messages/common.html#SMART_BATTERY_INFO) might be a better solution.
   - AO BeatKung to determine if this is needed/appropriate here. Current leaning is that `SMART_BATTERY_INFO` might be better.
+  - IFF it is a better approach, this can be merged.
 
 ---
 
