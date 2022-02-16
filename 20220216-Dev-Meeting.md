@@ -30,21 +30,21 @@ Notes:
 - [MAV_WINCH_STATUS_CLUTCH_ENGAGED: clarify definition #1781](https://github.com/mavlink/mavlink/pull/1781) 
   - James to follow up with Randy if this is OK.
 
+- Flight termination - https://github.com/mavlink/mavlink/pull/1774
+ - All agreed flight termination is irreversible and immediate termination of flight, which may trigger safety measures (commonly disabling motors and deployment of parachute on MC, and setting flight surfaces to initiate a landing pattern on FW). On vehicles without configured safety measures it may trigger a crash landing.
+ - PX4 implementation of [MAV_CMD_DO_FLIGHTTERMINATION](https://mavlink.io/en/messages/common.html#MAV_CMD_DO_FLIGHTTERMINATION) reverses termination if value < 0. As above, this is inconsistent with our understanding of termination.
+ - AO: HamishW to update docs as above.
+ - AO: Julian to remove this behaviour on PX4.
+
+
+
 ---
 
 - [Parameter protocol tidy - better bits](https://github.com/mavlink/mavlink-devguide/pull/436) ([also](https://github.com/mavlink/mavlink/pull/1769#issuecomment-1038479154)) - protocol bit rename to MAV_PROTOCOL_CAPABILITY_PARAM_ENCODE_BYTEWISE, MAV_PROTOCOL_CAPABILITY_PARAM_ENCODE_C_CAST
 
 
-- Flight termination - tidy docs: https://github.com/mavlink/mavlink/pull/1774
-
-
-
 - COMPONENT information walkthrough. 
   - What do we need to do to move forward?
-
-
-
-      
 
 
 Attendees: JulianO, Hamish, BeatKung, Lorenz
