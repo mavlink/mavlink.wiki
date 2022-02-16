@@ -6,9 +6,23 @@ General:
 
 Notes:
 
+- Common flight modes update: https://github.com/mavlink/rfcs/pull/17
+  - JamesP. Good enough to prototype. 
+  - [**DONE**](https://github.com/mavlink/mavlink/pull/1750) AO Hamish: Get it into development.xml
+
+- Any interest in fixed up [MAVFTP](https://github.com/mavlink/mavlink/pull/1794)?
+  - This is a close copy of the approach used for FTP elsewhere - it has the same opcodes, semantics, and is well documented (except for burst mode).
+  - The original ftp definition also includes all the opcodes etc in payload.
+  - Moving opcodes out of payload into fields (or any other change) might help tooling, but will move this away from being true to the broader protocol definition.
+  - General agreement not to do for now.
+  - AO HamishW Add link to existing FTP protocol info so that it is more obvious that the original implementation is what we have followed.
+  - AO HamishW chase up getting documentation for burst mode. BeatK says he can help.
+
+---
+
 - [Parameter protocol tidy - better bits](https://github.com/mavlink/mavlink-devguide/pull/436) ([also](https://github.com/mavlink/mavlink/pull/1769#issuecomment-1038479154)) - protocol bit rename to MAV_PROTOCOL_CAPABILITY_PARAM_ENCODE_BYTEWISE, MAV_PROTOCOL_CAPABILITY_PARAM_ENCODE_C_CAST
 
-- Any interest in fixed up MAVFTP? https://github.com/mavlink/mavlink/pull/1794
+
 - Flight termination - tidy docs: https://github.com/mavlink/mavlink/pull/1774
 
 - [COMPONENT_INFORMATION: dynamic updates #1790](https://github.com/mavlink/mavlink/pull/1790) adds support for component information dynamic updates
@@ -17,7 +31,7 @@ Notes:
 - COMPONENT information walkthrough. 
   - What do we need to do to move forward?
 
-- Common flight modes update: https://github.com/mavlink/rfcs/pull/17
+
   
       
 - [Add radius to DO_REPOSITION #1787](https://github.com/mavlink/mavlink/pull/1787) - intent
