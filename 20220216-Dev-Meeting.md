@@ -33,7 +33,7 @@ Notes:
 - Flight termination - https://github.com/mavlink/mavlink/pull/1774
  - All agreed flight termination is irreversible and immediate termination of flight, which may trigger safety measures (commonly disabling motors and deployment of parachute on MC, and setting flight surfaces to initiate a landing pattern on FW). On vehicles without configured safety measures it may trigger a crash landing.
  - PX4 implementation of [MAV_CMD_DO_FLIGHTTERMINATION](https://mavlink.io/en/messages/common.html#MAV_CMD_DO_FLIGHTTERMINATION) reverses termination if value < 0. As above, this is inconsistent with our understanding of termination.
- - AO: HamishW to update docs as above.
+ - [**DONE**](https://github.com/mavlink/mavlink/pull/1774) AO: HamishW to update docs as above.
  - AO: Julian to remove this behaviour on PX4.
 
 
