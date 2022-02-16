@@ -6,7 +6,7 @@ General:
 
 Notes:
 
-- [Parameter protocol tidy - better bits](https://github.com/mavlink/mavlink-devguide/pull/436) - protocol bit rename to MAV_PROTOCOL_CAPABILITY_PARAM_ENCODE_BYTEWISE, MAV_PROTOCOL_CAPABILITY_PARAM_ENCODE_C_CAST
+- [Parameter protocol tidy - better bits](https://github.com/mavlink/mavlink-devguide/pull/436) ([also](https://github.com/mavlink/mavlink/pull/1769#issuecomment-1038479154)) - protocol bit rename to MAV_PROTOCOL_CAPABILITY_PARAM_ENCODE_BYTEWISE, MAV_PROTOCOL_CAPABILITY_PARAM_ENCODE_C_CAST
 
 - Any interest in fixed up MAVFTP? https://github.com/mavlink/mavlink/pull/1794
 - Flight termination - tidy docs: https://github.com/mavlink/mavlink/pull/1774
