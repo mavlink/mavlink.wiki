@@ -18,6 +18,10 @@ Notes:
   - [**DONE**](https://github.com/mavlink/mavlink-devguide/pull/439) AO HamishW Add link to existing FTP protocol info so that it is more obvious that the original implementation is what we have followed.
   - AO HamishW chase up getting documentation for burst mode. BeatK says he can help. - IN PROG - https://github.com/mavlink/mavlink-devguide/issues/98
 
+- [COMPONENT_INFORMATION: dynamic updates #1790](https://github.com/mavlink/mavlink/pull/1790) adds support for component information dynamic updates
+  - General discussion about the particular use case - [SMART_BATTERY_INFO](https://mavlink.io/en/messages/common.html#SMART_BATTERY_INFO) might be a better solution.
+  - AO BeatKung to determine if this is needed/appropriate here. Current leaning is that `SMART_BATTERY_INFO` might be better.
+
 ---
 
 - [Parameter protocol tidy - better bits](https://github.com/mavlink/mavlink-devguide/pull/436) ([also](https://github.com/mavlink/mavlink/pull/1769#issuecomment-1038479154)) - protocol bit rename to MAV_PROTOCOL_CAPABILITY_PARAM_ENCODE_BYTEWISE, MAV_PROTOCOL_CAPABILITY_PARAM_ENCODE_C_CAST
@@ -25,8 +29,7 @@ Notes:
 
 - Flight termination - tidy docs: https://github.com/mavlink/mavlink/pull/1774
 
-- [COMPONENT_INFORMATION: dynamic updates #1790](https://github.com/mavlink/mavlink/pull/1790) adds support for component information dynamic updates
-  - JamesP any objects?
+
 
 - COMPONENT information walkthrough. 
   - What do we need to do to move forward?
