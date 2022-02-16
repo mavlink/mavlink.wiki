@@ -23,4 +23,4 @@ Notes:
 - [Add radius to DO_REPOSITION #1787](https://github.com/mavlink/mavlink/pull/1787) - intent
 - [MAV_WINCH_STATUS_CLUTCH_ENGAGED: clarify definition #1781](https://github.com/mavlink/mavlink/pull/1781) - James can we get feedback from Randy
 
-Attendees: ? JulianO, ThomasS, Hamish, BeatKung - apologies Lorenz
+Attendees: JulianO, Hamish, BeatKung, Lorenz
