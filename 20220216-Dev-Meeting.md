@@ -16,7 +16,7 @@ Notes:
   - Moving opcodes out of payload into fields (or any other change) might help tooling, but will move this away from being true to the broader protocol definition.
   - General agreement not to do for now.
   - [**DONE**](https://github.com/mavlink/mavlink-devguide/pull/439) AO HamishW Add link to existing FTP protocol info so that it is more obvious that the original implementation is what we have followed.
-  - AO HamishW chase up getting documentation for burst mode. BeatK says he can help.
+  - AO HamishW chase up getting documentation for burst mode. BeatK says he can help. - IN PROG - https://github.com/mavlink/mavlink-devguide/issues/98
 
 ---
 
