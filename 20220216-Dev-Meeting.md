@@ -8,6 +8,8 @@ Notes:
 
 - [Parameter protocol tidy - better bits](https://github.com/mavlink/mavlink-devguide/pull/436) - protocol bit rename to MAV_PROTOCOL_CAPABILITY_PARAM_ENCODE_BYTEWISE, MAV_PROTOCOL_CAPABILITY_PARAM_ENCODE_C_CAST
 
+- Any interest in fixed up MAVFTP? https://github.com/mavlink/mavlink/pull/1794
+
 
 - [COMPONENT_INFORMATION: dynamic updates #1790](https://github.com/mavlink/mavlink/pull/1790) adds support for component information dynamic updates
   - JamesP any objects?
