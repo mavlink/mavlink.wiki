@@ -20,8 +20,15 @@ Notes:
 
 - [COMPONENT_INFORMATION: dynamic updates #1790](https://github.com/mavlink/mavlink/pull/1790) adds support for component information dynamic updates
   - General discussion about the particular use case - [SMART_BATTERY_INFO](https://mavlink.io/en/messages/common.html#SMART_BATTERY_INFO) might be a better solution.
-  - AO BeatKung to determine if this is needed/appropriate here. Current leaning is that `SMART_BATTERY_INFO` might be better.
+  - AO BeatKung to determine if this is needed/appropriate here. Current leaning is that `SMART_BATTERY_INFO` might be better (has been converted to draft)
   - IFF it is a better approach, this can be merged.
+
+- [Add radius to DO_REPOSITION #1787](https://github.com/mavlink/mavlink/pull/1787)
+  - Starting to get stale with no responses to questions.
+  - AO HamishW Close with prompt that it can be reopened if information is provided.
+
+- [MAV_WINCH_STATUS_CLUTCH_ENGAGED: clarify definition #1781](https://github.com/mavlink/mavlink/pull/1781) 
+  - James to follow up with Randy if this is OK.
 
 ---
 
@@ -36,9 +43,8 @@ Notes:
   - What do we need to do to move forward?
 
 
-  
+
       
-- [Add radius to DO_REPOSITION #1787](https://github.com/mavlink/mavlink/pull/1787) - intent
-- [MAV_WINCH_STATUS_CLUTCH_ENGAGED: clarify definition #1781](https://github.com/mavlink/mavlink/pull/1781) - James can we get feedback from Randy
+
 
 Attendees: JulianO, Hamish, BeatKung, Lorenz
