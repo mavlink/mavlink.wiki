@@ -47,15 +47,13 @@ Notes:
   - AO HamishW - Create issues in PX4/ArduPilot to get them to set bits (once above merged)
   - [**Drafted**]((https://github.com/mavlink/mavlink-devguide/pull/436)) AO HamishW - create PR to document change. Do not merge until above PR agreed.
 
-
-
----
-
-
-
-
-- COMPONENT information walkthrough. 
-  - What do we need to do to move forward?
+- COMPONENT_INFORMATION Protocol - How do we get this accepted as part of the standard
+  - Perception is that this is still in "flux". There are PRs still being delivered against it.
+  - What we're trying to do is get the core infrastructure and "approach" approved. There may be churn on specific types of data.
+  - To be standard, we need more than just one implementation. Need to start looking at implementing this, at least for parameter metadata, in ArduPilot.
+  - Actions
+    - PR to remove WIP from core infrastructure. Should clearly identify what is core and what is not.
+    - Go through open PRs and clarify status.
 
 
 Attendees: JulianO, Hamish, BeatKung, Lorenz
