@@ -43,7 +43,7 @@ Notes:
     This reflects the history of implementation and makes both protocols valid. Also gives ArduPilot a path towards using Bytewise encoding, if desired.
     It is desirable to change the protocol bit names, and should have no side effects. These should then be set appropriately.
   - All agreed this is a good idea. There may be better ways that protocol bits, but we should not wait on those.
-  - AO HamishW - create PR to rename the bits to MAV_PROTOCOL_CAPABILITY_PARAM_ENCODE_BYTEWISE, MAV_PROTOCOL_CAPABILITY_PARAM_ENCODE_C_CAST
+  - [**Done**](https://github.com/mavlink/mavlink/pull/1799) AO HamishW - create PR to rename the bits to MAV_PROTOCOL_CAPABILITY_PARAM_ENCODE_BYTEWISE, MAV_PROTOCOL_CAPABILITY_PARAM_ENCODE_C_CAST
   - AO HamishW - Create issues in PX4/ArduPilot to get them to set bits (once above merged)
   - [**Drafted**]((https://github.com/mavlink/mavlink-devguide/pull/436)) AO HamishW - create PR to document change. Do not merge until above PR agreed.
 
