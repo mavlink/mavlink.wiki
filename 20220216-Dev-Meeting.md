@@ -36,13 +36,22 @@ Notes:
  - [**DONE**](https://github.com/mavlink/mavlink/pull/1774) AO: HamishW to update docs as above.
  - AO: Julian to remove this behaviour on PX4. Issue created in https://github.com/PX4/PX4-Autopilot/issues/19198
 
-
+- [Parameter protocol tidy - better bits](https://github.com/mavlink/mavlink-devguide/pull/436) ([also](https://github.com/mavlink/mavlink/pull/1769#issuecomment-1038479154)) 
+  - Parameter protocol has two possible encoding param values into (`float`) fields: C-style cast and Bytewise encoding.
+    ArduPilot uses the first, PX4 uses the second. They are incompatible, and there is no documented way to tell which is being used.
+    Proposal is to use protocol bits MAV_PROTOCOL_CAPABILITY_PARAM_UNION and MAV_PROTOCOL_CAPABILITY_PARAM_FLOAT to differentiate these. These can then also be used for discovery of the protocol.
+    This reflects the history of implementation and makes both protocols valid. Also gives ArduPilot a path towards using Bytewise encoding, if desired.
+    It is desirable to change the protocol bit names, and should have no side effects. These should then be set appropriately.
+  - All agreed this is a good idea. There may be better ways that protocol bits, but we should not wait on those.
+  - AO HamishW - create PR to rename the bits to MAV_PROTOCOL_CAPABILITY_PARAM_ENCODE_BYTEWISE, MAV_PROTOCOL_CAPABILITY_PARAM_ENCODE_C_CAST
+  - AO HamishW - Create issues in PX4/ArduPilot to get them to set bits (once above merged)
+  - [**Drafted**]((https://github.com/mavlink/mavlink-devguide/pull/436)) AO HamishW - create PR to document change. Do not merge until above PR agreed.
 
 
 
 ---
 
-- [Parameter protocol tidy - better bits](https://github.com/mavlink/mavlink-devguide/pull/436) ([also](https://github.com/mavlink/mavlink/pull/1769#issuecomment-1038479154)) - protocol bit rename to MAV_PROTOCOL_CAPABILITY_PARAM_ENCODE_BYTEWISE, MAV_PROTOCOL_CAPABILITY_PARAM_ENCODE_C_CAST
+
 
 
 - COMPONENT information walkthrough. 
