@@ -10,7 +10,7 @@ General:
 
 - [Rename and document parameter encoding protocol bits](https://github.com/mavlink/mavlink/pull/1799) ([Associated docs update](https://github.com/mavlink/mavlink-devguide/pull/436)) 
   - Proposes MAV_PROTOCOL_CAPABILITY_PARAM_ENCODE_BYTEWISE, MAV_PROTOCOL_CAPABILITY_PARAM_ENCODE_C_CAST
-  - Tridge suggested sending param values including encoding. Implications?
+  - Tridge suggested sending param values including encoding. Implications? If we do this, what about the protocol bits - just reserve probably.
 
 
 <!-- 
