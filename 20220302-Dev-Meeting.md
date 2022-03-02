@@ -4,11 +4,12 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-
-
 - [Rename and document parameter encoding protocol bits](https://github.com/mavlink/mavlink/pull/1799) ([Associated docs update](https://github.com/mavlink/mavlink-devguide/pull/436)) 
   - Proposes MAV_PROTOCOL_CAPABILITY_PARAM_ENCODE_BYTEWISE, MAV_PROTOCOL_CAPABILITY_PARAM_ENCODE_C_CAST
   - Tridge suggested sending param values including encoding. Implications? If we do this, what about the protocol bits - just reserve probably.
+
+- [Component information protocol - move into standard #1806](https://github.com/mavlink/mavlink/pull/1806) - approval please
+  - Anything we can do to move along [COMPONENT_INFORMATION Translation format #1656](https://github.com/mavlink/mavlink/issues/1656#issuecomment-1049467066)
 
 - [Add WATER_CURRENT and DVL messages #1804](https://github.com/mavlink/mavlink/pull/1804) - any more input needed? Push into development.xml?
 
