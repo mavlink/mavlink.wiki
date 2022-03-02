@@ -21,6 +21,8 @@ General:
 
 - Enums for FTP follow on / FYI https://github.com/mavlink/mavlink/pull/1801
 
+- [camera/component information: URI zero termination](https://github.com/mavlink/mavlink/pull/1807) - just merge. Minor risk. Significant benefit.
+
 Follow ups
 - [MAV_WINCH_STATUS_CLUTCH_ENGAGED: clarify definition #1781](https://github.com/mavlink/mavlink/pull/1781) 
   - James to follow up with Randy if this is OK.
