@@ -11,6 +11,8 @@ General:
 - [Component information protocol - move into standard #1806](https://github.com/mavlink/mavlink/pull/1806) - approval please
   - Anything we can do to move along [COMPONENT_INFORMATION Translation format #1656](https://github.com/mavlink/mavlink/issues/1656#issuecomment-1049467066)
 
+- [Document TIMESYNC protocol #433](https://github.com/mavlink/mavlink-devguide/pull/433) - use cases - minor things to close this.
+
 - [Add WATER_CURRENT and DVL messages #1804](https://github.com/mavlink/mavlink/pull/1804) - any more input needed? Push into development.xml?
 
 - [Batteries with more cells](https://github.com/mavlink/mavlink/pull/1747#issuecomment-1048274756)
