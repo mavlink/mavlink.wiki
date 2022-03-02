@@ -4,13 +4,17 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-- [Batteries with more cells](https://github.com/mavlink/mavlink/pull/1747#issuecomment-1048274756)
-  - Do the messages actually provide what is needed? i.e. is this information useful/used?
-  - Is there a better way to extend? Separate voltage-only message?
+
 
 - [Rename and document parameter encoding protocol bits](https://github.com/mavlink/mavlink/pull/1799) ([Associated docs update](https://github.com/mavlink/mavlink-devguide/pull/436)) 
   - Proposes MAV_PROTOCOL_CAPABILITY_PARAM_ENCODE_BYTEWISE, MAV_PROTOCOL_CAPABILITY_PARAM_ENCODE_C_CAST
   - Tridge suggested sending param values including encoding. Implications? If we do this, what about the protocol bits - just reserve probably.
+
+- [Add WATER_CURRENT and DVL messages #1804](https://github.com/mavlink/mavlink/pull/1804) - any more input needed? Push into development.xml?
+
+- [Batteries with more cells](https://github.com/mavlink/mavlink/pull/1747#issuecomment-1048274756)
+  - Do the messages actually provide what is needed? i.e. is this information useful/used?
+  - Is there a better way to extend? Separate voltage-only message?
 
 
 <!-- 
