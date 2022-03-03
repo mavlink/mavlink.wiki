@@ -13,7 +13,7 @@ General:
 
 - [Document TIMESYNC protocol #433](https://github.com/mavlink/mavlink-devguide/pull/433) - use cases - minor things to close this.
 
-- [Add WATER_CURRENT and DVL messages #1804](https://github.com/mavlink/mavlink/pull/1804) - any more input needed? Push into development.xml?
+
 
 - [Batteries with more cells](https://github.com/mavlink/mavlink/pull/1747#issuecomment-1048274756)
   - Do the messages actually provide what is needed? i.e. is this information useful/used?
@@ -27,4 +27,12 @@ Follow ups
 - [MAV_WINCH_STATUS_CLUTCH_ENGAGED: clarify definition #1781](https://github.com/mavlink/mavlink/pull/1781) 
   - James to follow up with Randy if this is OK.
 
-Attendees: ?JulianO, Hamish, BeatKung, Lorenz
+## Notes
+
+- [Add WATER_CURRENT and DVL messages #1804](https://github.com/mavlink/mavlink/pull/1804)
+  - SebH came along to let us know lots more suggestions coming.
+  - Very welcome - ground/sea vehicle domain is "underrepresented".
+  - Need to work through development.xml.
+
+
+Attendees: JulianO, Hamish, JamesP, SebH
