@@ -4,6 +4,7 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
+- [VTOL - define MAV_TYPE for belly-sitting non tiltrotor #1808](https://github.com/mavlink/mavlink/pull/1808) - How much do we have to worry about breaking users of reserved values?
 
 - [common: remove option for relative speed change #1812](https://github.com/mavlink/mavlink/pull/1812) - can the relative-speed param be removed from `MAV_CMD_DO_CHANGE_SPEED`
 
