@@ -4,6 +4,8 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
+- [common.xml: remove wip from AIS_VESSEL #1817](https://github.com/mavlink/mavlink/pull/1817) - no objections, but we need to rethink "standard".
+
 - [VTOL - define MAV_TYPE for belly-sitting non tiltrotor #1808](https://github.com/mavlink/mavlink/pull/1808) 
   - Reserved values should NOT be used for anything by anyone - confirm!
   - Do we follow deprecation/alt value path for non-pattern values?
