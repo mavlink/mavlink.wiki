@@ -13,7 +13,8 @@ General:
   - Hamish concerned about reserved values being given any meaning by anyone as it means they can't be changed.
   - Julian interprets this like Don - they are reserved _for VTOL_ and it gives you some degree of future proofing. Non-breaking to show VTOL behaviour. Only consequence is to ground station, that has to manage change of ID.
   - James is between two extremes: not particularly harmful, but law of unintended consequences means that it would be better not to.
-  - AO - hamish to update message and let Don know.
+  - AO - hamish to update message and let Don know. 
+  - **HW Done.** Also created https://github.com/mavlink/mavlink/pull/1818
 
 - [common: remove option for relative speed change #1812](https://github.com/mavlink/mavlink/pull/1812) - can the relative-speed param be removed from `MAV_CMD_DO_CHANGE_SPEED`
   - Yes, this would be a good cleanup.
