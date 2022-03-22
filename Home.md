@@ -6,14 +6,15 @@ This wiki is used primarily for [MAVLink dev meeting](https://mavlink.io/en/cont
 
 ## Weekly Meetings/Agendas
 
-Meetings are held every 2 weeks on a Wednesday -  [schedule here](https://mavlink.io/en/contributing/contributing.html#Schedule).
+Meetings are held every 2 weeks on a Wednesday - [schedule here](https://mavlink.io/en/contributing/contributing.html#Schedule).
 
 ### Upcoming Meetings
 
-* [20220317](20220317-Dev-Meeting)
+* [20220330](20220330-Dev-Meeting)
 
 ### Previous Meetings
 
+* [20220317](20220317-Dev-Meeting)
 * [20220302](20220302-Dev-Meeting)
 * [20220216](20220216-Dev-Meeting)
 * [20220202](20220202-Dev-Meeting)
