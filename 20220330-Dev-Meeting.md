@@ -6,6 +6,8 @@ General:
 
 ## Agenda
 
+- [Add radius to DO_REPOSITION v2](https://github.com/mavlink/mavlink/pull/1825) - radius and speed? What do we think about the flag?
+
 - [MAV_TYPE_VTOL _DUOROTOR and _QUADROTOR renamed to new format #1818](https://github.com/mavlink/mavlink/pull/1818).
   - Break to fix - a good plan?
 
