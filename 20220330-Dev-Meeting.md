@@ -6,6 +6,10 @@ General:
 
 ## Agenda
 
+- [RFC 0018 - Improved Battery Status Reporting #19](https://github.com/mavlink/rfcs/pull/19/files) + [WIP smart battery messages #7](https://github.com/dronecan/DSDL/pull/7) (dronecan)
+  - General discussion/feeling
+  - Cell voltages. Pain point is charging status.
+
 - [Add radius to DO_REPOSITION v2](https://github.com/mavlink/mavlink/pull/1825) - radius and speed? What do we think about the flag?
 
 - [Option to not reset non-configurable params in preflight storage](https://github.com/mavlink/mavlink/pull/1826) - slight break - who uses this? OK in principle?
