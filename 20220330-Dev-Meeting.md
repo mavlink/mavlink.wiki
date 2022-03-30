@@ -10,6 +10,7 @@ General:
 
 - [Option to not reset non-configurable params in preflight storage](https://github.com/mavlink/mavlink/pull/1826) - slight break - who uses this? OK in principle?
 
+
 - [MAV_TYPE_VTOL _DUOROTOR and _QUADROTOR renamed to new format #1818](https://github.com/mavlink/mavlink/pull/1818).
   - Break to fix - a good plan?
 
@@ -23,6 +24,12 @@ General:
   - OK for me to add note that this is to allow duplicates to be dropped and that it can only be used for packet loss on systems where all packets are routed between the endpoints?
   - We probably need a register for this kind of stuff - "MAVLink 3 general improvement breaks"
 
+
+- From above ... remove wip or/deprecate [LINK_NODE_STATUS](https://mavlink.io/en/messages/common.html#LINK_NODE_STATUS)?
+  - Marked as WIP and streamed in PX4 [here](https://github.com/PX4/PX4-Autopilot/blob/master/src/modules/mavlink/streams/LINK_NODE_STATUS.hpp)
+  - Argument to deprecate is that it [doesn't work in routed configs](https://github.com/mavlink/mavlink/issues/1821) as the whole sequence number approach is broken. 
+  - Argument to remove WIP is that it is deployed.
+  
 
 
 Follow ups 
