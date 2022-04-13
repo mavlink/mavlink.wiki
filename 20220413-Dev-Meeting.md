@@ -6,6 +6,7 @@ General:
 
 ## Agenda
 
+- [add COMPONENT_METADATA, deprecate COMPONENT_INFORMATION #1823](https://github.com/mavlink/mavlink/pull/1823) - last chance to comment before merging.
 
 - (Maybe) [GLOBAL_POSITION_INT Altitude MSL reference #1829](https://github.com/mavlink/mavlink/issues/1829) - common altitude reference for swarms - is it MSL?
 - [MAV_CMD_DO_CHANGE_ALTITUDE](https://mavlink.io/en/messages/common.html#MAV_CMD_DO_CHANGE_ALTITUDE) - why no one implemented? Is it useful/required? (discussion in https://github.com/mavlink/mavlink/pull/1830)
