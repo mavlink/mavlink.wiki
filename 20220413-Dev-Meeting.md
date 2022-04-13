@@ -6,6 +6,9 @@ General:
 
 ## Agenda
 
+- [Figure eight MAV_CMD](https://github.com/mavlink/mavlink/pull/1831)
+  - Any concerns about being in standard. This is intended for command only.
+  - Can we say "intended for command protocol only" in the XSD? Or just say it in text?
 - [add COMPONENT_METADATA, deprecate COMPONENT_INFORMATION #1823](https://github.com/mavlink/mavlink/pull/1823) - last chance to comment before merging.
 
 - (Maybe) [GLOBAL_POSITION_INT Altitude MSL reference #1829](https://github.com/mavlink/mavlink/issues/1829) - common altitude reference for swarms - is it MSL?
