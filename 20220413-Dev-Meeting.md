@@ -30,6 +30,9 @@ General:
 - [RFC 0018 - Improved Battery Status Reporting #19](https://github.com/mavlink/rfcs/pull/19/files) + [WIP smart battery messages #7](https://github.com/dronecan/DSDL/pull/7) (dronecan)
   - Just a heads up that this is progressing and will be shared more widely soon.
 
+- [Allow disabling signing for v2.0 C generator #658](https://github.com/ArduPilot/pymavlink/pull/658) 
+  - JulianO suggestion
+  - JamesP "yes, we will look at it"
 
 Follow ups 
 - [MAV_WINCH_STATUS_CLUTCH_ENGAGED: clarify definition #1781](https://github.com/mavlink/mavlink/pull/1781) 
