@@ -12,6 +12,8 @@ General:
 - [RFC 0018 - Improved Battery Status Reporting #19](https://github.com/mavlink/rfcs/pull/19/files) + [WIP smart battery messages #7](https://github.com/dronecan/DSDL/pull/7) (dronecan)
   - The RFC is now ready for review. Can we get some eyes on it/approval?
 
+- [Mavlink C header length - looks wrong - can we get some eyes?](https://github.com/mavlink/mavlink-devguide/pull/456#issuecomment-1109202130)
+
 A few points:
 - [Figure eight MAV_CMD](https://github.com/mavlink/mavlink/pull/1831) - I think good to go. They stuck with pi. Can't argue.
 
