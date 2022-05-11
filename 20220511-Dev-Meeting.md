@@ -12,17 +12,16 @@ General:
 
 - [Exposing common flight stack defaults](https://github.com/mavlink/mavlink/pull/1297#issuecomment-1118138344) 
   - Many flight stack/vehicle specific values (default mission speed, stall speed etc) must be read by the GCS for mission planning etc. We could create specific getters, but what are the alternatives - standard parameters? 
-
-
-## Agenda
+  - Discussion: We see parameter setting as reasonable. Worth raising next week.
 
 - WIND_COV https://github.com/mavlink/mavlink/issues/1838
+ - Yes, m/s
 
+---- 
 
 - [RFC 0018 - Improved Battery Status Reporting #19](https://github.com/mavlink/rfcs/pull/19/files) + [WIP smart battery messages #7](https://github.com/dronecan/DSDL/pull/7) (dronecan)
   - The RFC is now ready for review. More eyes please (have asked JamesP and AlexKlimaj)
 
----- 
 
 - [Mavlink C header length - looks wrong - can we get some eyes?](https://github.com/mavlink/mavlink-devguide/pull/456#issuecomment-1109202130)
   - Yes, this looks wrong. Let's see what Peter says.
