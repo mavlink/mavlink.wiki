@@ -17,7 +17,7 @@ General:
 - WIND_COV https://github.com/mavlink/mavlink/issues/1838
  - Yes, m/s
 
----- 
+<!-- 
 
 - [RFC 0018 - Improved Battery Status Reporting #19](https://github.com/mavlink/rfcs/pull/19/files) + [WIP smart battery messages #7](https://github.com/dronecan/DSDL/pull/7) (dronecan)
   - The RFC is now ready for review. More eyes please (have asked JamesP and AlexKlimaj)
@@ -36,7 +36,7 @@ Follow ups
 - [MAV_WINCH_STATUS_CLUTCH_ENGAGED: clarify definition #1781](https://github.com/mavlink/mavlink/pull/1781) 
   - James to follow up with Randy if this is OK.
 
-<!-- 
+
 - [Rename and document parameter encoding protocol bits](https://github.com/mavlink/mavlink/pull/1799) ([Associated docs update](https://github.com/mavlink/mavlink-devguide/pull/436)) 
   - PX4 is now emitting the new flag.
 - [Seq in message header is useless...](https://github.com/mavlink/mavlink/issues/1821#issuecomment-1075753892)
