@@ -6,6 +6,10 @@ General:
 
 ## Agenda
 
+- [HOME_POSITION Q](https://github.com/mavlink/mavlink/issues/1839) 
+  - mark as deprecated/do not use? Or how should it be defined?
+  - What should it be?
+
 - [Exposing common flight stack defaults](https://github.com/mavlink/mavlink/pull/1297#issuecomment-1118138344) 
   - Many flight stack/vehicle specific values (default mission speed, stall speed etc) must be read by the GCS for mission planning etc. We could create specific getters, but what are the alternatives - standard parameters? 
 
