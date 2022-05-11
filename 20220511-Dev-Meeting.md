@@ -15,7 +15,7 @@ General:
   - Discussion: We see parameter setting as reasonable. Worth raising next week.
 
 - WIND_COV https://github.com/mavlink/mavlink/issues/1838
- - Yes, m/s
+ - Yes, m/s - fixed by #1838
 
 <!-- 
 
