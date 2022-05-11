@@ -4,14 +4,17 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
+## Notes
 
 - [HOME_POSITION Q](https://github.com/mavlink/mavlink/issues/1839) 
   - mark as deprecated/do not use? Or how should it be defined?
-  - What should it be?
+  - AO Hamish to create a PR. Either not defined or real values. Not guesses.
 
 - [Exposing common flight stack defaults](https://github.com/mavlink/mavlink/pull/1297#issuecomment-1118138344) 
   - Many flight stack/vehicle specific values (default mission speed, stall speed etc) must be read by the GCS for mission planning etc. We could create specific getters, but what are the alternatives - standard parameters? 
+
+
+## Agenda
 
 - WIND_COV https://github.com/mavlink/mavlink/issues/1838
 
