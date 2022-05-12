@@ -15,7 +15,7 @@ General:
   - Discussion: We see parameter setting as reasonable. Worth raising next week.
 
 - WIND_COV https://github.com/mavlink/mavlink/issues/1838
- - Yes, m/s - fixed by #1838
+  - Yes, m/s - fixed by #1838
 
 <!-- 
 
@@ -25,7 +25,6 @@ General:
 
 - [Mavlink C header length - looks wrong - can we get some eyes?](https://github.com/mavlink/mavlink-devguide/pull/456#issuecomment-1109202130)
   - Yes, this looks wrong. Let's see what Peter says.
-
 
 - [Figure eight MAV_CMD](https://github.com/mavlink/mavlink/pull/1831)
   - Merged this, enough discussion for it to go into dev
