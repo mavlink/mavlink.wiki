@@ -10,6 +10,22 @@ General:
 - [RFC 0018 - Improved Battery Status Reporting #19](https://github.com/mavlink/rfcs/pull/19/files) + [WIP smart battery messages #7](https://github.com/dronecan/DSDL/pull/7) (dronecan)
   - The RFC is now ready for review. More eyes please (have asked JamesP and AlexKlimaj)
 
+- [SYS_STATUS battery - path for deprecation?](https://github.com/mavlink/mavlink/pull/1847#issuecomment-1136638696)
+  - This points out current field it is too small for currents we now get.
+  - We have historical problems with percentage and voltage because they reflect just one battery and a vehicle might have many. They should be getting from a battery status.
+  - Some systems use this as an assignable battery via parameter (i.e. this will report battery X). 
+  - Some system use this as first battery (same as battery status with id 1)
+  - Some systems report lowest battery.
+  - Lots of arguments last time I tried to deprecate - only sensible one to my mind was OSD - slow to update.
+  - This is crappy. We should either be clear or move to deprecate. 
+  - I propose we officially 
+    - deprecate 
+    - state that the value might reflect any single value or some arbitrary global battery, but cannot be relied on having a specific meaning by a GCS. 
+    - state that battery information should come from BATTERY_STATUS.
+    - recommend that this should be set to -1 by default
+    - recommend that it only be set to a value on single-battery systems.
+   
+
 
 - [HOME_POSITION - quaternion can have an invalid value](https://github.com/mavlink/mavlink/pull/1843/files) (following issue in [HOME_POSITION Q](https://github.com/mavlink/mavlink/issues/1839))
   - Is this OK? Mathematically?
