@@ -8,47 +8,43 @@ General:
 
 
 - [RFC 0018 - Improved Battery Status Reporting #19](https://github.com/mavlink/rfcs/pull/19/files) + [WIP smart battery messages #7](https://github.com/dronecan/DSDL/pull/7) (dronecan)
-  - The RFC is now ready for review. More eyes please (have asked JamesP and AlexKlimaj)
+  - This is basically aligned. A little churn, but probably close enough to prototype.
+  - General feeling is that development.xml can merge and basic prototyping be done in the coming weeks.
 
 - WIND_COV - https://github.com/mavlink/mavlink/pull/1845 revamp to WIND_INFO and fix up the field names?
+  - AO Julian - Fix up the descriptions with mention that none of the values are covariances. Can then be merged.
+  - **AO** HamishW to see if WIND could reasonably be copied across and extended as a less confusing replacement.
 
 - [SYS_STATUS battery - path for deprecation?](https://github.com/mavlink/mavlink/pull/1847#issuecomment-1136638696)
-  - This points out current field it is too small for currents we now get.
-  - We have historical problems with percentage and voltage because they reflect just one battery and a vehicle might have many. They should be getting from a battery status.
-  - Some systems use this as an assignable battery via parameter (i.e. this will report battery X). 
-  - Some system use this as first battery (same as battery status with id 1)
-  - Some systems report lowest battery.
-  - Lots of arguments last time I tried to deprecate - only sensible one to my mind was OSD - slow to update.
-  - This is crappy. We should either be clear or move to deprecate. 
-  - I propose we officially 
-    - deprecate 
-    - state that the value might reflect any single value or some arbitrary global battery, but cannot be relied on having a specific meaning by a GCS. 
-    - state that battery information should come from BATTERY_STATUS.
-    - recommend that this should be set to -1 by default
-    - recommend that it only be set to a value on single-battery systems.
-   
-
+  - Should battery fields be deprecated.
+  - James P. The fields work for the vast majority of cases (single battery vehicles), and forcing a change at this time does not add value.
+  - AO HamishW - add some docs about the limits in the SYS_STATUS mesage.
 
 - [HOME_POSITION - quaternion can have an invalid value](https://github.com/mavlink/mavlink/pull/1843/files) (following issue in [HOME_POSITION Q](https://github.com/mavlink/mavlink/issues/1839))
-  - Is this OK? Mathematically?
+  - Not possible to provide "just yaw" and indicate other fields in valid.
+  - Therefore should either provide all information or indicate all of it is invalid.
+  - AO HamishW. Update docs to indicate that.
+
+- FYI/Heads up [add joystick to metadata type #1848](https://github.com/mavlink/mavlink/pull/1848)
+  - Not clear what the intent is. Need more info to evaluate.
+
+- [Mavlink C header length - looks wrong - can we get some eyes?](https://github.com/mavlink/mavlink-devguide/pull/456#issuecomment-1109202130)
+  - Probably the headers aren't being used.
+  - AO Hamish to update them and see if anything breaks :-)
+
+
+<!-- 
+Follow ups 
+- [MAV_WINCH_STATUS_CLUTCH_ENGAGED: clarify definition #1781](https://github.com/mavlink/mavlink/pull/1781) 
+  - James to follow up with Randy if this is OK.
+
+
 
 - [Exposing common flight stack defaults](https://github.com/mavlink/mavlink/pull/1297#issuecomment-1118138344) 
   - Many flight stack/vehicle specific values (default mission speed, stall speed etc) must be read by the GCS for mission planning etc. We could create specific getters, but what are the alternatives - standard parameters? 
   - Discussion: We see parameter setting as reasonable. Worth raising next week.
 
-- FYI/Heads up [add joystick to metadata type #1848](https://github.com/mavlink/mavlink/pull/1848)
 
-- [Mavlink C header length - looks wrong - can we get some eyes?](https://github.com/mavlink/mavlink-devguide/pull/456#issuecomment-1109202130)
-  - Yes, this looks wrong. Can we get Peter to look at? Someone else?
-
-  
-
-
-Follow ups 
-- [MAV_WINCH_STATUS_CLUTCH_ENGAGED: clarify definition #1781](https://github.com/mavlink/mavlink/pull/1781) 
-  - James to follow up with Randy if this is OK.
-
-<!-- 
 - [Rename and document parameter encoding protocol bits](https://github.com/mavlink/mavlink/pull/1799) ([Associated docs update](https://github.com/mavlink/mavlink-devguide/pull/436)) 
   - PX4 is now emitting the new flag.
 - [Seq in message header is useless...](https://github.com/mavlink/mavlink/issues/1821#issuecomment-1075753892)
@@ -60,4 +56,4 @@ Follow ups
 -->
 
 
-Attendees: ? Hamish, JulianO, JamesP, Lorenz
+Attendees: Hamish, JulianO, JamesP,
