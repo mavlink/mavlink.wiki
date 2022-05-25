@@ -6,6 +6,10 @@ General:
 
 ## Agenda
 
+- [Clarify and cross reference home position everywhere](https://github.com/mavlink/mavlink/pull/1836) - OK to merge and ignore whitespace
+  - Hamish - whitespace is ugly but non breaking. Allows better docs rendering. Non breaking. Can be improved in generator.
+  - JamesP merge - this has been tested.
+
 
 - [RFC 0018 - Improved Battery Status Reporting #19](https://github.com/mavlink/rfcs/pull/19/files) + [WIP smart battery messages #7](https://github.com/dronecan/DSDL/pull/7) (dronecan)
   - This is basically aligned. A little churn, but probably close enough to prototype.
