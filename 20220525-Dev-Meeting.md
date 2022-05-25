@@ -10,6 +10,8 @@ General:
 - [RFC 0018 - Improved Battery Status Reporting #19](https://github.com/mavlink/rfcs/pull/19/files) + [WIP smart battery messages #7](https://github.com/dronecan/DSDL/pull/7) (dronecan)
   - The RFC is now ready for review. More eyes please (have asked JamesP and AlexKlimaj)
 
+- WIND_COV - https://github.com/mavlink/mavlink/pull/1845 revamp to WIND_INFO and fix up the field names?
+
 - [SYS_STATUS battery - path for deprecation?](https://github.com/mavlink/mavlink/pull/1847#issuecomment-1136638696)
   - This points out current field it is too small for currents we now get.
   - We have historical problems with percentage and voltage because they reflect just one battery and a vehicle might have many. They should be getting from a battery status.
