@@ -22,7 +22,7 @@ General:
 - [SYS_STATUS battery - path for deprecation?](https://github.com/mavlink/mavlink/pull/1847#issuecomment-1136638696)
   - Should battery fields be deprecated.
   - James P. The fields work for the vast majority of cases (single battery vehicles), and forcing a change at this time does not add value.
-  - AO HamishW - add some docs about the limits in the SYS_STATUS mesage.
+  - AO HamishW - add some docs about the limits in the SYS_STATUS mesage. - DONE https://github.com/mavlink/mavlink/pull/1850
 
 - [HOME_POSITION - quaternion can have an invalid value](https://github.com/mavlink/mavlink/pull/1843/files) (following issue in [HOME_POSITION Q](https://github.com/mavlink/mavlink/issues/1839))
   - Not possible to provide "just yaw" and indicate other fields in valid.
