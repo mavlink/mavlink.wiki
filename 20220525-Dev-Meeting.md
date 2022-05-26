@@ -18,6 +18,7 @@ General:
 - WIND_COV - https://github.com/mavlink/mavlink/pull/1845 revamp to WIND_INFO and fix up the field names?
   - AO Julian - Fix up the descriptions with mention that none of the values are covariances. Can then be merged.
   - **AO** HamishW to see if WIND could reasonably be copied across and extended as a less confusing replacement.
+    - Yes, but probably not worth it. The main difference is that WIND has a single vector for direction, while WIND_COV breaks the speed up by direction. We could add to WIND but the fields would be extensions, so we'd loose the benefits of the type check for little benefit.
 
 - [SYS_STATUS battery - path for deprecation?](https://github.com/mavlink/mavlink/pull/1847#issuecomment-1136638696)
   - Should battery fields be deprecated.
@@ -35,6 +36,7 @@ General:
 - [Mavlink C header length - looks wrong - can we get some eyes?](https://github.com/mavlink/mavlink-devguide/pull/456#issuecomment-1109202130)
   - Probably the headers aren't being used.
   - AO Hamish to update them and see if anything breaks :-)
+  - Reviewed. Headers are fine. Misunderstanding
 
 
 <!-- 
