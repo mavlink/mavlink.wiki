@@ -28,7 +28,7 @@ General:
 - [HOME_POSITION - quaternion can have an invalid value](https://github.com/mavlink/mavlink/pull/1843/files) (following issue in [HOME_POSITION Q](https://github.com/mavlink/mavlink/issues/1839))
   - Not possible to provide "just yaw" and indicate other fields in valid.
   - Therefore should either provide all information or indicate all of it is invalid.
-  - AO HamishW. Update docs to indicate that.
+  - AO HamishW. Update docs to indicate that. - DONE.
 
 - FYI/Heads up [add joystick to metadata type #1848](https://github.com/mavlink/mavlink/pull/1848)
   - Not clear what the intent is. Need more info to evaluate.
