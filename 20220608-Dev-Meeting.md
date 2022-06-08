@@ -10,6 +10,8 @@ General:
 
 - [ardupilotmega: add nav_attitude_time command #1852](https://github.com/mavlink/mavlink/pull/1852) - do we want in common? Commit to implement?
 
+- [Improve payload deploy specific messages](https://github.com/mavlink/mavlink/pull/1855#)
+
 
 - [RFC 0018 - Improved Battery Status Reporting #19](https://github.com/mavlink/rfcs/pull/19/files) + [WIP smart battery messages #7](https://github.com/dronecan/DSDL/pull/7) (dronecan)
   - This is basically aligned. A little churn, but probably close enough to prototype.
