@@ -6,6 +6,8 @@ General:
 
 ## Agenda
 
+- [Improve payload deploy specific messages #1855](https://github.com/mavlink/mavlink/pull/1855/files#)
+
 - [common.xml: add ignition_voltage to EFI_STATUS](https://github.com/mavlink/mavlink/pull/1854/files#)
 
 - [ardupilotmega: add nav_attitude_time command #1852](https://github.com/mavlink/mavlink/pull/1852) - do we want in common? Commit to implement?
