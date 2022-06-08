@@ -6,6 +6,8 @@ General:
 
 ## Notes
 
+- HamishW probably not attend next meeting (PX4 Dev Summit). Propose abandon.
+
 - [Improve payload deploy specific messages #1855](https://github.com/mavlink/mavlink/pull/1855/files#)
   - Would be good to have feedback from a Winch expert and ArduPilot person.
   - Generally delay can be added if needed.
