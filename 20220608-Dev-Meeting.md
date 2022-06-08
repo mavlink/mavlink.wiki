@@ -6,7 +6,9 @@ General:
 
 ## Agenda
 
-[ardupilotmega: add nav_attitude_time command #1852](https://github.com/mavlink/mavlink/pull/1852) - do we want in common? Commit to implement?
+- [common.xml: add ignition_voltage to EFI_STATUS](https://github.com/mavlink/mavlink/pull/1854/files#)
+
+- [ardupilotmega: add nav_attitude_time command #1852](https://github.com/mavlink/mavlink/pull/1852) - do we want in common? Commit to implement?
 
 
 - [RFC 0018 - Improved Battery Status Reporting #19](https://github.com/mavlink/rfcs/pull/19/files) + [WIP smart battery messages #7](https://github.com/dronecan/DSDL/pull/7) (dronecan)
@@ -17,7 +19,6 @@ General:
   - AO Julian - Fix up the descriptions with mention that none of the values are covariances. Can then be merged.
   - **AO** HamishW to see if WIND could reasonably be copied across and extended as a less confusing replacement.
     - Yes, but probably not worth it. The main difference is that WIND has a single vector for direction, while WIND_COV breaks the speed up by direction. We could add to WIND but the fields would be extensions, so we'd loose the benefits of the type check for little benefit.
-
 
 - [MAV_WINCH_STATUS_CLUTCH_ENGAGED: clarify definition #1781](https://github.com/mavlink/mavlink/pull/1781) 
   - James to follow up with Randy if this is OK.
