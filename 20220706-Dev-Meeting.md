@@ -6,6 +6,8 @@ General:
 
 ## Agenda
 
+- [Yet another effort towards unified gimbal device messages ](https://github.com/mavlink/mavlink/issues/1860)
+
 - [Improve payload deploy specific messages #1855](https://github.com/mavlink/mavlink/pull/1855/files#)
   - Would be good to have feedback from a Winch expert and ArduPilot person.
   - Generally delay can be added if needed.
@@ -32,10 +34,6 @@ General:
   - Not clear what the intent is. Need more info to evaluate.
 Follow ups
 
-
-
-
-<!-- 
 - [Seq in message header is useless...](https://github.com/mavlink/mavlink/issues/1821#issuecomment-1075753892)
   - AO add documentation. HamishW still not done
 Follow ups 
@@ -46,3 +44,4 @@ Follow ups
 
 
 Attendees: ?Hamish, JulianO,
+
