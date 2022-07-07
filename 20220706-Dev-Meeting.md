@@ -6,6 +6,8 @@ General:
 
 ## Notes
 
+- AO Hamish - Reserve the MAVLink 1 range 
+
 - [Yet another effort towards unified gimbal device messages](https://github.com/mavlink/mavlink/issues/1860) - general discussion. 
 
 - [Exposing common flight stack defaults](https://github.com/mavlink/mavlink/pull/1297#issuecomment-1118138344) 
