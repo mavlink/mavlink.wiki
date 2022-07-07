@@ -4,29 +4,15 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
+## Notes
 
-- [Yet another effort towards unified gimbal device messages ](https://github.com/mavlink/mavlink/issues/1860)
-
-- [Improve payload deploy specific messages #1855](https://github.com/mavlink/mavlink/pull/1855/files#)
-  - Would be good to have feedback from a Winch expert and ArduPilot person.
-  - Generally delay can be added if needed.
-  - Semantics of a gripper with feedback seem to make more sense to handle in the flight stack.
-
-- [ardupilotmega: add nav_attitude_time command #1852](https://github.com/mavlink/mavlink/pull/1852) - do we want in common? Commit to implement?
-  - Use case not clear?, but probably interested
-  - Would need to fix param 5 to param 7 so it makes sense.
-  - Query Randy about purpose.
-
-- [RFC 0018 - Improved Battery Status Reporting #19](https://github.com/mavlink/rfcs/pull/19/files) + [WIP smart battery messages #7](https://github.com/dronecan/DSDL/pull/7) (dronecan)
-  - Next steps
-
-- [MAV_WINCH_STATUS_CLUTCH_ENGAGED: clarify definition #1781](https://github.com/mavlink/mavlink/pull/1781) 
-  - James to follow up with Randy if this is OK.
+- [Yet another effort towards unified gimbal device messages](https://github.com/mavlink/mavlink/issues/1860) - general discussion. 
 
 - [Exposing common flight stack defaults](https://github.com/mavlink/mavlink/pull/1297#issuecomment-1118138344) 
   - Many flight stack/vehicle specific values (default mission speed, stall speed etc) must be read by the GCS for mission planning etc. We could create specific getters, but what are the alternatives - standard parameters? 
-  - Discussion: We see parameter setting as reasonable. Worth raising next week.
+  - Discussion: This is a good idea in theory but the better approaches depend on component metadata which is still WIP. Until we find a way to "sell" it to the existing flight stacks and a champion to do implementation/prototyping, not yet worth following up.
+
+- Discussion of MAVLink 3 high level requirements
 
 <!-- 
 
@@ -43,5 +29,5 @@ Follow ups
 -->
 
 
-Attendees: ?Hamish, JulianO,
+Attendees: Hamish, JulianO, JamesP, Roche Christoper
 
