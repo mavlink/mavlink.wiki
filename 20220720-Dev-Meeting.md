@@ -9,7 +9,7 @@ General:
 - [Yet another effort towards unified gimbal device messages](https://github.com/mavlink/mavlink/issues/1860) - progress Julian?
 - [Adding additional remote ID message definitions #1865](https://github.com/mavlink/mavlink/pull/1865) - OpenID
 - [Add HEXADECAROTOR #1864](https://github.com/mavlink/mavlink/pull/1864#)
-- https://github.com/mavlink/mavlink/pull/1867
+- [Add post-landed behavior setting for NAV_LAND command #1867](https://github.com/mavlink/mavlink/pull/1867)
 
 
 Attendees: ? Hamish, JulianO, JamesP, Roche Christoper
