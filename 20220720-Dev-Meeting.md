@@ -26,6 +26,7 @@ General:
     - Not sure it makes sense to specify this in this case.
   - Why not use autocontinue off and use that as a trigger for not allowing disarming? 
   - AO JamesP to find out what ArduPilot does in this case.
+  - AO HamishW to add docs for autocontinue - https://github.com/mavlink/mavlink/pull/1868
   
 
 Follow ups:
