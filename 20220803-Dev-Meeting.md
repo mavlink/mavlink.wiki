@@ -12,9 +12,10 @@ General:
     - what 0 jumps means
     - note that there are no inherent maximum number of jumps or number of jump items, but there may be autopilot limits.
   - concern about no way to programmatically reset a mission except to upload a new one
-    - AO Hamish to update [MAV_CMD_DO_SET_MISSION_CURRENT](https://mavlink.io/en/messages/common.html#MAV_CMD_DO_SET_MISSION_CURRENT) proposing reset mission and autocontinue options (or other option if on further thought this isn't good).
+    - **DONE** [MAV_CMD_DO_SET_MISSION_CURRENT - allow mission resetting #1870](https://github.com/mavlink/mavlink/pull/1870) AO Hamish to update [MAV_CMD_DO_SET_MISSION_CURRENT](https://mavlink.io/en/messages/common.html#MAV_CMD_DO_SET_MISSION_CURRENT) proposing reset mission and autocontinue options (or other option if on further thought this isn't good).
   - Concern about how systems know the mission state - e.g. when mission is complete, how can a system know the reason it is loitering. 
     - AO Julian to propose [MISSION_CURRENT](https://mavlink.io/en/messages/common.html#MISSION_CURRENT) update to add number of items, and mission state: running, paused, finished. Not started = paused I presume.
+      - IN progress in [common: extend MISSION_CURRENT #1869](https://github.com/mavlink/mavlink/pull/1869)
 
 - [TIMESYNC](https://github.com/mavlink/mavlink-devguide/pull/433)
   - Sync is required mostly for components so ArduPilot approach including system id in timestamp does not fix this.
