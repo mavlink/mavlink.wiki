@@ -10,6 +10,7 @@ General:
   - in agreement on behaviour of set current and autocontinue - just confusing ourselves.
   - concerns about jumps - AO hamish to document:
     - what 0 jumps means
+      - Done in https://github.com/mavlink/mavlink/pull/1871
     - note that there are no inherent maximum number of jumps or number of jump items, but there may be autopilot limits.
   - concern about no way to programmatically reset a mission except to upload a new one
     - **DONE** [MAV_CMD_DO_SET_MISSION_CURRENT - allow mission resetting #1870](https://github.com/mavlink/mavlink/pull/1870) AO Hamish to update [MAV_CMD_DO_SET_MISSION_CURRENT](https://mavlink.io/en/messages/common.html#MAV_CMD_DO_SET_MISSION_CURRENT) proposing reset mission and autocontinue options (or other option if on further thought this isn't good).
