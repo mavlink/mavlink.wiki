@@ -20,7 +20,14 @@ General:
   - Peter asked a question about what to do if you get system/component back as 0 in a response, which would indicate that the remote system has not been updates. I have suggested "report error". The old way is broken; we should all update. 
   - What needs to happen to progress this?
 
+- [MISSION_CHECKSUM](https://mavlink.io/en/messages/development.html#MISSION_CHECKSUM) and [MISSION_CHANGED](https://mavlink.io/en/messages/development.html#MISSION_CHANGED)
+  - Serve very similar purpose. We should remove one and make sure we do implement the other.
+  - Concern about cost of generating checksum : https://github.com/ArduPilot/ardupilot/pull/20834#issuecomment-1217508046 - possible solutions?
+  - Can we get review/thoughts?
+  - More generally can we go through development and have a process for removal. I was thinking WIP should be there with a timestamp. No "development forever".
 
+
+https://github.com/ArduPilot/ardupilot/pull/20834#issuecomment-1217508046
 
 <!--
 
