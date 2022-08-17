@@ -22,6 +22,7 @@ General:
 
 - [MISSION_CHECKSUM](https://mavlink.io/en/messages/development.html#MISSION_CHECKSUM) and [MISSION_CHANGED](https://mavlink.io/en/messages/development.html#MISSION_CHANGED)
   - Serve very similar purpose. We should remove one and make sure we do implement the other.
+    - Removal: https://github.com/mavlink/mavlink/pull/1879
   - Concern about cost of generating checksum : https://github.com/ArduPilot/ardupilot/pull/20834#issuecomment-1217508046 - possible solutions?
   - Can we get review/thoughts?
   - More generally can we go through development and have a process for removal. I was thinking WIP should be there with a timestamp. No "development forever".
