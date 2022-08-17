@@ -27,8 +27,7 @@ General:
   - Can we get review/thoughts?
   - More generally can we go through development and have a process for removal. I was thinking WIP should be there with a timestamp. No "development forever".
 
-
-https://github.com/ArduPilot/ardupilot/pull/20834#issuecomment-1217508046
+- [minimal: try to make component ID less confusing](https://github.com/mavlink/mavlink/pull/1876) - a good idea, OK ?
 
 <!--
 
