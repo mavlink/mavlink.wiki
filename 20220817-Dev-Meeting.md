@@ -12,6 +12,7 @@ General:
   - Note that it does not give a full picture of what a vehicle might be doing of course, because some aspects are implementation dependent. 
     For example, even if something is auto and paused, you don't know what "pause" means to that system - loiter. Similarly, it has COMPLETE state, but PX4 will loiter at this point, while ArduPlane will immediately switch to RTL. So in one case it's also vehicle state, while in the other it is just an FSM state. These FSM states can be used as real states when in mission mode and not otherwise.
 
+- [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875) - make sense?
 
 - [common.xml:TIMESYNC docs and extensions #1878](https://github.com/mavlink/mavlink/pull/1878)
   - Testing some of the discussions that came up in the doc PR [TIMESYNC](https://github.com/mavlink/mavlink-devguide/pull/433) (now paused).
