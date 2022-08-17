@@ -6,6 +6,8 @@ General:
 
 ## Agenda
 
+- Lots of work on Open Drone ID - how to avoid getting surprised next time.
+
 - [common: extend MISSION_CURRENT #1869](https://github.com/mavlink/mavlink/pull/1869) 
   - Extends mission current to allow this to provide all information possibly needed for mission state - total items, mission FSM state, whether the mission is suspended.
   - Should work for plane, arducopter, PX4 because it reflects states independent of implementation.
@@ -27,6 +29,8 @@ General:
   - Concern about cost of generating checksum : https://github.com/ArduPilot/ardupilot/pull/20834#issuecomment-1217508046 - possible solutions?
   - Can we get review/thoughts?
   - More generally can we go through development and have a process for removal. I was thinking WIP should be there with a timestamp. No "development forever".
+
+- [Mission item - document values for autocontinue #1868](https://github.com/mavlink/mavlink/pull/1868) - Julian OK with this. How about you James. Note, autocontinue is not implemented on ArduPilot.
 
 - [minimal: try to make component ID less confusing](https://github.com/mavlink/mavlink/pull/1876) - a good idea, OK ?
 
