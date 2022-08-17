@@ -7,6 +7,7 @@ General:
 ## Agenda
 
 - Lots of work on Open Drone ID - how to avoid getting surprised next time.
+  Can we remove all WIP on the existing set?
 
 - [common: extend MISSION_CURRENT #1869](https://github.com/mavlink/mavlink/pull/1869) 
   - Extends mission current to allow this to provide all information possibly needed for mission state - total items, mission FSM state, whether the mission is suspended.
