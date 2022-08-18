@@ -12,7 +12,7 @@ General:
   - Yes, with caveat that OPEN_DRONE_ID_ARM_STATUS vs using MAV_STATE is discussed.
     - The `OPEN_DRONE_ID_ARM_STATUS` has a reason. This is considered important.
   - AO HamishW to create PR. 
-  - **DONE(( - [common: OpenDroneID messages no longer WIP](https://github.com/mavlink/mavlink/pull/1882#top)
+  - **DONE** - [common: OpenDroneID messages no longer WIP](https://github.com/mavlink/mavlink/pull/1882#top)
 #1882
 
 - [common: extend MISSION_CURRENT #1869](https://github.com/mavlink/mavlink/pull/1869) 
@@ -20,10 +20,11 @@ General:
   - Julian updated name to remove "FSM" which isn't helpful.
   - This can be merged after final review - **DONE**
 
+- [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875)
+  - Need to confirm that this behavior does not break anything - i.e. ArduPilot assumptions are met.
+  - James going to see advice on best person to help. Probably Michael Du Bruel
 
 --- BELOW STILL BEING UPDATED ---
-
-- [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875) - make sense?
 
 - [common.xml:TIMESYNC docs and extensions #1878](https://github.com/mavlink/mavlink/pull/1878)
   - Testing some of the discussions that came up in the doc PR [TIMESYNC](https://github.com/mavlink/mavlink-devguide/pull/433) (now paused).
