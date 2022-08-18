@@ -23,6 +23,7 @@ General:
 - [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875)
   - Need to confirm that this behavior does not break anything - i.e. ArduPilot assumptions are met.
   - James going to see advice on best person to help. Probably Michael Du Bruel
+  - HamishW. INvited Michael here: https://github.com/mavlink/mavlink/pull/1875#issuecomment-1219002936 . PR needs more work.
 
 --- BELOW STILL BEING UPDATED ---
 
