@@ -25,41 +25,28 @@ General:
   - James going to see advice on best person to help. Probably Michael Du Bruel
   - HamishW. INvited Michael here: https://github.com/mavlink/mavlink/pull/1875#issuecomment-1219002936 . PR needs more work.
 
---- BELOW STILL BEING UPDATED ---
-
 - [common.xml:TIMESYNC docs and extensions #1878](https://github.com/mavlink/mavlink/pull/1878)
   - Testing some of the discussions that came up in the doc PR [TIMESYNC](https://github.com/mavlink/mavlink-devguide/pull/433) (now paused).
   - Adds target system and component, and documentation on how this is actually used.
   - This does not work for updated systems against non-updated systems. The cost of updating systems to interwork in some way appears to be more than the cost of updating the systems.
   - AO HamishW to update issue and see if we can get further response: **DONE**: https://github.com/mavlink/mavlink/pull/1878#issuecomment-1219051078
 
-
 - [MISSION_CHECKSUM](https://mavlink.io/en/messages/development.html#MISSION_CHECKSUM) and [MISSION_CHANGED](https://mavlink.io/en/messages/development.html#MISSION_CHANGED)
   - Serve very similar purpose. We should remove one and make sure we do implement the other.
-    - Removal: https://github.com/mavlink/mavlink/pull/1879
-  - Concern about cost of generating checksum : https://github.com/ArduPilot/ardupilot/pull/20834#issuecomment-1217508046 - possible solutions?
-  - Can we get review/thoughts?
-  - More generally can we go through development and have a process for removal. I was thinking WIP should be there with a timestamp. No "development forever".
+  - Concern about cost of generating checksum : https://github.com/ArduPilot/ardupilot/pull/20834#issuecomment-1217508046 
+    - PX4 PR for this does it on the fly as mission comes in. Should be able to cope with any size mission that can normally be coped with.
+    - ArduPilot is higher cost because mission update is done in stack and might have to be done "all at once" - e.g. if mission updated via FTP.
+    - Cant progress this unless we know that ArduPilot can implement it.
+  - AO Removal of MISSION_CHANGED agreed: https://github.com/mavlink/mavlink/pull/1879  - **DONE**
+  - AO JamesP to ask PeterB to test cost of Checksum on ArduPilot. 
+
+These were not covered:
 
 - [Mission item - document values for autocontinue #1868](https://github.com/mavlink/mavlink/pull/1868) - Julian OK with this. How about you James. Note, autocontinue is not implemented on ArduPilot.
 
 - [minimal: try to make component ID less confusing](https://github.com/mavlink/mavlink/pull/1876) - a good idea, OK ?
 
 <!--
-
-- [Mission item - document values for autocontinue #1868](https://github.com/mavlink/mavlink/pull/1868)
-  - in agreement on behaviour of set current and autocontinue - just confusing ourselves.
-  - concerns about jumps - AO hamish to document:
-    - what 0 jumps means
-      - Done in https://github.com/mavlink/mavlink/pull/1871
-    - note that there are no inherent maximum number of jumps or number of jump items, but there may be autopilot limits.
-  - concern about no way to programmatically reset a mission except to upload a new one
-    - **DONE** [MAV_CMD_DO_SET_MISSION_CURRENT - allow mission resetting #1870](https://github.com/mavlink/mavlink/pull/1870) AO Hamish to update [MAV_CMD_DO_SET_MISSION_CURRENT](https://mavlink.io/en/messages/common.html#MAV_CMD_DO_SET_MISSION_CURRENT) proposing reset mission and autocontinue options (or other option if on further thought this isn't good).
-  - Concern about how systems know the mission state - e.g. when mission is complete, how can a system know the reason it is loitering. 
-    - AO Julian to propose [MISSION_CURRENT](https://mavlink.io/en/messages/common.html#MISSION_CURRENT) update to add number of items, and mission state: running, paused, finished. Not started = paused I presume.
-      - IN progress in [common: extend MISSION_CURRENT #1869](https://github.com/mavlink/mavlink/pull/1869)
-
-
 
 - [Yet another effort towards unified gimbal device messages](https://github.com/mavlink/mavlink/issues/1860)
   - Julian will progress.
