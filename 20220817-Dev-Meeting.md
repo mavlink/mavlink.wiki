@@ -6,14 +6,18 @@ General:
 
 ## Agenda
 
-- Lots of work on Open Drone ID - how to avoid getting surprised next time.
-  Can we remove all WIP on the existing set?
+## Notes
+- Open Drone ID - Can we remove all WIP on the existing set?
+  - Yes, with caveat that OPEN_DRONE_ID_ARM_STATUS vs using MAV_STATE is discussed.
+  - AO HamishW to create PR.
 
 - [common: extend MISSION_CURRENT #1869](https://github.com/mavlink/mavlink/pull/1869) 
   - Extends mission current to allow this to provide all information possibly needed for mission state - total items, mission FSM state, whether the mission is suspended.
-  - Should work for plane, arducopter, PX4 because it reflects states independent of implementation.
-  - Note that it does not give a full picture of what a vehicle might be doing of course, because some aspects are implementation dependent. 
-    For example, even if something is auto and paused, you don't know what "pause" means to that system - loiter. Similarly, it has COMPLETE state, but PX4 will loiter at this point, while ArduPlane will immediately switch to RTL. So in one case it's also vehicle state, while in the other it is just an FSM state. These FSM states can be used as real states when in mission mode and not otherwise.
+  - Julian updated name to remove "FSM" which isn't helpful.
+  - This can be merged after final review - **DONE**
+
+
+--- BELOW STILL BEING UPDATED ---
 
 - [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875) - make sense?
 
@@ -64,4 +68,4 @@ Follow ups:
 - AO Hamish - Reserve the MAVLink 1 range - Not done yet.  
 -->
 
-Attendees: ? Hamish, JulianO, JamesP, 
+Attendees: Hamish, JulianO, JamesP, Thomas Debrunner
