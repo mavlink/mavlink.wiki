@@ -30,9 +30,9 @@ General:
 - [common.xml:TIMESYNC docs and extensions #1878](https://github.com/mavlink/mavlink/pull/1878)
   - Testing some of the discussions that came up in the doc PR [TIMESYNC](https://github.com/mavlink/mavlink-devguide/pull/433) (now paused).
   - Adds target system and component, and documentation on how this is actually used.
-    - Timestamps are UNIX Epoch time or time since system boot in nanoseconds. This was never documented before but both ArduPilot and PX4 use time since boot.
-  - Peter asked a question about what to do if you get system/component back as 0 in a response, which would indicate that the remote system has not been updates. I have suggested "report error". The old way is broken; we should all update. 
-  - What needs to happen to progress this?
+  - This does not work for updated systems against non-updated systems. The cost of updating systems to interwork in some way appears to be more than the cost of updating the systems.
+  - AO HamishW to update issue and see if we can get further response: **DONE**: https://github.com/mavlink/mavlink/pull/1878#issuecomment-1219051078
+
 
 - [MISSION_CHECKSUM](https://mavlink.io/en/messages/development.html#MISSION_CHECKSUM) and [MISSION_CHANGED](https://mavlink.io/en/messages/development.html#MISSION_CHANGED)
   - Serve very similar purpose. We should remove one and make sure we do implement the other.
