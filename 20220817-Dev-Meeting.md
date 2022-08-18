@@ -7,9 +7,13 @@ General:
 ## Agenda
 
 ## Notes
+
 - Open Drone ID - Can we remove all WIP on the existing set?
   - Yes, with caveat that OPEN_DRONE_ID_ARM_STATUS vs using MAV_STATE is discussed.
-  - AO HamishW to create PR.
+    - The `OPEN_DRONE_ID_ARM_STATUS` has a reason. This is considered important.
+  - AO HamishW to create PR. 
+  - **DONE(( - [common: OpenDroneID messages no longer WIP](https://github.com/mavlink/mavlink/pull/1882#top)
+#1882
 
 - [common: extend MISSION_CURRENT #1869](https://github.com/mavlink/mavlink/pull/1869) 
   - Extends mission current to allow this to provide all information possibly needed for mission state - total items, mission FSM state, whether the mission is suspended.
