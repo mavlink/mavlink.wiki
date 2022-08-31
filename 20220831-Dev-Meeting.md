@@ -6,14 +6,19 @@ General:
 
 ## Agenda
 
-- [MAV_CMD_DO_SET_MISSION_CURRENT - allow mission resetting](https://github.com/mavlink/mavlink/pull/1870) 
-  - follows on from [common: extend MISSION_CURRENT #1869](https://github.com/mavlink/mavlink/pull/1869) - implementations?
+- [MAV_CMD_DO_SET_MISSION_CURRENT - allow mission resetting](https://github.com/mavlink/mavlink/pull/1870)
+  - AO Hamish Merge.
+
+- [common: extend MISSION_CURRENT #1869](https://github.com/mavlink/mavlink/pull/1869)
+  - JulianO added to PX4 list to implement
+
+- [common.xml:TIMESYNC docs and extensions #1878](https://github.com/mavlink/mavlink/pull/1878)
+  - AO Hamish Merge (approved ArduPilot)
+
 
 - [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875)
   - FYI still in discussion - not sure what ardupilot does. WickedShell to comment tomorrow. 
 
-- [common.xml:TIMESYNC docs and extensions #1878](https://github.com/mavlink/mavlink/pull/1878)
-  - Needs confirmation ArduPilot.
 
 - [MISSION_CHECKSUM](https://mavlink.io/en/messages/development.html#MISSION_CHECKSUM)
   - AO JamesP to ask PeterB to test cost of Checksum on ArduPilot. 
