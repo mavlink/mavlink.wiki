@@ -6,6 +6,9 @@ General:
 
 ## Notes
 
+- [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875)
+  - Broadly OK.
+
 - FYI merged 
   - docs updates for [Update Open Drone ID documentation #477](https://github.com/mavlink/mavlink-devguide/pull/477)
   - MAV_CMD_DO_SET_MISSION_CURRENT - allow mission resetting](https://github.com/mavlink/mavlink/pull/1870)
@@ -17,8 +20,6 @@ Follow up
 - [MISSION_CHECKSUM](https://mavlink.io/en/messages/development.html#MISSION_CHECKSUM)
   - AO JamesP to ask PeterB to test cost of Checksum on ArduPilot. 
 
-- [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875)
-  - FYI still in discussion - not sure what ardupilot does. WickedShell to comment tomorrow. 
 
 - [Mission item - document values for autocontinue #1868](https://github.com/mavlink/mavlink/pull/1868)
   - Brief discussion - not supported on ArduPilot. Supported on PX4 but not exposed in QGC.
