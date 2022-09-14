@@ -7,7 +7,12 @@ General:
 ## Notes
 
 - [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875)
-  - Broadly OK.
+  - Discussed options to tidy this
+
+- Discussion of high latency messages integration
+
+## Not Covered
+
 
 - [Jump commands - can only be used in missions #1871](https://github.com/mavlink/mavlink/pull/1871)
 
@@ -41,4 +46,4 @@ Follow ups:
 - AO Hamish - Reserve the MAVLink 1 range - Not done yet.  
 -->
 
-Attendees: ? Hamish, JulianO, JamesP, Thomas Debrunner
+Attendees:  Hamish, Roman, Bradly M
