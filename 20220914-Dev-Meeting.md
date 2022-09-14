@@ -9,6 +9,8 @@ General:
 - [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875)
   - Broadly OK.
 
+- [Jump commands - can only be used in missions #1871](https://github.com/mavlink/mavlink/pull/1871)
+
 - FYI merged 
   - docs updates for [Update Open Drone ID documentation #477](https://github.com/mavlink/mavlink-devguide/pull/477)
   - MAV_CMD_DO_SET_MISSION_CURRENT - allow mission resetting](https://github.com/mavlink/mavlink/pull/1870)
