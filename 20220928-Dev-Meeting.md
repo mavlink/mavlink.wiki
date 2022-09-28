@@ -5,6 +5,7 @@ General:
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
 - [MOTOR_INFO message #1895](https://github.com/mavlink/mavlink/pull/1895) - asset tracking?
+- [MAV_CMD_COMPONENT_ARM_DISARM - support for prearm #1896](https://github.com/mavlink/mavlink/pull/1896)
 - [HIL message support for airflow sensor #1893](https://github.com/mavlink/mavlink/pull/1893) - does this make sense?
 - [Support a return to default speed for DO_CHANGE_SPEED #1890](https://github.com/mavlink/mavlink/pull/1890) - All OK? Better way?
 - [DISCUSS: MAV_FRAME_BODY_ to MAV_FRAME_MAV_ #1737](https://github.com/mavlink/mavlink/pull/1737) - BODY to UXV, LOCAL to HOME? Others?
