@@ -7,6 +7,8 @@ General:
 - [MOTOR_INFO message #1895](https://github.com/mavlink/mavlink/pull/1895) - value?
 - [HIL message support for airflow sensor #1893](https://github.com/mavlink/mavlink/pull/1893) - does this make sense?
 - [Support a return to default speed for DO_CHANGE_SPEED #1890](https://github.com/mavlink/mavlink/pull/1890) - All OK? Better way?
+- [DISCUSS: MAV_FRAME_BODY_ to MAV_FRAME_MAV_ #1737](https://github.com/mavlink/mavlink/pull/1737) - BODY to UXV, LOCAL to HOME? Others?
+
 
 
 <!-- 
