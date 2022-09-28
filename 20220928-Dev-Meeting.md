@@ -5,8 +5,9 @@ General:
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
 - [MOTOR_INFO message #1895](https://github.com/mavlink/mavlink/pull/1895) - value?
-
 - [HIL message support for airflow sensor #1893](https://github.com/mavlink/mavlink/pull/1893) - does this make sense?
+- [Support a return to default speed for DO_CHANGE_SPEED #1890](https://github.com/mavlink/mavlink/pull/1890) - All OK? Better way?
+
 
 <!-- 
 - [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875)
