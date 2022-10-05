@@ -4,6 +4,16 @@ General:
 
 ## Agenda
 
+- Mission_CHECKSUM - update 
+  - Checksum can't work across flight stacks as ArduPilot does not store all params (so if there is an param set in GCS but not stored the values will not match).
+  - FYI we could fix this by making autopilot reject any MAV_CMD with params that have any value other than the default for unsupported params. But that might costly. 
+  - Upshot does not need to be a checksum.
+  - Current plan in https://github.com/ArduPilot/ardupilot/pull/20834#issuecomment-1267918001
+    - unique ID generated as mission is loaded. The ID is opaque to the GCS. This will effectively be a checksum, but not useable as one from GCS point of view.
+    - UID is returned in the MISSION_ACK (extended with new field). This tells GCS that its mission was uploaded and what the ID is.
+    - UID is streamed as additional field to MISSION_CURRENT. 
+    - Less flash used. No additional message. GCS knows the current value. 
+
 - [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875)
   - Discussed options to tidy this
 - [MAV_CMD_BATTERY_RESET move to common #1897](https://github.com/mavlink/mavlink/pull/1897) - any interest?
