@@ -4,6 +4,8 @@ General:
 
 ## Agenda
 
+- [add vendor specs for cubepilot](https://github.com/mavlink/mavlink/pull/1901#top) - how can we encourage them to use standard messages/commands.
+#1901
 - Mission_CHECKSUM - update 
   - Checksum can't work across flight stacks as ArduPilot does not store all params (so if there is an param set in GCS but not stored the values will not match).
   - FYI we could fix this by making autopilot reject any MAV_CMD with params that have any value other than the default for unsupported params. But that might costly. 
