@@ -4,6 +4,7 @@ General:
 
 ## Agenda
 
+- [Airspeed message: update #1900](https://github.com/mavlink/mavlink/pull/1900) - last minute comments?
 - [add vendor specs for cubepilot](https://github.com/mavlink/mavlink/pull/1901#top) - how can we encourage them to use standard messages/commands.
 #1901
 - Mission_CHECKSUM - update 
