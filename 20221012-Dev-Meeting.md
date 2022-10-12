@@ -22,6 +22,14 @@ General:
   - Discussed options to tidy this
 - [MAV_CMD_BATTERY_RESET move to common #1897](https://github.com/mavlink/mavlink/pull/1897) - any interest?
 
+- [RFC 0018 - Improved Battery Status Reporting #19](https://github.com/mavlink/rfcs/pull/19) - quick update
+
+- MAVLink 2.1 a'la tridge: https://github.com/mavlink/rfcs/pull/20
+
+
+
+
+
 <!--
 
 - [MOTOR_INFO message #1895](https://github.com/mavlink/mavlink/pull/1895) - asset tracking?
