@@ -2,12 +2,20 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
+## Notes
 
 - [Winch extended support #1899](https://github.com/mavlink/mavlink/pull/1899) - intent to merge.
 - [Airspeed message: update #1900](https://github.com/mavlink/mavlink/pull/1900) - last minute comments?
-- [add vendor specs for cubepilot](https://github.com/mavlink/mavlink/pull/1901#top) - how can we encourage them to use standard messages/commands.
-#1901
+  - Discussion around CAS or IAS being sent. 
+  - Discussion around whether the active/healthy flag information should be otherwise supplied.
+  - Auturgy to think about it a little more and comment.
+
+- [add vendor specs for cubepilot #1901](https://github.com/mavlink/mavlink/pull/1901) 
+  - Not happy about this - it's lazy. 
+  - MAVLink can't stop autopilots accepting this stuff, so we need to be more rigorous about stopping it getting into dialects in the first place.
+
+## Agenda
+
 - Mission_CHECKSUM - update 
   - Checksum can't work across flight stacks as ArduPilot does not store all params (so if there is an param set in GCS but not stored the values will not match).
   - FYI we could fix this by making autopilot reject any MAV_CMD with params that have any value other than the default for unsupported params. But that might costly. 
@@ -75,4 +83,4 @@ Follow ups:
 - AO Hamish - Reserve the MAVLink 1 range - Not done yet.  
 -->
 
-Attendees:  Hamish, JulianO, ThomasDb, JamesP
+Attendees:  Hamish, ThomasDb, JamesP, Yuri K
