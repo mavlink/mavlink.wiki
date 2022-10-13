@@ -76,4 +76,4 @@ Follow ups:
 - AO Hamish - Reserve the MAVLink 1 range - Not done yet.  
 -->
 
-Attendees:  Hamish, ThomasDb, JamesP, Yuri K
+Attendees:  ?Hamish, ThomasDb, JamesP, Yuri K
