@@ -22,22 +22,28 @@ General:
   - Not happy about this - it's lazy. 
   - MAVLink can't stop autopilots accepting this stuff, so we need to be more rigorous about stopping it getting into dialects in the first place.
 
-## Agenda
-
-- Mission_CHECKSUM - update 
-  - Checksum can't work across flight stacks as ArduPilot does not store all params (so if there is an param set in GCS but not stored the values will not match).
-  - FYI we could fix this by making autopilot reject any MAV_CMD with params that have any value other than the default for unsupported params. But that might costly. 
-  - Upshot does not need to be a checksum.
-  - Current plan in https://github.com/ArduPilot/ardupilot/pull/20834#issuecomment-1267918001
-    - unique ID generated as mission is loaded. The ID is opaque to the GCS. This will effectively be a checksum, but not useable as one from GCS point of view.
-    - UID is returned in the MISSION_ACK (extended with new field). This tells GCS that its mission was uploaded and what the ID is.
-    - UID is streamed as additional field to MISSION_CURRENT. 
+- Mission_CHECKSUM - provide update on design as checksum can't work (cannot match if generated on GCS and flight stack in Ardupilot).  Last issues is support for streaming the geofence/rally point part.
+  - Updated plan 13/10/2022
+    - unique ID for part of plan generated as mission/geofence/rally point is loaded. The ID is opaque to the GCS. This will effectively be a checksum, but not useable as one from GCS point of view.
+    - UID is returned in the MISSION_ACK (extended with new field). This tells GCS that its mission (or other plan) was uploaded and what the ID is.
+    - MISSION_CURRENT is extended with uid field and type field. It is emitted on part of plan changing, and streamed with the UID/type changing in cycle.
     - Less flash used. No additional message. GCS knows the current value. 
 
+- [MAV_CMD_BATTERY_RESET move to common #1897](https://github.com/mavlink/mavlink/pull/1897)
+  - Thomas "it works for ardupilot, would probably work for PX4 unchanged". "PX4 work on fuel systems has just started"
+  - No need for it to move right now but no objection.
+  - Hamish would rather wait and see. 
+
+
+## Agenda
 
 
 
-- [MAV_CMD_BATTERY_RESET move to common #1897](https://github.com/mavlink/mavlink/pull/1897) - any interest?
+
+
+
+
+
 
 - [RFC 0018 - Improved Battery Status Reporting #19](https://github.com/mavlink/rfcs/pull/19) - quick update
 
