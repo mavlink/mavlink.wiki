@@ -4,6 +4,11 @@ General:
 
 ## Notes
 
+- [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875)
+  - Concerns this is complicated and error prone - justifiable case for new message.
+  - AO Auturgy to propose what he'd like to see in a new message.
+  - HW: Added discussion to issue here: https://github.com/mavlink/mavlink/pull/1875#issuecomment-1276865634
+
 - [Winch extended support #1899](https://github.com/mavlink/mavlink/pull/1899) - intent to merge.
 - [Airspeed message: update #1900](https://github.com/mavlink/mavlink/pull/1900) - last minute comments?
   - Discussion around CAS or IAS being sent. 
@@ -26,8 +31,9 @@ General:
     - UID is streamed as additional field to MISSION_CURRENT. 
     - Less flash used. No additional message. GCS knows the current value. 
 
-- [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875)
-  - Discussed options to tidy this
+
+
+
 - [MAV_CMD_BATTERY_RESET move to common #1897](https://github.com/mavlink/mavlink/pull/1897) - any interest?
 
 - [RFC 0018 - Improved Battery Status Reporting #19](https://github.com/mavlink/rfcs/pull/19) - quick update
