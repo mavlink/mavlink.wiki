@@ -32,7 +32,7 @@ General:
 - [MAV_CMD_BATTERY_RESET move to common #1897](https://github.com/mavlink/mavlink/pull/1897)
   - Thomas "it works for ardupilot, would probably work for PX4 unchanged". "PX4 work on fuel systems has just started"
   - No need for it to move right now but no objection.
-  - Hamish would rather wait and see. 
+  - Hamish would rather wait and see. Closing because it can't be common unless there is a commitment to implement in PX4.
 
 
 ## Agenda
