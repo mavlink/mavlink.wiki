@@ -4,6 +4,12 @@ General:
 
 ## Notes
 
+- [MAVLink 2.1 a'la tridge](https://github.com/mavlink/rfcs/pull/20)
+  - Sounds awesome. Doesn't conflict with other ideas around this.
+  - ThomasDb agreed to review and see if he can find holes.
+  - JamesP points out the intent was to prototype first. May be some issues to iron out.
+  - Lots of other discussions about touch points with web technologies that do not impact the proposal.
+  
 - [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875)
   - Concerns this is complicated and error prone - justifiable case for new message.
   - AO Auturgy to propose what he'd like to see in a new message.
@@ -35,6 +41,7 @@ General:
   - Hamish would rather wait and see. Closing because it can't be common unless there is a commitment to implement in PX4.
 
 
+
 ## Agenda
 
 
@@ -47,7 +54,7 @@ General:
 
 - [RFC 0018 - Improved Battery Status Reporting #19](https://github.com/mavlink/rfcs/pull/19) - quick update
 
-- MAVLink 2.1 a'la tridge: https://github.com/mavlink/rfcs/pull/20
+
 
 
 
