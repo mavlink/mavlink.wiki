@@ -9,7 +9,10 @@ General:
   - AO Auturgy to propose what he'd like to see in a new message.
   - HW: Added discussion to issue here: https://github.com/mavlink/mavlink/pull/1875#issuecomment-1276865634
 
-- [Winch extended support #1899](https://github.com/mavlink/mavlink/pull/1899) - intent to merge.
+- [Winch extended support #1899](https://github.com/mavlink/mavlink/pull/1899)
+  - Hardware unclear - could be a winch with multiple controlable releases, in which case perhaps should be managed by a gripper message. Could be something else.
+  - AO Auturgy to follow up with Randy to review.
+  - HW - add request for clarification: https://github.com/mavlink/mavlink/pull/1899
 - [Airspeed message: update #1900](https://github.com/mavlink/mavlink/pull/1900) - last minute comments?
   - Discussion around CAS or IAS being sent. 
   - Discussion around whether the active/healthy flag information should be otherwise supplied.
