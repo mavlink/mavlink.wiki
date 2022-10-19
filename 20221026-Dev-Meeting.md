@@ -4,15 +4,14 @@ General:
 
 ## Agenda
 
+- [HIL message support for airflow sensor #1893](https://github.com/mavlink/mavlink/pull/1893) - new message actually probably makes sense, but can we make this selectable/optional if not everyone uses it for simulation.
+
 - Development.xml 
   - Need to be able to break messages in there - ending up in releases or being used for design.
   - Development can't be default setting for flight stack
   - propose add WIP with time to each message, and review/flush them after 2 months if not clear timeframe for implementation provided.
   - At that point they move into common, autopilot dialect, or get deleted. No clingons.
   - Ditto WIP.
-
-
-
 
 <!--
 
