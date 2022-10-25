@@ -7,6 +7,7 @@ General:
 - [Add note about endianness in serialisation #491](https://github.com/mavlink/mavlink-devguide/pull/491#top) - is this correct?
 
 - [HIL message support for airflow sensor #1893](https://github.com/mavlink/mavlink/pull/1893) - new message actually probably makes sense, but can we make this selectable/optional if not everyone uses it for simulation.
+  - e.g. `PX4_HIL.xml` or `simulator.xml`. Depends a bit on whether they are usefully common (in the old sense), or an antipattern.
 
 - Development.xml 
   - Need to be able to break messages in there - ending up in releases or being used for design.
