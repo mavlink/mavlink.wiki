@@ -9,6 +9,10 @@ General:
 - [HIL message support for airflow sensor #1893](https://github.com/mavlink/mavlink/pull/1893) - new message actually probably makes sense, but can we make this selectable/optional if not everyone uses it for simulation.
   - e.g. `PX4_HIL.xml` or `simulator.xml`. Depends a bit on whether they are usefully common (in the old sense), or an antipattern.
 
+- [Airspeed message: update #1900](https://github.com/mavlink/mavlink/pull/1900) - last minute comments?
+  - CAS being sent. Can this go in now?
+  - How is data to be used?
+
 - Development.xml 
   - Need to be able to break messages in there - ending up in releases or being used for design.
   - Development can't be default setting for flight stack
@@ -33,10 +37,7 @@ General:
   - Hardware unclear - could be a winch with multiple controlable releases, in which case perhaps should be managed by a gripper message. Could be something else.
   - AO Auturgy to follow up with Randy to review.
   - HW - add request for clarification: https://github.com/mavlink/mavlink/pull/1899
-- [Airspeed message: update #1900](https://github.com/mavlink/mavlink/pull/1900) - last minute comments?
-  - Discussion around CAS or IAS being sent. 
-  - Discussion around whether the active/healthy flag information should be otherwise supplied.
-  - Auturgy to think about it a little more and comment.
+
 
 - [add vendor specs for cubepilot #1901](https://github.com/mavlink/mavlink/pull/1901) 
   - Not happy about this - it's lazy. 
