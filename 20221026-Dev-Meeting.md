@@ -25,6 +25,8 @@ General:
   - At that point they move into common, autopilot dialect, or get deleted. No clingons.
   - Ditto WIP.
 
+- Disentangle long running commands? https://github.com/PX4/PX4-Autopilot/pull/20331#discussion_r1005095865
+
 <!--
 
 - [MAVLink 2.1 a'la tridge](https://github.com/mavlink/rfcs/pull/20)
