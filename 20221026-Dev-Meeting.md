@@ -27,6 +27,9 @@ General:
 
 - Disentangle long running commands? https://github.com/PX4/PX4-Autopilot/pull/20331#discussion_r1005095865
 
+- [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875)
+  - AO Auturgy to propose what he'd like to see in a new message.
+
 <!--
 
 - [MAVLink 2.1 a'la tridge](https://github.com/mavlink/rfcs/pull/20)
@@ -35,14 +38,6 @@ General:
   - JamesP points out the intent was to prototype first. May be some issues to iron out.
   - Lots of other discussions about touch points with web technologies that do not impact the proposal.
   
-- [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875)
-  - Concerns this is complicated and error prone - justifiable case for new message.
-  - AO Auturgy to propose what he'd like to see in a new message.
-  - HW: Added discussion to issue here: https://github.com/mavlink/mavlink/pull/1875#issuecomment-1276865634
-
-
-
-
 - [add vendor specs for cubepilot #1901](https://github.com/mavlink/mavlink/pull/1901) 
   - Not happy about this - it's lazy. 
   - MAVLink can't stop autopilots accepting this stuff, so we need to be more rigorous about stopping it getting into dialects in the first place.
