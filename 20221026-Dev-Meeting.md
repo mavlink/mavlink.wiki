@@ -4,6 +4,11 @@ General:
 
 ## Agenda
 
+- [Winch extended support #1899](https://github.com/mavlink/mavlink/pull/1899)
+  - More info provided. IMO it is a gripper - it is separate functionality grafted to same hardware.
+  - That said, I do think gripper should have release functionality for a mechanised hook, if only so it can report the state of the winch as locked or unlocked (grippers to not report state). But not until we have a stakeholder who can test it.
+    Anyone can use a gripper now for this purpose if they want.
+
 - [Add note about endianness in serialisation #491](https://github.com/mavlink/mavlink-devguide/pull/491#top) - is this correct?
 
 - [HIL message support for airflow sensor #1893](https://github.com/mavlink/mavlink/pull/1893) - new message actually probably makes sense, but can we make this selectable/optional if not everyone uses it for simulation.
@@ -33,10 +38,7 @@ General:
   - AO Auturgy to propose what he'd like to see in a new message.
   - HW: Added discussion to issue here: https://github.com/mavlink/mavlink/pull/1875#issuecomment-1276865634
 
-- [Winch extended support #1899](https://github.com/mavlink/mavlink/pull/1899)
-  - Hardware unclear - could be a winch with multiple controlable releases, in which case perhaps should be managed by a gripper message. Could be something else.
-  - AO Auturgy to follow up with Randy to review.
-  - HW - add request for clarification: https://github.com/mavlink/mavlink/pull/1899
+
 
 
 - [add vendor specs for cubepilot #1901](https://github.com/mavlink/mavlink/pull/1901) 
