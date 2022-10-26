@@ -2,12 +2,15 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
+## Notes
 
 - [Winch extended support #1899](https://github.com/mavlink/mavlink/pull/1899)
-  - More info provided. IMO it is a gripper - it is separate functionality grafted to same hardware.
-  - That said, I do think gripper should have release functionality for a mechanised hook, if only so it can report the state of the winch as locked or unlocked (grippers to not report state). But not until we have a stakeholder who can test it.
-    Anyone can use a gripper now for this purpose if they want.
+  - This particular case is a gripper - it is separate functionality grafted to same hardware.
+  - Were it integrated with normal winch behaviour then it could be done either as a gripper or as an integrated instruction.
+  - We'd take proposals on that if there is a stakeholder that has a hook like that.
+  - AO HamishW to update the issue
+
+TBD
 
 - [Add note about endianness in serialisation #491](https://github.com/mavlink/mavlink-devguide/pull/491#top) - is this correct?
 
