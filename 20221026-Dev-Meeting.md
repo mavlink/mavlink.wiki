@@ -30,6 +30,9 @@ General:
 - [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875)
   - AO Auturgy to propose what he'd like to see in a new message.
 
+- Remove capacity remaining? https://github.com/dronecan/DSDL/pull/7#discussion_r1000957711
+
+
 <!--
 
 - [MAVLink 2.1 a'la tridge](https://github.com/mavlink/rfcs/pull/20)
