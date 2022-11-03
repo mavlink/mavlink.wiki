@@ -6,6 +6,7 @@ General:
 
 - [Common should depend on standard and not visa versa #1905](https://github.com/mavlink/mavlink/pull/1905)
 - [Camera Protocol v2 - Remove WIP tracking #1909](https://github.com/mavlink/mavlink/pull/1909)
+- [Lat lon field for sim_state should be int32_t #979](https://github.com/mavlink/mavlink/issues/979#top)
 
 
 <!--
