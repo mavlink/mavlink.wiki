@@ -5,11 +5,12 @@ General:
 ## Agenda
 
 - [For discussion: changes to standard flight modes #1915](https://github.com/mavlink/mavlink/pull/1915)
-
 - [Lat lon field for sim_state should be int32_t #979](https://github.com/mavlink/mavlink/issues/979#top)
+- component metadata dialect ranges - are there alternatives?
+
 
 - [Common should depend on standard and not visa versa #1905](https://github.com/mavlink/mavlink/pull/1905) - FYI merged, and also live in PX4.
-- [Camera Protocol v2 - Remove WIP tracking #1909](https://github.com/mavlink/mavlink/pull/1909) - merged.
+- [Camera Protocol v2 - Remove WIP tracking #1909](https://github.com/mavlink/mavlink/pull/1909) - FYI merged.
 
 
 <!--
