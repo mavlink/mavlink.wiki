@@ -2,58 +2,39 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
+## Notes
+
+- [Component metadata - frames](https://github.com/mavlink/mavlink/pull/1908#issuecomment-1309541967)
+  - Doesn't make sense to carry metadata in firmware for ardupilot because the required data is not firmware specific
+  - The required UI is "more than just metadata" - on ArduPilot some frames require rebooting to enable hidden parameters as part of the firmware setup. That would require custom coding in QGC irrespetive of the metadata.
+  - In summary, while desirable, it isn't possible to create a generic airframe setup UI for the current flight stacks interacting with MAVLink, let alone other "unknown stacks".
 
 - [For discussion: changes to standard flight modes #1915](https://github.com/mavlink/mavlink/pull/1915)
+  - Agreed advanced flag as hint to UI
+  - Much discussion around having info about indented mode alongside current mode - use is not intuitive. Engineers present agree it is a pragmatic solution to problem.
+  - AO Beat to update PR, hamis to update RFC.
+
 - [Lat lon field for sim_state should be int32_t #979](https://github.com/mavlink/mavlink/issues/979#top)
-- component metadata dialect ranges - are there alternatives?
+  - Not used by PX4.
+  - Pros and cons on either solution. Final thinking was that least complicated change is to update the one in common.xml to have two new fiels.
+  - AO HamishW
 
 
+
+FYI only
 - [Common should depend on standard and not visa versa #1905](https://github.com/mavlink/mavlink/pull/1905) - FYI merged, and also live in PX4.
 - [Camera Protocol v2 - Remove WIP tracking #1909](https://github.com/mavlink/mavlink/pull/1909) - FYI merged.
 
+Did not discuss.
+- component metadata dialect ranges - are there alternatives?
+- [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875)
+- [Airspeed message: update #1900](https://github.com/mavlink/mavlink/pull/1900)
+- BATTERY_STATUS_V2 
+  - In development.xml
+- General discussion on how to manage change better in wip and development.xml.
+  - Last action was AO Hamish to see if https://github.com/Auterion/ras-a-testing-suite can be adjusted to perform some generic testing.
 
 <!--
-- [Winch extended support #1899](https://github.com/mavlink/mavlink/pull/1899)
-  - This particular case is a gripper - it is separate functionality grafted to same hardware.
-  - Were it integrated with normal winch behaviour then it could be done either as a gripper or as an integrated instruction.
-  - We'd take proposals on that if there is a stakeholder that has a hook like that.
-  - AO HamishW to update the issue
-
-- [Add note about endianness in serialisation #491](https://github.com/mavlink/mavlink-devguide/pull/491#top)
-  - Very few systems are endian, so this note probably doesn't need to say as much.
-  - AO HamishW to cut it down to just mention the over the wire endianness.
-
-- [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875)
-  - AO Auturgy to take to the ArduPilot devcall.
-
-- [Airspeed message: update #1900](https://github.com/mavlink/mavlink/pull/1900)
-  - How is data to be used? If this is always for display then perhaps should be CAS and not include the pressure info.
-    If this is for something else then we need to understand what that is to know what the values should be.
-  - AO JamesP to query.
-
-- [HIL message support for airflow sensor #1893](https://github.com/mavlink/mavlink/pull/1893)
-  - It would be nice to separate the HIL messages into their own dialect file.
-  - General problem still exists that this makes standardization less likely.
-  - Unless we have a px4.xml this would still have to be pulled into common.
-  - No AO at this time.
-
-- BATTERY_STATUS_V2 
-  - Remove capacity remaining? https://github.com/dronecan/DSDL/pull/7#discussion_r1000957711
-    - No. A power monitor based battery would then have no way to indicate full battery without being forced to send the smart battery info. We don't want that to be a requirement.
-  - How to handle battery slots requirement
-    - Not a requirement without a clear stakeholder and use case. We don't have that.
-    - But we think it could be done as a field on SMART_BATTERY_INFO if needed. 
-    - Do nothing for now.
-  - Interesting discussion on how to manage multi-battery systems.
-    - PX4 just uses lowest battery voltage to trigger warning. Simplistic.
-    - ArduPilot supports a battery function to indicate that subsequent ids are "synthesized sum" - so batteries are assumed to be in parallel, but if you see this particular function, the following batter ids are treated as "in series". 
-    - PX4 might do this with something like component information IMO.
-
-- General discussion on how to manage change better in wip and development.xml.
-  - Not much concrete other than "yes, we need to purge it from common"
-  - Let's do investigation and see if we can establish some "standard" stuff.
-  - AO Hamish to see if https://github.com/Auterion/ras-a-testing-suite can be adjusted to perform some generic testing.
 
 - Disentangle long running commands? https://github.com/PX4/PX4-Autopilot/pull/20331#discussion_r1005095865
   - Discussed a bit as part of above.
@@ -111,4 +92,4 @@ Follow ups:
 - AO Hamish - Reserve the MAVLink 1 range - Not done yet.  
 -->
 
-Attendees:  ?Hamish, ThomasDb, JamesP, JulianO
+Attendees:  Hamish, BeatK, JamesP, JulianO
