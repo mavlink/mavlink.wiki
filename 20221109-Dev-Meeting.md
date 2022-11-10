@@ -17,7 +17,7 @@ General:
 - [Lat lon field for sim_state should be int32_t #979](https://github.com/mavlink/mavlink/issues/979#top)
   - Not used by PX4.
   - Pros and cons on either solution. Final thinking was that least complicated change is to update the one in common.xml to have two new fiels.
-  - AO HamishW
+  - AO HamishW to create PR - done in https://github.com/mavlink/mavlink/issues/979
 
 
 
