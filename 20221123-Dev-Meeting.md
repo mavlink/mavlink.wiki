@@ -5,6 +5,7 @@ General:
 ## Agenda
 
 - [Proposal for fast yet simple and fully mavlink conform parameter upload #1918](https://github.com/mavlink/mavlink/issues/1918)
+- [Clarifying Euler angle axis order #1917](https://github.com/mavlink/mavlink/pull/1917)
 
 
 <!-- Last week stuff to review
