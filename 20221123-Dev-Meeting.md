@@ -7,7 +7,7 @@ General:
 - [Proposal for fast yet simple and fully mavlink conform parameter upload #1918](https://github.com/mavlink/mavlink/issues/1918)
 - [Clarifying Euler angle axis order #1917](https://github.com/mavlink/mavlink/pull/1917)
 - [MANUAL_CONTROL: Redefine the use of z (throttle) to be independent to vehicle's thrust direction #1922](https://github.com/mavlink/mavlink/pull/1922)
-
+- [Airspeed message: update #1900](https://github.com/mavlink/mavlink/pull/1900) - had a chance to discuss? 
 
 <!-- Last week stuff to review
 
@@ -35,7 +35,6 @@ FYI only
 Did not discuss.
 - component metadata dialect ranges - are there alternatives?
 - [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875)
-- [Airspeed message: update #1900](https://github.com/mavlink/mavlink/pull/1900)
 - BATTERY_STATUS_V2 
   - In development.xml
 - General discussion on how to manage change better in wip and development.xml.
