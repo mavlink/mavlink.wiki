@@ -2,6 +2,13 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
+## Notes
+
+- From Beat: Can we include all.xml in QGC? 
+  - As long as we don't end up with development.xml in releases:
+  - AO Julian create mechanism. Done: [message_definitions: add all_with_development.xml #1924](https://github.com/mavlink/mavlink/pull/1924)
+
+
 ## Agenda
 
 - [Proposal for fast yet simple and fully mavlink conform parameter upload #1918](https://github.com/mavlink/mavlink/issues/1918)
