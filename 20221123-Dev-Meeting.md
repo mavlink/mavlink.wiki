@@ -46,7 +46,7 @@ General:
     - MAVFTP seems a big burden to put on component developers.
     - If we use MAVFTP we still have to keep parameter protocol and extended param protocol
     - This gives us a path to a compatible parameter protocol combining all the others, eventually dropping the fragmentation.
-  - AO let Ollie et al know.    
+  - AO let Ollie et al know, close issue.
 
 - [changes to standard flight modes #1915](https://github.com/mavlink/mavlink/pull/1915)
   - Discuss the base_mode case - OK with removing. Only an issue if we ever remove this from HEARTBEAT. At that point many bigger changes would be happening.
