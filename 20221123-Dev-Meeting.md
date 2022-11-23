@@ -12,29 +12,16 @@ General:
 - [changes to standard flight modes #1915](https://github.com/mavlink/mavlink/pull/1915)
   - open questions.
 
-<!-- Last week stuff to review
-
-- [Component metadata - frames](https://github.com/mavlink/mavlink/pull/1908#issuecomment-1309541967)
-  - Doesn't make sense to carry metadata in firmware for ardupilot because the required data is not firmware specific
-  - The required UI is "more than just metadata" - on ArduPilot some frames require rebooting to enable hidden parameters as part of the firmware setup. That would require custom coding in QGC irrespetive of the metadata.
-  - In summary, while desirable, it isn't possible to create a generic airframe setup UI for the current flight stacks interacting with MAVLink, let alone other "unknown stacks".
-
-
-
-- [Lat lon field for sim_state should be int32_t #979](https://github.com/mavlink/mavlink/issues/979#top)
-  - Not used by PX4.
-  - Pros and cons on either solution. Final thinking was that least complicated change is to update the one in common.xml to have two new fiels.
-  - AO HamishW to create PR - done in https://github.com/mavlink/mavlink/issues/979
-
-
+<!--
+- [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875)
 
 FYI only
 - [Common should depend on standard and not visa versa #1905](https://github.com/mavlink/mavlink/pull/1905) - FYI merged, and also live in PX4.
-- [Camera Protocol v2 - Remove WIP tracking #1909](https://github.com/mavlink/mavlink/pull/1909) - FYI merged.
+
 
 Did not discuss.
 - component metadata dialect ranges - are there alternatives?
-- [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875)
+
 - BATTERY_STATUS_V2 
   - In development.xml
 - General discussion on how to manage change better in wip and development.xml.
@@ -49,7 +36,6 @@ Did not discuss.
   - Yes, needs to be no longer WIP if there are implementations.
 
 -->
-
 <!--
 
 - [MAVLink 2.1 a'la tridge](https://github.com/mavlink/rfcs/pull/20)
@@ -76,7 +62,6 @@ Did not discuss.
 
 - [RFC 0018 - Improved Battery Status Reporting #19](https://github.com/mavlink/rfcs/pull/19) - quick update
 -->
-
 <!--
 
 Follow ups - Not done.
