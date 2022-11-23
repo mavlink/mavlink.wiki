@@ -8,6 +8,7 @@ General:
 - [Clarifying Euler angle axis order #1917](https://github.com/mavlink/mavlink/pull/1917)
 - [MANUAL_CONTROL: Redefine the use of z (throttle) to be independent to vehicle's thrust direction #1922](https://github.com/mavlink/mavlink/pull/1922)
 - [Airspeed message: update #1900](https://github.com/mavlink/mavlink/pull/1900) - had a chance to discuss? 
+- [component_information_basics: add serial number #1788](https://github.com/mavlink/mavlink/pull/1788) - get it in.
 
 <!-- Last week stuff to review
 
