@@ -9,6 +9,8 @@ General:
 - [MANUAL_CONTROL: Redefine the use of z (throttle) to be independent to vehicle's thrust direction #1922](https://github.com/mavlink/mavlink/pull/1922)
 - [Airspeed message: update #1900](https://github.com/mavlink/mavlink/pull/1900) - had a chance to discuss? 
 - [component_information_basics: add serial number #1788](https://github.com/mavlink/mavlink/pull/1788) - get it in.
+- [changes to standard flight modes #1915](https://github.com/mavlink/mavlink/pull/1915)
+  - open questions.
 
 <!-- Last week stuff to review
 
@@ -17,10 +19,7 @@ General:
   - The required UI is "more than just metadata" - on ArduPilot some frames require rebooting to enable hidden parameters as part of the firmware setup. That would require custom coding in QGC irrespetive of the metadata.
   - In summary, while desirable, it isn't possible to create a generic airframe setup UI for the current flight stacks interacting with MAVLink, let alone other "unknown stacks".
 
-- [For discussion: changes to standard flight modes #1915](https://github.com/mavlink/mavlink/pull/1915)
-  - Agreed advanced flag as hint to UI
-  - Much discussion around having info about indented mode alongside current mode - use is not intuitive. Engineers present agree it is a pragmatic solution to problem.
-  - AO Beat to update PR, hamis to update RFC.
+
 
 - [Lat lon field for sim_state should be int32_t #979](https://github.com/mavlink/mavlink/issues/979#top)
   - Not used by PX4.
