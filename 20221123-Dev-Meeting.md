@@ -8,11 +8,15 @@ General:
   - As long as we don't end up with development.xml in releases:
   - AO Julian create mechanism. Done: [message_definitions: add all_with_development.xml #1924](https://github.com/mavlink/mavlink/pull/1924)
 
+- [Clarifying Euler angle axis order #1917](https://github.com/mavlink/mavlink/pull/1917)
+  - Correct thing to do is to add authoratitive link, but we've had trouble finding that in past in frame discussions.
+  - This looks "no worse", and might help some people.
+  - AO HamishW - merge.
 
 ## Agenda
 
 - [Proposal for fast yet simple and fully mavlink conform parameter upload #1918](https://github.com/mavlink/mavlink/issues/1918)
-- [Clarifying Euler angle axis order #1917](https://github.com/mavlink/mavlink/pull/1917)
+
 - [MANUAL_CONTROL: Redefine the use of z (throttle) to be independent to vehicle's thrust direction #1922](https://github.com/mavlink/mavlink/pull/1922)
 - [Airspeed message: update #1900](https://github.com/mavlink/mavlink/pull/1900) - had a chance to discuss? 
 - [component_information_basics: add serial number #1788](https://github.com/mavlink/mavlink/pull/1788) - get it in.
@@ -91,4 +95,4 @@ Follow ups:
 - AO Hamish - Reserve the MAVLink 1 range - Not done yet.  
 -->
 
-Attendees: ? Hamish, BeatK, JamesP, JulianO
+Attendees: Hamish, JamesP, JulianO, ThomasDebrunner
