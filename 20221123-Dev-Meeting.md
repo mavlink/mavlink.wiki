@@ -13,24 +13,49 @@ General:
   - This looks "no worse", and might help some people.
   - AO HamishW - merge.
 
-## Agenda
+- [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875)
+  - AO JamesP to clarify needs.
+  - If no response before next meeting, AO on Roman to update new message as formal proposal for James to take to APM dev call.
+
+- [Airspeed message: update #1900](https://github.com/mavlink/mavlink/pull/1900)
+  - AO JamesP to talk to Peter in person about this and resolve it.
+
+- [component_information_basics: add serial number #1788](https://github.com/mavlink/mavlink/pull/1788)
+  - JulianO 
+    - idea is that you shouldn't have to do MAVFTP just to get basic component info.
+    - no longer any pull for this from original customer.
+    - Doesn't particularly like duplication
+    - Not sure what rules should be for extending
+    - Doesn't have strong opinions
+  - HamishW 
+    - good to have basic info on components like this rather than forcing use of component information.
+    - doesn't matter if it is big. It isn't streamed but is requested. If you don't get mavftp info, then you can choose to use this.
+    - Extending OK for that reason.
+  - AO Hamish to merge in development.
 
 - [Proposal for fast yet simple and fully mavlink conform parameter upload #1918](https://github.com/mavlink/mavlink/issues/1918)
+  - ArduPilot very unlikely to do this.
+    - Already have a solution that works for the case. Would have to keep the mavftp based solution, so this would be a cost in firmware, development, and additional maintenance.
+    - Not seen as providing anything particularly "additional" that makes above cost worth it.
+    - Adds "yet another interface" for people to target.
+  - PX would more likely adopt ArduPilot solution (ThomasD - Auterion, JulianO - freelance/maintainer)
+    - MAVFTP solid base of code that can easily be reused.
+    - We might consider a more generic streaming protocol and base MAVFTP and parameters on it, but then we'd also have to define protocols etc to package the messages. Might be worth doing, but not for this case.
+    - Param code has been historically hard to get right and been flaky in implementations. Adding more code to that seems risky.
+  - HamishW
+    - MAVFTP seems a big burden to put on component developers.
+    - If we use MAVFTP we still have to keep parameter protocol and extended param protocol
+    - This gives us a path to a compatible parameter protocol combining all the others, eventually dropping the fragmentation.
+  - AO let Ollie et al know.    
+
+- [changes to standard flight modes #1915](https://github.com/mavlink/mavlink/pull/1915)
+  - Discuss the base_mode case - OK with removing. Only an issue if we ever remove this from HEARTBEAT. At that point many bigger changes would be happening.
+
+Did not discuss:
 
 - [MANUAL_CONTROL: Redefine the use of z (throttle) to be independent to vehicle's thrust direction #1922](https://github.com/mavlink/mavlink/pull/1922)
-- [Airspeed message: update #1900](https://github.com/mavlink/mavlink/pull/1900) - had a chance to discuss? 
-- [component_information_basics: add serial number #1788](https://github.com/mavlink/mavlink/pull/1788) - get it in.
-- [changes to standard flight modes #1915](https://github.com/mavlink/mavlink/pull/1915)
-  - open questions.
-- [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875) - @auturgy - what do you need?
 
 <!--
-
-
-FYI only
-- [Common should depend on standard and not visa versa #1905](https://github.com/mavlink/mavlink/pull/1905) - FYI merged, and also live in PX4.
-
-
 Did not discuss.
 - component metadata dialect ranges - are there alternatives?
 
