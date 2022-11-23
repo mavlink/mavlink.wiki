@@ -11,9 +11,10 @@ General:
 - [component_information_basics: add serial number #1788](https://github.com/mavlink/mavlink/pull/1788) - get it in.
 - [changes to standard flight modes #1915](https://github.com/mavlink/mavlink/pull/1915)
   - open questions.
+- [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875) - @auturgy - what do you need?
 
 <!--
-- [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875)
+
 
 FYI only
 - [Common should depend on standard and not visa versa #1905](https://github.com/mavlink/mavlink/pull/1905) - FYI merged, and also live in PX4.
