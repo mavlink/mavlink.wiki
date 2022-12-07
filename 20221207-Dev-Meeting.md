@@ -18,6 +18,10 @@ General:
 - [changes to standard flight modes #1915](https://github.com/mavlink/mavlink/pull/1915)
   - Discuss the base_mode case - OK with removing. Only an issue if we ever remove this from HEARTBEAT. At that point many bigger changes would be happening.
 
+- Prearm command - what's the risk 
+  - accidentally disarming. So the command definition should specifically be "can only do from disarmed".
+  - In very first use, motor attached to servo.
+
 Did not discuss:
 
 - [MANUAL_CONTROL: Redefine the use of z (throttle) to be independent to vehicle's thrust direction #1922](https://github.com/mavlink/mavlink/pull/1922)
