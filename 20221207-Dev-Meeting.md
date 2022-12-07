@@ -7,8 +7,10 @@ General:
 - [message_definitions: add all_with_development.xml #1924](https://github.com/mavlink/mavlink/pull/1924) - how we progress
 
 - [MANUAL_CONTROL: Redefine the use of z (throttle) to be independent to vehicle's thrust direction](https://github.com/mavlink/mavlink/pull/1922#top)
-  - Also OllieW message on radio messages
   - Is it time to revisit?
+
+- [Proposal for mavlink radio links & receivers: Concept and set of new messages](https://github.com/mavlink/mavlink/issues/1921#top)
+
 
 - [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875) - FYI closed and asked for new "clean" version.
 
