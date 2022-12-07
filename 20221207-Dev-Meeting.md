@@ -7,33 +7,43 @@ General:
 - [message_definitions: add all_with_development.xml #1924](https://github.com/mavlink/mavlink/pull/1924) - how we progress
   - Prefer not to modify the XML but use the WIP tag properly.
   - AO: JamesP to talk to PeterB.
-  - AO: HamishW has closed issue and added note to https://github.com/ArduPilot/pymavlink/pull/240
-
-- [MANUAL_CONTROL: Redefine the use of z (throttle) to be independent to vehicle's thrust direction](https://github.com/mavlink/mavlink/pull/1922#top)
-  - Is it time to revisit?
+  - AO: HamishW to close issue. Done
+  - HW added note to https://github.com/ArduPilot/pymavlink/pull/240
 
 - [Proposal for mavlink radio links & receivers: Concept and set of new messages](https://github.com/mavlink/mavlink/issues/1921#top)
+  - Yes, needs to be revisited.
+  - All the radio systems have quite distinct management information.
+    - Might not be a popular choice but perhaps they all need their own status messages.
+    - At least some "generic LQ" indicator for QGC display desirable.
+    - For configuration, might be worth doing with a parameter configuration UI a'la camera definition files.
 
+- [COMPONENT_INFORMATION_BASIC- software/hardware version as int #1930](https://github.com/mavlink/mavlink/pull/1930)
+  - extra serial number - display vs predict
+    - We see value, but where do you stop.
+    - Propose formatting value.
+  - custom name
+    - Consider it if Ollie willing to upstream to at least QGC and Mission Planner
+
+
+FYIs
 
 - [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875) - FYI closed and asked for new "clean" version.
 
 - [Airspeed message: update #1900](https://github.com/mavlink/mavlink/pull/1900) -
-  - AO JamesP to talk to Peter in person about this and resolve it.
-
-- [COMPONENT_INFORMATION_BASIC- software/hardware version as int #1930](https://github.com/mavlink/mavlink/pull/1930)
-  - extra serial number - display vs predict
-  - custom name 
+  - James still needs to talk to Peter.
 
 - [changes to standard flight modes #1915](https://github.com/mavlink/mavlink/pull/1915)
-  - Discuss the base_mode case - OK with removing. Only an issue if we ever remove this from HEARTBEAT. At that point many bigger changes would be happening.
-
-- Prearm command - what's the risk 
-  - accidentally disarming. So the command definition should specifically be "can only do from disarmed".
-  - In very first use, motor attached to servo.
+  - How do we handle overrides of standard modes on a companion.
+  - Note This is possible only if the override is compatible with the "standard mode description".
+  - Still in discussion.
 
 Did not discuss:
 
 - [MANUAL_CONTROL: Redefine the use of z (throttle) to be independent to vehicle's thrust direction #1922](https://github.com/mavlink/mavlink/pull/1922)
+
+- Prearm command - what's the risk 
+  - accidentally disarming. So the command definition should specifically be "can only do from disarmed".
+  - In very first use, motor attached to servo.
 
 <!--
 Did not discuss.
@@ -100,4 +110,4 @@ Follow ups:
 - AO Hamish - Reserve the MAVLink 1 range - Not done yet.  
 -->
 
-Attendees: ? Hamish, JamesP, JulianO, ThomasDebrunner
+Attendees: Hamish, JamesP, JulianO
