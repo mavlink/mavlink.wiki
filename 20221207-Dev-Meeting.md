@@ -2,9 +2,12 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
+## Notes
 
 - [message_definitions: add all_with_development.xml #1924](https://github.com/mavlink/mavlink/pull/1924) - how we progress
+  - Prefer not to modify the XML but use the WIP tag properly.
+  - AO: JamesP to talk to PeterB.
+  - AO: HamishW has closed issue and added note to https://github.com/ArduPilot/pymavlink/pull/240
 
 - [MANUAL_CONTROL: Redefine the use of z (throttle) to be independent to vehicle's thrust direction](https://github.com/mavlink/mavlink/pull/1922#top)
   - Is it time to revisit?
