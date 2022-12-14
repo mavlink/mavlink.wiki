@@ -6,6 +6,10 @@ General:
 
 - [Add the MAV_TYPE_VTOL_TILTWING aircraft type #1933](https://github.com/mavlink/mavlink/pull/1933)
 
+- [COMPONENT_INFORMATION_BASIC- software/hardware version as int #1930](https://github.com/mavlink/mavlink/pull/1930)
+  - no to custom name - not desperate to implement everywhere
+  - [enum vs formatted in field?](https://github.com/mavlink/mavlink/pull/1930#discussion_r1048052945)
+
 <!--
 
 - [message_definitions: add all_with_development.xml #1924](https://github.com/mavlink/mavlink/pull/1924) - how we progress
@@ -21,12 +25,6 @@ General:
     - At least some "generic LQ" indicator for QGC display desirable.
     - For configuration, might be worth doing with a parameter configuration UI a'la camera definition files.
 
-- [COMPONENT_INFORMATION_BASIC- software/hardware version as int #1930](https://github.com/mavlink/mavlink/pull/1930)
-  - extra serial number - display vs predict
-    - We see value, but where do you stop.
-    - Propose formatting value.
-  - custom name
-    - Consider it if Ollie willing to upstream to at least QGC and Mission Planner
 
 
 FYIs
