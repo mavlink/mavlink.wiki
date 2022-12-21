@@ -6,18 +6,26 @@ General:
 
 - [COMPONENT METADATA: translation](https://github.com/mavlink/mavlink/pull/1934) - what's needed to get this in?
 
+- [Changes to standard flight modes #1915](https://github.com/mavlink/mavlink/pull/1915)
+  - user selectable mode - now makes sense to me.
+  - not sure about about overriding name text.
 
 - [COMPONENT_INFORMATION_BASIC- software/hardware version as int #1930](https://github.com/mavlink/mavlink/pull/1930)
   - no to custom name - not desperate to implement everywhere
   - [enum vs formatted in field?](https://github.com/mavlink/mavlink/pull/1930#discussion_r1048052945)
 
-<!--
-
 - [message_definitions: add all_with_development.xml #1924](https://github.com/mavlink/mavlink/pull/1924) - how we progress
   - Prefer not to modify the XML but use the WIP tag properly.
-  - AO: JamesP to talk to PeterB.
-  - AO: HamishW to close issue. Done
-  - HW added note to https://github.com/ArduPilot/pymavlink/pull/240
+  - AO: JamesP to talk to PeterB to get movement on https://github.com/ArduPilot/pymavlink/pull/240
+
+- [Airspeed message: update #1900](https://github.com/mavlink/mavlink/pull/1900) -
+  - ? James still needs to talk to Peter.
+
+- Prearm command - what's the risk 
+  - accidentally disarming. So the command definition should specifically be "can only do from disarmed".
+  - In very first use, motor attached to servo.
+
+<!--
 
 - [Proposal for mavlink radio links & receivers: Concept and set of new messages](https://github.com/mavlink/mavlink/issues/1921#top)
   - Yes, needs to be revisited.
@@ -27,26 +35,19 @@ General:
     - For configuration, might be worth doing with a parameter configuration UI a'la camera definition files.
 
 
-
 FYIs
 
 - [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875) - FYI closed and asked for new "clean" version.
 
-- [Airspeed message: update #1900](https://github.com/mavlink/mavlink/pull/1900) -
-  - James still needs to talk to Peter.
 
-- [changes to standard flight modes #1915](https://github.com/mavlink/mavlink/pull/1915)
-  - How do we handle overrides of standard modes on a companion.
-  - Note This is possible only if the override is compatible with the "standard mode description".
-  - Still in discussion.
+
+
 
 Did not discuss:
 
 - [MANUAL_CONTROL: Redefine the use of z (throttle) to be independent to vehicle's thrust direction #1922](https://github.com/mavlink/mavlink/pull/1922)
 
-- Prearm command - what's the risk 
-  - accidentally disarming. So the command definition should specifically be "can only do from disarmed".
-  - In very first use, motor attached to servo.
+
 
 -->
 <!--
