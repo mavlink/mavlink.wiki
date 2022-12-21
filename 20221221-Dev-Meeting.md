@@ -4,7 +4,8 @@ General:
 
 ## Agenda
 
-- [Add the MAV_TYPE_VTOL_TILTWING aircraft type #1933](https://github.com/mavlink/mavlink/pull/1933)
+- [COMPONENT METADATA: translation](https://github.com/mavlink/mavlink/pull/1934) - what's needed to get this in?
+
 
 - [COMPONENT_INFORMATION_BASIC- software/hardware version as int #1930](https://github.com/mavlink/mavlink/pull/1930)
   - no to custom name - not desperate to implement everywhere
