@@ -5,6 +5,8 @@ General:
 ## Agenda
 
 - [common.xml: add fuel_pressure ext. to EFI_STATUS #1938](https://github.com/mavlink/mavlink/pull/1938)
+- [common.xml: fix typos in AIS_TYPE enumerate #1939](https://github.com/mavlink/mavlink/pull/1939)
+
 
 <!-- 
 - [COMPONENT METADATA: translation](https://github.com/mavlink/mavlink/pull/1934) - what's needed to get this in?
