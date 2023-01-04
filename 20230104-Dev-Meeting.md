@@ -23,8 +23,6 @@ General:
   - Prefer not to modify the XML but use the WIP tag properly.
   - AO: JamesP to talk to PeterB to get movement on https://github.com/ArduPilot/pymavlink/pull/240
 
-- [Airspeed message: update #1900](https://github.com/mavlink/mavlink/pull/1900) -
-  - ? James still needs to talk to Peter.
 
 - Prearm command - what's the risk 
   - accidentally disarming. So the command definition should specifically be "can only do from disarmed".
