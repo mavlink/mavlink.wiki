@@ -2,27 +2,43 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
+## Notes
 
 - [COMPONENT METADATA: translation](https://github.com/mavlink/mavlink/pull/1934) 
-  - This is implementation of the translation behaviour previously discussed
-    (.ts files hosted on internet (github), summary file for translations is linked from general metadata, GCS caches translations and re-checks for changes every 3 days)
-  - Schema etc looks right, but I am not an expert.
-  - What's needed to get this in?
+  - Actual schema and described behaviour look like they match the agreed translation structure. Agreed can be merged.
+  - Separate to this (but seeded because this affects translation metadata for actuators)
+    - JamesP can't remember the associated actuator metadata being approved/agreed, and if approved can't find record of the reasons.
+    - Hamish recalls approval but not reasons. Also discussion on working out how you would do dynamic addition of actuator data. Also can't remember what validation was done.
+    - Concern is that it is not generic enough to be "standard". 
+    - Hamish 
+      - it should be possible to use the approach for both ArduPilot and PX4 because both systems now configure geometry and outputs using parameters. It won't be possible to use this approach on something that does not use parameters for said configuration.
+      - It is possible the precise metadata definition works for ArduPilot but impossible to be certain of without an implementation. Beat can really only do best effort here.
+      - But the json format should be extensible. 
+      - AO JamesP to outline concerns and reasonable steps Beat or others might take to address them.
+
 - [Changes to standard flight modes #1915](https://github.com/mavlink/mavlink/pull/1915)
-  - all agreed except "user selectable mode" - now makes sense to me vs advanced mode.
-    - we already accepted fallback modes. If you accept some fallback modes should not be user selectable ever, then this has clear value.
-  - ThomasD and I don't think should allow overriding of name text for standard modes.
+  - the "user selectable mode" makes sense if you accept all the rest of the changes.
+  - Very concerned about this whole PR
+    - The original RFC that was approved had a simple requirement and definition: "Define standard flight modes. Provide mechanisms to discover available standard modes, activate standard mode, determine current mode".
+    - This adds lots of things that make the whole thing a lot more complicated. They have nothing much to do with standard modes; they are really about modes in general/better management of unknown modes. For example, you don't need to know if a standard mode should be advanced or user settable - it's a standard mode so that should be up to the GCS to decide. If it needs to be hidden, then that should be a property of the standard mode definition or it isn't standard.
+    - This would not have gone into RFC without far more discussion around the use cases we want to address above the original one above.
+    - Not sure that the modified version would be allowed out of WIP
+  - Further need to be sure that this will appear upstream PX4 and tested both with and without companion.
+  - Not sure how to progress this - don't want to backtrack on Beat, but also don't want to allow this to go further and have it either pushed on us as "already in production" or have to backtrack at last moment because communities won't accept the changes into common.xml.
+  - AO Hamish. Present this to Beat. Ask for possible alternatives that do not use this PR at all. As for list of use cases to address.
+
+- [message_definitions: add all_with_development.xml #1924](https://github.com/mavlink/mavlink/pull/1924)
+  - Prefer not to modify the XML but use the WIP tag properly.
+  - Supposed to be discussed in last ArduPilot devcall.
+  - AO: JamesP to talk to PeterB to get movement on https://github.com/ArduPilot/pymavlink/pull/240
+
+
+
+--- Not dealt with last meeting ---
 
 - [COMPONENT_INFORMATION_BASIC- software/hardware version as int #1930](https://github.com/mavlink/mavlink/pull/1930)
   - no to custom name - not desperate to implement everywhere
   - [enum vs formatted in field?](https://github.com/mavlink/mavlink/pull/1930#discussion_r1048052945)
-
---- Not dealt with last meeting ---
-
-- [message_definitions: add all_with_development.xml #1924](https://github.com/mavlink/mavlink/pull/1924) - how we progress
-  - Prefer not to modify the XML but use the WIP tag properly.
-  - AO: JamesP to talk to PeterB to get movement on https://github.com/ArduPilot/pymavlink/pull/240
 
 
 - Prearm command - what's the risk 
@@ -44,16 +60,9 @@ FYIs
 
 - [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875) - FYI closed and asked for new "clean" version.
 
-
-
-
-
 Did not discuss:
 
 - [MANUAL_CONTROL: Redefine the use of z (throttle) to be independent to vehicle's thrust direction #1922](https://github.com/mavlink/mavlink/pull/1922)
-
-
-
 -->
 <!--
 Did not discuss.
