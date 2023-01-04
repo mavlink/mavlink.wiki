@@ -19,8 +19,8 @@ General:
 - [Changes to standard flight modes #1915](https://github.com/mavlink/mavlink/pull/1915)
   - the "user selectable mode" makes sense if you accept all the rest of the changes.
   - Very concerned about this whole PR
-    - The original RFC that was approved had a simple requirement and definition: "Define standard flight modes. Provide mechanisms to discover available standard modes, activate standard mode, determine current mode".
-    - This adds lots of things that make the whole thing a lot more complicated. They have nothing much to do with standard modes; they are really about modes in general/better management of unknown modes. For example, you don't need to know if a standard mode should be advanced or user settable - it's a standard mode so that should be up to the GCS to decide. If it needs to be hidden, then that should be a property of the standard mode definition or it isn't standard.
+    - The original RFC that was approved had a simple requirement "Define standard flight modes such that a GCS can be used with an unknown flight stack", which was translated to: "Define standard flight modes. Provide mechanisms to discover available standard modes, activate standard mode, determine current mode".
+    - This PR adds lots of things that make the whole thing a lot more complicated and that have nothing to do with that requirement; they are really about modes in general/better management of unknown modes. For example, you don't need to know if a standard mode should be advanced or user settable - it's a standard mode so that should be up to the GCS to decide. If it needs to be hidden, then that should be a property of the standard mode definition or it isn't standard.
     - This would not have gone into RFC without far more discussion around the use cases we want to address above the original one above.
     - Not sure that the modified version would be allowed out of WIP
   - Further need to be sure that this will appear upstream PX4 and tested both with and without companion.
