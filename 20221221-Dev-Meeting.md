@@ -2,7 +2,13 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
+## Notes
+
+Insufficient attendees for "quorum". General discussion on a number of these but no "decisions.
+
+----
+
+
 
 - [COMPONENT METADATA: translation](https://github.com/mavlink/mavlink/pull/1934) - what's needed to get this in?
 
@@ -115,4 +121,4 @@ Follow ups:
 - AO Hamish - Reserve the MAVLink 1 range - Not done yet.  
 -->
 
-Attendees: ? Hamish, JamesP, JulianO
+Attendees: Hamish, ThomasD
