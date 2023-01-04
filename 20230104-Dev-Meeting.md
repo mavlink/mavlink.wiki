@@ -12,17 +12,16 @@ General:
     (.ts files hosted on internet (github), summary file for translations is linked from general metadata, GCS caches translations and re-checks for changes every 3 days)
   - Schema etc looks right, but I am not an expert.
   - What's needed to get this in?
-
---- Not dealt with last meeting ---
-
-
 - [Changes to standard flight modes #1915](https://github.com/mavlink/mavlink/pull/1915)
-  - user selectable mode - now makes sense to me.
-  - not sure about about overriding name text.
+  - all agreed except "user selectable mode" - now makes sense to me vs advanced mode.
+    - we already accepted fallback modes. If you accept some fallback modes should not be user selectable ever, then this has clear value.
+  - ThomasD and I don't think should allow overriding of name text for standard modes.
 
 - [COMPONENT_INFORMATION_BASIC- software/hardware version as int #1930](https://github.com/mavlink/mavlink/pull/1930)
   - no to custom name - not desperate to implement everywhere
   - [enum vs formatted in field?](https://github.com/mavlink/mavlink/pull/1930#discussion_r1048052945)
+
+--- Not dealt with last meeting ---
 
 - [message_definitions: add all_with_development.xml #1924](https://github.com/mavlink/mavlink/pull/1924) - how we progress
   - Prefer not to modify the XML but use the WIP tag properly.
