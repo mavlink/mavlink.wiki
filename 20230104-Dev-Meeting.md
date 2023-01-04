@@ -7,9 +7,14 @@ General:
 - [common.xml: add fuel_pressure ext. to EFI_STATUS #1938](https://github.com/mavlink/mavlink/pull/1938)
 - [common.xml: fix typos in AIS_TYPE enumerate #1939](https://github.com/mavlink/mavlink/pull/1939)
 
+- [COMPONENT METADATA: translation](https://github.com/mavlink/mavlink/pull/1934) 
+  - This is implementation of the translation behaviour previously discussed
+    (.ts files hosted on internet (github), summary file for translations is linked from general metadata, GCS caches translations and re-checks for changes every 3 days)
+  - Schema etc looks right, but I am not an expert.
+  - What's needed to get this in?
+
 --- Not dealt with last meeting ---
 
-- [COMPONENT METADATA: translation](https://github.com/mavlink/mavlink/pull/1934) - what's needed to get this in?
 
 - [Changes to standard flight modes #1915](https://github.com/mavlink/mavlink/pull/1915)
   - user selectable mode - now makes sense to me.
