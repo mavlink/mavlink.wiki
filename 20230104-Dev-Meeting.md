@@ -4,9 +4,6 @@ General:
 
 ## Agenda
 
-- [common.xml: add fuel_pressure ext. to EFI_STATUS #1938](https://github.com/mavlink/mavlink/pull/1938)
-- [common.xml: fix typos in AIS_TYPE enumerate #1939](https://github.com/mavlink/mavlink/pull/1939)
-
 - [COMPONENT METADATA: translation](https://github.com/mavlink/mavlink/pull/1934) 
   - This is implementation of the translation behaviour previously discussed
     (.ts files hosted on internet (github), summary file for translations is linked from general metadata, GCS caches translations and re-checks for changes every 3 days)
