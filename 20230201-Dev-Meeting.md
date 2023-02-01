@@ -8,6 +8,8 @@ General:
 
 - [Extend landing target msg and MAV_FRAME support #1943](https://github.com/mavlink/mavlink/pull/1943)
 
+- [mavlink_msg_xxx_decode by mavgen_c does not handle extensions of message properly #684](https://github.com/ArduPilot/pymavlink/issues/684#top) - pymavlink bug fix 
+
 
 - [COMPONENT_INFORMATION_BASIC- software/hardware version as int #1930](https://github.com/mavlink/mavlink/pull/1930)
   - no to custom name - not desperate to implement everywhere
