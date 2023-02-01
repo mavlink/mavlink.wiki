@@ -13,18 +13,18 @@ General:
   - This cannot wait on the MAVLink process because it will delay your project. 
     - Please fork and start development
     - Continue discussion on PR to get best possible messages.
+  - Added comment in https://github.com/mavlink/mavlink/pull/1943#issuecomment-1412803889
 
-- [mavlink_msg_xxx_decode by mavgen_c does not handle extensions of message properly #684](https://github.com/ArduPilot/pymavlink/issues/684#top) - pymavlink bug fix 
-
+- [mavlink_msg_xxx_decode by mavgen_c does not handle extensions of message properly #684](https://github.com/ArduPilot/pymavlink/issues/684#top) - pymavlink bug fix
+  - AO JamesP to see if we can get review from PeterB.
 
 - [COMPONENT_INFORMATION_BASIC- software/hardware version as int #1930](https://github.com/mavlink/mavlink/pull/1930)
-  - no to custom name - not desperate to implement everywhere
-  - [enum vs formatted in field?](https://github.com/mavlink/mavlink/pull/1930#discussion_r1048052945)
+  - Could format the field. We think this is over complicating. Accept PR with the enum value. 
 
 - [message_definitions: add all_with_development.xml #1924](https://github.com/mavlink/mavlink/pull/1924)
-  - Prefer not to modify the XML but use the WIP tag properly.
-  - Supposed to be discussed in last ArduPilot devcall.
   - AO: JamesP to talk to PeterB to get movement on https://github.com/ArduPilot/pymavlink/pull/240
+
+Not discussed
 
 - Prearm command - what's the risk 
   - accidentally disarming. So the command definition should specifically be "can only do from disarmed".
@@ -138,4 +138,4 @@ Follow ups:
 - AO Hamish - Reserve the MAVLink 1 range - Not done yet.  
 -->
 
-Attendees: ? Hamish, JamesP, JulianO
+Attendees: Hamish, JamesP, JulianO, [JonasPerolini](https://github.com/JonasPerolini), Mo [akkawimo](https://github.com/akkawimo),
