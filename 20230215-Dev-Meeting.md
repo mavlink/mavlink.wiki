@@ -2,58 +2,43 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
+## Notes
 
 - [development: add command to configure SiK radio - #1948](https://github.com/mavlink/mavlink/pull/1948#top)
-  - Tridge OK. Any last thoughts?
+  - Modify name to be more precise and merge.
 
 - [minimal: Add MAV_STATE_REBOOT_REQUIRED in MAV_STATE #1951](https://github.com/mavlink/mavlink/pull/1951#top)
-  - what do we think about this?
+  - ThomasD - "Generally" the vehicle knowing a reboot is required is a good thing because otherwise the info is stored in GCS, and might be lost through GCS reboot.
+  - However this is not a bitmask, its a state - so we don't think it can be used for this purpose.
+  - AO update issue and close. 
 
 - [Extend cellular_status msg and add new cellular_modem_info msg for static fields #1945](https://github.com/mavlink/mavlink/pull/1945#top) - can we get conditional approval (ie. cant merge as is common, but we are OK with it in theory).
+  - Modulo invalid value setting, looks good. Conditional approval granted.
 
 - [New landing target messages TARGET_ABSOLUTE/RELATIVE #1943](https://github.com/mavlink/mavlink/pull/1943)
   - Who else can we ping? @rishabsingh3003 not commented.
+  - Better than what we have is general consensus. Some concern about implementation not happening since it is "complicated".
+  - When signed off by the experts we'll let it move into development, but doesn't move across to common without a proper tested implementation.
 
 - [mavlink_msg_xxx_decode by mavgen_c does not handle extensions of message properly #684](https://github.com/ArduPilot/pymavlink/issues/684#top) - pymavlink bug fix
   - AO JamesP to see if we can get review from PeterB.
 
 - [COMPONENT_INFORMATION_BASIC- software/hardware version as int #1930](https://github.com/mavlink/mavlink/pull/1930)
-  - Display and format - e.g. semver display and github
-  - Flexible alternative. 
+  - Display and format - e.g. semver display and github. Flexible alternative.
+  - The discussion seems endless. Let's leave as is. The version is completely free format; up to sender and consumer to decide how it is used/interpretted.
 
 - [message_definitions: add all_with_development.xml #1924](https://github.com/mavlink/mavlink/pull/1924)
   - AO: JamesP to talk to PeterB to get movement on https://github.com/ArduPilot/pymavlink/pull/240
 
+Not dealt with
+
 - Prearm command - what's the risk 
   - accidentally disarming. So the command definition should specifically be "can only do from disarmed".
   - In very first use, motor attached to servo.
-
-From last week - to be reviewed before meeting and remove invalid.
-
-<!--
 - [COMPONENT METADATA: translation](https://github.com/mavlink/mavlink/pull/1934) 
       - AO JamesP to outline concerns and reasonable steps Beat or others might take to address them.
 
-- [Changes to standard flight modes #1915](https://github.com/mavlink/mavlink/pull/1915)
-  - the "user selectable mode" makes sense if you accept all the rest of the changes.
-  - Very concerned about this whole PR
-    - The original RFC that was approved had a simple requirement "Define standard flight modes such that a GCS can be used with an unknown flight stack", which was translated to: "Define standard flight modes. Provide mechanisms to discover available standard modes, activate standard mode, determine current mode".
-    - This PR adds lots of things that make the whole thing a lot more complicated and that have nothing to do with that requirement; they are really about modes in general/better management of unknown modes. For example, you don't need to know if a standard mode should be advanced or user settable - it's a standard mode so that should be up to the GCS to decide. If it needs to be hidden, then that should be a property of the standard mode definition or it isn't standard.
-    - This would not have gone into RFC without far more discussion around the use cases we want to address above the original one above.
-    - Not sure that the modified version would be allowed out of WIP
-  - Further need to be sure that this will appear upstream PX4 and tested both with and without companion.
-  - Not sure how to progress this - don't want to backtrack on Beat, but also don't want to allow this to go further and have it either pushed on us as "already in production" or have to backtrack at last moment because communities won't accept the changes into common.xml.
-  - AO Hamish. Present this to Beat. Ask for possible alternatives that do not use this PR at all. As for list of use cases to address.
 
-
-
-
-
---- Not dealt with last meeting ---
-
-
---> 
 
 <!--
 
