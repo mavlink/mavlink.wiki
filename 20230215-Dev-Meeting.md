@@ -4,6 +4,9 @@ General:
 
 ## Agenda
 
+- [minimal: Add MAV_STATE_REBOOT_REQUIRED in MAV_STATE #1951](https://github.com/mavlink/mavlink/pull/1951#top)
+  - what do we think about this?
+
 - [Extend cellular_status msg and add new cellular_modem_info msg for static fields #1945](https://github.com/mavlink/mavlink/pull/1945#top) - can we get conditional approval (ie. cant merge as is common, but we are OK with it in theory).
 
 - [New landing target messages TARGET_ABSOLUTE/RELATIVE #1943](https://github.com/mavlink/mavlink/pull/1943)
