@@ -9,16 +9,9 @@ General:
 
 From last week - to be reviewed before meeting and remove invalid.
 
-- [Extend cellular_status msg and add new nic_info msg for static fields #1945](https://github.com/mavlink/mavlink/pull/1945)
-  - Discussion broadly captured in https://github.com/mavlink/mavlink/pull/1945#issuecomment-1412784579
 
-- [Extend landing target msg and MAV_FRAME support #1943](https://github.com/mavlink/mavlink/pull/1943)
-  - Need to change the addition to MAV_FRAME - it is inconsistent and that enum is a pain point.
-  - We need more review from domain experts - requested.
-  - This cannot wait on the MAVLink process because it will delay your project. 
-    - Please fork and start development
-    - Continue discussion on PR to get best possible messages.
-  - Added comment in https://github.com/mavlink/mavlink/pull/1943#issuecomment-1412803889
+- [New landing target messages TARGET_ABSOLUTE/RELATIVE #1943](https://github.com/mavlink/mavlink/pull/1943)
+  - Who else can we ping? @rishabsingh3003 not commented.
 
 - [mavlink_msg_xxx_decode by mavgen_c does not handle extensions of message properly #684](https://github.com/ArduPilot/pymavlink/issues/684#top) - pymavlink bug fix
   - AO JamesP to see if we can get review from PeterB.
