@@ -6,10 +6,6 @@ General:
 
 - [Extend cellular_status msg and add new cellular_modem_info msg for static fields #1945](https://github.com/mavlink/mavlink/pull/1945#top) - can we get conditional approval (ie. cant merge as is common, but we are OK with it in theory).
 
-
-From last week - to be reviewed before meeting and remove invalid.
-
-
 - [New landing target messages TARGET_ABSOLUTE/RELATIVE #1943](https://github.com/mavlink/mavlink/pull/1943)
   - Who else can we ping? @rishabsingh3003 not commented.
 
@@ -17,17 +13,17 @@ From last week - to be reviewed before meeting and remove invalid.
   - AO JamesP to see if we can get review from PeterB.
 
 - [COMPONENT_INFORMATION_BASIC- software/hardware version as int #1930](https://github.com/mavlink/mavlink/pull/1930)
-  - Could format the field. We think this is over complicating. Accept PR with the enum value. 
+  - Display and format - e.g. semver display and github
+  - Flexible alternative. 
 
 - [message_definitions: add all_with_development.xml #1924](https://github.com/mavlink/mavlink/pull/1924)
   - AO: JamesP to talk to PeterB to get movement on https://github.com/ArduPilot/pymavlink/pull/240
-
-Not discussed
 
 - Prearm command - what's the risk 
   - accidentally disarming. So the command definition should specifically be "can only do from disarmed".
   - In very first use, motor attached to servo.
 
+From last week - to be reviewed before meeting and remove invalid.
 
 <!--
 - [COMPONENT METADATA: translation](https://github.com/mavlink/mavlink/pull/1934) 
