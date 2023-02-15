@@ -4,6 +4,9 @@ General:
 
 ## Agenda
 
+- [development: add command to configure SiK radio - #1948](https://github.com/mavlink/mavlink/pull/1948#top)
+  - Tridge OK. Any last thoughts?
+
 - [minimal: Add MAV_STATE_REBOOT_REQUIRED in MAV_STATE #1951](https://github.com/mavlink/mavlink/pull/1951#top)
   - what do we think about this?
 
