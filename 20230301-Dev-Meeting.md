@@ -108,4 +108,4 @@ Follow ups:
 - AO Hamish - Reserve the MAVLink 1 range - Not done yet.  
 -->
 
-Attendees: Hamish, JamesP, JulianO, [JonasPerolini](https://github.com/JonasPerolini), Mo [akkawimo](https://github.com/akkawimo),
+Attendees: ? Hamish, JamesP, JulianO, [JonasPerolini](https://github.com/JonasPerolini), Mo [akkawimo](https://github.com/akkawimo),
