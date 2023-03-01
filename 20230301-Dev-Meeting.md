@@ -4,6 +4,8 @@ General:
 
 ## Agenda
 
+Only HamishW attended. 
+
 - [Allocate range for ras-a and indicate next free range #1957](https://github.com/mavlink/mavlink/pull/1957)
 
 - [Indicate preference for COMMAND_INT #1955](https://github.com/mavlink/mavlink/pull/1955) and [Positional NAV command - test wording of scaling recommendation #1956](https://github.com/mavlink/mavlink/pull/1956)
@@ -110,4 +112,4 @@ Follow ups:
 - AO Hamish - Reserve the MAVLink 1 range - Not done yet.  
 -->
 
-Attendees: ? Hamish, JamesP, JulianO, [JonasPerolini](https://github.com/JonasPerolini), Mo [akkawimo](https://github.com/akkawimo),
+Attendees: Hamish <!-- , JamesP, JulianO, [JonasPerolini](https://github.com/JonasPerolini), Mo [akkawimo](https://github.com/akkawimo), -->
