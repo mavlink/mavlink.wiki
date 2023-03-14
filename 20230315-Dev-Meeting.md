@@ -6,8 +6,6 @@ General:
 
 TBD
 
-- [Allocate range for ras-a and indicate next free range #1957](https://github.com/mavlink/mavlink/pull/1957)
-
 - [Indicate preference for COMMAND_INT #1955](https://github.com/mavlink/mavlink/pull/1955) and [Positional NAV command - test wording of scaling recommendation #1956](https://github.com/mavlink/mavlink/pull/1956)
 
 - [New landing target messages TARGET_ABSOLUTE/RELATIVE #1943](https://github.com/mavlink/mavlink/pull/1943)
