@@ -7,6 +7,8 @@ General:
 - How indicate/define minimal sets: https://github.com/mavlink/mavlink/pull/1958 - desirables? Profiles?
   - Dialects should be able to override messages in common.xml. RasA to test.
 
+- [Added "shortest way" as an option for yaw direction in MAV_CONDITION_YAW #1962](https://github.com/mavlink/mavlink/pull/1962)
+
 TBD
 
 - [Indicate preference for COMMAND_INT #1955](https://github.com/mavlink/mavlink/pull/1955) and [Positional NAV command - test wording of scaling recommendation #1956](https://github.com/mavlink/mavlink/pull/1956)
