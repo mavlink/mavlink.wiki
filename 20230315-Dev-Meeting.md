@@ -5,6 +5,14 @@ General:
 ## Agenda
 
 - [Add control handoff messages for multiple GCS #1954](https://github.com/mavlink/mavlink/pull/1954)
+  - Agree strongly with the use case
+  - The ownership message won't work as is - no one will implement round-robin notification when broadcast will work.
+  - Setting priority in the requestor won't work "psychologically"; users will just set max.
+  - The operating pilot always needs to be able to take control in a way that can't be superseded
+  - Having the payload thing manage handover with different GCS is good - i.e. GCS do not need to be on same system. 
+ 
+ 
+
 
 - How indicate/define minimal sets: https://github.com/mavlink/mavlink/pull/1958 - desirables? Profiles?
   - Dialects should be able to override messages in common.xml. RasA to test.
@@ -117,4 +125,4 @@ Follow ups:
 - AO Hamish - Reserve the MAVLink 1 range - Not done yet.  
 -->
 
-Attendees: Hamish <!-- , JamesP, JulianO, [JonasPerolini](https://github.com/JonasPerolini), Mo [akkawimo](https://github.com/akkawimo), -->
+Attendees: Hamish, Konrad, JamesP
