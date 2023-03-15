@@ -4,7 +4,8 @@ General:
 
 ## Agenda
 
-- Dialects should be able to override messages in common.xml. RasA to test.
+- How indicate/define minimal sets: https://github.com/mavlink/mavlink/pull/1958 - desirables? Profiles?
+  - Dialects should be able to override messages in common.xml. RasA to test.
 
 TBD
 
