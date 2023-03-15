@@ -4,6 +4,8 @@ General:
 
 ## Agenda
 
+- Dialects should be able to override messages in common.xml. RasA to test.
+
 TBD
 
 - [Indicate preference for COMMAND_INT #1955](https://github.com/mavlink/mavlink/pull/1955) and [Positional NAV command - test wording of scaling recommendation #1956](https://github.com/mavlink/mavlink/pull/1956)
