@@ -4,6 +4,8 @@ General:
 
 ## Agenda
 
+- [Add control handoff messages for multiple GCS #1954](https://github.com/mavlink/mavlink/pull/1954)
+
 - How indicate/define minimal sets: https://github.com/mavlink/mavlink/pull/1958 - desirables? Profiles?
   - Dialects should be able to override messages in common.xml. RasA to test.
 
