@@ -2,26 +2,37 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
-
+## Notes
 
 - [New landing target messages TARGET_ABSOLUTE/RELATIVE #1943](https://github.com/mavlink/mavlink/pull/1943#top)
   - FYI merged: #1943
+
 - [component metadata: add translation docs #498](https://github.com/mavlink/mavlink-devguide/pull/498#top) 
-  - FYI working implementation. Docs in final stages. Review?
+  - FYI working implementation. Docs in final stages.
+  - Request review by James
+
 - [MAV_CMD_ARM_AUTHORIZATION_REQUEST - clarify use of progress #1965](https://github.com/mavlink/mavlink/pull/1965#top)
-  - COMMAND_ACK progress - stop progress being used for result param 1
+  - COMMAND_ACK progress - update message to use result_param2 instead, matching PX4 and intended use.
+  - AO HamishW update command_ack docs to use progress only for progress https://github.com/mavlink/mavlink/pull/1967
+
 - [Added "shortest way" as an option for yaw direction in MAV_CONDITION_YAW #1962](https://github.com/mavlink/mavlink/pull/1962#top)
-  - Can I get this in?
+  - We can merge this if there is a prototype that makes ArduPilot compliant.
+  - AO HamishW to update.
+
 - [Changes to standard flight modes #1915](https://github.com/mavlink/mavlink/pull/1915/files#top)
   - FYI
-- I did have a think about profiles.
 
 - [mavlink_msg_xxx_decode by mavgen_c does not handle extensions of message properly #684](https://github.com/ArduPilot/pymavlink/issues/684#top) - pymavlink bug fix
-  - AO JamesP to see if we can get review from PeterB.
+  - AO JamesP to see if we can get review from PeterB. HamishW to ask too
 
 - [message_definitions: add all_with_development.xml #1924](https://github.com/mavlink/mavlink/pull/1924)
   - AO: JamesP to talk to PeterB to get movement on https://github.com/ArduPilot/pymavlink/pull/240
+  - HamishW to ask too
+
+Not covered.
+
+- I did have a think about profiles.
+
 
 <!--
 
