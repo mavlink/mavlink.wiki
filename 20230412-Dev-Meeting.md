@@ -4,6 +4,7 @@ General:
 
 ## Agenda
 
+- [common.xml: remove MAV_CMD_ACK #1972](https://github.com/mavlink/mavlink/pull/1972)
 - [Compressed Low Latency MAVLink Messages for VTOL](https://discord.com/channels/1022170275984457759/1075870345954852865)
   - Telemetry data into audible signals over prioritized and low-latency voice channels in mobile networks.
   - Low latency, limited data rate
