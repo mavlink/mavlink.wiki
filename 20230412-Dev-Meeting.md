@@ -14,28 +14,20 @@ General:
   - Mode message - what needs to happen?
   - Needs support for status connection info - see https://github.com/mavlink/mavlink/pull/1973#issuecomment-1502275438
 
+- [Specification of board_version in AUTOPILOT_VERSION - #1968](https://github.com/mavlink/mavlink/issues/1968#top)
+  - [`AUTOPILOT_VERSION.board_version`](https://mavlink.io/en/messages/common.html#AUTOPILOT_VERSION)
+  - What do last and first mean here:
+    > HW / board version (last 8 bits should be silicon ID, if any). The first 16 bits of this field specify https://github.com/PX4/PX4-Bootloader/blob/master/board_types.txt
+
+   - PX4 seems to look like: `8: nothing (would be silicon ID) | 8: nothing | 16: board type`
+     Which would hint towards saying that the "first 16 bits" of the specs are the lower bits (LSB).
+   - APM looks like MSB for board type. Nothing else seems to be used.
 
   
-
-
-<!--
-- [New landing target messages TARGET_ABSOLUTE/RELATIVE #1943](https://github.com/mavlink/mavlink/pull/1943#top)
-  - FYI merged: #1943
-
 - [component metadata: add translation docs #498](https://github.com/mavlink/mavlink-devguide/pull/498#top) 
   - FYI working implementation. Docs in final stages.
-  - Request review by James
+  - Request review by James last time - plan to merge.
 
-- [MAV_CMD_ARM_AUTHORIZATION_REQUEST - clarify use of progress #1965](https://github.com/mavlink/mavlink/pull/1965#top)
-  - COMMAND_ACK progress - update message to use result_param2 instead, matching PX4 and intended use.
-  - AO HamishW update command_ack docs to use progress only for progress https://github.com/mavlink/mavlink/pull/1967
-
-- [Added "shortest way" as an option for yaw direction in MAV_CONDITION_YAW #1962](https://github.com/mavlink/mavlink/pull/1962#top)
-  - We can merge this if there is a prototype that makes ArduPilot compliant.
-  - AO HamishW to update.
-
-- [Changes to standard flight modes #1915](https://github.com/mavlink/mavlink/pull/1915/files#top)
-  - FYI
 
 - [mavlink_msg_xxx_decode by mavgen_c does not handle extensions of message properly #684](https://github.com/ArduPilot/pymavlink/issues/684#top) - pymavlink bug fix
   - AO JamesP to see if we can get review from PeterB. HamishW to ask too
@@ -43,6 +35,22 @@ General:
 - [message_definitions: add all_with_development.xml #1924](https://github.com/mavlink/mavlink/pull/1924)
   - AO: JamesP to talk to PeterB to get movement on https://github.com/ArduPilot/pymavlink/pull/240
   - HamishW to ask too
+
+- [Added "shortest way" as an option for yaw direction in MAV_CONDITION_YAW #1962](https://github.com/mavlink/mavlink/pull/1962#top)
+  - We can merge this if there is a prototype that makes ArduPilot compliant.
+  - AO HamishW to update.
+
+<!--
+
+
+
+
+
+
+- [Changes to standard flight modes #1915](https://github.com/mavlink/mavlink/pull/1915/files#top)
+  - FYI
+
+
 
 Not covered.
 
