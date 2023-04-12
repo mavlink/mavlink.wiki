@@ -2,17 +2,23 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
+## Notes
+
+- Next week move meeting 1 hour later. AO hamish to get Ramon to move it.
 
 - [common.xml: remove MAV_CMD_ACK #1972](https://github.com/mavlink/mavlink/pull/1972)
+  - Agree merge. Isn't useful.
+
 - [Low Latency MAVLink Messages for VTOL](https://discord.com/channels/1022170275984457759/1075870345954852865)
   - Telemetry data into audible signals over prioritized and low-latency voice channels in mobile networks.
   - Low latency, limited data rate.
   - Not clear what this offers over HIGH_LATENCY2 - what is specific choice being made here that needs this set. What about heartbeats?
+  - Just a heads up today about the discussion.
 
 - [common - un-WIP gimbal messages #1973](https://github.com/mavlink/mavlink/pull/1973#top) - WIP on device
   - Mode message - what needs to happen?
   - Needs support for status connection info - see https://github.com/mavlink/mavlink/pull/1973#issuecomment-1502275438
+  - Julian going to add a note that he is happy to review PR for a mode message if someone else creates it.
 
 - [Specification of board_version in AUTOPILOT_VERSION - #1968](https://github.com/mavlink/mavlink/issues/1968#top)
   - [`AUTOPILOT_VERSION.board_version`](https://mavlink.io/en/messages/common.html#AUTOPILOT_VERSION)
@@ -23,6 +29,11 @@ General:
      Which would hint towards saying that the "first 16 bits" of the specs are the lower bits (LSB).
    - APM looks like MSB for board type. Nothing else seems to be used.
 
+   - PX4 layout is (32) 8: nothing (would be silicon ID) | 8: nothing | 16: board type (0), so LSB. ArduPilot appears to be MSB.
+     - ThomasB suggests must make whole field flight opaque data. 
+     - Maybe. Need to see what QGC says.
+
+Not discussed:
   
 - [component metadata: add translation docs #498](https://github.com/mavlink/mavlink-devguide/pull/498#top) 
   - FYI working implementation. Docs in final stages.
@@ -40,22 +51,6 @@ General:
   - We can merge this if there is a prototype that makes ArduPilot compliant.
   - AO HamishW to update.
 
-<!--
-
-
-
-
-
-
-- [Changes to standard flight modes #1915](https://github.com/mavlink/mavlink/pull/1915/files#top)
-  - FYI
-
-
-
-Not covered.
-
-- I did have a think about profiles.
--->
 
 <!--
 
@@ -177,4 +172,4 @@ Follow ups:
 - AO Hamish - Reserve the MAVLink 1 range - Not done yet.  
 -->
 
-Attendees: ? Hamish, Konrad, JamesP
+Attendees: Hamish, ThomasD, JulianO
