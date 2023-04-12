@@ -5,11 +5,17 @@ General:
 ## Agenda
 
 - [common.xml: remove MAV_CMD_ACK #1972](https://github.com/mavlink/mavlink/pull/1972)
-- [Compressed Low Latency MAVLink Messages for VTOL](https://discord.com/channels/1022170275984457759/1075870345954852865)
+- [Low Latency MAVLink Messages for VTOL](https://discord.com/channels/1022170275984457759/1075870345954852865)
   - Telemetry data into audible signals over prioritized and low-latency voice channels in mobile networks.
-  - Low latency, limited data rate
-  - Want to propose a compressed optimized message - e.g. delta GPS relative to home-gps and so on.
-  - 
+  - Low latency, limited data rate.
+  - Not clear what this offers over HIGH_LATENCY2 - what is specific choice being made here that needs this set. What about heartbeats?
+
+- [common - un-WIP gimbal messages #1973](https://github.com/mavlink/mavlink/pull/1973#top) - WIP on device
+  - Mode message - what needs to happen?
+  - Needs support for status connection info - see https://github.com/mavlink/mavlink/pull/1973#issuecomment-1502275438
+
+
+  
 
 
 <!--
