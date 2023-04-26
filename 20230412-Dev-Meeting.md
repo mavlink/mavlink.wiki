@@ -2,38 +2,23 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
+## Notes
 
-- 6pm new meeting time.
+- Next week move meeting 1 hour later. AO hamish to get Ramon to move it.
 
-- [RFC16: Standard Modes: Add Dynamic modes and metadata for custom modes #23](https://github.com/mavlink/rfcs/pull/23#top)
 - [common.xml: remove MAV_CMD_ACK #1972](https://github.com/mavlink/mavlink/pull/1972)
   - Agree merge. Isn't useful.
 
 - [Low Latency MAVLink Messages for VTOL](https://discord.com/channels/1022170275984457759/1075870345954852865)
-  - Just an update.
+  - Telemetry data into audible signals over prioritized and low-latency voice channels in mobile networks.
+  - Low latency, limited data rate.
+  - Not clear what this offers over HIGH_LATENCY2 - what is specific choice being made here that needs this set. What about heartbeats?
+  - Just a heads up today about the discussion.
 
 - [common - un-WIP gimbal messages #1973](https://github.com/mavlink/mavlink/pull/1973#top) - WIP on device
-  - On Randy et/al to continue
-  - Unwip the others?
-
-  
-- [component metadata: add translation docs #498](https://github.com/mavlink/mavlink-devguide/pull/498#top) 
-  - FYI working implementation. Docs in final stages.
-  - Request review by James last time - plan to merge.
-
-- [mavlink_msg_xxx_decode by mavgen_c does not handle extensions of message properly #684](https://github.com/ArduPilot/pymavlink/issues/684#top) - pymavlink bug fix
-  - AO JamesP to see if we can get review from PeterB. HamishW to ask too
-
-- [message_definitions: add all_with_development.xml #1924](https://github.com/mavlink/mavlink/pull/1924)
-  - AO: JamesP to talk to PeterB to get movement on https://github.com/ArduPilot/pymavlink/pull/240
-  - HamishW to ask too
-
-- [Added "shortest way" as an option for yaw direction in MAV_CONDITION_YAW #1962](https://github.com/mavlink/mavlink/pull/1962#top)
-  - FYI
-
-
-<!--
+  - Mode message - what needs to happen?
+  - Needs support for status connection info - see https://github.com/mavlink/mavlink/pull/1973#issuecomment-1502275438
+  - Julian going to add a note that he is happy to review PR for a mode message if someone else creates it.
 
 - [Specification of board_version in AUTOPILOT_VERSION - #1968](https://github.com/mavlink/mavlink/issues/1968#top)
   - [`AUTOPILOT_VERSION.board_version`](https://mavlink.io/en/messages/common.html#AUTOPILOT_VERSION)
@@ -47,6 +32,27 @@ General:
    - PX4 layout is (32) 8: nothing (would be silicon ID) | 8: nothing | 16: board type (0), so LSB. ArduPilot appears to be MSB.
      - ThomasB suggests must make whole field flight opaque data. 
      - Maybe. Need to see what QGC says.
+
+Not discussed:
+  
+- [component metadata: add translation docs #498](https://github.com/mavlink/mavlink-devguide/pull/498#top) 
+  - FYI working implementation. Docs in final stages.
+  - Request review by James last time - plan to merge.
+
+
+- [mavlink_msg_xxx_decode by mavgen_c does not handle extensions of message properly #684](https://github.com/ArduPilot/pymavlink/issues/684#top) - pymavlink bug fix
+  - AO JamesP to see if we can get review from PeterB. HamishW to ask too
+
+- [message_definitions: add all_with_development.xml #1924](https://github.com/mavlink/mavlink/pull/1924)
+  - AO: JamesP to talk to PeterB to get movement on https://github.com/ArduPilot/pymavlink/pull/240
+  - HamishW to ask too
+
+- [Added "shortest way" as an option for yaw direction in MAV_CONDITION_YAW #1962](https://github.com/mavlink/mavlink/pull/1962#top)
+  - We can merge this if there is a prototype that makes ArduPilot compliant.
+  - AO HamishW to update.
+
+
+<!--
 
 - Prearm command - what's the risk 
   - accidentally disarming. So the command definition should specifically be "can only do from disarmed".
