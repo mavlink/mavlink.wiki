@@ -7,8 +7,6 @@ General:
 - 6pm new meeting time.
 
 - [RFC16: Standard Modes: Add Dynamic modes and metadata for custom modes #23](https://github.com/mavlink/rfcs/pull/23#top)
-- [common.xml: remove MAV_CMD_ACK #1972](https://github.com/mavlink/mavlink/pull/1972)
-  - Agree merge. Isn't useful.
 
 - [Low Latency MAVLink Messages for VTOL](https://discord.com/channels/1022170275984457759/1075870345954852865)
   - Just an update.
