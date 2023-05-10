@@ -37,6 +37,8 @@ General:
   - This is still blocked.
   - JamesP seeking more suggestions.
 
+- [1978 Wireshark mavlink_2_common.lua:9330: bad argument #1 to 'rshift' (number expected, got nil)](https://github.com/mavlink/mavlink/issues/1978#top)
+  - Hamish to cross post to pymavlink
 
 <!--
 
