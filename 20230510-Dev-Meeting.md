@@ -7,9 +7,11 @@ General:
 - [common.xml: Add MAV_RESULT_COMMAND_LONG_ONLY and MAV_RESULT_COMMAND_INT_ONLY to MAV_RESULT #1982](https://github.com/mavlink/mavlink/pull/1982#top)
   - Any objections
 
-- [mavschema.xsd - max, min, increment on field #811](https://github.com/ArduPilot/pymavlink/pull/811 )
-- [mavschema.xsd: add superseded tag #809 #809](https://github.com/ArduPilot/pymavlink/pull/809)
-- Range validation - XSD v1.1
+- XSD Fun for all
+  - [mavschema.xsd - max, min, increment on field #811](https://github.com/ArduPilot/pymavlink/pull/811 )
+  - [mavschema.xsd: add superseded tag #809 #809](https://github.com/ArduPilot/pymavlink/pull/809)
+  - [XSD Schema - there can be at most 7 params #814](https://github.com/ArduPilot/pymavlink/pull/814#top)
+  - Range validation - XSD v1.1
 
 - [Gimbal manager messages - remove WIP tagging - #1980](https://github.com/mavlink/mavlink/pull/1980#top)
 
