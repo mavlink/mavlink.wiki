@@ -13,10 +13,10 @@ General:
 
 - [Gimbal manager messages - remove WIP tagging - #1980](https://github.com/mavlink/mavlink/pull/1980#top)
 
-- [RFC16: Standard Modes: Metadata support/overrides and dynamic modes #23](https://github.com/mavlink/rfcs/pull/23#top) - and Beat's PR
-
-
-<!-- 
+- Standard modes:
+  - [RFC16: Standard Modes: Metadata support/overrides and dynamic modes #23](https://github.com/mavlink/rfcs/pull/23#top)
+  - [Changes to standard flight modes #1915](https://github.com/mavlink/mavlink/pull/1915/files#top) - Beat's PR
+  - [RFC0016-standard-moded - remove unnecessary base_mode info from messages #24](https://github.com/mavlink/rfcs/pull/24#top)
 
 
 - [mavlink_msg_xxx_decode by mavgen_c does not handle extensions of message properly #684](https://github.com/ArduPilot/pymavlink/issues/684#top) - pymavlink bug fix
@@ -28,7 +28,7 @@ General:
   - This is still blocked.
   - JamesP seeking more suggestions.
 
-
+<!-- 
 
 - [Added "shortest way" as an option for yaw direction in MAV_CONDITION_YAW #1962](https://github.com/mavlink/mavlink/pull/1962#top)
   - FYI is pending implementation by AndKe.
@@ -68,40 +68,8 @@ General:
 - [Added "shortest way" as an option for yaw direction in MAV_CONDITION_YAW #1962](https://github.com/mavlink/mavlink/pull/1962)
   - This makes sense, but we need an implementation before we merge. Also understanding of where this is being done, and other things that might break
 
-- [Indicate preference for COMMAND_INT #1955](https://github.com/mavlink/mavlink/pull/1955) and [Positional NAV command - test wording of scaling recommendation #1956](https://github.com/mavlink/mavlink/pull/1956)
-  - The general point here is that we need better ways to indicate where an how things are a) relevant, b) standard.
-    For example, consider MAV_CMD_XXXX. Users need to be able to tell 
-    - whether it can be used in missions, commands or both? 
-    - What vehicles can it be used on and what behaviours make sense for those
-    - Whether it is _standard_ for that vehicle type in missions and/or commands.
-  - Perhaps instrumentation is the answer here, or some form of profile?
-
-
-
-- [COMPONENT METADATA: translation](https://github.com/mavlink/mavlink/pull/1934) 
-      - AO JamesP to outline concerns and reasonable steps Beat or others might take to address them.
-
 -->
-<!--
 
-
-
-- [Proposal for mavlink radio links & receivers: Concept and set of new messages](https://github.com/mavlink/mavlink/issues/1921#top)
-  - Yes, needs to be revisited.
-  - All the radio systems have quite distinct management information.
-    - Might not be a popular choice but perhaps they all need their own status messages.
-    - At least some "generic LQ" indicator for QGC display desirable.
-    - For configuration, might be worth doing with a parameter configuration UI a'la camera definition files.
-
-
-FYIs
-
-- [Extend MAV_CMD_NAV_VTOL_TAKEOFF #1875](https://github.com/mavlink/mavlink/pull/1875) - FYI closed and asked for new "clean" version.
-
-Did not discuss:
-
-- [MANUAL_CONTROL: Redefine the use of z (throttle) to be independent to vehicle's thrust direction #1922](https://github.com/mavlink/mavlink/pull/1922)
--->
 <!--
 Did not discuss.
 - component metadata dialect ranges - are there alternatives?
