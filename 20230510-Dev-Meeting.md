@@ -5,20 +5,23 @@ General:
 ## Agenda
 
 - [common.xml: Add MAV_RESULT_COMMAND_LONG_ONLY and MAV_RESULT_COMMAND_INT_ONLY to MAV_RESULT #1982](https://github.com/mavlink/mavlink/pull/1982#top)
-  - Any objections
+  - Agreed there is no cost or risk to this, with some potential benefit.
 
 - XSD Fun for all
   - [mavschema.xsd - max, min, increment on field #811](https://github.com/ArduPilot/pymavlink/pull/811 )
   - [mavschema.xsd: add superseded tag #809 #809](https://github.com/ArduPilot/pymavlink/pull/809)
   - [XSD Schema - there can be at most 7 params #814](https://github.com/ArduPilot/pymavlink/pull/814#top)
   - Range validation - XSD v1.1
+    - Yes, worth pursuing
 
 - [Gimbal manager messages - remove WIP tagging - #1980](https://github.com/mavlink/mavlink/pull/1980#top)
+  - Yes, can be removed
 
 - Standard modes:
   - [RFC16: Standard Modes: Metadata support/overrides and dynamic modes #23](https://github.com/mavlink/rfcs/pull/23#top)
   - [Changes to standard flight modes #1915](https://github.com/mavlink/mavlink/pull/1915/files#top) - Beat's PR
   - [RFC0016-standard-moded - remove unnecessary base_mode info from messages #24](https://github.com/mavlink/rfcs/pull/24#top)
+  - Merge it all. Still concerned it is hijack of simple concept, but can't argue against specific needs on case by case basis.
 
 - [Added "shortest way" as an option for yaw direction in MAV_CONDITION_YAW #1962](https://github.com/mavlink/mavlink/pull/1962)
   - FYI is pending implementation by AndKe.
@@ -26,17 +29,15 @@ General:
 - [mavlink_msg_xxx_decode by mavgen_c does not handle extensions of message properly #684](https://github.com/ArduPilot/pymavlink/issues/684#top) - pymavlink bug fix
   - AO JamesP to see if we can get review from PeterB
 
+- Need a better way to call python generator - from Pymavlink?
+
 - [message_definitions: add all_with_development.xml #1924](https://github.com/mavlink/mavlink/pull/1924)
   - Aim is to stop WIP being compiled to releases of tools by accident, making it defacto frozen.
   - Suggestion is to warn by default when a WIP command is built into a library, but allow this to be disabled via a flag.
   - This is still blocked.
   - JamesP seeking more suggestions.
 
-<!-- 
 
-
-
--->
 <!--
 
 - [Specification of board_version in AUTOPILOT_VERSION - #1968](https://github.com/mavlink/mavlink/issues/1968#top)
@@ -83,13 +84,11 @@ Did not discuss.
   - Last action was AO Hamish to see if https://github.com/Auterion/ras-a-testing-suite can be adjusted to perform some generic testing.
 -->
 <!--
-
 - Disentangle long running commands? https://github.com/PX4/PX4-Autopilot/pull/20331#discussion_r1005095865
   - Discussed a bit as part of above.
   - It is a limitation of protocol that you can't have multiples of the _same_ command active at a time.
   - It is very useful but perhaps could have been done in a more compatible way.
   - Yes, needs to be no longer WIP if there are implementations.
-
 -->
 <!--
 
@@ -138,6 +137,6 @@ Follow ups:
 - AO Hamish - Reserve the MAVLink 1 range - Not done yet.  
 -->
 
-Attendees: ?Hamish, JamesP, JulianO, BeatK, JonasV.
+Attendees: Hamish, JamesP, JulianO.
 
 
