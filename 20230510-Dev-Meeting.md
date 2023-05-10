@@ -20,6 +20,8 @@ General:
   - [Changes to standard flight modes #1915](https://github.com/mavlink/mavlink/pull/1915/files#top) - Beat's PR
   - [RFC0016-standard-moded - remove unnecessary base_mode info from messages #24](https://github.com/mavlink/rfcs/pull/24#top)
 
+- [Added "shortest way" as an option for yaw direction in MAV_CONDITION_YAW #1962](https://github.com/mavlink/mavlink/pull/1962)
+  - FYI is pending implementation by AndKe.
 
 - [mavlink_msg_xxx_decode by mavgen_c does not handle extensions of message properly #684](https://github.com/ArduPilot/pymavlink/issues/684#top) - pymavlink bug fix
   - AO JamesP to see if we can get review from PeterB
@@ -32,8 +34,7 @@ General:
 
 <!-- 
 
-- [Added "shortest way" as an option for yaw direction in MAV_CONDITION_YAW #1962](https://github.com/mavlink/mavlink/pull/1962#top)
-  - FYI is pending implementation by AndKe.
+
 
 -->
 <!--
