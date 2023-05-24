@@ -2,21 +2,35 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
+## NOtes
+
+- Move BlueROV projects into MAVLink - Discuss
+  - https://github.com/bluerobotics/mavlink-camera-manager
+  - https://github.com/patrickelectric/mavlink2rest - REST API for MAVLink
+  - Both are pure MAVLink - no "flight stack" specific behaviour or branching.
+  - Camera needs more docs.
+  - License looks good but we should let Ramon know.
+  - Good history of maintenance and professional engineering practice.
+  - Both would be very welcome in MAVLink - higher profile and more likely to be used as base for other projects.
+  - Also interested in getting the PyMAVLink docs.
+  - AO HamishW to talk to Ramon
 
 - [Command int long fixes #1992](https://github.com/mavlink/mavlink/pull/1992#top) - tools docs update following [common.xml: Add MAV_RESULT_COMMAND_LONG_ONLY and MAV_RESULT_COMMAND_INT_ONLY to MAV_RESULT #1982](https://github.com/mavlink/mavlink/pull/1982#top)
+  - OK to try create the other attributes. Text broadly looks OK.
 
 - Are there any deprecated we think are really deprecated (i.e. ardupilot and PX4 happy to dump). Just to seed start of discussion.
+  - SOME of the MAV_FRAMES. Maybe MAV_DATASTREAM. Need to test/grep. 
+  - James: Use as opportunity for deprecation to mean something. I.e. as part of this turn on the deprecation use flag. Should not affect many if they are really deprecated.
 
-- XSD Fun for all - can we get these merged?
+- XSD - can we get these merged?
   - [mavschema.xsd - max, min, increment on field #811](https://github.com/ArduPilot/pymavlink/pull/811 )
   - [mavschema.xsd: add superseded tag #809 #809](https://github.com/ArduPilot/pymavlink/pull/809)
   - [XSD Schema - there can be at most 7 params #814](https://github.com/ArduPilot/pymavlink/pull/814#top)
-  - [Replace validator with xmlschema (XSD1.1 compliant) #816 ](https://github.com/ArduPilot/pymavlink/pull/816#top)
-    - Python 3.7. 
-    - Little more work to have lax checking - is that needed?
 
-
+- [Replace validator with xmlschema (XSD1.1 compliant) #816 ](https://github.com/ArduPilot/pymavlink/pull/816#top)
+  - Python 3.7. Only a dependence Ubuntu 18  
+  - not so much a big deal as you don't build/validated from source usually on things like Jetson. And in fact the only place you need to validate is if adding new messages.
+  - Little more work to have lax checking - is that needed?
 
 - [Added "shortest way" as an option for yaw direction in MAV_CONDITION_YAW #1962](https://github.com/mavlink/mavlink/pull/1962)
   - FYIAndeK stuck on ArduPilot bug I think.
@@ -132,4 +146,4 @@ Follow ups:
 - AO Hamish - Reserve the MAVLink 1 range - Not done yet.  
 -->
 
-Attendees: ?Hamish, JamesP, JulianO.
+Attendees: Hamish, JamesP, JulianO, Patrick from BlueROV (@patrickelectric)
