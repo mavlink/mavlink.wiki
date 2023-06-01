@@ -7,6 +7,9 @@ General:
 - Move BlueROV projects into MAVLink - Discuss
   - Update/chase
 
+- [Add Payload and Autonomy Microservice Support from Marine Dialect #1998](https://github.com/mavlink/mavlink/pull/1998#top)
+
+
 - [Command int long fixes #1992](https://github.com/mavlink/mavlink/pull/1992#top) - docs updated but lots of follow on.
   - [#1994 MAV_CMD_DO_GO_AROUND - isAltitude attribute discussion](https://github.com/mavlink/mavlink/pull/1994#top)
   - [#1996 MAV_CMD_VIDEO_START_CAPTURE et al change param5/6 to 0 default](https://github.com/mavlink/mavlink/pull/1996#top)
