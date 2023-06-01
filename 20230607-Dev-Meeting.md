@@ -4,6 +4,9 @@ General:
 
 ## Agenda
 
+- [MAV_CMD_DO_GO_AROUND - isAltitude attribute discussion #1994](https://github.com/mavlink/mavlink/pull/1994#top)
+
+
 - Move BlueROV projects into MAVLink - Discuss
   - Update/chase
 
