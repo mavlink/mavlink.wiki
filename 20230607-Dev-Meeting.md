@@ -8,12 +8,7 @@ General:
 
 - [Do we need a specific way to indicate failsafe triggered?](https://discord.com/channels/1022170275984457759/1022185868317966458/threads/1115293853826691112)
 
-
-- Move BlueROV projects into MAVLink - Discuss
-  - Update/chase
-
 - [Add Payload and Autonomy Microservice Support from Marine Dialect #1998](https://github.com/mavlink/mavlink/pull/1998#top)
-
 
 - [Command int long fixes #1992](https://github.com/mavlink/mavlink/pull/1992#top) - docs updated but lots of follow on.
   - [#1994 MAV_CMD_DO_GO_AROUND - isAltitude attribute discussion](https://github.com/mavlink/mavlink/pull/1994#top)
