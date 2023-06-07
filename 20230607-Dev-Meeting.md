@@ -2,13 +2,18 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
+## Notes
 
 - [MAV_CMD_DO_GO_AROUND - isAltitude attribute discussion #1994](https://github.com/mavlink/mavlink/pull/1994#top)
+  - JamesP: If these aren't being used, do we need them at all.
+  - HamishW: Yes. I need something to identify different types for tagging.
+  - Decision. Minimise churn. Add `altitudeOnly`. These only apply to param5, 6, 7. Can revisit if needed.
 
 - [Add MAV_RESULT_COMMAND_UNSUPPORTED_MAV_FRAME #2001](https://github.com/mavlink/mavlink/pull/2001#top)
+  - Yes. Good idea. Merge.
 
 - [Clarify DO_REPOSITION vs NAV_WAYPOINT #2002](https://github.com/mavlink/mavlink/pull/2002#top)
+  - Yes, makes sense. Merge.
 
 - [Do we need a specific way to indicate failsafe triggered?](https://discord.com/channels/1022170275984457759/1022185868317966458/threads/1115293853826691112)
 
@@ -137,12 +142,9 @@ Follow ups - Not done.
 
 <!--
 These are waiting on feedback:
-- [Add HEXADECAROTOR #1864](https://github.com/mavlink/mavlink/pull/1864#)
-- [Add post-landed behavior setting for NAV_LAND command #1867](https://github.com/mavlink/mavlink/pull/1867)
-  - Any progress
-  
+ 
 Follow ups:
 - AO Hamish - Reserve the MAVLink 1 range - Not done yet.  
 -->
 
-Attendees: Hamish, JamesP, JulianO, Patrick from BlueROV (@patrickelectric)
+Attendees: Hamish, JamesP, JulianO
