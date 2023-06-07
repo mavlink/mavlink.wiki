@@ -8,6 +8,8 @@ General:
 
 - [Add MAV_RESULT_COMMAND_UNSUPPORTED_MAV_FRAME #2001](https://github.com/mavlink/mavlink/pull/2001#top)
 
+- [Clarify DO_REPOSITION vs NAV_WAYPOINT #2002](https://github.com/mavlink/mavlink/pull/2002#top)
+
 - [Do we need a specific way to indicate failsafe triggered?](https://discord.com/channels/1022170275984457759/1022185868317966458/threads/1115293853826691112)
 
 - [Add Payload and Autonomy Microservice Support from Marine Dialect #1998](https://github.com/mavlink/mavlink/pull/1998#top)
