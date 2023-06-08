@@ -26,10 +26,9 @@ General:
   - AO invite them to addend next meeting and discuss.
 
 - [Command int long fixes #1992](https://github.com/mavlink/mavlink/pull/1992#top) - docs updated but lots of follow on.
-  - [#1994 MAV_CMD_DO_GO_AROUND - isAltitude attribute discussion](https://github.com/mavlink/mavlink/pull/1994#top)
-  - [#1996 MAV_CMD_VIDEO_START_CAPTURE et al change param5/6 to 0 default](https://github.com/mavlink/mavlink/pull/1996#top)
-  - [#1995 MAV_CMD_FIXED_MAG_CAL_YAW - help clarify frame and location](https://github.com/mavlink/mavlink/pull/1995#top)
-  - [#1993 MAV_CMD_PAYLOAD_PREPARE_DEPLOY - remove note about MISSION_ITEM](https://github.com/mavlink/mavlink/pull/1993#top)
+  - [#1996 MAV_CMD_VIDEO_START_CAPTURE et al change param5/6 to 0 default](https://github.com/mavlink/mavlink/pull/1996#top) - merge
+  - [#1995 MAV_CMD_FIXED_MAG_CAL_YAW - help clarify frame and location](https://github.com/mavlink/mavlink/pull/1995#top) - merge.
+  - [#1993 MAV_CMD_PAYLOAD_PREPARE_DEPLOY - remove note about MISSION_ITEM](https://github.com/mavlink/mavlink/pull/1993#top) - merge
 
 - XSD - can we get these merged?
   - [mavschema.xsd - max, min, increment on field #811](https://github.com/ArduPilot/pymavlink/pull/811 )
