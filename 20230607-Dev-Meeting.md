@@ -34,15 +34,13 @@ General:
   - [mavschema.xsd - max, min, increment on field #811](https://github.com/ArduPilot/pymavlink/pull/811 )
   - [mavschema.xsd: add superseded tag #809 #809](https://github.com/ArduPilot/pymavlink/pull/809)
   - [XSD Schema - there can be at most 7 params #814](https://github.com/ArduPilot/pymavlink/pull/814#top)
-  - [#821 XSD: MAV_CMD missionOnly attribute](https://github.com/ArduPilot/pymavlink/pull/821#top)
+  - ~[#821 XSD: MAV_CMD missionOnly attribute](https://github.com/ArduPilot/pymavlink/pull/821#top)~
 
 - [Replace validator with xmlschema (XSD1.1 compliant) #816 ](https://github.com/ArduPilot/pymavlink/pull/816#top)
-  - Python 3.7. Only a dependence Ubuntu 18  
-  - not so much a big deal as you don't build/validated from source usually on things like Jetson. And in fact the only place you need to validate is if adding new messages.
-  - Little more work to have lax checking - is that needed?
+  - Note, not done.
 
 - [Added "shortest way" as an option for yaw direction in MAV_CONDITION_YAW #1962](https://github.com/mavlink/mavlink/pull/1962)
-  - FYIAndeK stuck on ArduPilot bug I think.
+  - AO James to get Peter to look
 
 - [mavlink_msg_xxx_decode by mavgen_c does not handle extensions of message properly #684](https://github.com/ArduPilot/pymavlink/issues/684#top) - pymavlink bug fix
   - AO JamesP to see if we can get review from PeterB
