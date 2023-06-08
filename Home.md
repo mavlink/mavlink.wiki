@@ -3,6 +3,7 @@ Welcome to the MAVLink wiki!
 This wiki is used primarily for [MAVLink dev meeting](https://mavlink.io/en/contributing/contributing.html#dev_call) notes.
 * Documentation is written in [mavlink/mavlink-devguide](https://github.com/mavlink/mavlink-devguide) and generated to https://mavlink.io/en).
 * [General Co-ordination discussions](https://github.com/mavlink/mavlink/issues/888)
+- [Schema Overview](Schema Overview) (not sure if useful in docs)
 
 ## Weekly Meetings/Agendas
 
