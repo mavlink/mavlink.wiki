@@ -16,8 +16,14 @@ General:
   - Yes, makes sense. Merge.
 
 - [Do we need a specific way to indicate failsafe triggered?](https://discord.com/channels/1022170275984457759/1022185868317966458/threads/1115293853826691112)
+  - No. This can be monitored using MAV_STATE in the HEARTBEAT. Failsafe states are indicated by MAV_STATE_CRITICAL and MAV_STATE_EMERGENCY, and possibly FLIGHT_TERMINATION. Most systems also send events and/or STATUSTEXT.
+  - AO Hamish to add (failsafe) to docs
+  - AO Julian to add to list to implement emitting emergency on PX4.
 
 - [Add Payload and Autonomy Microservice Support from Marine Dialect #1998](https://github.com/mavlink/mavlink/pull/1998#top)
+  - As a dialect it can be added, but will need ranges, less generic name than marine, and clear docs to indicate that it is a dialect
+  - To get into the standard we need much further discussion.
+  - AO invite them to addend next meeting and discuss.
 
 - [Command int long fixes #1992](https://github.com/mavlink/mavlink/pull/1992#top) - docs updated but lots of follow on.
   - [#1994 MAV_CMD_DO_GO_AROUND - isAltitude attribute discussion](https://github.com/mavlink/mavlink/pull/1994#top)
