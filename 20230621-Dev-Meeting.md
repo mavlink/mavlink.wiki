@@ -4,6 +4,8 @@ General:
 
 ## Agenda
 
+- Mission_checksum
+
 - [Add Payload and Autonomy Microservice Support from Marine Dialect #1998](https://github.com/mavlink/mavlink/pull/1998#top)
   - As a dialect it can be added, but will need ranges, less generic name than marine, and clear docs to indicate that it is a dialect
   - To get into the standard we need much further discussion.
