@@ -10,54 +10,40 @@ General:
 - [RADIO_LINK_STATS message #1920](https://github.com/mavlink/mavlink/pull/1920#top)
   - Dronecan co-ordination - https://github.com/dronecan/DSDL/pull/33
 
-
-<!--
-
-- [MAV_CMD_DO_GO_AROUND - isAltitude attribute discussion #1994](https://github.com/mavlink/mavlink/pull/1994#top)
-  - JamesP: If these aren't being used, do we need them at all.
-  - HamishW: Yes. I need something to identify different types for tagging.
-  - Decision. Minimise churn. Add `altitudeOnly`. These only apply to param5, 6, 7. Can revisit if needed.
-
-- [Add MAV_RESULT_COMMAND_UNSUPPORTED_MAV_FRAME #2001](https://github.com/mavlink/mavlink/pull/2001#top)
-  - Yes. Good idea. Merge.
-
-- [Clarify DO_REPOSITION vs NAV_WAYPOINT #2002](https://github.com/mavlink/mavlink/pull/2002#top)
-  - Yes, makes sense. Merge.
-
-- [Do we need a specific way to indicate failsafe triggered?](https://discord.com/channels/1022170275984457759/1022185868317966458/threads/1115293853826691112)
-  - No. This can be monitored using MAV_STATE in the HEARTBEAT. Failsafe states are indicated by MAV_STATE_CRITICAL and MAV_STATE_EMERGENCY, and possibly FLIGHT_TERMINATION. Most systems also send events and/or STATUSTEXT.
-  - AO Hamish to add (failsafe) to docs
-  - AO Julian to add to list to implement emitting emergency on PX4.
-
-
-
-- [Command int long fixes #1992](https://github.com/mavlink/mavlink/pull/1992#top) - docs updated but lots of follow on.
-  - [#1996 MAV_CMD_VIDEO_START_CAPTURE et al change param5/6 to 0 default](https://github.com/mavlink/mavlink/pull/1996#top) - merge
-  - [#1995 MAV_CMD_FIXED_MAG_CAL_YAW - help clarify frame and location](https://github.com/mavlink/mavlink/pull/1995#top) - merge.
-  - [#1993 MAV_CMD_PAYLOAD_PREPARE_DEPLOY - remove note about MISSION_ITEM](https://github.com/mavlink/mavlink/pull/1993#top) - merge
-
 - XSD - can we get these merged?
   - [mavschema.xsd - max, min, increment on field #811](https://github.com/ArduPilot/pymavlink/pull/811 )
   - [mavschema.xsd: add superseded tag #809 #809](https://github.com/ArduPilot/pymavlink/pull/809)
   - [XSD Schema - there can be at most 7 params #814](https://github.com/ArduPilot/pymavlink/pull/814#top)
   - ~[#821 XSD: MAV_CMD missionOnly attribute](https://github.com/ArduPilot/pymavlink/pull/821#top)~
-
-- [Replace validator with xmlschema (XSD1.1 compliant) #816 ](https://github.com/ArduPilot/pymavlink/pull/816#top)
-  - Note, not done.
-
-- [Added "shortest way" as an option for yaw direction in MAV_CONDITION_YAW #1962](https://github.com/mavlink/mavlink/pull/1962)
-  - AO James to get Peter to look
-
-- [mavlink_msg_xxx_decode by mavgen_c does not handle extensions of message properly #684](https://github.com/ArduPilot/pymavlink/issues/684#top) - pymavlink bug fix
-  - AO JamesP to see if we can get review from PeterB
+  - [Add altitudeOnly attribute #824](https://github.com/ArduPilot/pymavlink/pull/824#top) (part of [MAV_CMD_DO_GO_AROUND - isAltitude attribute discussion #1994](https://github.com/mavlink/mavlink/pull/1994#top)
 
 - Need a better way to call python generator - from Pymavlink - get answer?
 
+
+Updates
+- [Replace validator with xmlschema (XSD1.1 compliant) #816 ](https://github.com/ArduPilot/pymavlink/pull/816#top)
+  - Note, not done.
+- [Added "shortest way" as an option for yaw direction in MAV_CONDITION_YAW #1962](https://github.com/mavlink/mavlink/pull/1962)
+  - AO James to get Peter to look
+- [mavlink_msg_xxx_decode by mavgen_c does not handle extensions of message properly #684](https://github.com/ArduPilot/pymavlink/issues/684#top) - pymavlink bug fix
+  - AO JamesP to see if we can get review from PeterB
 - [message_definitions: add all_with_development.xml #1924](https://github.com/mavlink/mavlink/pull/1924)
   - JamesP seeking more suggestions.
-
 - [1978 Wireshark mavlink_2_common.lua:9330: bad argument #1 to 'rshift' (number expected, got nil)](https://github.com/mavlink/mavlink/issues/1978#top)
   - Some progress FYI - Roku (Dan Rose) fixed that bug but is looking at other problems with output.
+
+<!--
+
+
+
+
+
+
+
+
+
+
+
 
 -->
 <!--
@@ -156,4 +142,4 @@ Follow ups:
 - AO Hamish - Reserve the MAVLink 1 range - Not done yet.  
 -->
 
-Attendees: Hamish, JamesP, JulianO
+Attendees: ? Hamish, JamesP, JulianO
