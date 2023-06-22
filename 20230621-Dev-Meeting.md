@@ -2,15 +2,22 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
+## Notes
 
 - Mission_checksum
+ - A bit of general discussion on alternatives/why this can't work
+ - AO Hamish to create PR https://github.com/mavlink/mavlink/pull/2012
 
 - [Add Payload and Autonomy Microservice Support from Marine Dialect #1998](https://github.com/mavlink/mavlink/pull/1998#top)
   - As a dialect it can be added, but will need ranges, less generic name than marine, and clear docs to indicate that it is a dialect
-  - To get into the standard we need much further discussion.
+  - Seb didn't turn up to discuss. But we quite like aspects of the proposal.
+  - AO Hamish to ping. - Done https://github.com/mavlink/mavlink/pull/1998#issuecomment-1601907570
+
 - [RADIO_LINK_STATS message #1920](https://github.com/mavlink/mavlink/pull/1920#top)
   - Dronecan co-ordination - https://github.com/dronecan/DSDL/pull/33
+  - Basically MAVLink OK as long as they include the information that we want so we can take a subset. 
+    It looks like they do, so MAVLink are OK with their messages.
+  - Naming conventions are inconsistent between the two - uplink downlink vs RX, TX. 
 
 - XSD - can we get these merged?
   - [mavschema.xsd - max, min, increment on field #811](https://github.com/ArduPilot/pymavlink/pull/811 )
@@ -18,6 +25,8 @@ General:
   - [XSD Schema - there can be at most 7 params #814](https://github.com/ArduPilot/pymavlink/pull/814#top)
   - ~[#821 XSD: MAV_CMD missionOnly attribute](https://github.com/ArduPilot/pymavlink/pull/821#top)~
   - [Add altitudeOnly attribute #824](https://github.com/ArduPilot/pymavlink/pull/824#top) (part of [MAV_CMD_DO_GO_AROUND - isAltitude attribute discussion #1994](https://github.com/mavlink/mavlink/pull/1994#top)
+
+  - AO on James again.
 
 - Need a better way to call python generator - from Pymavlink - get answer?
 
@@ -34,20 +43,7 @@ Updates
 - [1978 Wireshark mavlink_2_common.lua:9330: bad argument #1 to 'rshift' (number expected, got nil)](https://github.com/mavlink/mavlink/issues/1978#top)
   - Some progress FYI - Roku (Dan Rose) fixed that bug but is looking at other problems with output.
 
-<!--
 
-
-
-
-
-
-
-
-
-
-
-
--->
 <!--
 
 - [Specification of board_version in AUTOPILOT_VERSION - #1968](https://github.com/mavlink/mavlink/issues/1968#top)
