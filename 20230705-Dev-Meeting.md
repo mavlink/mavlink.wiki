@@ -8,6 +8,8 @@ General:
   - Python 2 Tridge and PeterB in favour, where drop" is defined as at link.
   - Python 3.5,6,7 - what do we think? I'd like "Drop lowest version that is EOL unless it is hard to upgrade on our active deployment platform". Note that this is not the case - the only one in contention right now is Python 3.6 on Ubuntu 18.04, and that is [easy to upgrade](https://www.itsupportwale.com/blog/how-to-upgrade-to-python-3-10-on-ubuntu-18-04-and-20-04-lts/).
 
+- [common: Add new attitude target typmask touse YawRate, Pitch and Roll - #2013](https://github.com/mavlink/mavlink/pull/2013#top)
+
 <!-- 
 - Mission_checksum
  - A bit of general discussion on alternatives/why this can't work
