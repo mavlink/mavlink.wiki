@@ -17,15 +17,13 @@ General:
   - Dronecan co-ordination - https://github.com/dronecan/DSDL/pull/33
   - Next steps? Propose sit on it.
 
-<!-- 
-
+- [Fix Wireshark dissector and add snapshot tests #817](https://github.com/ArduPilot/pymavlink/pull/817#top)
+  - Can we add this to review?
 
 - [Add Payload and Autonomy Microservice Support from Marine Dialect #1998](https://github.com/mavlink/mavlink/pull/1998#top)
   - As a dialect it can be added, but will need ranges, less generic name than marine, and clear docs to indicate that it is a dialect
   - Seb didn't turn up to discuss. But we quite like aspects of the proposal.
   - AO Hamish to ping. - Done https://github.com/mavlink/mavlink/pull/1998#issuecomment-1601907570
-
-
 
 - XSD - can we get these merged?
   - [mavschema.xsd - max, min, increment on field #811](https://github.com/ArduPilot/pymavlink/pull/811 )
@@ -36,7 +34,11 @@ General:
 
   - AO on James again.
 
-- Need a better way to call python generator - from Pymavlink - get answer?
+- [autodiscover packages in setup.py #835](https://github.com/ArduPilot/pymavlink/pull/835#top)
+  - Need a better way to call python generator - from Pymavlink - FIXES that. Needs review
+
+
+<!-- 
 
 
 Updates
@@ -149,4 +151,4 @@ Follow ups:
 - AO Hamish - Reserve the MAVLink 1 range - Not done yet.  
 -->
 
-Attendees: Hamish, JamesP, JulianO
+Attendees: ?Hamish, JamesP, JulianO
