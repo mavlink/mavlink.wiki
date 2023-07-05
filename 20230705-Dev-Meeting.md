@@ -10,10 +10,11 @@ General:
 
 - [common: Add new attitude target typmask touse YawRate, Pitch and Roll - #2013](https://github.com/mavlink/mavlink/pull/2013#top)
 
+- [Common - Opaque IDs for detecting plan changes](https://github.com/mavlink/mavlink/pull/2012#top #2012)
+  - FYI
+
 <!-- 
-- Mission_checksum
- - A bit of general discussion on alternatives/why this can't work
- - AO Hamish to create PR https://github.com/mavlink/mavlink/pull/2012
+
 
 - [Add Payload and Autonomy Microservice Support from Marine Dialect #1998](https://github.com/mavlink/mavlink/pull/1998#top)
   - As a dialect it can be added, but will need ranges, less generic name than marine, and clear docs to indicate that it is a dialect
