@@ -10,8 +10,12 @@ General:
 
 - [common: Add new attitude target typmask touse YawRate, Pitch and Roll - #2013](https://github.com/mavlink/mavlink/pull/2013#top)
 
-- [Common - Opaque IDs for detecting plan changes](https://github.com/mavlink/mavlink/pull/2012#top #2012)
+- [Common - Opaque IDs for detecting plan changes #2012](https://github.com/mavlink/mavlink/pull/2012#top)
   - FYI
+
+- [RADIO_LINK_STATS message #1920](https://github.com/mavlink/mavlink/pull/1920#top)
+  - Dronecan co-ordination - https://github.com/dronecan/DSDL/pull/33
+  - Next steps? Propose sit on it.
 
 <!-- 
 
@@ -21,11 +25,7 @@ General:
   - Seb didn't turn up to discuss. But we quite like aspects of the proposal.
   - AO Hamish to ping. - Done https://github.com/mavlink/mavlink/pull/1998#issuecomment-1601907570
 
-- [RADIO_LINK_STATS message #1920](https://github.com/mavlink/mavlink/pull/1920#top)
-  - Dronecan co-ordination - https://github.com/dronecan/DSDL/pull/33
-  - Basically MAVLink OK as long as they include the information that we want so we can take a subset. 
-    It looks like they do, so MAVLink are OK with their messages.
-  - Naming conventions are inconsistent between the two - uplink downlink vs RX, TX. 
+
 
 - XSD - can we get these merged?
   - [mavschema.xsd - max, min, increment on field #811](https://github.com/ArduPilot/pymavlink/pull/811 )
