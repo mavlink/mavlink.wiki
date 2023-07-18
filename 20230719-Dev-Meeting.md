@@ -7,6 +7,8 @@ General:
 - [Extend MAV_COLLISION_ACTION enum to add MAV_COLLISION_ACTION_BRAKE #2019](https://github.com/mavlink/mavlink/pull/2019/files#top)
   - New
 
+- Mission feasiblity message and command - [discord](https://discord.com/channels/1022170275984457759/1129508414414925994/1131007615971889192) and [historical pr](https://github.com/mavlink/mavlink/pull/1710#issuecomment-937418246)
+
 - [Drop support for Python 2 and low 3](https://github.com/ArduPilot/pymavlink/issues/556#issuecomment-1610880559)
   - Python 2 Tridge and PeterB in favour, where drop" is defined as at link.
   - Python 3.5,6,7 - what do we think? I'd like "Drop lowest version that is EOL unless it is hard to upgrade on our active deployment platform". Note that this is not the case - the only one in contention right now is Python 3.6 on Ubuntu 18.04, and that is [easy to upgrade](https://www.itsupportwale.com/blog/how-to-upgrade-to-python-3-10-on-ubuntu-18-04-and-20-04-lts/).
