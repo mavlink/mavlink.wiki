@@ -2,33 +2,38 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
+## NOtes
 
 - [Extend MAV_COLLISION_ACTION enum to add MAV_COLLISION_ACTION_BRAKE #2019](https://github.com/mavlink/mavlink/pull/2019/files#top)
-  - New
+  - Makes sense but needs clear definitions.
+  - Still not clear if associated ArduPilot PR will go in. James added note that we can wait for more review before progressing.
 
 - Mission feasiblity message and command - [discord](https://discord.com/channels/1022170275984457759/1129508414414925994/1131007615971889192) and [historical pr](https://github.com/mavlink/mavlink/pull/1710#issuecomment-937418246)
+  - This approach considered reasonable. AO for Hamish to PR.
 
 - [Drop support for Python 2 and low 3](https://github.com/ArduPilot/pymavlink/issues/556#issuecomment-1610880559)
   - Python 2 Tridge and PeterB in favour, where drop" is defined as at link.
-  - Python 3.5,6,7 - what do we think? I'd like "Drop lowest version that is EOL unless it is hard to upgrade on our active deployment platform". Note that this is not the case - the only one in contention right now is Python 3.6 on Ubuntu 18.04, and that is [easy to upgrade](https://www.itsupportwale.com/blog/how-to-upgrade-to-python-3-10-on-ubuntu-18-04-and-20-04-lts/).
+  - Python 3.5,6,7 - what do we think? 
+    - Validator fine on 3.8 as long as fails gracefully.
+    - Most cases really don't need to build on 3.7. But possibly related to NVidia issues.
+    - James going to have another chat to Peter.
 
-- [common: Add new attitude target typmask touse YawRate, Pitch and Roll - #2013](https://github.com/mavlink/mavlink/pull/2013#top)
+- [common: Add new attitude target typmask tou se YawRate, Pitch and Roll - #2013](https://github.com/mavlink/mavlink/pull/2013#top)
+  - Its a bit frustrating - poster has been blocked but no viable alternative offered to move forward.
+  - James going to talk to Leonard.
 
 - [Common - Opaque IDs for detecting plan changes #2012](https://github.com/mavlink/mavlink/pull/2012#top)
-  - FYI
+  - FYI only - looks good. 
 
 - [RADIO_LINK_STATS message #1920](https://github.com/mavlink/mavlink/pull/1920#top)
   - Dronecan co-ordination - https://github.com/dronecan/DSDL/pull/33
-  - Next steps? Propose sit on it.
+  - This is now co-ordinated (Ollie and DroneCan PR can represent same data). 
+  - Plan to sit on it until someone wants to do an implementation
 
 - [Fix Wireshark dissector and add snapshot tests #817](https://github.com/ArduPilot/pymavlink/pull/817#top)
   - Can we add this to review?
+  - AO James to ask Peter.
 
-- [Add Payload and Autonomy Microservice Support from Marine Dialect #1998](https://github.com/mavlink/mavlink/pull/1998#top)
-  - As a dialect it can be added, but will need ranges, less generic name than marine, and clear docs to indicate that it is a dialect
-  - Seb didn't turn up to discuss. But we quite like aspects of the proposal.
-  - AO Hamish to ping. - Done https://github.com/mavlink/mavlink/pull/1998#issuecomment-1601907570
 
 - XSD - can we get these merged?
   - [mavschema.xsd - max, min, increment on field #811](https://github.com/ArduPilot/pymavlink/pull/811 )
@@ -42,6 +47,12 @@ General:
 - [autodiscover packages in setup.py #835](https://github.com/ArduPilot/pymavlink/pull/835#top)
   - Need a better way to call python generator - from Pymavlink - FIXES that. Needs review
 
+Did not discuss:
+
+- [Add Payload and Autonomy Microservice Support from Marine Dialect #1998](https://github.com/mavlink/mavlink/pull/1998#top)
+  - As a dialect it can be added, but will need ranges, less generic name than marine, and clear docs to indicate that it is a dialect
+  - Seb didn't turn up to discuss. But we quite like aspects of the proposal.
+  - AO Hamish to ping. - Done https://github.com/mavlink/mavlink/pull/1998#issuecomment-1601907570
 
 <!-- 
 
