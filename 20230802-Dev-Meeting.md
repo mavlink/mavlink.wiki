@@ -14,6 +14,14 @@ General:
 - [common: Add new attitude target typmask tou se YawRate, Pitch and Roll - #2013](https://github.com/mavlink/mavlink/pull/2013#top)
   - FYI, what looks like viable alternative suggested. Kudos Jae and Leonard.
 
+- XSD - can we get these merged?
+  - [mavschema.xsd - max, min, increment on field #811](https://github.com/ArduPilot/pymavlink/pull/811 )
+  - [mavschema.xsd: add superseded tag #809 #809](https://github.com/ArduPilot/pymavlink/pull/809)
+  - [XSD Schema - there can be at most 7 params #814](https://github.com/ArduPilot/pymavlink/pull/814#top)
+  - ~[#821 XSD: MAV_CMD missionOnly attribute](https://github.com/ArduPilot/pymavlink/pull/821#top)~
+  - [Add altitudeOnly attribute #824](https://github.com/ArduPilot/pymavlink/pull/824#top) (part of [MAV_CMD_DO_GO_AROUND - isAltitude attribute discussion #1994](https://github.com/mavlink/mavlink/pull/1994#top)
+
+  - AO on James again.
 
 <!--
 - [Extend MAV_COLLISION_ACTION enum to add MAV_COLLISION_ACTION_BRAKE #2019](https://github.com/mavlink/mavlink/pull/2019/files#top)
@@ -43,14 +51,7 @@ General:
   - AO James to ask Peter.
 
 
-- XSD - can we get these merged?
-  - [mavschema.xsd - max, min, increment on field #811](https://github.com/ArduPilot/pymavlink/pull/811 )
-  - [mavschema.xsd: add superseded tag #809 #809](https://github.com/ArduPilot/pymavlink/pull/809)
-  - [XSD Schema - there can be at most 7 params #814](https://github.com/ArduPilot/pymavlink/pull/814#top)
-  - ~[#821 XSD: MAV_CMD missionOnly attribute](https://github.com/ArduPilot/pymavlink/pull/821#top)~
-  - [Add altitudeOnly attribute #824](https://github.com/ArduPilot/pymavlink/pull/824#top) (part of [MAV_CMD_DO_GO_AROUND - isAltitude attribute discussion #1994](https://github.com/mavlink/mavlink/pull/1994#top)
 
-  - AO on James again.
 
 - [autodiscover packages in setup.py #835](https://github.com/ArduPilot/pymavlink/pull/835#top)
   - Need a better way to call python generator - from Pymavlink - FIXES that. Needs review
