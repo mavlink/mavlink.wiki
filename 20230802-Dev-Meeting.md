@@ -2,17 +2,20 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
+## Notes
 
 - [Extending MISSION_ITEM_REACHED with more detailed status #2023](https://github.com/mavlink/mavlink/issues/2023)
+  - Ask if it is academic or not
 
 - all.xml minus development.xml - best of a bad situation?
+  - HamishW - proposing we select default off WIP test in order to move this forward.
 
 - Mission feasibility message and command - [discord](https://discord.com/channels/1022170275984457759/1129508414414925994/1131007615971889192) and [historical pr](https://github.com/mavlink/mavlink/pull/1710#issuecomment-937418246)
   - AO on me still
 
 - [common: Add new attitude target typmask tou se YawRate, Pitch and Roll - #2013](https://github.com/mavlink/mavlink/pull/2013#top)
   - FYI, what looks like viable alternative suggested. Kudos Jae and Leonard.
+  - Can we close?
 
 - XSD - can we get these merged?
   - [mavschema.xsd - max, min, increment on field #811](https://github.com/ArduPilot/pymavlink/pull/811 )
