@@ -5,24 +5,35 @@ General:
 ## Notes
 
 - [#2027 {Sponsored by Intelliterra} Added MAV_CMD_DO_SET_EMERGENCY for manual emergency setting](https://github.com/mavlink/mavlink/pull/2027#top)
-  - Take to autopilot people.
-
-- [Fix Wireshark dissector and add snapshot tests #817](https://github.com/ArduPilot/pymavlink/pull/817#top)
-  - Can we add this to review?
-  - AO James to ask Peter.
-
-
+  - Julian not opposed. Hamish thinks we need better guidance on how it would be used.
+  
 - [Extending MISSION_ITEM_REACHED with more detailed status #2023](https://github.com/mavlink/mavlink/issues/2023)
-  - More thoughts. 
+  - Julian - Add to mission_current two uint_16 for initial and final. These indicate progress and can mean time, distance, or turns or whatever. If both zero not used. The first divided by the second can be used as a percentage if both not zero. The meaning depends on the particular mission item and should be documented in each item.
+  - AO hamish to update
+
+- Mission feasibility message and command - [discord](https://discord.com/channels/1022170275984457759/1129508414414925994/1131007615971889192) and [historical pr](https://github.com/mavlink/mavlink/pull/1710#issuecomment-937418246)
+  - JulianO This could be done as events in the same way as PX4 prearm checks (feasibility checks are run regularly and cached. If the feasibility changes then there is an update of all the issues).
+    Reasoning is that this allows for standard and custom feasibility checks and also translation of those texts.
+    This could possibly also be done as a message emitted on feasibility change that had both a standard and a custom enum value field - but then you'd have to re work out all the integration for meanings of fields, translations etc.
+
+
+---
+
+Below not covered
+
+- [Move enums in description to real enums 1997](https://github.com/mavlink/mavlink/issues/1997)
+  - What do we think? Necessary? Is there a general rule?
+
+
+Following - action would be for James to follow up with PeterB
 
 - all.xml minus development.xml?
   - Last week proposed replacing [add all_with_development.xml #1924](https://github.com/mavlink/mavlink/pull/1924) with "all - development.xml".
   - Now proposing [generate WIP warnings on the use of WIP messages in C code #240](https://github.com/ArduPilot/pymavlink/pull/240#top) - get it in as "default off WIP test". That is useful for Beat. And once in is easier to flip this if we can show it is flawed.
 
-- [Move enums in description to real enums 1997](https://github.com/mavlink/mavlink/issues/1997)
-
-- Mission feasibility message and command - [discord](https://discord.com/channels/1022170275984457759/1129508414414925994/1131007615971889192) and [historical pr](https://github.com/mavlink/mavlink/pull/1710#issuecomment-937418246)
-  - AO on me still - but should it be events? I.e. can it be generic?
+- [Fix Wireshark dissector and add snapshot tests #817](https://github.com/ArduPilot/pymavlink/pull/817#top)
+  - Can we add this to review?
+  - AO James to ask Peter.
 
 - XSD - can we get these merged?
   - [mavschema.xsd - max, min, increment on field #811](https://github.com/ArduPilot/pymavlink/pull/811 )
@@ -31,10 +42,10 @@ General:
   - ~[#821 XSD: MAV_CMD missionOnly attribute](https://github.com/ArduPilot/pymavlink/pull/821#top)~
   - [Add altitudeOnly attribute #824](https://github.com/ArduPilot/pymavlink/pull/824#top) (part of [MAV_CMD_DO_GO_AROUND - isAltitude attribute discussion #1994](https://github.com/mavlink/mavlink/pull/1994#top)
 
-  - AO on James again.
-
 - [mavlink_msg_xxx_decode by mavgen_c does not handle extensions of message properly #684](https://github.com/ArduPilot/pymavlink/issues/684#top) - pymavlink bug fix
-  - AO JamesP to see if we can get review from PeterB
+
+
+
 
 
 <!--
@@ -154,8 +165,6 @@ Did not discuss.
   - Hamish would rather wait and see. Closing because it can't be common unless there is a commitment to implement in PX4.
 
 - [RFC 0018 - Improved Battery Status Reporting #19](https://github.com/mavlink/rfcs/pull/19) - quick update
--->
-<!--
 
 Follow ups - Not done.
 
@@ -164,14 +173,10 @@ Follow ups - Not done.
   - Brief discussion - not supported on ArduPilot. Supported on PX4 but not exposed in QGC.
 - [Yet another effort towards unified gimbal device messages](https://github.com/mavlink/mavlink/issues/1860)
   - Julian - Needs to follow up with OllieW
--->
 
-<!--
-These are waiting on feedback:
- 
 Follow ups:
 - AO Hamish - Reserve the MAVLink 1 range - Not done yet.  
 -->
 
-Attendees: Hamish,  JamesP
+Attendees: Hamish, JulianO. JamesP unable to attend.
 
