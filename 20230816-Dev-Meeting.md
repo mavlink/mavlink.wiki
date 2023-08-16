@@ -4,6 +4,9 @@ General:
 
 ## Notes
 
+- [#2027 {Sponsored by Intelliterra} Added MAV_CMD_DO_SET_EMERGENCY for manual emergency setting](https://github.com/mavlink/mavlink/pull/2027#top)
+  - Take to autopilot people.
+
 - [Fix Wireshark dissector and add snapshot tests #817](https://github.com/ArduPilot/pymavlink/pull/817#top)
   - Can we add this to review?
   - AO James to ask Peter.
@@ -171,3 +174,4 @@ Follow ups:
 -->
 
 Attendees: Hamish,  JamesP
+
