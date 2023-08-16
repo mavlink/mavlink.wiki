@@ -16,6 +16,8 @@ General:
   - Last week proposed replacing [add all_with_development.xml #1924](https://github.com/mavlink/mavlink/pull/1924) with "all - development.xml".
   - Now proposing [generate WIP warnings on the use of WIP messages in C code #240](https://github.com/ArduPilot/pymavlink/pull/240#top) - get it in as "default off WIP test". That is useful for Beat. And once in is easier to flip this if we can show it is flawed.
 
+- [Move enums in description to real enums 1997](https://github.com/mavlink/mavlink/issues/1997)
+
 - Mission feasibility message and command - [discord](https://discord.com/channels/1022170275984457759/1129508414414925994/1131007615971889192) and [historical pr](https://github.com/mavlink/mavlink/pull/1710#issuecomment-937418246)
   - AO on me still - but should it be events? I.e. can it be generic?
 
