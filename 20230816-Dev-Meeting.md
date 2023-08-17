@@ -15,6 +15,7 @@ General:
   - JulianO This could be done as events in the same way as PX4 prearm checks (feasibility checks are run regularly and cached. If the feasibility changes then there is an update of all the issues).
     Reasoning is that this allows for standard and custom feasibility checks and also translation of those texts.
     This could possibly also be done as a message emitted on feasibility change that had both a standard and a custom enum value field - but then you'd have to re work out all the integration for meanings of fields, translations etc.
+  - Comments on PR https://github.com/mavlink/MAVSDK/issues/2103#issuecomment-1680187221
 
 
 ---
