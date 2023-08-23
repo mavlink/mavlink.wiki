@@ -4,6 +4,12 @@ General:
 
 ## Notes
 
+- [#2015 Add VELOCITY_LIMITS msg](https://github.com/mavlink/mavlink/pull/2015#top)
+
+----
+
+Last week stuff, not yet sorted.
+
 - [#2027 {Sponsored by Intelliterra} Added MAV_CMD_DO_SET_EMERGENCY for manual emergency setting](https://github.com/mavlink/mavlink/pull/2027#top)
   - Julian not opposed. Hamish thinks we need better guidance on how it would be used.
   
@@ -16,9 +22,6 @@ General:
     Reasoning is that this allows for standard and custom feasibility checks and also translation of those texts.
     This could possibly also be done as a message emitted on feasibility change that had both a standard and a custom enum value field - but then you'd have to re work out all the integration for meanings of fields, translations etc.
   - Comments on PR https://github.com/mavlink/MAVSDK/issues/2103#issuecomment-1680187221
-
-
----
 
 Below not covered
 
