@@ -6,6 +6,9 @@ General:
 
 - [#2015 Add VELOCITY_LIMITS msg](https://github.com/mavlink/mavlink/pull/2015#top)
 
+- [#2031 common: extend MANUAL_CONTROL with auxiliary continuous inputs](https://github.com/mavlink/mavlink/pull/2031#top)
+
+
 ----
 
 Last week stuff, not yet sorted.
