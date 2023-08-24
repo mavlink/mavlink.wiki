@@ -8,13 +8,16 @@ General:
 
 - [#2031 common: extend MANUAL_CONTROL with auxiliary continuous inputs](https://github.com/mavlink/mavlink/pull/2031#top)
 
+- [#2027 {Sponsored by Intelliterra} Added MAV_CMD_DO_SET_EMERGENCY for manual emergency setting](https://github.com/mavlink/mavlink/pull/2027#top)
+  -  Its mandated even if not particularly compelling.
+  - Julian not opposed.
+  - We could do via existing message. I think command better. Any direction from Flight stacks?
 
 ----
 
 Last week stuff, not yet sorted.
 
-- [#2027 {Sponsored by Intelliterra} Added MAV_CMD_DO_SET_EMERGENCY for manual emergency setting](https://github.com/mavlink/mavlink/pull/2027#top)
-  - Julian not opposed. Hamish thinks we need better guidance on how it would be used.
+
   
 - [Extending MISSION_ITEM_REACHED with more detailed status #2023](https://github.com/mavlink/mavlink/issues/2023)
   - Julian - Add to mission_current two uint_16 for initial and final. These indicate progress and can mean time, distance, or turns or whatever. If both zero not used. The first divided by the second can be used as a percentage if both not zero. The meaning depends on the particular mission item and should be documented in each item.
