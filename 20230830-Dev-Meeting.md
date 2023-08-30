@@ -175,5 +175,5 @@ Follow ups:
 - AO Hamish - Reserve the MAVLink 1 range - Not done yet.  
 -->
 
-Attendees: Hamish, JulianO. JamesP unable to attend.
+Attendees: ? Hamish, JulianO, JamesP
 
