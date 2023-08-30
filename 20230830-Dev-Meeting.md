@@ -5,6 +5,11 @@ General:
 ## Notes
 
 - [#2029 common.xml: MISSION_CURRENT progress notification](https://github.com/mavlink/mavlink/pull/2029#top)
+  - Use case is valid and having in MISSION_CURRENT makes sense.
+  - Might as well provide a percentage as well.
+  - Count down is a little more useful than count up.
+  - Remaining time until next item is executed is what we think most are interested in. But counts etc are fine.
+  - This should be reserved for things that can't be guessed/inferred such as wait times or turns - not for travel time.
 
 - [#2015 Add VELOCITY_LIMITS msg](https://github.com/mavlink/mavlink/pull/2015#top)
 
@@ -175,5 +180,5 @@ Follow ups:
 - AO Hamish - Reserve the MAVLink 1 range - Not done yet.  
 -->
 
-Attendees: ? Hamish, JulianO, JamesP
+Attendees: Hamish, JulianO, JamesP, MarcinZ, MatthiasG
 
