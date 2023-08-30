@@ -4,6 +4,8 @@ General:
 
 ## Notes
 
+- [#2029 common.xml: MISSION_CURRENT progress notification](https://github.com/mavlink/mavlink/pull/2029#top)
+
 - [#2015 Add VELOCITY_LIMITS msg](https://github.com/mavlink/mavlink/pull/2015#top)
 
 - [#2031 common: extend MANUAL_CONTROL with auxiliary continuous inputs](https://github.com/mavlink/mavlink/pull/2031#top)
@@ -13,29 +15,8 @@ General:
   - Julian not opposed.
   - We could do via existing message. I think command better. Any direction from Flight stacks?
 
-----
-
-Last week stuff, not yet sorted.
-
-
-  
-- [Extending MISSION_ITEM_REACHED with more detailed status #2023](https://github.com/mavlink/mavlink/issues/2023)
-  - Julian - Add to mission_current two uint_16 for initial and final. These indicate progress and can mean time, distance, or turns or whatever. If both zero not used. The first divided by the second can be used as a percentage if both not zero. The meaning depends on the particular mission item and should be documented in each item.
-  - AO hamish to update
-
-- Mission feasibility message and command - [discord](https://discord.com/channels/1022170275984457759/1129508414414925994/1131007615971889192) and [historical pr](https://github.com/mavlink/mavlink/pull/1710#issuecomment-937418246)
-  - JulianO This could be done as events in the same way as PX4 prearm checks (feasibility checks are run regularly and cached. If the feasibility changes then there is an update of all the issues).
-    Reasoning is that this allows for standard and custom feasibility checks and also translation of those texts.
-    This could possibly also be done as a message emitted on feasibility change that had both a standard and a custom enum value field - but then you'd have to re work out all the integration for meanings of fields, translations etc.
-  - Comments on PR https://github.com/mavlink/MAVSDK/issues/2103#issuecomment-1680187221
-
-Below not covered
-
 - [Move enums in description to real enums 1997](https://github.com/mavlink/mavlink/issues/1997)
   - What do we think? Necessary? Is there a general rule?
-
-
-Following - action would be for James to follow up with PeterB
 
 - all.xml minus development.xml?
   - Last week proposed replacing [add all_with_development.xml #1924](https://github.com/mavlink/mavlink/pull/1924) with "all - development.xml".
@@ -53,6 +34,12 @@ Following - action would be for James to follow up with PeterB
   - [Add altitudeOnly attribute #824](https://github.com/ArduPilot/pymavlink/pull/824#top) (part of [MAV_CMD_DO_GO_AROUND - isAltitude attribute discussion #1994](https://github.com/mavlink/mavlink/pull/1994#top)
 
 - [mavlink_msg_xxx_decode by mavgen_c does not handle extensions of message properly #684](https://github.com/ArduPilot/pymavlink/issues/684#top) - pymavlink bug fix
+
+- Mission feasibility message and command - [discord](https://discord.com/channels/1022170275984457759/1129508414414925994/1131007615971889192) and [historical pr](https://github.com/mavlink/mavlink/pull/1710#issuecomment-937418246)
+  - JulianO This could be done as events in the same way as PX4 prearm checks (feasibility checks are run regularly and cached. If the feasibility changes then there is an update of all the issues).
+    Reasoning is that this allows for standard and custom feasibility checks and also translation of those texts.
+    This could possibly also be done as a message emitted on feasibility change that had both a standard and a custom enum value field - but then you'd have to re work out all the integration for meanings of fields, translations etc.
+  - Comments on PR https://github.com/mavlink/MAVSDK/issues/2103#issuecomment-1680187221
 
 
 
