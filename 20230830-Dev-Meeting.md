@@ -19,6 +19,7 @@ General:
   - Hamish not sure whether latching last state is a good idea.
   - James unsure about whether or not limits should apply in failsafes. Matthias says not according to design. HamishW things perhaps that should be stated? FWIW 
   - This can go into development.xml with a setter/getter.
+  - Comments added in https://github.com/mavlink/mavlink/pull/2015#issuecomment-1700090555
 
 - [#2031 common: extend MANUAL_CONTROL with auxiliary continuous inputs](https://github.com/mavlink/mavlink/pull/2031#top)
 
