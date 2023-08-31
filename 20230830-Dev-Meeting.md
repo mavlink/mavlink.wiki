@@ -22,6 +22,15 @@ General:
   - Comments added in https://github.com/mavlink/mavlink/pull/2015#issuecomment-1700090555
 
 - [#2031 common: extend MANUAL_CONTROL with auxiliary continuous inputs](https://github.com/mavlink/mavlink/pull/2031#top)
+  - We like the design. Final check and it can go in.
+
+- [Fix Wireshark dissector and add snapshot tests #817](https://github.com/ArduPilot/pymavlink/pull/817#top)
+  - Can we add this to review?
+  - AO James to ask Peter.
+  - DONE
+
+
+NOT Discussed
 
 - [#2027 {Sponsored by Intelliterra} Added MAV_CMD_DO_SET_EMERGENCY for manual emergency setting](https://github.com/mavlink/mavlink/pull/2027#top)
   -  Its mandated even if not particularly compelling.
@@ -35,9 +44,7 @@ General:
   - Last week proposed replacing [add all_with_development.xml #1924](https://github.com/mavlink/mavlink/pull/1924) with "all - development.xml".
   - Now proposing [generate WIP warnings on the use of WIP messages in C code #240](https://github.com/ArduPilot/pymavlink/pull/240#top) - get it in as "default off WIP test". That is useful for Beat. And once in is easier to flip this if we can show it is flawed.
 
-- [Fix Wireshark dissector and add snapshot tests #817](https://github.com/ArduPilot/pymavlink/pull/817#top)
-  - Can we add this to review?
-  - AO James to ask Peter.
+
 
 - XSD - can we get these merged?
   - [mavschema.xsd - max, min, increment on field #811](https://github.com/ArduPilot/pymavlink/pull/811 )
