@@ -12,6 +12,13 @@ General:
   - This should be reserved for things that can't be guessed/inferred such as wait times or turns - not for travel time.
 
 - [#2015 Add VELOCITY_LIMITS msg](https://github.com/mavlink/mavlink/pull/2015#top)
+  - Interesting and useful use-case.
+  - Using a message is good as you need to stream this, but should clearly be setter. We see command does not meet use case.
+  - If there is a regulatory requirement then you really need confirmation it is working. This is also kind of required by users, who may be seeing an unexpected slow down not related to their own behaviour - a UI needs to be able to show this. 
+  - Further, if you move a zoom knob and the vehicle slows down it is good for tuning to be able to show the limiting is working.
+  - Hamish not sure whether latching last state is a good idea.
+  - James unsure about whether or not limits should apply in failsafes. Matthias says not according to design. HamishW things perhaps that should be stated? FWIW 
+  - This can go into development.xml with a setter/getter.
 
 - [#2031 common: extend MANUAL_CONTROL with auxiliary continuous inputs](https://github.com/mavlink/mavlink/pull/2031#top)
 
