@@ -50,8 +50,6 @@ NOT Discussed
 
 
 
-
-
 - XSD - can we get these merged?
   - [mavschema.xsd - max, min, increment on field #811](https://github.com/ArduPilot/pymavlink/pull/811 )
   - [mavschema.xsd: add superseded tag #809 #809](https://github.com/ArduPilot/pymavlink/pull/809)
