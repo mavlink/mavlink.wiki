@@ -2,11 +2,16 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
+## Notes
 
 - [#2037 Generate .deb file in CI](https://github.com/mavlink/mavlink/pull/2037#top) - anything we need to know? Versioning/publishing?
+  - No objections in principle.
+  - Concern is that we don't want to implicitly define a versioning process that we will be forced to follow. Propose version file by git hash.
+  - If we do end up doing proper releases there will need to be some mechanism to encapsulate the pymavlink toolchain version and message versions.
 
-- [#2024 common: Add camera instance field to MAV_CMD_IMAGE_START/STOP_CAPTURE](https://github.com/mavlink/mavlink/pull/2024) (and APM [#328 common: Add camera instance field to MAV_CMD_IMAGE_START/STOP_CAPTURE](https://github.com/ArduPilot/mavlink/pull/328#top)) - to early to merge? I'd like to.
+- [#2024 common: Add camera instance field to MAV_CMD_IMAGE_START/STOP_CAPTURE](https://github.com/mavlink/mavlink/pull/2024) (and APM [#328 common: Add camera instance field to MAV_CMD_IMAGE_START/STOP_CAPTURE](https://github.com/ArduPilot/mavlink/pull/328#top)) 
+  - JamesP and Julian OK with this, and OK to merge now.
+  - HamishW happy to wait a little longer.
 
 - [#2027 {Sponsored by Intelliterra} Added MAV_CMD_DO_SET_EMERGENCY for manual emergency setting](https://github.com/mavlink/mavlink/pull/2027#top)
   -  Its mandated even if not particularly compelling.
