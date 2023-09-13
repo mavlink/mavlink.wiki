@@ -4,7 +4,7 @@ General:
 
 ## Agenda
 
-- [#2037 Generate .deb file in CI](https://github.com/mavlink/mavlink/pull/2037#top) - anything we need to know?
+- [#2037 Generate .deb file in CI](https://github.com/mavlink/mavlink/pull/2037#top) - anything we need to know? Versioning/publishing?
 
 - [#2024 common: Add camera instance field to MAV_CMD_IMAGE_START/STOP_CAPTURE](https://github.com/mavlink/mavlink/pull/2024) (and APM [#328 common: Add camera instance field to MAV_CMD_IMAGE_START/STOP_CAPTURE](https://github.com/ArduPilot/mavlink/pull/328#top)) - to early to merge? I'd like to.
 
