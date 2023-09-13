@@ -4,8 +4,9 @@ General:
 
 ## Agenda
 
-- [#2024 common: Add camera instance field to MAV_CMD_IMAGE_START/STOP_CAPTURE](https://github.com/mavlink/mavlink/pull/2024) (and APM [#328 common: Add camera instance field to MAV_CMD_IMAGE_START/STOP_CAPTURE](https://github.com/ArduPilot/mavlink/pull/328#top)) - to early to merge? I'd like to.
+- [#2037 Generate .deb file in CI](https://github.com/mavlink/mavlink/pull/2037#top) - anything we need to know?
 
+- [#2024 common: Add camera instance field to MAV_CMD_IMAGE_START/STOP_CAPTURE](https://github.com/mavlink/mavlink/pull/2024) (and APM [#328 common: Add camera instance field to MAV_CMD_IMAGE_START/STOP_CAPTURE](https://github.com/ArduPilot/mavlink/pull/328#top)) - to early to merge? I'd like to.
 
 - [#2027 {Sponsored by Intelliterra} Added MAV_CMD_DO_SET_EMERGENCY for manual emergency setting](https://github.com/mavlink/mavlink/pull/2027#top)
   -  Its mandated even if not particularly compelling.
@@ -201,4 +202,5 @@ Follow ups:
 -->
 
 Attendees: ?Hamish, JulianO, JamesP, MarcinZ, MatthiasG
+
 
