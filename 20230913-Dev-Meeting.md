@@ -14,9 +14,10 @@ General:
   - HamishW happy to wait a little longer.
 
 - [#2027 {Sponsored by Intelliterra} Added MAV_CMD_DO_SET_EMERGENCY for manual emergency setting](https://github.com/mavlink/mavlink/pull/2027#top)
-  -  Its mandated even if not particularly compelling.
+  - JamesP It's not mandatory: ArduPilot set emergency for automated stuff, but via pilot - and already have approved integrations.
   - Julian not opposed.
-  - We could do via existing message. I think command better. Any direction from Flight stacks?
+  - General feeling is that IF you wanted to comply this approach is reasonable.
+  - We'll follow normal rules - merge if there is actual implementation/interest from flight stacks. 
 
 - [Move enums in description to real enums 1997](https://github.com/mavlink/mavlink/issues/1997)
   - What do we think? Necessary? Is there a general rule?
