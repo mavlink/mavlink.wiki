@@ -14,24 +14,29 @@ General:
   - HamishW happy to wait a little longer.
 
 - [#2027 {Sponsored by Intelliterra} Added MAV_CMD_DO_SET_EMERGENCY for manual emergency setting](https://github.com/mavlink/mavlink/pull/2027#top)
-  - JamesP It's not mandatory: ArduPilot set emergency for automated stuff, but via pilot - and already have approved integrations.
+  - JamesP It's not mandatory: ArduPilot set emergency for automated stuff, but not directly via pilot - and already have approved integrations.
   - Julian not opposed.
   - General feeling is that IF you wanted to comply this approach is reasonable.
   - We'll follow normal rules - merge if there is actual implementation/interest from flight stacks. 
 
 - [Move enums in description to real enums 1997](https://github.com/mavlink/mavlink/issues/1997)
-  - What do we think? Necessary? Is there a general rule?
+  - Yes, it is always a good idea, but some concerns that retrofitting it might break some cases.
+  - Suggest that we update all cases with 3 or more options to enums, then revisit the remainer.
+  - AO hamish.
 
-- all.xml minus development.xml?
-  - Last week proposed replacing [add all_with_development.xml #1924](https://github.com/mavlink/mavlink/pull/1924) with "all - development.xml".
-  - Now proposing [generate WIP warnings on the use of WIP messages in C code #240](https://github.com/ArduPilot/pymavlink/pull/240#top) - get it in as "default off WIP test". That is useful for Beat. And once in is easier to flip this if we can show it is flawed.
+- [generate WIP warnings on the use of WIP messages in C code #240](https://github.com/ArduPilot/pymavlink/pull/240#top) - get it in as "default off WIP test". That is useful for Beat. And once in is easier to flip this if we can show it is flawed.
+  - JamesP to follow up.
 
 - [#2029 common.xml: MISSION_CURRENT progress notification](https://github.com/mavlink/mavlink/pull/2029#top)
   - This was modified as discussed then modified a bit more. Assume we are all OK with it - holding for a prototype?
 
+Updates:
+
+- [#2015 Add VELOCITY_LIMITS msg](https://github.com/mavlink/mavlink/pull/2015) - no progress - users on holiday
+- [Fix Wireshark dissector and add snapshot tests #817](https://github.com/ArduPilot/pymavlink/pull/817#top) - fix went in thank you.
+- [#2031 common: extend MANUAL_CONTROL with auxiliary continuous inputs](https://github.com/mavlink/mavlink/pull/2031#top) - fix went in.
 
 <!--
-
 
 - [#2015 Add VELOCITY_LIMITS msg](https://github.com/mavlink/mavlink/pull/2015)
   - Interesting and useful use-case.
@@ -42,15 +47,6 @@ General:
   - James unsure about whether or not limits should apply in failsafes. Matthias says not according to design. HamishW things perhaps that should be stated? FWIW 
   - This can go into development.xml with a setter/getter.
   - Comments added in https://github.com/mavlink/mavlink/pull/2015#issuecomment-1700090555
-
-- [#2031 common: extend MANUAL_CONTROL with auxiliary continuous inputs](https://github.com/mavlink/mavlink/pull/2031#top)
-  - We like the design. Final check and it can go in.
-
-- [Fix Wireshark dissector and add snapshot tests #817](https://github.com/ArduPilot/pymavlink/pull/817#top)
-  - Can we add this to review?
-  - AO James to ask Peter.
-  - DONE
-
 
 NOT Discussed
 
