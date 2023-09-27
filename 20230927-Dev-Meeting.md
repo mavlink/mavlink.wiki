@@ -5,56 +5,10 @@ General:
 ## Agenda
 
 - [CI is failing Node tests #2040](https://github.com/mavlink/mavlink/issues/2040#top)
-
-
-<!--
-- [#2037 Generate .deb file in CI](https://github.com/mavlink/mavlink/pull/2037#top) - anything we need to know? Versioning/publishing?
-  - No objections in principle.
-  - Concern is that we don't want to implicitly define a versioning process that we will be forced to follow. Propose version file by git hash.
-  - If we do end up doing proper releases there will need to be some mechanism to encapsulate the pymavlink toolchain version and message versions.
-
-- [#2024 common: Add camera instance field to MAV_CMD_IMAGE_START/STOP_CAPTURE](https://github.com/mavlink/mavlink/pull/2024) (and APM [#328 common: Add camera instance field to MAV_CMD_IMAGE_START/STOP_CAPTURE](https://github.com/ArduPilot/mavlink/pull/328#top)) 
-  - JamesP and Julian OK with this, and OK to merge now.
-  - HamishW happy to wait a little longer.
-
-- [#2027 {Sponsored by Intelliterra} Added MAV_CMD_DO_SET_EMERGENCY for manual emergency setting](https://github.com/mavlink/mavlink/pull/2027#top)
-  - JamesP It's not mandatory: ArduPilot set emergency for automated stuff, but not directly via pilot - and already have approved integrations.
-  - Julian not opposed.
-  - General feeling is that IF you wanted to comply this approach is reasonable.
-  - We'll follow normal rules - merge if there is actual implementation/interest from flight stacks. 
-
-- [Move enums in description to real enums 1997](https://github.com/mavlink/mavlink/issues/1997)
-  - Yes, it is always a good idea, but some concerns that retrofitting it might break some cases.
-  - Suggest that we update all cases with 3 or more options to enums, then revisit the remainer.
-  - AO hamish.
+- [Move enums in description to real enums 1997](https://github.com/mavlink/mavlink/issues/1997) - [#2042 Update ardupilotmega.xml - delete SPEED_TYPE](https://github.com/mavlink/mavlink/pull/2042#top)
 
 - [generate WIP warnings on the use of WIP messages in C code #240](https://github.com/ArduPilot/pymavlink/pull/240#top) - get it in as "default off WIP test". That is useful for Beat. And once in is easier to flip this if we can show it is flawed.
   - JamesP to follow up.
-
-- [#2029 common.xml: MISSION_CURRENT progress notification](https://github.com/mavlink/mavlink/pull/2029#top)
-  - This was modified as discussed then modified a bit more. Assume we are all OK with it - holding for a prototype?
-
-Updates:
-
-- [#2015 Add VELOCITY_LIMITS msg](https://github.com/mavlink/mavlink/pull/2015) - no progress - users on holiday
-- [Fix Wireshark dissector and add snapshot tests #817](https://github.com/ArduPilot/pymavlink/pull/817#top) - fix went in thank you.
-- [#2031 common: extend MANUAL_CONTROL with auxiliary continuous inputs](https://github.com/mavlink/mavlink/pull/2031#top) - fix went in.
--->
-<!--
-
-- [#2015 Add VELOCITY_LIMITS msg](https://github.com/mavlink/mavlink/pull/2015)
-  - Interesting and useful use-case.
-  - Using a message is good as you need to stream this, but should clearly be setter. We see command does not meet use case.
-  - If there is a regulatory requirement then you really need confirmation it is working. This is also kind of required by users, who may be seeing an unexpected slow down not related to their own behaviour - a UI needs to be able to show this. 
-  - Further, if you move a zoom knob and the vehicle slows down it is good for tuning to be able to show the limiting is working.
-  - Hamish not sure whether latching last state is a good idea.
-  - James unsure about whether or not limits should apply in failsafes. Matthias says not according to design. HamishW things perhaps that should be stated? FWIW 
-  - This can go into development.xml with a setter/getter.
-  - Comments added in https://github.com/mavlink/mavlink/pull/2015#issuecomment-1700090555
-
-NOT Discussed
-
-
 
 - XSD - can we get these merged?
   - [mavschema.xsd - max, min, increment on field #811](https://github.com/ArduPilot/pymavlink/pull/811 )
@@ -63,7 +17,8 @@ NOT Discussed
   - ~[#821 XSD: MAV_CMD missionOnly attribute](https://github.com/ArduPilot/pymavlink/pull/821#top)~
   - [Add altitudeOnly attribute #824](https://github.com/ArduPilot/pymavlink/pull/824#top) (part of [MAV_CMD_DO_GO_AROUND - isAltitude attribute discussion #1994](https://github.com/mavlink/mavlink/pull/1994#top)
 
-- [mavlink_msg_xxx_decode by mavgen_c does not handle extensions of message properly #684](https://github.com/ArduPilot/pymavlink/issues/684#top) - pymavlink bug fix
+- [mavlink_msg_xxx_decode by mavgen_c does not handle extensions of message properly #684](https://github.com/ArduPilot/pymavlink/issues/684#top) - pymavlink bug fix\
+<!--
 
 - Mission feasibility message and command - [discord](https://discord.com/channels/1022170275984457759/1129508414414925994/1131007615971889192) and [historical pr](https://github.com/mavlink/mavlink/pull/1710#issuecomment-937418246)
   - JulianO This could be done as events in the same way as PX4 prearm checks (feasibility checks are run regularly and cached. If the feasibility changes then there is an update of all the issues).
