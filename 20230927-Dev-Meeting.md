@@ -2,8 +2,7 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
-
+## Notes
 
 - [CI is failing Node tests #2040](https://github.com/mavlink/mavlink/issues/2040#top)
 - [Move enums in description to real enums 1997](https://github.com/mavlink/mavlink/issues/1997) - [#2042 Update ardupilotmega.xml - delete SPEED_TYPE](https://github.com/mavlink/mavlink/pull/2042#top)
