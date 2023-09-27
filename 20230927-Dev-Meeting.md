@@ -4,11 +4,15 @@ General:
 
 ## Agenda
 
+
 - [CI is failing Node tests #2040](https://github.com/mavlink/mavlink/issues/2040#top)
 - [Move enums in description to real enums 1997](https://github.com/mavlink/mavlink/issues/1997) - [#2042 Update ardupilotmega.xml - delete SPEED_TYPE](https://github.com/mavlink/mavlink/pull/2042#top)
+  - Can be merged - but wait on PeterB to comment
 
 - [generate WIP warnings on the use of WIP messages in C code #240](https://github.com/ArduPilot/pymavlink/pull/240#top) - get it in as "default off WIP test". That is useful for Beat. And once in is easier to flip this if we can show it is flawed.
   - JamesP to follow up.
+
+Not discussed:
 
 - XSD - can we get these merged?
   - [mavschema.xsd - max, min, increment on field #811](https://github.com/ArduPilot/pymavlink/pull/811 )
