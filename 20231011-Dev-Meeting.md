@@ -5,6 +5,8 @@ General:
 ## Notes
 
 
+- [Every geofence with its own action #2043](https://github.com/mavlink/mavlink/issues/2043) - FYI
+
 - [generate WIP warnings on the use of WIP messages in C code #240](https://github.com/ArduPilot/pymavlink/pull/240#top) - get it in as "default off WIP test". That is useful for Beat.
   - Fixed up but stalled again.
 
