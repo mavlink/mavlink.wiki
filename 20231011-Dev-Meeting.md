@@ -4,6 +4,8 @@ General:
 
 ## Notes
 
+- [common.xml: MISSION_CURRENT progress notification #2029](https://github.com/mavlink/mavlink/pull/2029#top) - requirement to merge?
+
 
 - [Every geofence with its own action #2043](https://github.com/mavlink/mavlink/issues/2043) - FYI
 
