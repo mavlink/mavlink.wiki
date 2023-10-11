@@ -6,6 +6,7 @@ General:
 
 - [common.xml: MISSION_CURRENT progress notification #2029](https://github.com/mavlink/mavlink/pull/2029#top) - requirement to merge?
 
+- [common.xml: add note about scaling pitch/roll if transporting command… #2046](https://github.com/mavlink/mavlink/pull/2046#top) - [MAV_CMD_DO_SET_ROI_WPNEXT_OFFSET](https://mavlink.io/en/messages/common.html#MAV_CMD_DO_SET_ROI_WPNEXT_OFFSET) - peter b - scaled values?
 
 - [Every geofence with its own action #2043](https://github.com/mavlink/mavlink/issues/2043) - FYI
 
@@ -22,7 +23,7 @@ General:
   - ~[#821 XSD: MAV_CMD missionOnly attribute](https://github.com/ArduPilot/pymavlink/pull/821#top)~
   - [Add altitudeOnly attribute #824](https://github.com/ArduPilot/pymavlink/pull/824#top) (part of [MAV_CMD_DO_GO_AROUND - isAltitude attribute discussion #1994](https://github.com/mavlink/mavlink/pull/1994#top)
 
-- [MAV_CMD_DO_SET_ROI_WPNEXT_OFFSET](https://mavlink.io/en/messages/common.html#MAV_CMD_DO_SET_ROI_WPNEXT_OFFSET) - peter b - scaled values?
+
 
 FYI
 - [CI is failing Node tests #2040](https://github.com/mavlink/mavlink/issues/2040#top) - merged fix
@@ -171,5 +172,6 @@ Follow ups:
 -->
 
 Attendees: Hamish, JulianO, JamesP,
+
 
 
