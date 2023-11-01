@@ -7,6 +7,7 @@ General:
 - [#2049 No way to get current ROI from vehicle](https://github.com/mavlink/mavlink/issues/2049#top)
 - [#2050 common.xml: Allow FLIGHT_INFORMATION times to be either since epoch or boot](https://github.com/mavlink/mavlink/pull/2050#top)
 - [#2012 Common - Opaque IDs for detecting plan changes](https://github.com/mavlink/mavlink/pull/2012#top)
+- [#1962 Added "shortest way" as an option for yaw direction in MAV_CONDITION_YAW](https://github.com/mavlink/mavlink/pull/1962#top)
 
 
 
