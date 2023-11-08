@@ -5,6 +5,7 @@ General:
 ## Agenda
 
 - [#2048 Re-use param index 3 for Fence Action](https://github.com/mavlink/mavlink/pull/2048/files#top)
+- [#2053 development - delete MAV_CMD_SET_FENCE_BREACH_ACTION](https://github.com/mavlink/mavlink/pull/2053#top)
 - [#2052 Clarification on FTP burst protocol](https://github.com/mavlink/mavlink/issues/2052#top)
 - [#2049 No way to get current ROI from vehicle](https://github.com/mavlink/mavlink/issues/2049#top)
 - [#2050 common.xml: Allow FLIGHT_INFORMATION times to be either since epoch or boot](https://github.com/mavlink/mavlink/pull/2050#top)
@@ -12,21 +13,13 @@ General:
 - [#1962 Added "shortest way" as an option for yaw direction in MAV_CONDITION_YAW](https://github.com/mavlink/mavlink/pull/1962#top)
 - [#2029 common.xml: MISSION_CURRENT progress notification](https://github.com/mavlink/mavlink/pull/2029#top)
 - [1946 Convinience function(s?) blindly copy 16bytes, - even when less are provided... resulting in somehow corrupt packets.](https://github.com/mavlink/mavlink/issues/1946#top)
-#1946
 
 
-
-
-<!--
-
-- [common.xml: MISSION_CURRENT progress notification #2029](https://github.com/mavlink/mavlink/pull/2029#top) - requirement to merge?
-
-- [common.xml: add note about scaling pitch/roll if transporting command… #2046](https://github.com/mavlink/mavlink/pull/2046#top) - [MAV_CMD_DO_SET_ROI_WPNEXT_OFFSET](https://mavlink.io/en/messages/common.html#MAV_CMD_DO_SET_ROI_WPNEXT_OFFSET) - peter b - scaled values?
-
-- [Every geofence with its own action #2043](https://github.com/mavlink/mavlink/issues/2043) - FYI
 
 - [generate WIP warnings on the use of WIP messages in C code #240](https://github.com/ArduPilot/pymavlink/pull/240#top) - get it in as "default off WIP test". That is useful for Beat.
   - Fixed up but stalled again.
+
+<!--
 
 - [mavlink_msg_xxx_decode by mavgen_c does not handle extensions of message properly #684](https://github.com/ArduPilot/pymavlink/issues/684#top) - pymavlink bug fix\
 
@@ -53,8 +46,6 @@ Not discussed:
     Reasoning is that this allows for standard and custom feasibility checks and also translation of those texts.
     This could possibly also be done as a message emitted on feasibility change that had both a standard and a custom enum value field - but then you'd have to re work out all the integration for meanings of fields, translations etc.
   - Comments on PR https://github.com/mavlink/MAVSDK/issues/2103#issuecomment-1680187221
-
-
 
 -->
 
