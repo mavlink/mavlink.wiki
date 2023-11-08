@@ -4,6 +4,7 @@ General:
 
 ## Agenda
 
+- [#2052 Clarification on FTP burst protocol](https://github.com/mavlink/mavlink/issues/2052#top)
 - [#2049 No way to get current ROI from vehicle](https://github.com/mavlink/mavlink/issues/2049#top)
 - [#2050 common.xml: Allow FLIGHT_INFORMATION times to be either since epoch or boot](https://github.com/mavlink/mavlink/pull/2050#top)
 - [#2012 Common - Opaque IDs for detecting plan changes](https://github.com/mavlink/mavlink/pull/2012#top)
