@@ -4,6 +4,7 @@ General:
 
 ## Agenda
 
+- [#2057 moved MAV_CMD_EXTERNAL_POSITION_ESTIMATE from ardupilotmega to common](https://github.com/mavlink/mavlink/pull/2057#top) - roman
 - [#544 Fix up enum generation](https://github.com/ArduPilot/pymavlink/pull/544#top) - biting us again
 - [#2055 development: add setter/getters for torque and thrust setpoints](https://github.com/mavlink/mavlink/pull/2055#top) - Silvan
 - [#1849 MAV_CMD_DO_SET_HOME - add home position roll/pitch](https://github.com/mavlink/mavlink/pull/1849#top) - Julian
