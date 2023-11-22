@@ -2,26 +2,44 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
+## Notes
 
-- [#2057 moved MAV_CMD_EXTERNAL_POSITION_ESTIMATE from ardupilotmega to common](https://github.com/mavlink/mavlink/pull/2057#top) - roman
-- [#544 Fix up enum generation](https://github.com/ArduPilot/pymavlink/pull/544#top) - biting us again
+- [#2057 moved MAV_CMD_EXTERNAL_POSITION_ESTIMATE from ardupilotmega to common](https://github.com/mavlink/mavlink/pull/2057#top) 
+  - approved/merged
+- [#544 Fix up enum generation](https://github.com/ArduPilot/pymavlink/pull/544#top)
+ - James passing to PeterB - we need a clear direction for next steps.
 - [#2055 development: add setter/getters for torque and thrust setpoints](https://github.com/mavlink/mavlink/pull/2055#top) - Silvan
-- [#1849 MAV_CMD_DO_SET_HOME - add home position roll/pitch](https://github.com/mavlink/mavlink/pull/1849#top) - Julian
+  - Julian - wouldn't these be in same message?
+  - James tagged Leonard Hall for ArduPilot viewpoint.
+- [#1849 MAV_CMD_DO_SET_HOME - add home position roll/pitch](https://github.com/mavlink/mavlink/pull/1849#top)
+  - Agree in principle but need limits, units on fields.
+  - OK with 0 and NaN being not supported (don't care too much about NaN)
+  - Near 0 value to be documented as zero.
 - [#2048 Re-use param index 3 for Fence Action](https://github.com/mavlink/mavlink/pull/2048/files#top)
+  - Looks good but we need prototype to merge.
 - [#2053 development - delete MAV_CMD_SET_FENCE_BREACH_ACTION](https://github.com/mavlink/mavlink/pull/2053#top)
-- [#2052 Clarification on FTP burst protocol](https://github.com/mavlink/mavlink/issues/2052#top)
+  - approved/merged - we know this isn't acceptable to PX4 and there is no ArduPilot implementation.
+- [#2052 Clarification on FTP burst protocol](https://github.com/mavlink/mavlink/issues/2052#top) - just an FYI on the change. No action.
+
+
 - [#2049 No way to get current ROI from vehicle](https://github.com/mavlink/mavlink/issues/2049#top)
+  - No comments from RasA
+  - Useful 
+  - AO Hamish to review and propose solution in line with ROI as used by by everyone else
 - [#2050 common.xml: Allow FLIGHT_INFORMATION times to be either since epoch or boot](https://github.com/mavlink/mavlink/pull/2050#top)
 - [#2012 Common - Opaque IDs for detecting plan changes](https://github.com/mavlink/mavlink/pull/2012#top)
+  - This is getting real.
+  - We really just want proof of due diligence and belief this will go in.
+  - James requested access to test this.
 - [#1962 Added "shortest way" as an option for yaw direction in MAV_CONDITION_YAW](https://github.com/mavlink/mavlink/pull/1962#top)
+  - AO hamish to modify to revert earlier accidental removal of boundaries to match ArduPilot.
 - [#2029 common.xml: MISSION_CURRENT progress notification](https://github.com/mavlink/mavlink/pull/2029#top)
-- [1946 Convinience function(s?) blindly copy 16bytes, - even when less are provided... resulting in somehow corrupt packets.](https://github.com/mavlink/mavlink/issues/1946#top)
-
-
-
+  - Waiting on Nick to address questions/take up again. But won't be mission specific
+- [1946 Convrnience function(s?) blindly copy 16bytes, - even when less are provided... resulting in somehow corrupt packets.](https://github.com/mavlink/mavlink/issues/1946#top)
+  - Legitimate problem, but we have put enough on PeterB this week.
 - [generate WIP warnings on the use of WIP messages in C code #240](https://github.com/ArduPilot/pymavlink/pull/240#top) - get it in as "default off WIP test". That is useful for Beat.
   - Fixed up but stalled again.
+  - Legitimate problem, but we have put enough on PeterB this week.
 
 <!--
 
