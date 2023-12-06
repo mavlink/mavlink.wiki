@@ -4,6 +4,7 @@ General:
 
 ## Agenda
 
+- [#2063 Add additional support for parachute](https://github.com/mavlink/mavlink/pull/2063#top)
 - [#544 Fix up enum generation](https://github.com/ArduPilot/pymavlink/pull/544#top)
  - ? James passing to PeterB - we need a clear direction for next steps.
 - [#2055 development: add setter/getters for torque and thrust setpoints](https://github.com/mavlink/mavlink/pull/2055#top) - Silvan
