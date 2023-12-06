@@ -4,6 +4,7 @@ General:
 
 ## Agenda
 
+- [#1919 RADIO_RC_CHANNELS message](https://github.com/mavlink/mavlink/pull/1919#top)
 - [#2063 Add additional support for parachute](https://github.com/mavlink/mavlink/pull/2063#top)
 - [#544 Fix up enum generation](https://github.com/ArduPilot/pymavlink/pull/544#top)
  - ? James passing to PeterB - we need a clear direction for next steps.
