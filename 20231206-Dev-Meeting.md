@@ -2,37 +2,47 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
+## Notes
 
-- [#1919 RADIO_RC_CHANNELS message](https://github.com/mavlink/mavlink/pull/1919#top)
 - [#2063 Add additional support for parachute](https://github.com/mavlink/mavlink/pull/2063#top)
-- [#544 Fix up enum generation](https://github.com/ArduPilot/pymavlink/pull/544#top)
- - ? James passing to PeterB - we need a clear direction for next steps.
-- [#2055 development: add setter/getters for torque and thrust setpoints](https://github.com/mavlink/mavlink/pull/2055#top) - Silvan
+  - Julian pointed out most of these things are in existing messages. 
+- [#2055 development: add setter/getters for torque and thrust setpoints](https://github.com/mavlink/mavlink/pull/2055#top) 
   - Chase up Silvan and Leonard again?
 - [#1849 MAV_CMD_DO_SET_HOME - add home position roll/pitch](https://github.com/mavlink/mavlink/pull/1849#top)
-  - Agree in principle but need limits, units on fields.
-  - We good with this now?
-- [#2048 Re-use param index 3 for Fence Action](https://github.com/mavlink/mavlink/pull/2048/files#top)
-  - FYI paused/closed
-
-- [#2049 No way to get current ROI from vehicle](https://github.com/mavlink/mavlink/issues/2049#top)
-  - Paused until Nick regains time.
-
+  - Needs minValue/maxValue - have pinged James again but intend to merge.
 - [#2050 common.xml: Allow FLIGHT_INFORMATION times to be either since epoch or boot](https://github.com/mavlink/mavlink/pull/2050#top)
-  - Thoughts?
+  - We think extensions. Late suggestion by Peter is to just update behaviour to match PX4. Live with horrible names.
 
-- [#2012 Common - Opaque IDs for detecting plan changes](https://github.com/mavlink/mavlink/pull/2012#top)
-  - This went in.
-- [#1962 Added "shortest way" as an option for yaw direction in MAV_CONDITION_YAW](https://github.com/mavlink/mavlink/pull/1962#top)
-  - This went in - matches ardupilot
-- [#2029 common.xml: MISSION_CURRENT progress notification](https://github.com/mavlink/mavlink/pull/2029#top)
-  - Waiting on Nick to address questions/take up again. But won't be mission specific
+
+We'd still like action on these:
+
+- [#544 Fix up enum generation](https://github.com/ArduPilot/pymavlink/pull/544#top)
+  - ? James passing to PeterB - we need a clear direction for next steps.
 - [1946 Convrnience function(s?) blindly copy 16bytes, - even when less are provided... resulting in somehow corrupt packets.](https://github.com/mavlink/mavlink/issues/1946#top)
   - Legitimate problem, but we have put enough on PeterB this week.
 - [generate WIP warnings on the use of WIP messages in C code #240](https://github.com/ArduPilot/pymavlink/pull/240#top) - get it in as "default off WIP test". That is useful for Beat.
   - Fixed up but stalled again.
   - Legitimate problem, but we have put enough on PeterB this week.
+
+FYI
+
+- [#1919 RADIO_RC_CHANNELS message](https://github.com/mavlink/mavlink/pull/1919#top)
+  - Julian not sure why needed (i.e. vs overrides).
+  - Leaving alone for now - no point investing until someone wants to implement.
+- [#2029 common.xml: MISSION_CURRENT progress notification](https://github.com/mavlink/mavlink/pull/2029#top)
+  - Waiting on Nick to address questions/take up again. But won't be mission specific
+- [#2048 Re-use param index 3 for Fence Action](https://github.com/mavlink/mavlink/pull/2048/files#top)
+  - FYI paused/closed for now
+- [#2049 No way to get current ROI from vehicle](https://github.com/mavlink/mavlink/issues/2049#top)
+  - Paused until Nick regains time.
+
+FYI - These went in:
+
+- [#1962 Added "shortest way" as an option for yaw direction in MAV_CONDITION_YAW](https://github.com/mavlink/mavlink/pull/1962#top)
+  - This went in - matches ardupilot
+- [#2012 Common - Opaque IDs for detecting plan changes](https://github.com/mavlink/mavlink/pull/2012#top)
+  - This went in.
+
 
 <!--
 
@@ -192,7 +202,7 @@ Follow ups:
 - AO Hamish - Reserve the MAVLink 1 range - Not done yet.  
 -->
 
-Attendees: ?Hamish, JulianO, JamesP,
+Attendees: Hamish, JulianO (JamesP apologies)
 
 
 
