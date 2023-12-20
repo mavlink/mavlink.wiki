@@ -16,8 +16,6 @@ General:
   - Julian pointed out most of these things are in existing messages. 
 - [#2055 development: add setter/getters for torque and thrust setpoints](https://github.com/mavlink/mavlink/pull/2055#top) 
   - Chase up Silvan and Leonard again?
-- [#1849 MAV_CMD_DO_SET_HOME - add home position roll/pitch](https://github.com/mavlink/mavlink/pull/1849#top)
-  - Needs minValue/maxValue - have pinged James again but intend to merge.
 - [#2050 common.xml: Allow FLIGHT_INFORMATION times to be either since epoch or boot](https://github.com/mavlink/mavlink/pull/2050#top)
   - We think extensions. Late suggestion by Peter is to just update behaviour to match PX4. Live with horrible names.
 
