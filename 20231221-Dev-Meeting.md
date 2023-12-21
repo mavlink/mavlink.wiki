@@ -19,8 +19,7 @@ General:
   - Chase up Silvan and Leonard again?
 - [#2050 common.xml: Allow FLIGHT_INFORMATION times to be either since epoch or boot](https://github.com/mavlink/mavlink/pull/2050#top)
   - Suggestion by Peter is to just update behaviour to match PX4. Live with horrible names.
-  - AO Hamish W to make this so. 
-
+  - AO Hamish W to make this so. - [#2067 FLIGHT_INFORMATION - description to match PX4](https://github.com/mavlink/mavlink/pull/2067#top)
 
 We'd still like action on these:
 
