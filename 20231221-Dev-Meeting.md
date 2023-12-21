@@ -2,12 +2,13 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
+## Notes
 
 - [#2062 Proposed addition/clarification of units for EPH, EPV, Azimuth](https://github.com/mavlink/mavlink/issues/2062#top)
-  - EPH is sent scaled x 100. For things with units we include scaling in the unit - but this is unitless. Proposal is that we have a unit for "unitless" that can at least be set for scaled. So something like `E2` for unitless scaled by 100. Thoughts?
-  - The use case is displaying units alongside wireshark to allow interpretation. As is, you can't. A GCS would also not know that it needed to scale value for display.
-
+  - Hamish to create a PR against XSD for scaling. We'll see how it goes. 
+  - James follow up on the other scaling PR against XSD.
+- [#2047 Add support for illuminators](https://github.com/mavlink/mavlink/pull/2047#top) 
+  - James broadly OK. Julian chasing down outstanding issues. 
 
 
 ### Below here is last week's stuff may need to be revisited
@@ -17,7 +18,8 @@ General:
 - [#2055 development: add setter/getters for torque and thrust setpoints](https://github.com/mavlink/mavlink/pull/2055#top) 
   - Chase up Silvan and Leonard again?
 - [#2050 common.xml: Allow FLIGHT_INFORMATION times to be either since epoch or boot](https://github.com/mavlink/mavlink/pull/2050#top)
-  - We think extensions. Late suggestion by Peter is to just update behaviour to match PX4. Live with horrible names.
+  - Suggestion by Peter is to just update behaviour to match PX4. Live with horrible names.
+  - AO Hamish W to make this so. 
 
 
 We'd still like action on these:
@@ -30,7 +32,16 @@ We'd still like action on these:
   - Fixed up but stalled again.
   - Legitimate problem, but we have put enough on PeterB this week.
 
-FYI
+
+FYI - These went in:
+
+- [#2012 Common - Opaque IDs for detecting plan changes](https://github.com/mavlink/mavlink/pull/2012#top)
+  - This went in.
+  - AO Hamish to document how it works. Went over briefly in meeting.
+
+
+<!--
+
 
 - [#1919 RADIO_RC_CHANNELS message](https://github.com/mavlink/mavlink/pull/1919#top)
   - Julian not sure why needed (i.e. vs overrides).
@@ -41,16 +52,6 @@ FYI
   - FYI paused/closed for now
 - [#2049 No way to get current ROI from vehicle](https://github.com/mavlink/mavlink/issues/2049#top)
   - Paused until Nick regains time.
-
-FYI - These went in:
-
-- [#1962 Added "shortest way" as an option for yaw direction in MAV_CONDITION_YAW](https://github.com/mavlink/mavlink/pull/1962#top)
-  - This went in - matches ardupilot
-- [#2012 Common - Opaque IDs for detecting plan changes](https://github.com/mavlink/mavlink/pull/2012#top)
-  - This went in.
-
-
-<!--
 
 - [mavlink_msg_xxx_decode by mavgen_c does not handle extensions of message properly #684](https://github.com/ArduPilot/pymavlink/issues/684#top) - pymavlink bug fix\
 
@@ -208,7 +209,7 @@ Follow ups:
 - AO Hamish - Reserve the MAVLink 1 range - Not done yet.  
 -->
 
-Attendees: Hamish, JulianO (JamesP apologies)
+Attendees: Hamish, JulianO, JamesP, Simon Hancock (near end)
 
 
 
