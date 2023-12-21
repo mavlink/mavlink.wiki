@@ -5,7 +5,7 @@ General:
 ## Notes
 
 - [#2062 Proposed addition/clarification of units for EPH, EPV, Azimuth](https://github.com/mavlink/mavlink/issues/2062#top)
-  - Hamish to create a PR against XSD for scaling. We'll see how it goes. 
+  - Hamish to create a PR against XSD for scaling. We'll see how it goes. Done in https://github.com/ArduPilot/pymavlink/pull/894.
   - James follow up on the other scaling PR against XSD.
 - [#2047 Add support for illuminators](https://github.com/mavlink/mavlink/pull/2047#top) 
   - James broadly OK. Julian chasing down outstanding issues. 
