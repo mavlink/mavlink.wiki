@@ -5,6 +5,7 @@ General:
 ## Agenda
 
 - [#915 MavSchema: Allow 64-bit enum values to be specified](https://github.com/ArduPilot/pymavlink/pull/915) - SimonH - can we get a review from PeterB
+- [#349 Allow individual fences to be enabled and disabled](https://github.com/ArduPilot/mavlink/pull/349/files#top) - AndyPiper - I have issues with the use case. Would like to generally update the description to allow use in commands.
 
 
 
