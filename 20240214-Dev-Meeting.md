@@ -6,12 +6,15 @@ General:
 
 - [#915 MavSchema: Allow 64-bit enum values to be specified](https://github.com/ArduPilot/pymavlink/pull/915) - SimonH - can we get a review from PeterB
 - [#349 Allow individual fences to be enabled and disabled](https://github.com/ArduPilot/mavlink/pull/349/files#top) - AndyPiper - I have issues with the use case. Would like to generally update the description to allow use in commands.
+- [#349 Allow individual fences to be enabled and disabled](https://github.com/ArduPilot/mavlink/pull/349/files#top) - AndyPiper - I have issues with the use case. Would like to generally update the description to allow use in commands.
+- [#343 development.xml: RADIO_RC_CHANNELS message](https://github.com/ArduPilot/mavlink/pull/343#top) - thoughts on this?
 
 
 
 
 
-### Below here is last week's stuff may need to be revisited
+
+### Below here is last meetings stuff may need to be revisited
 
 - [#2062 Proposed addition/clarification of units for EPH, EPV, Azimuth](https://github.com/mavlink/mavlink/issues/2062#top)
   - Hamish to create a PR against XSD for scaling. We'll see how it goes. Done in https://github.com/ArduPilot/pymavlink/pull/894.
