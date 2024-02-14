@@ -4,52 +4,64 @@ General:
 
 ## Agenda
 
+- [#349 Allow individual fences to be enabled and disabled](https://github.com/ArduPilot/mavlink/pull/349/files#top) - AndyPiper
+  - I have issues with the use case. Specifically it is very narrow focused and does not address control over enabling specific airspaces.
+  - Would like to generally update the description to allow use in commands.
+  - AO discuss again.
+
+- [#343 development.xml: RADIO_RC_CHANNELS message](https://github.com/ArduPilot/mavlink/pull/343#top) 
+  - HamishW: 
+    - flexibility makes things harder for the autopilot, while OllieW things it gives more options.
+    - no one else has strong opinions other than this fills a gap.
+  - JamesP: make sure last round of OllieW stuff goes in before we merge.
+  - Iterate as per OllieW way and merge.
+  
+- [1946 Convrnience function(s?) blindly copy 16bytes, - even when less are provided... resulting in somehow corrupt packets.](https://github.com/mavlink/mavlink/issues/1946#top)
+  - SimonH to propose fix. Done in [Mavgen C: Use strncpy instead of memcpy to pack char[n] fields](https://github.com/ArduPilot/pymavlink/pull/922#top)
+#922
+
+- [#2047 Add support for illuminators](https://github.com/mavlink/mavlink/pull/2047#top) 
+  - HamishW - AO to respond that we need test suite and logs. Proof of due diligence. 
+  - Perhaps also an illuminator microservice doc?
+- [#2063 Add additional support for parachute](https://github.com/mavlink/mavlink/pull/2063#top)
+  - iterate.
+
+- [#2079 common: add set-camera-lens command](https://github.com/mavlink/mavlink/pull/2079#top)
+  - JamesP No industry standard way to handle this.
+  - HamishW: Two ways in MAVLink - treat as individual cameras or camera definition.
+  - Opposed to extending arbitrary parts of the basic API.
+
+JamesP to follow up on these.
+
+- [#544 Fix up enum generation](https://github.com/ArduPilot/pymavlink/pull/544#top)
+  - ? James passing to PeterB - we need a clear direction for next steps.
+  - Legitimate problem, but we have put enough on PeterB this week.
+- [generate WIP warnings on the use of WIP messages in C code #240](https://github.com/ArduPilot/pymavlink/pull/240#top) - get it in as "default off WIP test". That is useful for Beat.
+  - Fixed up but stalled again.
+  - This is exactly what Tridge proposed and he wrote it, just not merged.
+
+Already went in:
+
 - [#915 MavSchema: Allow 64-bit enum values to be specified](https://github.com/ArduPilot/pymavlink/pull/915) - SimonH - can we get a review from PeterB
-- [#349 Allow individual fences to be enabled and disabled](https://github.com/ArduPilot/mavlink/pull/349/files#top) - AndyPiper - I have issues with the use case. Would like to generally update the description to allow use in commands.
-- [#343 development.xml: RADIO_RC_CHANNELS message](https://github.com/ArduPilot/mavlink/pull/343#top) - thoughts on this?
 
 
 
-
-### Below here is last meetings stuff may need to be revisited
+Did not look at these:
 
 - [#2062 Proposed addition/clarification of units for EPH, EPV, Azimuth](https://github.com/mavlink/mavlink/issues/2062#top)
   - Hamish to create a PR against XSD for scaling. We'll see how it goes. Done in https://github.com/ArduPilot/pymavlink/pull/894.
   - James follow up on the other scaling PR against XSD.
-- [#2047 Add support for illuminators](https://github.com/mavlink/mavlink/pull/2047#top) 
-  - James broadly OK. Julian chasing down outstanding issues. 
-- [#2063 Add additional support for parachute](https://github.com/mavlink/mavlink/pull/2063#top)
-  - Julian pointed out most of these things are in existing messages. 
 - [#2055 development: add setter/getters for torque and thrust setpoints](https://github.com/mavlink/mavlink/pull/2055#top) 
   - Chase up Silvan and Leonard again?
-- [#2050 common.xml: Allow FLIGHT_INFORMATION times to be either since epoch or boot](https://github.com/mavlink/mavlink/pull/2050#top)
-  - Suggestion by Peter is to just update behaviour to match PX4. Live with horrible names.
-  - AO Hamish W to make this so. - [#2067 FLIGHT_INFORMATION - description to match PX4](https://github.com/mavlink/mavlink/pull/2067#top)
 
-We'd still like action on these:
-
-- [#544 Fix up enum generation](https://github.com/ArduPilot/pymavlink/pull/544#top)
-  - ? James passing to PeterB - we need a clear direction for next steps.
-- [1946 Convrnience function(s?) blindly copy 16bytes, - even when less are provided... resulting in somehow corrupt packets.](https://github.com/mavlink/mavlink/issues/1946#top)
-  - Legitimate problem, but we have put enough on PeterB this week.
-- [generate WIP warnings on the use of WIP messages in C code #240](https://github.com/ArduPilot/pymavlink/pull/240#top) - get it in as "default off WIP test". That is useful for Beat.
-  - Fixed up but stalled again.
-  - Legitimate problem, but we have put enough on PeterB this week.
-
-
-FYI - These went in:
+Added after meeting:
 
 - [#2012 Common - Opaque IDs for detecting plan changes](https://github.com/mavlink/mavlink/pull/2012#top)
-  - This went in.
-  - AO Hamish to document how it works. Went over briefly in meeting.
-
+  - FYI, this has been documented: https://mavlink.io/en/services/mission.html#detecting-missionplan-changes
 
 <!--
 
 
-- [#1919 RADIO_RC_CHANNELS message](https://github.com/mavlink/mavlink/pull/1919#top)
-  - Julian not sure why needed (i.e. vs overrides).
-  - Leaving alone for now - no point investing until someone wants to implement.
 - [#2029 common.xml: MISSION_CURRENT progress notification](https://github.com/mavlink/mavlink/pull/2029#top)
   - Waiting on Nick to address questions/take up again. But won't be mission specific
 - [#2048 Re-use param index 3 for Fence Action](https://github.com/mavlink/mavlink/pull/2048/files#top)
@@ -68,15 +80,6 @@ FYI - These went in:
   - [Add altitudeOnly attribute #824](https://github.com/ArduPilot/pymavlink/pull/824#top) (part of [MAV_CMD_DO_GO_AROUND - isAltitude attribute discussion #1994](https://github.com/mavlink/mavlink/pull/1994#top)
 
 
-
-FYI
-- [CI is failing Node tests #2040](https://github.com/mavlink/mavlink/issues/2040#top) - merged fix
-- [Move enums in description to real enums 1997](https://github.com/mavlink/mavlink/issues/1997) - merged
-
-Not discussed:
--->
-<!--
-
 - Mission feasibility message and command - [discord](https://discord.com/channels/1022170275984457759/1129508414414925994/1131007615971889192) and [historical pr](https://github.com/mavlink/mavlink/pull/1710#issuecomment-937418246)
   - JulianO This could be done as events in the same way as PX4 prearm checks (feasibility checks are run regularly and cached. If the feasibility changes then there is an update of all the issues).
     Reasoning is that this allows for standard and custom feasibility checks and also translation of those texts.
@@ -93,8 +96,6 @@ Not discussed:
     - Most cases really don't need to build on 3.7. But possibly related to NVidia issues.
     - James going to have another chat to Peter.
 
-- [Common - Opaque IDs for detecting plan changes #2012](https://github.com/mavlink/mavlink/pull/2012#top)
-  - FYI only - looks good. 
 
 - [RADIO_LINK_STATS message #1920](https://github.com/mavlink/mavlink/pull/1920#top)
   - Dronecan co-ordination - https://github.com/dronecan/DSDL/pull/33
@@ -110,10 +111,6 @@ Did not discuss:
   - As a dialect it can be added, but will need ranges, less generic name than marine, and clear docs to indicate that it is a dialect
   - Seb didn't turn up to discuss. But we quite like aspects of the proposal.
   - AO Hamish to ping. - Done https://github.com/mavlink/mavlink/pull/1998#issuecomment-1601907570
-
--->
-<!-- 
-
 
 Updates
 - [Replace validator with xmlschema (XSD1.1 compliant) #816 ](https://github.com/ArduPilot/pymavlink/pull/816#top)
@@ -160,22 +157,6 @@ Updates
 -->
 
 <!--
-Did not discuss.
-- component metadata dialect ranges - are there alternatives?
-
-- BATTERY_STATUS_V2 
-  - In development.xml
-- General discussion on how to manage change better in wip and development.xml.
-  - Last action was AO Hamish to see if https://github.com/Auterion/ras-a-testing-suite can be adjusted to perform some generic testing.
--->
-<!--
-- Disentangle long running commands? https://github.com/PX4/PX4-Autopilot/pull/20331#discussion_r1005095865
-  - Discussed a bit as part of above.
-  - It is a limitation of protocol that you can't have multiples of the _same_ command active at a time.
-  - It is very useful but perhaps could have been done in a more compatible way.
-  - Yes, needs to be no longer WIP if there are implementations.
--->
-<!--
 
 - [MAVLink 2.1 a'la tridge](https://github.com/mavlink/rfcs/pull/20)
   - Sounds awesome. Doesn't conflict with other ideas around this.
@@ -187,33 +168,17 @@ Did not discuss.
   - Not happy about this - it's lazy. 
   - MAVLink can't stop autopilots accepting this stuff, so we need to be more rigorous about stopping it getting into dialects in the first place.
 
-- Mission_CHECKSUM - provide update on design as checksum can't work (cannot match if generated on GCS and flight stack in Ardupilot).  Last issues is support for streaming the geofence/rally point part.
-  - Updated plan 13/10/2022
-    - unique ID for part of plan generated as mission/geofence/rally point is loaded. The ID is opaque to the GCS. This will effectively be a checksum, but not useable as one from GCS point of view.
-    - UID is returned in the MISSION_ACK (extended with new field). This tells GCS that its mission (or other plan) was uploaded and what the ID is.
-    - MISSION_CURRENT is extended with uid field and type field. It is emitted on part of plan changing, and streamed with the UID/type changing in cycle.
-    - Less flash used. No additional message. GCS knows the current value. 
-
-- [MAV_CMD_BATTERY_RESET move to common #1897](https://github.com/mavlink/mavlink/pull/1897)
-  - Thomas "it works for ardupilot, would probably work for PX4 unchanged". "PX4 work on fuel systems has just started"
-  - No need for it to move right now but no objection.
-  - Hamish would rather wait and see. Closing because it can't be common unless there is a commitment to implement in PX4.
-
-- [RFC 0018 - Improved Battery Status Reporting #19](https://github.com/mavlink/rfcs/pull/19) - quick update
-
 Follow ups - Not done.
 
 - [Jump commands - can only be used in missions #1871](https://github.com/mavlink/mavlink/pull/1871)
 - [Mission item - document values for autocontinue #1868](https://github.com/mavlink/mavlink/pull/1868)
   - Brief discussion - not supported on ArduPilot. Supported on PX4 but not exposed in QGC.
-- [Yet another effort towards unified gimbal device messages](https://github.com/mavlink/mavlink/issues/1860)
-  - Julian - Needs to follow up with OllieW
 
 Follow ups:
-- AO Hamish - Reserve the MAVLink 1 range - Not done yet.  
+- AO Hamish - Reserve the MAVLink 1 range - Needs new validator 
 -->
 
-Attendees: Hamish, JulianO, JamesP, Simon Hancock (near end)
+Attendees: Hamish, JulianO, JamesP, Simon Hancock (a welcome addition :-)
 
 
 
