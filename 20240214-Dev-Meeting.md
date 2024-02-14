@@ -4,6 +4,9 @@ General:
 
 ## Agenda
 
+- [#2078 COMPONENT_INFORMATION_BASIC - add manufacturer date](https://github.com/mavlink/mavlink/pull/2078#top)
+  - AO to merge (HamishW)
+
 - [#349 Allow individual fences to be enabled and disabled](https://github.com/ArduPilot/mavlink/pull/349/files#top) - AndyPiper
   - I have issues with the use case. Specifically it is very narrow focused and does not address control over enabling specific airspaces.
   - Would like to generally update the description to allow use in commands.
@@ -179,6 +182,7 @@ Follow ups:
 -->
 
 Attendees: Hamish, JulianO, JamesP, Simon Hancock (a welcome addition :-)
+
 
 
 
