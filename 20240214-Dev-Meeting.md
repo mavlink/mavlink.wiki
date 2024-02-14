@@ -51,6 +51,7 @@ Already went in:
 
 Did not look at these:
 
+- [#894 mavschema - 1E2 for scaled unitless values](https://github.com/ArduPilot/pymavlink/pull/894#top)
 - [#2062 Proposed addition/clarification of units for EPH, EPV, Azimuth](https://github.com/mavlink/mavlink/issues/2062#top)
   - Hamish to create a PR against XSD for scaling. We'll see how it goes. Done in https://github.com/ArduPilot/pymavlink/pull/894.
   - James follow up on the other scaling PR against XSD.
