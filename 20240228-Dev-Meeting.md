@@ -9,16 +9,15 @@ General:
 - [#349 Allow individual fences to be enabled and disabled](https://github.com/ArduPilot/mavlink/pull/349/files#top) - AndyPiper
   - Thoughts?
 - [#2079 common: add set-camera-lens command](https://github.com/mavlink/mavlink/pull/2079#top) - https://github.com/mavlink/mavlink/issues/2084
+- [#2027 {Sponsored by Intelliterra} Added MAV_CMD_DO_SET_EMERGENCY for manual emergency setting](https://github.com/mavlink/mavlink/pull/2027#top)
+  - James/Hamish ideologically opposed, but pragmatically supportive, provided the work actually happens.
+  - AO HamishW to note we can merge this is there is agreement and create proper PR for it.
 
-FYI
-- [#920 Mavschema: Allow enum values to be powers of 2](https://github.com/ArduPilot/pymavlink/pull/920#top) - Merged!
+
 
 
 
 <!-- Last week 
-
-
-
 
 - [#343 development.xml: RADIO_RC_CHANNELS message](https://github.com/ArduPilot/mavlink/pull/343#top) 
   - HamishW: 
