@@ -2,10 +2,10 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
-
+## Notes
 
 - [#2082 common: MAV_CMD_DO_SET_SYS_CMP_ID: Add first version](https://github.com/mavlink/mavlink/pull/2082/files#top) - see [this discussion](https://github.com/mavlink/mavlink/pull/2082#discussion_r1496716100)
+  - awesome idea but needs clarity on use of broadcast ID. 
 - [#349 Allow individual fences to be enabled and disabled](https://github.com/ArduPilot/mavlink/pull/349/files#top) - AndyPiper
   - People can see a use for it, so merge agreed. 
   - Someone will need to push it to mavlink/mavlink in ArduPilot community.
