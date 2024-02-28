@@ -7,7 +7,8 @@ General:
 
 - [#2082 common: MAV_CMD_DO_SET_SYS_CMP_ID: Add first version](https://github.com/mavlink/mavlink/pull/2082/files#top) - see [this discussion](https://github.com/mavlink/mavlink/pull/2082#discussion_r1496716100)
 - [#349 Allow individual fences to be enabled and disabled](https://github.com/ArduPilot/mavlink/pull/349/files#top) - AndyPiper
-  - Thoughts?
+  - People can see a use for it, so merge agreed. 
+  - Someone will need to push it to mavlink/mavlink in ArduPilot community.
 - [#2079 common: add set-camera-lens command](https://github.com/mavlink/mavlink/pull/2079#top) - https://github.com/mavlink/mavlink/issues/2084
   - Discussed options. Agreed this is simplest approach but prefer name based around sensor source, enum for options, and possibly second param for setting picture in picture.
   - AO Randy to update.
