@@ -8,7 +8,7 @@ General:
 - [#2082 common: MAV_CMD_DO_SET_SYS_CMP_ID: Add first version](https://github.com/mavlink/mavlink/pull/2082/files#top) - see [this discussion](https://github.com/mavlink/mavlink/pull/2082#discussion_r1496716100)
 - [#349 Allow individual fences to be enabled and disabled](https://github.com/ArduPilot/mavlink/pull/349/files#top) - AndyPiper
   - Thoughts?
-
+- [#2079 common: add set-camera-lens command](https://github.com/mavlink/mavlink/pull/2079#top) - https://github.com/mavlink/mavlink/issues/2084
 
 FYI
 - [#920 Mavschema: Allow enum values to be powers of 2](https://github.com/ArduPilot/pymavlink/pull/920#top) - Merged!
