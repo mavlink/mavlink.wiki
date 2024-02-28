@@ -5,7 +5,7 @@ General:
 ## Agenda
 
 - [#2081 common.xml: add a command to deal with safety switch](https://github.com/mavlink/mavlink/pull/2081#top)
-- [#2082 common: MAV_CMD_DO_SET_SYS_CMP_ID: Add first version](https://github.com/mavlink/mavlink/pull/2082/files#top)
+- [#2082 common: MAV_CMD_DO_SET_SYS_CMP_ID: Add first version](https://github.com/mavlink/mavlink/pull/2082/files#top) - see [this discussion](https://github.com/mavlink/mavlink/pull/2082#discussion_r1496716100)
 - [#349 Allow individual fences to be enabled and disabled](https://github.com/ArduPilot/mavlink/pull/349/files#top) - AndyPiper
   - Thoughts?
 
