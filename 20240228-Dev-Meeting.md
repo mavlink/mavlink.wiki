@@ -191,5 +191,5 @@ Follow ups:
 - AO Hamish - Reserve the MAVLink 1 range - Needs new validator 
 -->
 
-Attendees: ?Hamish, JulianO, JamesP, Simon Hancock (a welcome addition :-)
+Attendees: Hamish, JulianO, JamesP, Randy, Matej
 
