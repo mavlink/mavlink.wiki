@@ -6,6 +6,9 @@ General:
 
 - [#2092 common.xml: deprecate the _INT frames](https://github.com/mavlink/mavlink/pull/2092#top) - not sure this makes sense.
 - Still concerned about - [#2079 common: add set-camera-lens command](https://github.com/mavlink/mavlink/pull/2079#top) 
+- [#354 development.xml: RADIO_LINK statistics messages](https://github.com/ArduPilot/mavlink/pull/354#top) - FYI only.
+- [#2091 DO_FENCE_ENABLE when sent as a command](https://github.com/mavlink/mavlink/pull/2091#top) - needs ArduPilot comment.
+
 
 JamesP?
 
