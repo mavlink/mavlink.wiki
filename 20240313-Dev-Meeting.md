@@ -8,6 +8,7 @@ General:
 - Still concerned about - [#2079 common: add set-camera-lens command](https://github.com/mavlink/mavlink/pull/2079#top) 
 - [#354 development.xml: RADIO_LINK statistics messages](https://github.com/ArduPilot/mavlink/pull/354#top) - FYI only.
 - [#2091 DO_FENCE_ENABLE when sent as a command](https://github.com/mavlink/mavlink/pull/2091#top) - needs ArduPilot comment.
+- Versioning? [#2037 Generate .deb file in CI](https://github.com/mavlink/mavlink/pull/2037#top) - minimal unaligned version - on a date.  Vs same toolchain set as a particular pymavlink build? Pymavlink with mavlink/mavlink release?
 
 
 JamesP?
