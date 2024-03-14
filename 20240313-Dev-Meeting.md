@@ -14,9 +14,13 @@ General:
   - Needs more work to state up front what it is useful for.
   - Concerns that it fits a particular need, but not broad needs.
   - Waiting to see how discussions progress.
-- [#2091 DO_FENCE_ENABLE when sent as a command](https://github.com/mavlink/mavlink/pull/2091#top) - needs ArduPilot comment.
-- Versioning? [#2037 Generate .deb file in CI](https://github.com/mavlink/mavlink/pull/2037#top) - minimal unaligned version - on a date.  Vs same toolchain set as a particular pymavlink build? Pymavlink with mavlink/mavlink release?
-- [#2088 Common: add MAV_CMD_DO_LAND_REJOIN](https://github.com/mavlink/mavlink/pull/2088/files#top) - does this make sense?
+- [#2091 DO_FENCE_ENABLE when sent as a command](https://github.com/mavlink/mavlink/pull/2091#top) 
+  - needs ArduPilot comment (done)
+- Versioning? [#2037 Generate .deb file in CI](https://github.com/mavlink/mavlink/pull/2037#top) 
+  - minimal unaligned version - on a date.  Vs same toolchain set as a particular pymavlink build? Pymavlink with mavlink/mavlink release?
+  - Same discussion as always - how do we align with everything else. Stalled.
+- [#2088 Common: add MAV_CMD_DO_LAND_REJOIN](https://github.com/mavlink/mavlink/pull/2088/files#top) 
+  - No comments on the PR in ArduPilot. Review again once there are some.
 
 
 
