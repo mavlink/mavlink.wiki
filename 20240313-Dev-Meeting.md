@@ -10,6 +10,10 @@ General:
   - Looks OK, but needs broader fixing
 - Still concerned about - [#2079 common: add set-camera-lens command](https://github.com/mavlink/mavlink/pull/2079#top) - see [#530 Camera source docs](https://github.com/mavlink/mavlink-devguide/pull/530#top)
 - [#354 development.xml: RADIO_LINK statistics messages](https://github.com/ArduPilot/mavlink/pull/354#top) - FYI only.
+  - The high rate message looks "big". Why not an enum to compress some of the types.
+  - Needs more work to state up front what it is useful for.
+  - Concerns that it fits a particular need, but not broad needs.
+  - Waiting to see how discussions progress.
 - [#2091 DO_FENCE_ENABLE when sent as a command](https://github.com/mavlink/mavlink/pull/2091#top) - needs ArduPilot comment.
 - Versioning? [#2037 Generate .deb file in CI](https://github.com/mavlink/mavlink/pull/2037#top) - minimal unaligned version - on a date.  Vs same toolchain set as a particular pymavlink build? Pymavlink with mavlink/mavlink release?
 - [#2088 Common: add MAV_CMD_DO_LAND_REJOIN](https://github.com/mavlink/mavlink/pull/2088/files#top) - does this make sense?
