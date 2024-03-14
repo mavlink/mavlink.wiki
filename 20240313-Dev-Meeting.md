@@ -9,6 +9,7 @@ General:
 - [#2092 common.xml: deprecate the _INT frames](https://github.com/mavlink/mavlink/pull/2092#top) - not sure this makes sense.
   - Looks OK, but needs broader fixing
 - Still concerned about - [#2079 common: add set-camera-lens command](https://github.com/mavlink/mavlink/pull/2079#top) - see [#530 Camera source docs](https://github.com/mavlink/mavlink-devguide/pull/530#top)
+  - After meeting we all still are.
 - [#354 development.xml: RADIO_LINK statistics messages](https://github.com/ArduPilot/mavlink/pull/354#top) - FYI only.
   - The high rate message looks "big". Why not an enum to compress some of the types.
   - Needs more work to state up front what it is useful for.
