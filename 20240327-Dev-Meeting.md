@@ -2,7 +2,7 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
+## Notes
 
 - [#2098 Could we have some kind of sub-protocol to handle multi-GCS configurations in a graceful manner?](https://github.com/mavlink/mavlink/issues/2098#top)
   - Julian - have use case of only wanting one GCS to be able to send manual control messages. Not for security but for collaboration.
@@ -186,5 +186,5 @@ Follow ups:
 - AO Hamish - Reserve the MAVLink 1 range - Needs new validator 
 -->
 
-Attendees: ? Hamish, JulianO, JamesP
+Attendees: Hamish, JulianO, JamesP
 
