@@ -5,28 +5,23 @@ General:
 ## Agenda
 
 - [#2098 Could we have some kind of sub-protocol to handle multi-GCS configurations in a graceful manner?](https://github.com/mavlink/mavlink/issues/2098#top)
-
+- Still concerned about - [#2079 common: add set-camera-lens command](https://github.com/mavlink/mavlink/pull/2079#top) - see [#530 Camera source docs](https://github.com/mavlink/mavlink-devguide/pull/530#top) - discussion continuing. 
 
 Last week stuff 
 
-- [#2049 No way to get current ROI from vehicle](https://github.com/mavlink/mavlink/issues/2049#top)
-  - Looks good. PR would be welcome.
-- [#2092 common.xml: deprecate the _INT frames](https://github.com/mavlink/mavlink/pull/2092#top) - not sure this makes sense.
-  - Looks OK, but needs broader fixing
-- Still concerned about - [#2079 common: add set-camera-lens command](https://github.com/mavlink/mavlink/pull/2079#top) - see [#530 Camera source docs](https://github.com/mavlink/mavlink-devguide/pull/530#top)
-  - After meeting we all still are.
+- [#2049 No way to get current ROI from vehicle](https://github.com/mavlink/mavlink/issues/2049#top) - Agreed. Waiting on PR
+- [#2092 common.xml: deprecate the _INT frames](https://github.com/mavlink/mavlink/pull/2092#top) - Fixed up and merged.
 - [#354 development.xml: RADIO_LINK statistics messages](https://github.com/ArduPilot/mavlink/pull/354#top) - FYI only.
   - The high rate message looks "big". Why not an enum to compress some of the types.
   - Needs more work to state up front what it is useful for.
   - Concerns that it fits a particular need, but not broad needs.
   - Waiting to see how discussions progress.
-- [#2091 DO_FENCE_ENABLE when sent as a command](https://github.com/mavlink/mavlink/pull/2091#top) 
-  - needs ArduPilot comment (done)
+- [#2091 DO_FENCE_ENABLE when sent as a command](https://github.com/mavlink/mavlink/pull/2091#top) - merged following discussion
 - Versioning? [#2037 Generate .deb file in CI](https://github.com/mavlink/mavlink/pull/2037#top) 
   - minimal unaligned version - on a date.  Vs same toolchain set as a particular pymavlink build? Pymavlink with mavlink/mavlink release?
   - Same discussion as always - how do we align with everything else. Stalled.
 - [#2088 Common: add MAV_CMD_DO_LAND_REJOIN](https://github.com/mavlink/mavlink/pull/2088/files#top) 
-  - No comments on the PR in ArduPilot. Review again once there are some.
+  - Broad acceptance from ArduPilot. PX4 think the use case is narrow, but "might do it this way if we needed to". So its OK but waiting on Pete to merge suggestions
 
 
 
@@ -38,11 +33,6 @@ JamesP?
 - [generate WIP warnings on the use of WIP messages in C code #240](https://github.com/ArduPilot/pymavlink/pull/240#top) - get it in as "default off WIP test". That is useful for Beat.
   - Fixed up but stalled again.
   - This is exactly what Tridge proposed and he wrote it, just not merged.
-
-FYI
-- Merged [#2082 common: MAV_CMD_DO_SET_SYS_CMP_ID: Add first version](https://github.com/mavlink/mavlink/pull/2082/files#top
-- Merged [#2027 {Sponsored by Intelliterra} Added MAV_CMD_DO_SET_EMERGENCY for manual emergency setting](https://github.com/mavlink/mavlink/pull/2027#top)
-
 
 
 <!-- Last week 
