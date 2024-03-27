@@ -5,27 +5,27 @@ General:
 ## Agenda
 
 - [#2098 Could we have some kind of sub-protocol to handle multi-GCS configurations in a graceful manner?](https://github.com/mavlink/mavlink/issues/2098#top)
-- Still concerned about - [#2079 common: add set-camera-lens command](https://github.com/mavlink/mavlink/pull/2079#top) - see [#530 Camera source docs](https://github.com/mavlink/mavlink-devguide/pull/530#top) - discussion continuing. 
+  - Julian - have use case of only wanting one GCS to be able to send manual control messages. Not for security but for collaboration.
+  - Hamish. I prefer commands over messages. The autopilot should mediate
+- [#2079 common: add set-camera-lens command](https://github.com/mavlink/mavlink/pull/2079#top) - see [#530 Camera source docs](https://github.com/mavlink/mavlink-devguide/pull/530#top)
+  - HW update - think can do by allowing source to be set on stream, and published.
+- FYI James not here next meeting.
 
-Last week stuff 
+Updates
 
 - [#2049 No way to get current ROI from vehicle](https://github.com/mavlink/mavlink/issues/2049#top) - Agreed. Waiting on PR
 - [#2092 common.xml: deprecate the _INT frames](https://github.com/mavlink/mavlink/pull/2092#top) - Fixed up and merged.
 - [#354 development.xml: RADIO_LINK statistics messages](https://github.com/ArduPilot/mavlink/pull/354#top) - FYI only.
-  - The high rate message looks "big". Why not an enum to compress some of the types.
-  - Needs more work to state up front what it is useful for.
-  - Concerns that it fits a particular need, but not broad needs.
-  - Waiting to see how discussions progress.
+  - JamesP to own
 - [#2091 DO_FENCE_ENABLE when sent as a command](https://github.com/mavlink/mavlink/pull/2091#top) - merged following discussion
-- Versioning? [#2037 Generate .deb file in CI](https://github.com/mavlink/mavlink/pull/2037#top) 
-  - minimal unaligned version - on a date.  Vs same toolchain set as a particular pymavlink build? Pymavlink with mavlink/mavlink release?
-  - Same discussion as always - how do we align with everything else. Stalled.
+- Versioning? [#2037 Generate .deb file in CI](https://github.com/mavlink/mavlink/pull/2037#top)
+  - Hard to see flight stacks taking the versioned version, which reduces the point.
+  - The version in the HEARTBEAT is a bit meaningless because no one checks it. Also because it is hard to see how useful it is when so many other things are incompatible. Primarily likely to be useful for big picture Pymavlink changes.
+  - Stalled
 - [#2088 Common: add MAV_CMD_DO_LAND_REJOIN](https://github.com/mavlink/mavlink/pull/2088/files#top) 
   - Broad acceptance from ArduPilot. PX4 think the use case is narrow, but "might do it this way if we needed to". So its OK but waiting on Pete to merge suggestions
 
-
-
-JamesP?
+JamesP expects to be possibly able to get movement on following in coming months:
 
 - [#544 Fix up enum generation](https://github.com/ArduPilot/pymavlink/pull/544#top)
   - ? James passing to PeterB - we need a clear direction for next steps.
@@ -36,9 +36,6 @@ JamesP?
 
 
 <!-- Last week 
-
-
-  
 - [1946 Convrnience function(s?) blindly copy 16bytes, - even when less are provided... resulting in somehow corrupt packets.](https://github.com/mavlink/mavlink/issues/1946#top)
   - SimonH to propose fix. Done in [Mavgen C: Use strncpy instead of memcpy to pack char[n] fields](https://github.com/ArduPilot/pymavlink/pull/922#top)
 #922
@@ -48,10 +45,6 @@ JamesP?
   - Perhaps also an illuminator microservice doc?
 - [#2063 Add additional support for parachute](https://github.com/mavlink/mavlink/pull/2063#top)
   - iterate.
-
-
-
-
 
 Already went in:
 
