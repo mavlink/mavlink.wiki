@@ -19,7 +19,7 @@ General:
 Updates?
 
 - [#2098 Could we have some kind of sub-protocol to handle multi-GCS configurations in a graceful manner?](https://github.com/mavlink/mavlink/issues/2098#top)
-  - Julian - Any update?
+  - Julian not yet looked at. 
 - [#2049 No way to get current ROI from vehicle](https://github.com/mavlink/mavlink/issues/2049#top) - Agreed. Waiting on PR
 - [#2092 common.xml: deprecate the _INT frames](https://github.com/mavlink/mavlink/pull/2092#top) - Fixed up and merged.
 - [#354 development.xml: RADIO_LINK statistics messages](https://github.com/ArduPilot/mavlink/pull/354#top) - FYI only.
