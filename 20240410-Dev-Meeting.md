@@ -6,6 +6,8 @@ General:
 
 - FYI James not here today.
 - [#2047 Add support for illuminators](https://github.com/mavlink/mavlink/pull/2047#top) - LGTM - anuy reason not to merge
+- [#2100 [WIP] common.xml: add new frame MAV_FRAME_GLOBAL_VEHICLERELATIVE_ALT](https://github.com/mavlink/mavlink/pull/2100#top)
+
 - [#2079 common: add set-camera-lens command](https://github.com/mavlink/mavlink/pull/2079#top) - see [#530 Camera source docs](https://github.com/mavlink/mavlink-devguide/pull/530#top)
   - HW update - think can do by allowing source to be set on stream, and published.
 
