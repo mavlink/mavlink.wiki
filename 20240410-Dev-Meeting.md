@@ -5,13 +5,16 @@ General:
 ## Agenda
 
 - FYI James not here today.
-- [#2047 Add support for illuminators](https://github.com/mavlink/mavlink/pull/2047#top) - LGTM - anuy reason not to merge
+- [#2047 Add support for illuminators](https://github.com/mavlink/mavlink/pull/2047#top)
+  - Looks good - merge.
+  - Consider making the requirement in future for tests a MAVSDK client and server side plugin.
 - [#2100 [WIP] common.xml: add new frame MAV_FRAME_GLOBAL_VEHICLERELATIVE_ALT](https://github.com/mavlink/mavlink/pull/2100#top)
+  - Brief discussion - we both like as it is less ambiguous for users. Follow up with JamesP/Randy/JamesP.
 - [#2099 common.xml: deprecate MAV_CMD_SET_PARAMETER](https://github.com/mavlink/mavlink/pull/2099#top)
-
+  - inclined to deprecate. Reaching out [for consensus](https://github.com/mavlink/mavlink/pull/2099#issuecomment-2048605946).
 - [#2079 common: add set-camera-lens command](https://github.com/mavlink/mavlink/pull/2079#top) - see [#530 Camera source docs](https://github.com/mavlink/mavlink-devguide/pull/530#top)
   - HW update - think can do by allowing source to be set on stream, and published.
-
+  - Need more engagement from Randy on this.
 
 Updates?
 
