@@ -2,7 +2,7 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agemda
+## Agenda
 
 - FYI James not here today.
 - [#2047 Add support for illuminators](https://github.com/mavlink/mavlink/pull/2047#top) - LGTM - anuy reason not to merge
@@ -10,7 +10,7 @@ General:
   - HW update - think can do by allowing source to be set on stream, and published.
 
 
-Updates
+Updates?
 
 - [#2098 Could we have some kind of sub-protocol to handle multi-GCS configurations in a graceful manner?](https://github.com/mavlink/mavlink/issues/2098#top)
   - Julian - Any update?
