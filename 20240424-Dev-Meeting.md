@@ -4,6 +4,7 @@ General:
 
 ## Agenda
 
+- [#2102 common: extend EFI_STATUS with a 'fuel_remaining' field](https://github.com/mavlink/mavlink/pull/2102/files#top)
 - Should we make requirement in future for tests a MAVSDK client and server side plugin? (fell out of [#2047 Add support for illuminators](https://github.com/mavlink/mavlink/pull/2047#top))
 
 Any updates on:
