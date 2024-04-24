@@ -10,6 +10,7 @@ General:
 - [#2099 common.xml: deprecate MAV_CMD_SET_PARAMETER](https://github.com/mavlink/mavlink/pull/2099#top) - ok to deprecate?
 - [#2104 Sending thrust and torque commands with MAVLink](https://github.com/mavlink/mavlink/issues/2104#top)
 - [#2098 Could we have some kind of sub-protocol to handle multi-GCS configurations in a graceful manner?](https://github.com/mavlink/mavlink/issues/2098#top)
+- [RFC MAV_SYS status](https://github.com/mavlink/rfcs/pull/21#discussion_r1568105831)
 
 
 Any updates on:
