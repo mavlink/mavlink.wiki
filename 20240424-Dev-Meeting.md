@@ -2,7 +2,7 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## NOtes
+## Notes
 
 - [#2102 common: extend EFI_STATUS with a 'fuel_remaining' field](https://github.com/mavlink/mavlink/pull/2102/files#top)
   - This is a 1:1 map to UAVCAN and it reflects EFI system not fuel tank
@@ -13,6 +13,7 @@ General:
   - Just an FYI, still being clarified.
 - [#2099 common.xml: deprecate MAV_CMD_SET_PARAMETER](https://github.com/mavlink/mavlink/pull/2099#top)
   - Yes, we'll deprecate - very old message with no implementers. But willing to reopen this if needed.
+  - AO Hamish to fix up the deprecation date to now and merge
 - [#2104 Sending thrust and torque commands with MAVLink](https://github.com/mavlink/mavlink/issues/2104#top)
   - Tech support - close and suggest they create a PR in PX4
 - [#2098 Could we have some kind of sub-protocol to handle multi-GCS configurations in a graceful manner?](https://github.com/mavlink/mavlink/issues/2098#top)
