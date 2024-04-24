@@ -20,30 +20,29 @@ General:
   - Needs concrete proposal - more like RFC model IMO
 - [RFC MAV_SYS status](https://github.com/mavlink/rfcs/pull/21#discussion_r1568105831)
   - AOI hamish to have another ook 
-
+- [#2100 [WIP] common.xml: add new frame MAV_FRAME_GLOBAL_VEHICLERELATIVE_ALT](https://github.com/mavlink/mavlink/pull/2100#top)
+  - We like it but unless there are implementers, should be closed.
+  - AO JamesP to close (DONE)
+- [#354 development.xml: RADIO_LINK statistics messages](https://github.com/ArduPilot/mavlink/pull/354#top) - FYI only.
+  - JamesP owns. Discussion ongoing.
+- Versioning? [#2037 Generate .deb file in CI](https://github.com/mavlink/mavlink/pull/2037#top)
+  - Agreed we can have an auto triggered tag release with some kind of date timestamp.
+  - Tag to be added by workflow on time.
+  - No semantic meaning other than date assigned to the release. It's basically something to satisfy the .deb requirements.
 
 Any updates on:
 
-- [#2100 [WIP] common.xml: add new frame MAV_FRAME_GLOBAL_VEHICLERELATIVE_ALT](https://github.com/mavlink/mavlink/pull/2100#top)
-  - Brief discussion - we both like as it is less ambiguous for users. Follow up with JamesP/Randy/JamesP.
 - [#2079 common: add set-camera-lens command](https://github.com/mavlink/mavlink/pull/2079#top) - see [#530 Camera source docs](https://github.com/mavlink/mavlink-devguide/pull/530#top)
   - HW update - think can do by allowing source to be set on stream, and published.
   - Need more engagement from Randy on this.
 
-Updates?
+
+Not addressed
 
 - Should we make requirement in future for tests a MAVSDK client and server side plugin? (fell out of [#2047 Add support for illuminators](https://github.com/mavlink/mavlink/pull/2047#top))
-- [#2098 Could we have some kind of sub-protocol to handle multi-GCS configurations in a graceful manner?](https://github.com/mavlink/mavlink/issues/2098#top)
-  - Julian not yet looked at. 
-- [#2049 No way to get current ROI from vehicle](https://github.com/mavlink/mavlink/issues/2049#top) - Agreed. Waiting on PR
-- [#2092 common.xml: deprecate the _INT frames](https://github.com/mavlink/mavlink/pull/2092#top) - Fixed up and merged.
-- [#354 development.xml: RADIO_LINK statistics messages](https://github.com/ArduPilot/mavlink/pull/354#top) - FYI only.
-  - JamesP to own
-- [#2091 DO_FENCE_ENABLE when sent as a command](https://github.com/mavlink/mavlink/pull/2091#top) - merged following discussion
-- Versioning? [#2037 Generate .deb file in CI](https://github.com/mavlink/mavlink/pull/2037#top)
-  - Hard to see flight stacks taking the versioned version, which reduces the point.
-  - The version in the HEARTBEAT is a bit meaningless because no one checks it. Also because it is hard to see how useful it is when so many other things are incompatible. Primarily likely to be useful for big picture Pymavlink changes.
-  - Stalled
+
+
+
 - [#2088 Common: add MAV_CMD_DO_LAND_REJOIN](https://github.com/mavlink/mavlink/pull/2088/files#top) 
   - Broad acceptance from ArduPilot. PX4 think the use case is narrow, but "might do it this way if we needed to". So its OK but waiting on Pete to merge suggestions
 
