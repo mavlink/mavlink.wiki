@@ -2,15 +2,23 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
+## NOtes
 
 - [#2102 common: extend EFI_STATUS with a 'fuel_remaining' field](https://github.com/mavlink/mavlink/pull/2102/files#top)
-- Should we make requirement in future for tests a MAVSDK client and server side plugin? (fell out of [#2047 Add support for illuminators](https://github.com/mavlink/mavlink/pull/2047#top))
+  - This is a 1:1 map to UAVCAN and it reflects EFI system not fuel tank
+  - Battery does wrong thing too, but 2 wrongs don't make a right.
+  - Right thing to do is have a general fuel capacity message.
+  - AO hamish to propose.
 - [#2063 Add additional support for parachute](https://github.com/mavlink/mavlink/pull/2063/files#top)
-- [#2099 common.xml: deprecate MAV_CMD_SET_PARAMETER](https://github.com/mavlink/mavlink/pull/2099#top) - ok to deprecate?
+  - Just an FYI, still being clarified.
+- [#2099 common.xml: deprecate MAV_CMD_SET_PARAMETER](https://github.com/mavlink/mavlink/pull/2099#top)
+  - Yes, we'll deprecate - very old message with no implementers. But willing to reopen this if needed.
 - [#2104 Sending thrust and torque commands with MAVLink](https://github.com/mavlink/mavlink/issues/2104#top)
+  - Tech support - close and suggest they create a PR in PX4
 - [#2098 Could we have some kind of sub-protocol to handle multi-GCS configurations in a graceful manner?](https://github.com/mavlink/mavlink/issues/2098#top)
+  - Needs concrete proposal - more like RFC model IMO
 - [RFC MAV_SYS status](https://github.com/mavlink/rfcs/pull/21#discussion_r1568105831)
+  - AOI hamish to have another ook 
 
 
 Any updates on:
@@ -23,6 +31,7 @@ Any updates on:
 
 Updates?
 
+- Should we make requirement in future for tests a MAVSDK client and server side plugin? (fell out of [#2047 Add support for illuminators](https://github.com/mavlink/mavlink/pull/2047#top))
 - [#2098 Could we have some kind of sub-protocol to handle multi-GCS configurations in a graceful manner?](https://github.com/mavlink/mavlink/issues/2098#top)
   - Julian not yet looked at. 
 - [#2049 No way to get current ROI from vehicle](https://github.com/mavlink/mavlink/issues/2049#top) - Agreed. Waiting on PR
@@ -198,5 +207,5 @@ Follow ups:
 - AO Hamish - Reserve the MAVLink 1 range - Needs new validator 
 -->
 
-Attendees: ?Hamish, JulianO, JamesP
+Attendees: Hamish, JulianO, JamesP
 
