@@ -12,25 +12,12 @@ General:
 
 - [#2063 Add additional support for parachute](https://github.com/mavlink/mavlink/pull/2063/files#top)
   - Just an FYI, still being clarified.
-- [#2099 common.xml: deprecate MAV_CMD_SET_PARAMETER](https://github.com/mavlink/mavlink/pull/2099#top)
-  - Yes, we'll deprecate - very old message with no implementers. But willing to reopen this if needed.
-  - AO Hamish to fix up the deprecation date to now and merge
-- [#2104 Sending thrust and torque commands with MAVLink](https://github.com/mavlink/mavlink/issues/2104#top)
-  - Tech support - close and suggest they create a PR in PX4
 - [#2098 Could we have some kind of sub-protocol to handle multi-GCS configurations in a graceful manner?](https://github.com/mavlink/mavlink/issues/2098#top)
   - Needs concrete proposal - more like RFC model IMO
 - [RFC MAV_SYS status](https://github.com/mavlink/rfcs/pull/21#discussion_r1568105831)
   - AOI hamish to have another ook 
-- [#2100 [WIP] common.xml: add new frame MAV_FRAME_GLOBAL_VEHICLERELATIVE_ALT](https://github.com/mavlink/mavlink/pull/2100#top)
-  - We like it but unless there are implementers, should be closed.
-  - AO JamesP to close (DONE)
 - [#354 development.xml: RADIO_LINK statistics messages](https://github.com/ArduPilot/mavlink/pull/354#top) - FYI only.
   - JamesP owns. Discussion ongoing.
-- Versioning? [#2037 Generate .deb file in CI](https://github.com/mavlink/mavlink/pull/2037#top)
-  - Agreed we can have an auto triggered tag release with some kind of date timestamp.
-  - Tag to be added by workflow on time.
-  - No semantic meaning other than date assigned to the release. It's basically something to satisfy the .deb requirements.
-
 
 JamesP expects to be possibly able to get movement on following in coming months:
 
