@@ -2,11 +2,17 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
+## Notes
 
 - [#2109 GPS_RTCM_DATA and associated ardupilot code needs to allow more than 4 fragments of RTCM data for multi-gnss on F9P](https://github.com/mavlink/mavlink/issues/2109#top)
+  - FYI, waiting on confirmation not a bug.
+  - JamesP - easy to clog the link. Need to make sure tradeoffs are known/mitigated.
 - [#2110 gps: add status and resilience information](https://github.com/mavlink/mavlink/pull/2110#top)
+  - Broad support but want to make sure it is generic enough.
+  - AO Thomas Frans to implement as much as possible of existing discussion.
 - [#2107 FUEL_STATUS message proposal](https://github.com/mavlink/mavlink/pull/2107#top)
+  - HamishW - general interest but no implementer
+  - AO JamesP to raise with Tridge as there is a "need"
 
 --- 
 
@@ -80,5 +86,5 @@ Updates
   - Note, not done.
 -->
 
-Attendees: ?Hamish, JulianO, JamesP
+Attendees: Hamish, JulianO, JamesP (ish), Thomas Frans
 
