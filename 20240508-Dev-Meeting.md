@@ -13,8 +13,12 @@ General:
 - [#2107 FUEL_STATUS message proposal](https://github.com/mavlink/mavlink/pull/2107#top)
   - HamishW - general interest but no implementer
   - AO JamesP to raise with Tridge as there is a "need"
+- [#354 development.xml: RADIO_LINK statistics messages](https://github.com/ArduPilot/mavlink/pull/354#top) - FYI only.
+  - JamesP owns. Discussion ongoing.
 
 --- 
+
+Remainder not really discussed.
 
 - [#2063 Add additional support for parachute](https://github.com/mavlink/mavlink/pull/2063/files#top)
   - Just an FYI, still being clarified.
@@ -22,8 +26,7 @@ General:
   - Needs concrete proposal - more like RFC model IMO
 - [RFC MAV_SYS status](https://github.com/mavlink/rfcs/pull/21#discussion_r1568105831)
   - AOI hamish to have another ook 
-- [#354 development.xml: RADIO_LINK statistics messages](https://github.com/ArduPilot/mavlink/pull/354#top) - FYI only.
-  - JamesP owns. Discussion ongoing.
+
 
 JamesP expects to be possibly able to get movement on following in coming months:
 
@@ -39,7 +42,7 @@ JamesP expects to be possibly able to get movement on following in coming months
   - [XSD Schema - there can be at most 7 params #814](https://github.com/ArduPilot/pymavlink/pull/814#top)
   - ~[#821 XSD: MAV_CMD missionOnly attribute](https://github.com/ArduPilot/pymavlink/pull/821#top)~
   - [Add altitudeOnly attribute #824](https://github.com/ArduPilot/pymavlink/pull/824#top) (part of [MAV_CMD_DO_GO_AROUND - isAltitude attribute discussion #1994](https://github.com/mavlink/mavlink/pull/1994#top)
-
+<!--
 Not addressed/did not look at these:
 
 - Should we make requirement in future for tests a MAVSDK client and server side plugin? (fell out of [#2047 Add support for illuminators](https://github.com/mavlink/mavlink/pull/2047#top))
@@ -73,7 +76,7 @@ Waiting on others:
   - Seb didn't turn up to discuss. But we quite like aspects of the proposal.
   - AO Hamish to ping. - Done https://github.com/mavlink/mavlink/pull/1998#issuecomment-1601907570
 
-
+-->
 
 <!--
 - Mission feasibility message and command - [discord](https://discord.com/channels/1022170275984457759/1129508414414925994/1131007615971889192) and [historical pr](https://github.com/mavlink/mavlink/pull/1710#issuecomment-937418246)
