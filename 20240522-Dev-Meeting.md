@@ -6,6 +6,7 @@ General:
 ## Agenda
 
 - [#2116 ADSB_VEHICLE.squawk octal code is sent as if decimal](https://github.com/mavlink/mavlink/pull/2116#top)
+- [#2111 Set camera ids on messages that might have flight-stack attached cameras](https://github.com/mavlink/mavlink/pull/2111#top)
 
 
 
