@@ -6,19 +6,27 @@ General:
 ## Agenda
 
 - [#2116 ADSB_VEHICLE.squawk octal code is sent as if decimal](https://github.com/mavlink/mavlink/pull/2116)
+  - James to chase TomP. But code looks like this is correct.
 - [#2111 Set camera ids on messages that might have flight-stack attached cameras](https://github.com/mavlink/mavlink/pull/2111#top)
+  - Julian0. Needed on setmode command because current implementations usually require you switch to correct mode before switching to capture in that mode.
+  - HamishW: That seems a lot for users and implementers to infer. AO update docs to provide clear instructions.
 - [#2115 Tagged releases?](https://github.com/mavlink/mavlink/issues/2115)
+  - JulianO not planning this in the short term. We need to confirm does not have to be semantic.
 - [#2107 FUEL_STATUS message proposal](https://github.com/mavlink/mavlink/pull/2107#top)
-  - HamishW - is now interest from Nuno. What do we think? What did Tridge think?
+  - JamesP: Remove battery as type of fuel
+  - AO James - get feedback from Tridge
 - [#2110 gps: add status and integrity information](https://github.com/mavlink/mavlink/pull/2110#top)
+  - AO James - get feedback from Tridge
 - [#2063 Add additional support for parachute](https://github.com/mavlink/mavlink/pull/2063#top)
+  - Discussion "have we had feedback from manufacturers". Appears @potaito has done so.
+  - Get follow up review from @potaito.
 - [#885 Add multiplier value for GPS_STATUS.satellite_azimuth where 255 means 360deg](https://github.com/ArduPilot/pymavlink/pull/885#top)
+  - AO James to chase up Peter's opinion.
 
 Updates?
 - [#354 development.xml: RADIO_LINK statistics messages](https://github.com/ArduPilot/mavlink/pull/354#top) - FYI only.
   - JamesP owns.
 - [#2098 Could we have some kind of sub-protocol to handle multi-GCS configurations in a graceful manner?](https://github.com/mavlink/mavlink/issues/2098#top)
-  - Needs concrete proposal - more like RFC model IMO
   - David on this. 
 
 JamesP expects to be possibly able to get movement on following in coming months:
@@ -47,11 +55,8 @@ JamesP expects to be possibly able to get movement on following in coming months
 
 Remainder not really discussed.
 
-
 - [RFC MAV_SYS status](https://github.com/mavlink/rfcs/pull/21#discussion_r1568105831)
   - AOI hamish to have another ook 
-
-
 
 -->
 <!--
@@ -101,6 +106,4 @@ Updates
   - Note, not done.
 -->
 
-Attendees: ? Hamish, JulianO, JamesP (ish), Thomas Frans
-
-
+Attendees: Hamish, JulianO, JamesP
