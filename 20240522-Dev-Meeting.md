@@ -11,6 +11,8 @@ General:
 - [#2107 FUEL_STATUS message proposal](https://github.com/mavlink/mavlink/pull/2107#top)
   - HamishW - is now interest from Nuno. What do we think? What did Tridge think?
 - [#2110 gps: add status and integrity information](https://github.com/mavlink/mavlink/pull/2110#top)
+- [#2063 Add additional support for parachute](https://github.com/mavlink/mavlink/pull/2063#top)
+
 
 <!-- 
 - [#2109 GPS_RTCM_DATA and associated ardupilot code needs to allow more than 4 fragments of RTCM data for multi-gnss on F9P](https://github.com/mavlink/mavlink/issues/2109#top)
