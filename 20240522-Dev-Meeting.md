@@ -13,26 +13,26 @@ General:
 - [#2110 gps: add status and integrity information](https://github.com/mavlink/mavlink/pull/2110#top)
 - [#2063 Add additional support for parachute](https://github.com/mavlink/mavlink/pull/2063#top)
 
+Updates?
+- [#354 development.xml: RADIO_LINK statistics messages](https://github.com/ArduPilot/mavlink/pull/354#top) - FYI only.
+  - JamesP owns.
+- [#2098 Could we have some kind of sub-protocol to handle multi-GCS configurations in a graceful manner?](https://github.com/mavlink/mavlink/issues/2098#top)
+  - Needs concrete proposal - more like RFC model IMO
+  - David on this. 
+
+
 
 <!-- 
 - [#2109 GPS_RTCM_DATA and associated ardupilot code needs to allow more than 4 fragments of RTCM data for multi-gnss on F9P](https://github.com/mavlink/mavlink/issues/2109#top)
   - FYI, waiting on confirmation not a bug.
   - JamesP - easy to clog the link. Need to make sure tradeoffs are known/mitigated.
-- [#2110 gps: add status and resilience information](https://github.com/mavlink/mavlink/pull/2110#top)
-  - Broad support but want to make sure it is generic enough.
-  - AO Thomas Frans to implement as much as possible of existing discussion.
 
-- [#354 development.xml: RADIO_LINK statistics messages](https://github.com/ArduPilot/mavlink/pull/354#top) - FYI only.
-  - JamesP owns. Discussion ongoing.
 
 --- 
 
 Remainder not really discussed.
 
-- [#2063 Add additional support for parachute](https://github.com/mavlink/mavlink/pull/2063/files#top)
-  - Just an FYI, still being clarified.
-- [#2098 Could we have some kind of sub-protocol to handle multi-GCS configurations in a graceful manner?](https://github.com/mavlink/mavlink/issues/2098#top)
-  - Needs concrete proposal - more like RFC model IMO
+
 - [RFC MAV_SYS status](https://github.com/mavlink/rfcs/pull/21#discussion_r1568105831)
   - AOI hamish to have another ook 
 
