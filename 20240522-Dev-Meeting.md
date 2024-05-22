@@ -8,8 +8,8 @@ General:
 - [#2116 ADSB_VEHICLE.squawk octal code is sent as if decimal](https://github.com/mavlink/mavlink/pull/2116)
 - [#2111 Set camera ids on messages that might have flight-stack attached cameras](https://github.com/mavlink/mavlink/pull/2111#top)
 - [#2115 Tagged releases?](https://github.com/mavlink/mavlink/issues/2115)
-
-
+- [#2107 FUEL_STATUS message proposal](https://github.com/mavlink/mavlink/pull/2107#top)
+  - HamishW - is now interest from Nuno. What do we think? What did Tridge think?
 
 <!-- 
 - [#2109 GPS_RTCM_DATA and associated ardupilot code needs to allow more than 4 fragments of RTCM data for multi-gnss on F9P](https://github.com/mavlink/mavlink/issues/2109#top)
@@ -18,9 +18,7 @@ General:
 - [#2110 gps: add status and resilience information](https://github.com/mavlink/mavlink/pull/2110#top)
   - Broad support but want to make sure it is generic enough.
   - AO Thomas Frans to implement as much as possible of existing discussion.
-- [#2107 FUEL_STATUS message proposal](https://github.com/mavlink/mavlink/pull/2107#top)
-  - HamishW - general interest but no implementer
-  - AO JamesP to raise with Tridge as there is a "need"
+
 - [#354 development.xml: RADIO_LINK statistics messages](https://github.com/ArduPilot/mavlink/pull/354#top) - FYI only.
   - JamesP owns. Discussion ongoing.
 
