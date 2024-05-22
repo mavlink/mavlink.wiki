@@ -21,6 +21,20 @@ Updates?
   - Needs concrete proposal - more like RFC model IMO
   - David on this. 
 
+JamesP expects to be possibly able to get movement on following in coming months:
+
+- [#544 Fix up enum generation](https://github.com/ArduPilot/pymavlink/pull/544#top)
+  - ? James passing to PeterB - we need a clear direction for next steps.
+  - Legitimate problem, but we have put enough on PeterB this week.
+- [generate WIP warnings on the use of WIP messages in C code #240](https://github.com/ArduPilot/pymavlink/pull/240#top) - get it in as "default off WIP test". That is useful for Beat.
+  - Fixed up but stalled again.
+  - This is exactly what Tridge proposed and he wrote it, just not merged.
+- XSD - can we get these merged?
+  - [mavschema.xsd - max, min, increment on field #811](https://github.com/ArduPilot/pymavlink/pull/811 )
+  - [mavschema.xsd: add superseded tag #809 #809](https://github.com/ArduPilot/pymavlink/pull/809)
+  - [XSD Schema - there can be at most 7 params #814](https://github.com/ArduPilot/pymavlink/pull/814#top)
+  - ~[#821 XSD: MAV_CMD missionOnly attribute](https://github.com/ArduPilot/pymavlink/pull/821#top)~
+  - [Add altitudeOnly attribute #824](https://github.com/ArduPilot/pymavlink/pull/824#top) (part of [MAV_CMD_DO_GO_AROUND - isAltitude attribute discussion #1994](https://github.com/mavlink/mavlink/pull/1994#top)
 
 
 <!-- 
@@ -38,20 +52,7 @@ Remainder not really discussed.
   - AOI hamish to have another ook 
 
 
-JamesP expects to be possibly able to get movement on following in coming months:
 
-- [#544 Fix up enum generation](https://github.com/ArduPilot/pymavlink/pull/544#top)
-  - ? James passing to PeterB - we need a clear direction for next steps.
-  - Legitimate problem, but we have put enough on PeterB this week.
-- [generate WIP warnings on the use of WIP messages in C code #240](https://github.com/ArduPilot/pymavlink/pull/240#top) - get it in as "default off WIP test". That is useful for Beat.
-  - Fixed up but stalled again.
-  - This is exactly what Tridge proposed and he wrote it, just not merged.
-- XSD - can we get these merged?
-  - [mavschema.xsd - max, min, increment on field #811](https://github.com/ArduPilot/pymavlink/pull/811 )
-  - [mavschema.xsd: add superseded tag #809 #809](https://github.com/ArduPilot/pymavlink/pull/809)
-  - [XSD Schema - there can be at most 7 params #814](https://github.com/ArduPilot/pymavlink/pull/814#top)
-  - ~[#821 XSD: MAV_CMD missionOnly attribute](https://github.com/ArduPilot/pymavlink/pull/821#top)~
-  - [Add altitudeOnly attribute #824](https://github.com/ArduPilot/pymavlink/pull/824#top) (part of [MAV_CMD_DO_GO_AROUND - isAltitude attribute discussion #1994](https://github.com/mavlink/mavlink/pull/1994#top)
 -->
 <!--
 Not addressed/did not look at these:
