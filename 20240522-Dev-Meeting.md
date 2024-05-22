@@ -12,6 +12,7 @@ General:
   - HamishW - is now interest from Nuno. What do we think? What did Tridge think?
 - [#2110 gps: add status and integrity information](https://github.com/mavlink/mavlink/pull/2110#top)
 - [#2063 Add additional support for parachute](https://github.com/mavlink/mavlink/pull/2063#top)
+- [#885 Add multiplier value for GPS_STATUS.satellite_azimuth where 255 means 360deg](https://github.com/ArduPilot/pymavlink/pull/885#top)
 
 Updates?
 - [#354 development.xml: RADIO_LINK statistics messages](https://github.com/ArduPilot/mavlink/pull/354#top) - FYI only.
