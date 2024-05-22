@@ -11,7 +11,9 @@ General:
   - Julian0. Needed on setmode command because current implementations usually require you switch to correct mode before switching to capture in that mode.
   - HamishW: That seems a lot for users and implementers to infer. AO update docs to provide clear instructions.
 - [#2115 Tagged releases?](https://github.com/mavlink/mavlink/issues/2115)
-  - JulianO not planning this in the short term. We need to confirm does not have to be semantic.
+  - JulianO not planning this in the short term. 
+  - AO HamishW Confirm does not have to be semantic.
+  - NOTE: We could do a semantic patch release if we wanted instead?
 - [#2107 FUEL_STATUS message proposal](https://github.com/mavlink/mavlink/pull/2107#top)
   - JamesP: Remove battery as type of fuel
   - AO James - get feedback from Tridge
