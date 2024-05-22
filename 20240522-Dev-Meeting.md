@@ -13,7 +13,10 @@ General:
 - [#2115 Tagged releases?](https://github.com/mavlink/mavlink/issues/2115)
   - JulianO not planning this in the short term. 
   - AO HamishW Confirm does not have to be semantic.
-  - NOTE: We could do a semantic patch release if we wanted instead? `2.3.n` instead of a date stamp? Essentially a promise of a cosmetic update without binary breaks (though we "should" update minor for new additions, we would choose not to).
+  - NOTE: 
+    - We could do a semantic patch release if we wanted instead? 
+    - `2.3.n` instead of a date stamp? Essentially a promise of a cosmetic update without binary breaks
+    - I prefer not to because in theory we'd be implying no new additions on each update.
 - [#2107 FUEL_STATUS message proposal](https://github.com/mavlink/mavlink/pull/2107#top)
   - JamesP: Remove battery as type of fuel
   - AO James - get feedback from Tridge
