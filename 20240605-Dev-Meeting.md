@@ -7,9 +7,8 @@ General:
 
 - [#2107 FUEL_STATUS message proposal](https://github.com/mavlink/mavlink/pull/2107#top) - can we merge?
 - [#2116 ADSB_VEHICLE.squawk octal code is sent as if decimal](https://github.com/mavlink/mavlink/pull/2116) - can we merge? Looks OK
-- [#2110 gps: add status and integrity information](https://github.com/mavlink/mavlink/pull/2110#top)
-  - AO James - get feedback from Tridge
-
+- [#2110 gps: add status and integrity information](https://github.com/mavlink/mavlink/pull/2110#top) - final feedback from Tridge
+- [#2121 common: add camera_device_id to CAMERA_INFORMATION](https://github.com/mavlink/mavlink/pull/2121#top)
 - [#2063 Add additional support for parachute](https://github.com/mavlink/mavlink/pull/2063#top)
   - Status
 
@@ -98,3 +97,6 @@ Updates
 -->
 
 Attendees: Hamish, JulianO, JamesP
+[common: add camera_device_id to CAMERA_INFORMATION](https://github.com/mavlink/mavlink/pull/2121#top)
+#2121[common: add camera_device_id to CAMERA_INFORMATION](https://github.com/mavlink/mavlink/pull/2121#top)
+#2121
