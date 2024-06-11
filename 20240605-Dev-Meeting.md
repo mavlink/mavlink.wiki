@@ -3,7 +3,10 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
-## Agenda
+## Notes
+
+Cancelled!
+
 
 - [#2107 FUEL_STATUS message proposal](https://github.com/mavlink/mavlink/pull/2107#top) - can we merge?
 - [#2116 ADSB_VEHICLE.squawk octal code is sent as if decimal](https://github.com/mavlink/mavlink/pull/2116) - can we merge? Looks OK
@@ -96,7 +99,4 @@ Updates
   - Note, not done.
 -->
 
-Attendees: Hamish, JulianO, JamesP
-[common: add camera_device_id to CAMERA_INFORMATION](https://github.com/mavlink/mavlink/pull/2121#top)
-#2121[common: add camera_device_id to CAMERA_INFORMATION](https://github.com/mavlink/mavlink/pull/2121#top)
-#2121
+- Attendees: None
