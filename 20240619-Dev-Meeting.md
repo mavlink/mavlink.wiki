@@ -5,14 +5,10 @@ General:
 
 ## Agenda
 
-- [#2122 Added MAV_CMD_DO_SET_WIND to common dialect](https://github.com/mavlink/mavlink/pull/2122#top)
-
-Copied from cancelled last meeting:
-
-- [#2116 ADSB_VEHICLE.squawk octal code is sent as if decimal](https://github.com/mavlink/mavlink/pull/2116) - can we merge? Looks OK
-- [#2121 common: add camera_device_id to CAMERA_INFORMATION](https://github.com/mavlink/mavlink/pull/2121#top)
-- [#2063 Add additional support for parachute](https://github.com/mavlink/mavlink/pull/2063#top)
-  - Status
+- [#2122 Added MAV_CMD_DO_SET_WIND to common dialect](https://github.com/mavlink/mavlink/pull/2122#top) - Seems like a need. Loop in Paul Riseborough.
+- [#2116 ADSB_VEHICLE.squawk octal code is sent as if decimal](https://github.com/mavlink/mavlink/pull/2116) - Just merge.
+- [#2121 common: add camera_device_id to CAMERA_INFORMATION](https://github.com/mavlink/mavlink/pull/2121#top) - FYI, broadly agreed, waiting on Julian to finish the detail.
+- [#2063 Add additional support for parachute](https://github.com/mavlink/mavlink/pull/2063#top) - waiting on test stuff.
 
 
 Updates?
@@ -21,7 +17,7 @@ Updates?
 - [#2098 Could we have some kind of sub-protocol to handle multi-GCS configurations in a graceful manner?](https://github.com/mavlink/mavlink/issues/2098#top)
   - David on this. 
 
-JamesP expects to be possibly able to get movement on following in coming months:
+JamesP expects to be possibly able to get movement on following in coming months. Tridge busy on other things in coming weeks though.
 
 - [#544 Fix up enum generation](https://github.com/ArduPilot/pymavlink/pull/544#top)
   - ? James passing to PeterB - we need a clear direction for next steps.
@@ -98,4 +94,4 @@ Updates
   - Note, not done.
 -->
 
-Attendees: ? Hamish, JulianO, JamesP
+Attendees: Hamish, JamesP -  JulianO away
