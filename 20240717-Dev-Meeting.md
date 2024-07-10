@@ -5,6 +5,7 @@ General:
 
 ## Notes
 
+- [common.xml: Add "encoding" field to VIDEO_STREAM_INFORMATION #2127](https://github.com/mavlink/mavlink/pull/2127#top)
 - [Yaw Orbit Behaviour - add an option to select system default #2132](https://github.com/mavlink/mavlink/pull/2132)
 
 <!--
