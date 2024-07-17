@@ -8,23 +8,14 @@ General:
 - [common.xml: Add "encoding" field to VIDEO_STREAM_INFORMATION #2127](https://github.com/mavlink/mavlink/pull/2127#top)
 - [Yaw Orbit Behaviour - add an option to select system default #2132](https://github.com/mavlink/mavlink/pull/2132)
 
-<!--
-- Packet loss - needs more discussion
-- [#2063 Add additional support for parachute](https://github.com/mavlink/mavlink/pull/2063#top) - waiting on test stuff.
-
 
 Updates?
 - [#354 development.xml: RADIO_LINK statistics messages](https://github.com/ArduPilot/mavlink/pull/354#top) - FYI only.
   - JamesP owns.
 - [#2098 Could we have some kind of sub-protocol to handle multi-GCS configurations in a graceful manner?](https://github.com/mavlink/mavlink/issues/2098#top)
   - David on this. 
-
-FYI, merged:
-- [#2122 Added MAV_CMD_DO_SET_WIND to common dialect](https://github.com/mavlink/mavlink/pull/2122#top)
-- [#2116 ADSB_VEHICLE.squawk octal code is sent as if decimal](https://github.com/mavlink/mavlink/pull/2116) 
-
-FYI
 - [#2121 common: add camera_device_id to CAMERA_INFORMATION](https://github.com/mavlink/mavlink/pull/2121#top) - FYI, broadly agreed, waiting on Julian to finish the detail.
+
 
 JamesP expects to be possibly able to get movement on following in coming months. Tridge busy on other things in coming weeks though.
 
@@ -41,6 +32,10 @@ JamesP expects to be possibly able to get movement on following in coming months
   - ~[#821 XSD: MAV_CMD missionOnly attribute](https://github.com/ArduPilot/pymavlink/pull/821#top)~
   - [Add altitudeOnly attribute #824](https://github.com/ArduPilot/pymavlink/pull/824#top) (part of [MAV_CMD_DO_GO_AROUND - isAltitude attribute discussion #1994](https://github.com/mavlink/mavlink/pull/1994#top)
 
+
+<!--
+- Packet loss - needs more discussion
+- [#2063 Add additional support for parachute](https://github.com/mavlink/mavlink/pull/2063#top) - waiting on test stuff.
 -->
 <!-- 
 - [#2109 GPS_RTCM_DATA and associated ardupilot code needs to allow more than 4 fragments of RTCM data for multi-gnss on F9P](https://github.com/mavlink/mavlink/issues/2109#top)
