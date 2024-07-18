@@ -5,7 +5,12 @@ General:
 
 ## Notes
 
+- [#2121 common: add camera_device_id to CAMERA_INFORMATION](https://github.com/mavlink/mavlink/pull/2121#top)
+  - Decided to merge as is needed. Additional items suggested for this posted in new issue https://github.com/mavlink/mavlink/issues/2134
+  
 - [common.xml: Add "encoding" field to VIDEO_STREAM_INFORMATION #2127](https://github.com/mavlink/mavlink/pull/2127#top)
+  - Merge - it makes sense
+
 - [Yaw Orbit Behaviour - add an option to select system default #2132](https://github.com/mavlink/mavlink/pull/2132)
 
 
@@ -14,7 +19,7 @@ Updates?
   - JamesP owns.
 - [#2098 Could we have some kind of sub-protocol to handle multi-GCS configurations in a graceful manner?](https://github.com/mavlink/mavlink/issues/2098#top)
   - David on this. 
-- [#2121 common: add camera_device_id to CAMERA_INFORMATION](https://github.com/mavlink/mavlink/pull/2121#top) - FYI, broadly agreed, waiting on Julian to finish the detail.
+
 
 
 JamesP expects to be possibly able to get movement on following in coming months. Tridge busy on other things in coming weeks though.
@@ -98,4 +103,4 @@ Updates
   - Note, not done.
 -->
 
-Attendees: Hamish, JamesP -  JulianO away
+Attendees: Hamish, JulianO, - part of time JamesP (sick)
