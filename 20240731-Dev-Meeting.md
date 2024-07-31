@@ -5,6 +5,7 @@ General:
 
 ## Notes
 
+- [#2137 comment - use markdown in replaced by to fix rendering](https://github.com/mavlink/mavlink/pull/2137#top)
 - [Yaw Orbit Behaviour - add an option to select system default #2132](https://github.com/mavlink/mavlink/pull/2132)
   - FYI
 
