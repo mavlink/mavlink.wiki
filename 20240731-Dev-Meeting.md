@@ -103,4 +103,4 @@ Updates
   - Note, not done.
 -->
 
-Attendees: ?Hamish, JulianO, JamesP, Naveen Kumar
+Attendees: HamishW, JulianO, JamesP, Naveen Kumar
