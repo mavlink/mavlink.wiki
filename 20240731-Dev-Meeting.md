@@ -6,15 +6,20 @@ General:
 ## Notes
 
 - [#2137 comment - use markdown in replaced by to fix rendering](https://github.com/mavlink/mavlink/pull/2137#top)
+  - AO Hamish to add clear notes that dialects might not be up to date, and try do full import on common.xml
 - [Yaw Orbit Behaviour - add an option to select system default #2132](https://github.com/mavlink/mavlink/pull/2132)
-  - FYI
+  - FYI only - merged
+- Fix up autoquad sidebar
+- Welcome to Naveen Kumar
+- [#354 development.xml: RADIO_LINK statistics messages](https://github.com/ArduPilot/mavlink/pull/354#top) - What about Pavlo suggestions.
+  - JamesP - looks like wants to manage complex radio network - this is too far from intent of message and the main group of interested stakeholders.
+  - AO JamesP to comment (HamishW - I did a comment hopefully capturing James Point)
+- Agree to see if we can combine/have a Pymavlink call too because too much is stalled.
 
 Updates?
-- [#354 development.xml: RADIO_LINK statistics messages](https://github.com/ArduPilot/mavlink/pull/354#top) - FYI only.
-  - JamesP owns.
+
 - [#2098 Could we have some kind of sub-protocol to handle multi-GCS configurations in a graceful manner?](https://github.com/mavlink/mavlink/issues/2098#top)
   - David on this. 
-
 
 
 JamesP expects to be possibly able to get movement on following in coming months. Tridge busy on other things in coming weeks though.
@@ -98,4 +103,4 @@ Updates
   - Note, not done.
 -->
 
-Attendees: ?Hamish, JulianO, - part of time JamesP (sick)
+Attendees: ?Hamish, JulianO, JamesP, Naveen Kumar
