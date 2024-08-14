@@ -9,6 +9,7 @@ General:
 - [#2137 comment - use markdown in replaced by to fix rendering](https://github.com/mavlink/mavlink/pull/2137#top)
   - FY Hamish added clear notes that dialects might not be up to date, and did full import on common.xml
 - [MAV camera confirmations](https://github.com/mavlink/mavlink-devguide/pull/517)
+- Docs infrastructure - worth doing?
 
 Updates?
 
