@@ -6,14 +6,26 @@ General:
 ## Notes
 
 - [System ID changes, how change system ID of mavlink components?](https://groups.google.com/g/mavlink/c/v_hPLRJLgdM/m/JHW8mjx_AQAJ)
+  - We can assume a drone has a setup phase where it can assume no other systems on the network. In this phase it should find and lock the HEARTBEAT of first autopilot/command component it finds. This should then be used on subsequent reboots as the starting value.
+  - AO HamishW to flesh out and document.
 - [#2137 comment - use markdown in replaced by to fix rendering](https://github.com/mavlink/mavlink/pull/2137#top)
-  - FY Hamish added clear notes that dialects might not be up to date, and did full import on common.xml
+  - FYI only.
 - [MAV camera confirmations](https://github.com/mavlink/mavlink-devguide/pull/517)
-- Docs infrastructure - worth doing?
+  - AO Julian to propose.  But looks like if we allow attached components to autopilot only all problems go away.
+
+- Docs infrastructure discussion
+  - Can we move to Vitepress - Up to Hamish
+  - Can we move docs into repo?
+    - Benefit is centralised info
+    - Cost is lots of people pull in that submodule. Increases side by 10M from 2Mb-ish.
+    - Hamish may do this as PR for discussion.
+  - Better instrumentation of supported XML automation - FYI hamish working on it.
+    
 
 Updates?
 
 - [#354 development.xml: RADIO_LINK statistics messages](https://github.com/ArduPilot/mavlink/pull/354#top) - What about Pavlo suggestions.
+  - James to move it along.
 - [#2098 Could we have some kind of sub-protocol to handle multi-GCS configurations in a graceful manner?](https://github.com/mavlink/mavlink/issues/2098#top)
   - David on this. 
 - Agree to see if we can combine/have a Pymavlink call too because too much is stalled.
