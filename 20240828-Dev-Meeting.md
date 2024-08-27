@@ -5,6 +5,9 @@ General:
 
 ## Agenda
 
+- [development.xml: add GNSS message #2146](https://github.com/mavlink/mavlink/pull/2146#top) - just for discussion
+
+
 <!-- 
 - [System ID changes, how change system ID of mavlink components?](https://groups.google.com/g/mavlink/c/v_hPLRJLgdM/m/JHW8mjx_AQAJ)
   - We can assume a drone has a setup phase where it can assume no other systems on the network. In this phase it should find and lock the HEARTBEAT of first autopilot/command component it finds. This should then be used on subsequent reboots as the starting value.
