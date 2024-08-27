@@ -5,6 +5,7 @@ General:
 
 ## Agenda
 
+<!-- 
 - [System ID changes, how change system ID of mavlink components?](https://groups.google.com/g/mavlink/c/v_hPLRJLgdM/m/JHW8mjx_AQAJ)
   - We can assume a drone has a setup phase where it can assume no other systems on the network. In this phase it should find and lock the HEARTBEAT of first autopilot/command component it finds. This should then be used on subsequent reboots as the starting value.
   - AO HamishW to flesh out and document.
@@ -21,6 +22,7 @@ General:
     - Hamish may do this as PR for discussion.
   - Better instrumentation of supported XML automation - FYI hamish working on it.
     
+-->
 
 Updates?
 
