@@ -6,6 +6,8 @@ General:
 ## Agenda
 
 - [development.xml: add GNSS message #2146](https://github.com/mavlink/mavlink/pull/2146#top) - just for discussion
+- [common: add camera-thermal-status](https://github.com/mavlink/mavlink/pull/2145/files#top)
+#2145
 
 
 <!-- 
