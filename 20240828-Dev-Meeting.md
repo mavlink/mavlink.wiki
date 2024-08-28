@@ -3,11 +3,14 @@ General:
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
+
 ## Agenda
 
 - [development.xml: add GNSS message #2146](https://github.com/mavlink/mavlink/pull/2146#top) - just for discussion
 - [common: add camera-thermal-status](https://github.com/mavlink/mavlink/pull/2145/files#top)
 #2145
+- [common: add capability flags for camera and gimbal](https://github.com/mavlink/mavlink/pull/2144#top)
+#2144
 
 
 <!-- 
