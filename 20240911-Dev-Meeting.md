@@ -8,10 +8,9 @@ General:
 
 - [APM#367 development.xml: RADIO_LINK_STATS message (revised)](https://github.com/ArduPilot/mavlink/pull/367#top) - needs review JamesP (replaces - [#354](https://github.com/ArduPilot/mavlink/pull/354#top))
 - [development.xml: add GNSS message #2146](https://github.com/mavlink/mavlink/pull/2146#top) - just for discussion
-- [#2145 common: add camera-thermal-status](https://github.com/mavlink/mavlink/pull/2145/files#top)
-
 - [#2144 common: add capability flags for camera and gimbal](https://github.com/mavlink/mavlink/pull/2144#top)
 
+Note, Hamish away in 2 weeks.
 
 <!-- 
 
