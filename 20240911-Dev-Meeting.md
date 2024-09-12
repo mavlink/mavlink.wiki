@@ -110,4 +110,4 @@ Updates
   - Note, not done.
 -->
 
-Attendees: HamishW, JamesP, JulianO (apologies)
+Attendees: HamishW, JamesP, JulianO 
