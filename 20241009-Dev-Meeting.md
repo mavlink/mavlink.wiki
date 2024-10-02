@@ -7,6 +7,8 @@ General:
 ## Agenda
 
 - [#2156 Publish Gimbaled LRF distance through mavlink camera protocol](https://github.com/mavlink/mavlink/issues/2156#top)
+- [#2155 TERRAIN_REPORT?](https://github.com/mavlink/mavlink/issues/2155#top) - a little help on this please
+
 
 
 <!--
