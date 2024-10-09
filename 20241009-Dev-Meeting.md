@@ -6,10 +6,10 @@ General:
 
 ## Agenda
 
-- [#2098 Could we have some kind of sub-protocol to handle multi-GCS configurations in a graceful manner?](https://github.com/mavlink/mavlink/issues/2098#top)
+- [#2098 Could we have some kind of sub-protocol to handle multi-GCS configurations in a graceful manner?](https://github.com/mavlink/mavlink/issues/2098#top) - in principle OK - James to ask Tridge/Dev call for comment.
 - Agree to see if we can combine/have a Pymavlink call too because too much is stalled.
-- [#2156 Publish Gimbaled LRF distance through mavlink camera protocol](https://github.com/mavlink/mavlink/issues/2156#top)
-- [#2155 TERRAIN_REPORT?](https://github.com/mavlink/mavlink/issues/2155#top) - OK to merge https://github.com/mavlink/mavlink/pull/2157 ?
+- [#2156 Publish Gimbaled LRF distance through mavlink camera protocol](https://github.com/mavlink/mavlink/issues/2156#top) - needs more context - ping in Peter to see if he has thoughts
+- [#2155 TERRAIN_REPORT?](https://github.com/mavlink/mavlink/issues/2155#top) - OK to merge https://github.com/mavlink/mavlink/pull/2157 ? Hamish/James to ping.
 
 
 <!--
