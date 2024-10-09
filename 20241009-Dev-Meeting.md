@@ -42,7 +42,6 @@ JamesP expects to be possibly able to get movement on following in coming months
   - Fixed up but stalled again.
   - This is exactly what Tridge proposed and he wrote it, just not merged.
 - XSD - can we get these merged?
-  - [mavschema.xsd - max, min, increment on field #811](https://github.com/ArduPilot/pymavlink/pull/811 )
   - [mavschema.xsd: add superseded tag #809 #809](https://github.com/ArduPilot/pymavlink/pull/809)
   - [XSD Schema - there can be at most 7 params #814](https://github.com/ArduPilot/pymavlink/pull/814#top)
   - ~[#821 XSD: MAV_CMD missionOnly attribute](https://github.com/ArduPilot/pymavlink/pull/821#top)~
