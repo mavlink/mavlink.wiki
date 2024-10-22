@@ -13,7 +13,7 @@ General:
   - Peter asserts we need to always work for both old and new values. Or at least for some time. 
   - I think this is unmanageable - they will never update. On the other hand, I don't want to make it impossible for them to update.
   - Can we even alias safely? 
-
+- [#2159 Add a new GPS_FIX_TYPE for RTX satellite corrections](https://github.com/mavlink/mavlink/issues/2159#top) - 
 - [#2098 Could we have some kind of sub-protocol to handle multi-GCS configurations in a graceful manner?](https://github.com/mavlink/mavlink/issues/2098#top) 
   - James, what did Tridge/Dev call say?
   - Note, needs a new commmand NACK to indicate "is owned by someone else"
