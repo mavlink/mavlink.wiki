@@ -13,14 +13,16 @@ General:
   - Peter asserts we need to always work for both old and new values. Or at least for some time. 
   - I think this is unmanageable - they will never update. On the other hand, I don't want to make it impossible for them to update.
   - Can we even alias safely? 
+  - ACTION: James to discuss with Peter.
 - [#2159 Add a new GPS_FIX_TYPE for RTX satellite corrections](https://github.com/mavlink/mavlink/issues/2159#top) - 
+  - We think not needed. But can reopen if we do.
 - [#2098 Could we have some kind of sub-protocol to handle multi-GCS configurations in a graceful manner?](https://github.com/mavlink/mavlink/issues/2098#top) 
-  - James, what did Tridge/Dev call say?
-  - Note, needs a new commmand NACK to indicate "is owned by someone else"
-  - Do we make more generic to support the new multi FC cube/ownership by Companions?
-
-- [#2156 Publish Gimbaled LRF distance through mavlink camera protocol](https://github.com/mavlink/mavlink/issues/2156#top) - Peter responded - can I 
-- [#2155 TERRAIN_REPORT?](https://github.com/mavlink/mavlink/issues/2155#top) - OK to merge https://github.com/mavlink/mavlink/pull/2157 ? Hamish/James to ping.
+  - ACTION: Hamish to do final tidy
+  - ACTION: James to get on dev call.
+- [#2156 Publish Gimbaled LRF distance through mavlink camera protocol](https://github.com/mavlink/mavlink/issues/2156#top)
+  - ACTION: Close - can be reopened if more info
+- [#2155 TERRAIN_REPORT?](https://github.com/mavlink/mavlink/issues/2155#top) - OK to merge https://github.com/mavlink/mavlink/pull/2157
+  - ACTION: James to chase Peter
 
 
 <!--
@@ -124,4 +126,4 @@ Updates
   - Note, not done.
 -->
 
-Attendees: ?HamishW, JamesP, JulianO 
+Attendees: HamishW, JamesP, JulianO 
