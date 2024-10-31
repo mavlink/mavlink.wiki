@@ -13,6 +13,9 @@ General:
   - What would we like to see?
   - What would we like to achieve?
 
+- [#2158 development.xml: First prototype for multi-GCS operation.](https://github.com/mavlink/mavlink/pull/2158/files#top) - next steps?
+
+
 Follow up
 
 - [#1472 MAVProxy: add compatability code for MAV_TYPE_VTOL_DUOROTOR rename to…](https://github.com/ArduPilot/MAVProxy/pull/1472#top)
