@@ -6,6 +6,9 @@ General:
 
 ## Agenda
 
+- [#2164 WIFI_NETWORK_SECURITY - wip removal](https://github.com/mavlink/mavlink/pull/2164#top) - next steps for development.xml? - "proposals"?
+
+
 - CRSF pairing [#2163 RC_TYPE for binding](https://github.com/mavlink/mavlink/pull/2163#top) and [#2162 add rc_type_crsf](https://github.com/mavlink/mavlink/pull/2162#top) - I prefer the second option because it makes the message look designed. If I could I would start from scratch and just have all subtypes in one type.
 
 - [Standard modes - move to common.xml #2161](https://github.com/mavlink/mavlink/pull/2161#top)
