@@ -7,7 +7,7 @@ General:
 ## Agenda
 
 
-
+- [Docs: Remove the imported headers for everything except common.xml #2166](https://github.com/mavlink/mavlink/pull/2166) - OK?
 
 - CRSF pairing [#2163 RC_TYPE for binding](https://github.com/mavlink/mavlink/pull/2163#top) and [#2162 add rc_type_crsf](https://github.com/mavlink/mavlink/pull/2162#top) - I prefer the second option because it makes the message look designed. If I could I would start from scratch and just have all subtypes in one type.
 
