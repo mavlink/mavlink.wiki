@@ -7,9 +7,11 @@ General:
 ## Agenda
 
 
-- [Docs: Remove the imported headers for everything except common.xml #2166](https://github.com/mavlink/mavlink/pull/2166) - OK?
+- [Docs: Remove the imported headers for everything except common.xml #2166](https://github.com/mavlink/mavlink/pull/2166) -
+  - Agreed. Done
 
-- CRSF pairing [#2163 RC_TYPE for binding](https://github.com/mavlink/mavlink/pull/2163#top) and [#2162 add rc_type_crsf](https://github.com/mavlink/mavlink/pull/2162#top) - I prefer the second option because it makes the message look designed. If I could I would start from scratch and just have all subtypes in one type.
+- CRSF pairing [#2163 RC_TYPE for binding](https://github.com/mavlink/mavlink/pull/2163#top) and [#2162 add rc_type_crsf](https://github.com/mavlink/mavlink/pull/2162#top) 
+  - Didn't really discuss. But have merged their option with minor changes.
 
 - WIP/development that are public
   - [Standard modes - move to common.xml #2161](https://github.com/mavlink/mavlink/pull/2161#top)
@@ -17,12 +19,19 @@ General:
 - WIP that are old with no proved implementation - how do we progress?
   - [#2164 WIFI_NETWORK_SECURITY - wip removal](https://github.com/mavlink/mavlink/pull/2164#top) - next steps for development.xml? - "proposals"?
 
+  In summary, things go into development as a theoretical design, which needs to be validated and tested by prototyping. If that hasn't happened we don't know what was changed in implementation, if anything, or if the software was fit for purpose.
+  Upshot, it can't move into common until it has been reviewed, and we reserve the right to remove it even if it is in a release if that is not done.
+  
+
 - Better engagement with PX4/ArduPilot/Auterion
   - What doesn't work/What does work
   - What would we like to see?
   - What would we like to achieve?
 
-- [#2158 development.xml: First prototype for multi-GCS operation.](https://github.com/mavlink/mavlink/pull/2158/files#top) - next steps?
+  To discuss next meeting, but one thing we'd like to manage is making sure that WIP stuff either merges or is removed.
+
+- [#2158 development.xml: First prototype for multi-GCS operation.](https://github.com/mavlink/mavlink/pull/2158/files#top)
+  - Agree merge.
 
 
 Follow up
