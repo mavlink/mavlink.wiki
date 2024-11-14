@@ -7,7 +7,7 @@ General:
 ## Agenda
 
 - [common.xml: EGM96 is geoid not ellipsoid #2168](https://github.com/mavlink/mavlink/pull/2168)
-
+- [Can you auto push autopilotmega.xml on a schedule to mavlink/mavlink? #375](https://github.com/ArduPilot/mavlink/issues/375)
 -----
 
 Agenda needs to be tidied below here.
