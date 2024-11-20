@@ -27,7 +27,7 @@ General:
 
   - [#2164 WIFI_NETWORK_SECURITY - wip removal](https://github.com/mavlink/mavlink/pull/2164#top) - next steps for development.xml? - "proposals"?
   - [[development.xml] MAV_CMD_GROUP_START and _GROUP_END do not appear to have implementations #2176](https://github.com/mavlink/mavlink/pull/2176)
-- [#2169 development: Remove parameter transaction proposal](https://github.com/mavlink/mavlink/pull/2169#top)
+  - [#2169 development: Remove parameter transaction proposal](https://github.com/mavlink/mavlink/pull/2169#top)
 
   In summary, things go into development as a theoretical design, which needs to be validated and tested by prototyping. If that hasn't happened we don't know what was changed in implementation, if anything, or if the software was fit for purpose.
   Upshot, it can't move into common until it has been reviewed, and we reserve the right to remove it even if it is in a release if that is not done.
