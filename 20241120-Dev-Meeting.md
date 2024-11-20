@@ -9,11 +9,13 @@ General:
 - [[WIP] Deprecate HIL_GPS #2175](https://github.com/mavlink/mavlink/pull/2175)
 - [common.xml: EGM96 is geoid not ellipsoid #2168](https://github.com/mavlink/mavlink/pull/2168)
 - [Can you auto push autopilotmega.xml on a schedule to mavlink/mavlink? #375](https://github.com/ArduPilot/mavlink/issues/375)
+- [Smart battery fun fyi](https://github.com/mavlink/mavlink/pull/2173)
+- [#2158 development.xml: First prototype for multi-GCS operation.](https://github.com/mavlink/mavlink/pull/2158/files#top) - progress update
 
+- [#1472 MAVProxy: add compatability code for MAV_TYPE_VTOL_DUOROTOR rename to…](https://github.com/ArduPilot/MAVProxy/pull/1472#top)
+  - ACTION: James to discuss with Peter.
+  - Just FYI, not doing anything with this.
 
------
-
-Agenda needs to be tidied below here.
 
 - WIP/development that are public
   - [Standard modes - move to common.xml #2161](https://github.com/mavlink/mavlink/pull/2161#top)
@@ -31,37 +33,20 @@ Agenda needs to be tidied below here.
 
   To discuss next meeting, but one thing we'd like to manage is making sure that WIP stuff either merges or is removed.
 
-- [#2158 development.xml: First prototype for multi-GCS operation.](https://github.com/mavlink/mavlink/pull/2158/files#top)
-  - Agree merge.
+
+-----
+
+Agenda needs to be tidied below here.
+
 
 
 Follow up
 
-- [#1472 MAVProxy: add compatability code for MAV_TYPE_VTOL_DUOROTOR rename to…](https://github.com/ArduPilot/MAVProxy/pull/1472#top)
-  - We did this two years ago. ArduPilot did not update minimal.xml and if you try this it breaks MAVProxy, which assumes old name.
-    Peter is fixing that, but thinks we should have an alias for some time.
-  - We have always held we can break enum values as they only require recompile.
-  - Peter asserts we need to always work for both old and new values. Or at least for some time. 
-  - I think this is unmanageable - they will never update. On the other hand, I don't want to make it impossible for them to update.
-  - Can we even alias safely? 
-  - ACTION: James to discuss with Peter.
-- [#2159 Add a new GPS_FIX_TYPE for RTX satellite corrections](https://github.com/mavlink/mavlink/issues/2159#top) - 
-  - We think not needed. But can reopen if we do.
-- [#2098 Could we have some kind of sub-protocol to handle multi-GCS configurations in a graceful manner?](https://github.com/mavlink/mavlink/issues/2098#top) 
-  - ACTION: Hamish to do final tidy
-  - ACTION: James to get on dev call.
-- [#2156 Publish Gimbaled LRF distance through mavlink camera protocol](https://github.com/mavlink/mavlink/issues/2156#top)
-  - ACTION: Close - can be reopened if more info
-- [#2155 TERRAIN_REPORT?](https://github.com/mavlink/mavlink/issues/2155#top) - OK to merge https://github.com/mavlink/mavlink/pull/2157
-  - ACTION: James to chase Peter
 
 
-<!--
-- [APM#367 development.xml: RADIO_LINK_STATS message (revised)](https://github.com/ArduPilot/mavlink/pull/367#top) - needs review JamesP (replaces - [#354](https://github.com/ArduPilot/mavlink/pull/354#top))
-- [development.xml: add GNSS message #2146](https://github.com/mavlink/mavlink/pull/2146#top) - just for discussion
-- [#2144 common: add capability flags for camera and gimbal](https://github.com/mavlink/mavlink/pull/2144#top)
 
--->
+
+
 
 <!-- 
 
@@ -79,6 +64,8 @@ Updates?
 
 JamesP expects to be possibly able to get movement on following in coming months. Tridge busy on other things in coming weeks though.
 
+- [#2155 TERRAIN_REPORT?](https://github.com/mavlink/mavlink/issues/2155#top) - OK to merge https://github.com/mavlink/mavlink/pull/2157
+  - ACTION: James to chase Peter
 - [#544 Fix up enum generation](https://github.com/ArduPilot/pymavlink/pull/544#top)
   - ? James passing to PeterB - we need a clear direction for next steps.
   - Legitimate problem, but we have put enough on PeterB this week.
