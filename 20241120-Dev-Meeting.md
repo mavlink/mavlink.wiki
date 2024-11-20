@@ -16,10 +16,10 @@ General:
   - ACTION: James to discuss with Peter.
   - Just FYI, not doing anything with this.
 
-
 - WIP/development that are public
+  - [#2170 dev: move FUEL_STATUS to common](https://github.com/mavlink/mavlink/pull/2170#top)
   - [Standard modes - move to common.xml #2161](https://github.com/mavlink/mavlink/pull/2161#top)
-  - [#2165 VELOCITY_LIMITS - move to common.xml](https://github.com/mavlink/mavlink/pull/2165#top)
+  - [#2165 VELOCITY_LIMITS - move to common.xml](https://github.com/mavlink/mavlink/pull/2165#top) - leave for moment
 - WIP that are old with no proved implementation - how do we progress?
   - [#2164 WIFI_NETWORK_SECURITY - wip removal](https://github.com/mavlink/mavlink/pull/2164#top) - next steps for development.xml? - "proposals"?
 
