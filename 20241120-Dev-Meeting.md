@@ -6,8 +6,11 @@ General:
 
 ## Agenda
 
+- [[WIP] Deprecate HIL_GPS #2175](https://github.com/mavlink/mavlink/pull/2175)
 - [common.xml: EGM96 is geoid not ellipsoid #2168](https://github.com/mavlink/mavlink/pull/2168)
 - [Can you auto push autopilotmega.xml on a schedule to mavlink/mavlink? #375](https://github.com/ArduPilot/mavlink/issues/375)
+
+
 -----
 
 Agenda needs to be tidied below here.
@@ -21,7 +24,6 @@ Agenda needs to be tidied below here.
   In summary, things go into development as a theoretical design, which needs to be validated and tested by prototyping. If that hasn't happened we don't know what was changed in implementation, if anything, or if the software was fit for purpose.
   Upshot, it can't move into common until it has been reviewed, and we reserve the right to remove it even if it is in a release if that is not done.
   
-
 - Better engagement with PX4/ArduPilot/Auterion
   - What doesn't work/What does work
   - What would we like to see?
