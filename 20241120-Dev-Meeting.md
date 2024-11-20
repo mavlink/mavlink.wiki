@@ -6,7 +6,7 @@ General:
 
 ## Agenda
 
-- [[WIP] Deprecate HIL_GPS #2175](https://github.com/mavlink/mavlink/pull/2175)
+- [[WIP] Deprecate HIL_GPS #2175](https://github.com/mavlink/mavlink/pull/2175) - No, this is OK. AO Hamish to add a note.
 - [common.xml: EGM96 is geoid not ellipsoid #2168](https://github.com/mavlink/mavlink/pull/2168)
 - [Can you auto push autopilotmega.xml on a schedule to mavlink/mavlink? #375](https://github.com/ArduPilot/mavlink/issues/375)
 - [Smart battery fun fyi](https://github.com/mavlink/mavlink/pull/2173)
