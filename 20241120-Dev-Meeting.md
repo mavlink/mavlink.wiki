@@ -25,7 +25,8 @@ General:
 
 - WIP/development may need to be deleted:
 
-  - [#2164 WIFI_NETWORK_SECURITY - wip removal](https://github.com/mavlink/mavlink/pull/2164#top) - next steps for development.xml? - "proposals"?
+  - [#2164 WIFI_NETWORK_SECURITY - wip removal](https://github.com/mavlink/mavlink/pull/2164#top) 
+    - Merged/Removed from WIP (agreed @aviaks)
   - [[development.xml] MAV_CMD_GROUP_START and _GROUP_END do not appear to have implementations #2176](https://github.com/mavlink/mavlink/pull/2176)
   - [#2169 development: Remove parameter transaction proposal](https://github.com/mavlink/mavlink/pull/2169#top)
 
