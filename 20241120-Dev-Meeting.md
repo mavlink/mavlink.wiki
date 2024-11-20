@@ -16,7 +16,9 @@ General:
     - AO James to discuss second order effects with Tridge.
     - AO Julian to discuss doing same work in PX4.
 - [Can you auto push autopilotmega.xml on a schedule to mavlink/mavlink? #375](https://github.com/ArduPilot/mavlink/issues/375)
-- [Smart battery fun fyi](https://github.com/mavlink/mavlink/pull/2173)
+  - Not easily because upstream does not want to take the ArduPilot modifications to common.xml
+  - AO: HamishW to try.
+- [Smart battery fun fyi](https://github.com/mavlink/mavlink/pull/2173) - Just an FYI. For now, doing nothing. 
 - [#2158 development.xml: First prototype for multi-GCS operation.](https://github.com/mavlink/mavlink/pull/2158/files#top) - progress update
 
 - [#1472 MAVProxy: add compatability code for MAV_TYPE_VTOL_DUOROTOR rename to…](https://github.com/ArduPilot/MAVProxy/pull/1472#top)
@@ -26,9 +28,13 @@ General:
 - WIP/development that are public or need to be deleted
 
   - [#2170 dev: move FUEL_STATUS to common](https://github.com/mavlink/mavlink/pull/2170#top)
+    - AO HamishW push to common
   - [Standard modes - move to common.xml #2161](https://github.com/mavlink/mavlink/pull/2161#top)
-  - [#2165 VELOCITY_LIMITS - move to common.xml](https://github.com/mavlink/mavlink/pull/2165#top) - leave for moment
-- WIP that are old with no proved implementation - how do we progress?
+    - Waiting on this for a "full" implementation of vehicle-specific mod
+  - [#2165 VELOCITY_LIMITS - move to common.xml](https://github.com/mavlink/mavlink/pull/2165#top) 
+    - leave for moment
+    - AO HamishW to confirm that these won't cahnge.
+
 
 - WIP/development may need to be deleted:
 
@@ -40,39 +46,12 @@ General:
   In summary, things go into development as a theoretical design, which needs to be validated and tested by prototyping. If that hasn't happened we don't know what was changed in implementation, if anything, or if the software was fit for purpose.
   Upshot, it can't move into common until it has been reviewed, and we reserve the right to remove it even if it is in a release if that is not done.
   
+Didn't cover
+
 - Better engagement with PX4/ArduPilot/Auterion
   - What doesn't work/What does work
   - What would we like to see?
   - What would we like to achieve?
-
-  To discuss next meeting, but one thing we'd like to manage is making sure that WIP stuff either merges or is removed.
-
-
------
-
-Agenda needs to be tidied below here.
-
-
-
-Follow up
-
-
-
-
-
-
-
-<!-- 
-
-- Docs infrastructure discussion
-  - Can we move to Vitepress - Up to Hamish
-  - Can we move docs into repo?
-    - Benefit is centralised info
-    - Cost is lots of people pull in that submodule. Increases side by 10M from 2Mb-ish.
-    - Hamish may do this as PR for discussion.
-  - Better instrumentation of supported XML automation - FYI hamish working on it.
-    
--->
 
 Updates?
 
@@ -97,6 +76,7 @@ JamesP expects to be possibly able to get movement on following in coming months
 - Packet loss - needs more discussion
 - [#2063 Add additional support for parachute](https://github.com/mavlink/mavlink/pull/2063#top) - waiting on test stuff.
 -->
+
 <!-- 
 - [#2109 GPS_RTCM_DATA and associated ardupilot code needs to allow more than 4 fragments of RTCM data for multi-gnss on F9P](https://github.com/mavlink/mavlink/issues/2109#top)
   - FYI, waiting on confirmation not a bug.
