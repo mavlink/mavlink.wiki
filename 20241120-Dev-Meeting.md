@@ -6,8 +6,15 @@ General:
 
 ## Agenda
 
-- [[WIP] Deprecate HIL_GPS #2175](https://github.com/mavlink/mavlink/pull/2175) - No, this is OK. AO Hamish to add a note.
+- [[WIP] Deprecate HIL_GPS #2175](https://github.com/mavlink/mavlink/pull/2175)
+  - No, this is OK. AO Hamish to add a note.
 - [common.xml: EGM96 is geoid not ellipsoid #2168](https://github.com/mavlink/mavlink/pull/2168)
+  - Its broken now because MSL is different on different GPS. So we need to state what the common reference is. That can be Ublox MSL or something non proprietary.
+  - Concerned about 2nd order effects of the change.
+  - Its a broad and fundamental change, so we would like PX4 to move in lockstep.
+  - AO Hamish to post questions on this https://github.com/mavlink/mavlink/pull/2168#issuecomment-2489589917
+    - AO James to discuss second order effects with Tridge.
+    - AO Julian to discuss doing same work in PX4.
 - [Can you auto push autopilotmega.xml on a schedule to mavlink/mavlink? #375](https://github.com/ArduPilot/mavlink/issues/375)
 - [Smart battery fun fyi](https://github.com/mavlink/mavlink/pull/2173)
 - [#2158 development.xml: First prototype for multi-GCS operation.](https://github.com/mavlink/mavlink/pull/2158/files#top) - progress update
