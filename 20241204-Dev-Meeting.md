@@ -6,9 +6,13 @@ General:
 
 ## Agenda
 
+- [Standard modes - move to common.xml #2161](https://github.com/mavlink/mavlink/pull/2161#top)
+  - Waiting on this for a "full" implementation of vehicle-specific mod
+  - DONE PX4 [#24011 standard_modes: add vehicle-type specific standard modes](https://github.com/PX4/PX4-Autopilot/pull/24011#top)
+
+
 - [Can you auto push autopilotmega.xml on a schedule to mavlink/mavlink? #375](https://github.com/ArduPilot/mavlink/issues/375)
   - Done (ish)
-
 
 ----
 
@@ -29,8 +33,7 @@ Stuff below here placeholder TBD for meeting (from last meeting)
 - WIP/development that are public or need to be deleted
 
 
-  - [Standard modes - move to common.xml #2161](https://github.com/mavlink/mavlink/pull/2161#top)
-    - Waiting on this for a "full" implementation of vehicle-specific mod
+
   - [#2165 VELOCITY_LIMITS - move to common.xml](https://github.com/mavlink/mavlink/pull/2165#top) 
     - leave for moment
     - AO HamishW to confirm that these won't cahnge.
