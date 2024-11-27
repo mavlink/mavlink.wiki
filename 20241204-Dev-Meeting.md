@@ -12,7 +12,8 @@ General:
 
 
 - [Can you auto push autopilotmega.xml on a schedule to mavlink/mavlink? #375](https://github.com/ArduPilot/mavlink/issues/375)
-  - Done (ish)
+  - Done (ish) - manual for now
+  - What other files should we drag across - i.e. [which of these are managed by ardupilot?](https://github.com/ArduPilot/mavlink/issues/375#issuecomment-2489941620)
 
 ----
 
