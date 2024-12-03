@@ -12,7 +12,9 @@ https://github.com/mavlink/mavlink/pull/2187
 
 - [Standard modes - move to common.xml #2161](https://github.com/mavlink/mavlink/pull/2161#top)
   - Waiting on this for a "full" implementation of vehicle-specific mod
-  - DONE PX4 [#24011 standard_modes: add vehicle-type specific standard modes](https://github.com/PX4/PX4-Autopilot/pull/24011#top)
+  - DONE PX4 
+    - [#24011 standard_modes: add vehicle-type specific standard modes](https://github.com/PX4/PX4-Autopilot/pull/24011#top)
+    - Is smart return needed/helpful/useful https://github.com/PX4/PX4-Autopilot/pull/24011#issuecomment-2515737294
 
 - [Can you auto push autopilotmega.xml on a schedule to mavlink/mavlink? #375](https://github.com/ArduPilot/mavlink/issues/375)
   - Done (ish) - manual for now
