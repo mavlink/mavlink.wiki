@@ -7,6 +7,7 @@ General:
 ## Agenda
 
 - [#2189 CAMERA_THERMAL_RANGE - no longer WIP](https://github.com/mavlink/mavlink/pull/2189#top) - OK?
+- [#2186 ZOOM_TYPE_RATE](https://github.com/mavlink/mavlink/issues/2186#top) - FYI
 
 - [Standard modes - move to common.xml #2161](https://github.com/mavlink/mavlink/pull/2161#top)
   - Waiting on this for a "full" implementation of vehicle-specific mod
