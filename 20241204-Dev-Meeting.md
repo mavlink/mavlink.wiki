@@ -21,25 +21,18 @@ General:
   - What other files should we drag across - i.e. [which of these are managed by ardupilot?](https://github.com/ArduPilot/mavlink/issues/375#issuecomment-2489941620)
   - Clashes because downstream not in sync https://github.com/mavlink/mavlink/pull/2187
 
+- [#2190 common - GNSS-specific MSL](https://github.com/mavlink/mavlink/pull/2190#top)
+  - Can we get a look/comments on this one. It is a tidy up.
+  - replaces [common.xml: EGM96 is geoid not ellipsoid #2168](https://github.com/mavlink/mavlink/pull/2168) which doesn't work because EGM96 is not common output of GNSS modulse
+
+
 ----
 
 Stuff below here placeholder TBD for meeting (from last meeting)
 
-- [common.xml: EGM96 is geoid not ellipsoid #2168](https://github.com/mavlink/mavlink/pull/2168)
-  - Its broken now because MSL is different on different GPS. So we need to state what the common reference is. That can be Ublox MSL or something non proprietary.
-  - Concerned about 2nd order effects of the change.
-  - Its a broad and fundamental change, so we would like PX4 to move in lockstep.
-  - AO Hamish to post questions on this https://github.com/mavlink/mavlink/pull/2168#issuecomment-2489589917
-    - AO James to discuss second order effects with Tridge.
-    - AO Julian to discuss doing same work in PX4.
-
 - [Smart battery fun fyi](https://github.com/mavlink/mavlink/pull/2173) - Just an FYI. For now, doing nothing. 
 - [#2158 development.xml: First prototype for multi-GCS operation.](https://github.com/mavlink/mavlink/pull/2158/files#top) - progress update
-
-
 - WIP/development that are public or need to be deleted
-
-
 
   - [#2165 VELOCITY_LIMITS - move to common.xml](https://github.com/mavlink/mavlink/pull/2165#top) 
     - leave for moment
