@@ -6,8 +6,13 @@ General:
 
 ## Agenda
 
-- [#2189 CAMERA_THERMAL_RANGE - no longer WIP](https://github.com/mavlink/mavlink/pull/2189#top) - OK?
-- [#2186 ZOOM_TYPE_RATE](https://github.com/mavlink/mavlink/issues/2186#top) - FYI - do we have an opinion if this progresses?
+- No meetings 19/12/2024
+
+- [#2189 CAMERA_THERMAL_RANGE - no longer WIP](https://github.com/mavlink/mavlink/pull/2189#top)
+  - AO (Done) JamesP to approve, and merge.
+- [#2186 ZOOM_TYPE_RATE](https://github.com/mavlink/mavlink/issues/2186#top) 
+  - We lean towards option A, with B being preferred if we can convince ourselves it is non-harmful.
+  - Need more information to understand validation requirement.
 
 - [Standard modes - move to common.xml #2161](https://github.com/mavlink/mavlink/pull/2161#top)
   - Waiting on this for a "full" implementation of vehicle-specific mod
@@ -15,16 +20,21 @@ General:
     - [#24011 standard_modes: add vehicle-type specific standard modes](https://github.com/PX4/PX4-Autopilot/pull/24011#top)
     - Is smart return needed/helpful/useful https://github.com/PX4/PX4-Autopilot/pull/24011#issuecomment-2515737294
     - VTOL not implemented yet.
+  - Agree that there should only be one mode - safe return - at least for now. The user knows what they are doing.
+  - AO hamish to PR change to spec.
 
 - [Can you auto push autopilotmega.xml on a schedule to mavlink/mavlink? #375](https://github.com/ArduPilot/mavlink/issues/375)
   - Done (ish) - manual for now
   - What other files should we drag across - i.e. [which of these are managed by ardupilot?](https://github.com/ArduPilot/mavlink/issues/375#issuecomment-2489941620)
   - Clashes because downstream not in sync https://github.com/mavlink/mavlink/pull/2187
+  - AO Hamish to find out who owns the ardupilot dialects - only ardupilotmega.xml and lowerthingy are definitely owned APM.
+  - AO James to work on getting upstream sync, either himself or via team
 
 - [#2190 common - GNSS-specific MSL](https://github.com/mavlink/mavlink/pull/2190#top)
-  - Can we get a look/comments on this one. It is a tidy up.
-  - replaces [common.xml: EGM96 is geoid not ellipsoid #2168](https://github.com/mavlink/mavlink/pull/2168) which doesn't work because EGM96 is not common output of GNSS modulse
-
+  - Aim is to get this "not wrong" and fix up a few specific cases where we know things are likely wrong.
+  - This requires stakeholder expertise and knowledge and buy in. Too fundamental for me to merge without input.
+  - AO JamesP to get comment from Tridge on whether it is broadly OK and sensible to make these changes.
+  
 
 ----
 
@@ -139,5 +149,5 @@ Updates
   - Note, not done.
 -->
 
-Attendees: ?HamishW, JamesP, JulianO 
+Attendees: HamishW, JamesP - JulianO apologies!
 
