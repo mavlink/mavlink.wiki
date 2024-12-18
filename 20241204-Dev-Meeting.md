@@ -6,7 +6,7 @@ General:
 
 ## Agenda
 
-- No meetings 19/12/2024
+- No meetings 19/12/2024 - next one on 29th Jan
 
 - [#2189 CAMERA_THERMAL_RANGE - no longer WIP](https://github.com/mavlink/mavlink/pull/2189#top)
   - AO (Done) JamesP to approve, and merge.
