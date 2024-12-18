@@ -9,6 +9,8 @@ General:
 
 
 - [#2195 Replace MAV_MODE with MAV_MODE_FLAG.](https://github.com/mavlink/mavlink/pull/2195#top)
+- [#1250 Add setpoint types for position setpoint [DO NOT MERGE]](https://github.com/mavlink/mavlink/pull/1250#top) - worth discussing?
+
 
 
 Stuff below here placeholder TBD for meeting (from last meeting)
