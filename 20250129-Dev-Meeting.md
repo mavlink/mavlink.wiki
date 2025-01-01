@@ -9,14 +9,13 @@ General:
 - [#2195 Replace MAV_MODE with MAV_MODE_FLAG.](https://github.com/mavlink/mavlink/pull/2195#top)
   - LGTM. Is HIL_CONTROL used by anyone? Can we deprecate?
 - [#1250 Add setpoint types for position setpoint [DO NOT MERGE]](https://github.com/mavlink/mavlink/pull/1250#top) - worth discussing?
-
+- [#2186 ZOOM_TYPE_RATE](https://github.com/mavlink/mavlink/issues/2186#top) 
+  - Option B LGTM. Agreement? Bit concerned about UI
+  - Validation requirement?
 
 
 Stuff below here placeholder TBD for meeting (from last meeting)
 
-- [#2186 ZOOM_TYPE_RATE](https://github.com/mavlink/mavlink/issues/2186#top) 
-  - We lean towards option A, with B being preferred if we can convince ourselves it is non-harmful.
-  - Need more information to understand validation requirement.
 
 - [Standard modes - move to common.xml #2161](https://github.com/mavlink/mavlink/pull/2161#top)
   - Waiting on this for a "full" implementation of vehicle-specific mod
