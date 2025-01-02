@@ -6,6 +6,11 @@ General:
 
 ## Agenda
 
+- common.xml > standard.xml then recreate common.xml and kick out non-standards stuff.
+  - What is our definition of standard - e.g. stuff like home in missions make that impossible?
+  - Can we split out protocols to own XML too too?
+  - PeterB is the main driver, in order to make it possible to have matching standard.
+
 - [#2195 Replace MAV_MODE with MAV_MODE_FLAG.](https://github.com/mavlink/mavlink/pull/2195#top)
   - LGTM. Is HIL_CONTROL used by anyone? Can we deprecate?
 - [#1250 Add setpoint types for position setpoint [DO NOT MERGE]](https://github.com/mavlink/mavlink/pull/1250#top) - worth discussing?
