@@ -17,6 +17,7 @@ General:
 - [#2186 ZOOM_TYPE_RATE](https://github.com/mavlink/mavlink/issues/2186#top) 
   - Option B LGTM. Agreement? Bit concerned about UI
   - Validation requirement?
+- [#2190 common - GNSS-specific MSL](https://github.com/mavlink/mavlink/pull/2190#top) - Eyes on this please. Don't think it is controversial.
 
 
 Stuff below here placeholder TBD for meeting (from last meeting)
