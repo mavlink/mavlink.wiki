@@ -7,30 +7,33 @@ General:
 ## Agenda
 
 - common.xml > standard.xml then recreate common.xml and kick out non-standards stuff.
-  - What is our definition of standard - e.g. stuff like home in missions make that impossible?
-  - Can we split out protocols to own XML too too?
-  - PeterB is the main driver, in order to make it possible to have matching standard.
-
+  - Agree broadly we'd like to start moving stuff into standard
+  - But not do the whole rename common to standard and then push things out.
+  - Precondition is acceptance that flight stacks take standard.xml "as is" - no modifications or omissions.
+  - Reversion of original meanings of xml files 
+    - standard means "in use by two flight stacks"
+    - common means "flight stacks agree to use this as-is if they do this function" 
+  - Common currently includes things would not meet above criteria. We will need to work towards ejecting those to dialect, or deprecating and finding a better "common". 
+  - For next meeting think about practicalities of what we accept as standard, common etc. 
+  
 - [#2195 Replace MAV_MODE with MAV_MODE_FLAG.](https://github.com/mavlink/mavlink/pull/2195#top)
-  - LGTM. Is HIL_CONTROL used by anyone? Can we deprecate?
+  - Is HIL_CONTROL used by anyone? Can we deprecate?
+  - Why not just add additional modes.
+  - Don't update the deprecated message.
+  - Concern about languages where definition of enum requires that the enum is used or warns/errors.
+  -
 - [#1250 Add setpoint types for position setpoint [DO NOT MERGE]](https://github.com/mavlink/mavlink/pull/1250#top) - worth discussing?
+  - Close. No stakeholder, and no interest since posted.
 - [#2186 ZOOM_TYPE_RATE](https://github.com/mavlink/mavlink/issues/2186#top) 
   - Option B LGTM. Agreement? Bit concerned about UI
   - Validation requirement?
-- [#2190 common - GNSS-specific MSL](https://github.com/mavlink/mavlink/pull/2190#top) - Eyes on this please. Don't think it is controversial.
-
-
-Stuff below here placeholder TBD for meeting (from last meeting)
-
+- [#2190 common - GNSS-specific MSL](https://github.com/mavlink/mavlink/pull/2190#top) 
+  - Eyes on this please. James to talk to Tridge.
 
 - [Standard modes - move to common.xml #2161](https://github.com/mavlink/mavlink/pull/2161#top)
-  - Waiting on this for a "full" implementation of vehicle-specific mod
-  - DONE PX4 
-    - [#24011 standard_modes: add vehicle-type specific standard modes](https://github.com/PX4/PX4-Autopilot/pull/24011#top)
-    - Is smart return needed/helpful/useful https://github.com/PX4/PX4-Autopilot/pull/24011#issuecomment-2515737294
-    - VTOL not implemented yet.
-  - Agree that there should only be one mode - safe return - at least for now. The user knows what they are doing.
-  - AO hamish to PR change to spec.
+  - Agreed can merge once tests pass
+
+Stuff below here placeholder TBD for meeting (from last meeting)
 
 - [Can you auto push autopilotmega.xml on a schedule to mavlink/mavlink? #375](https://github.com/ArduPilot/mavlink/issues/375)
   - Done (ish) - manual for now
