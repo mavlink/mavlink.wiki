@@ -33,6 +33,7 @@ General:
 - [Standard modes - move to common.xml #2161](https://github.com/mavlink/mavlink/pull/2161#top)
   - Agreed can merge once tests pass
 
+<!-- 
 Stuff below here placeholder TBD for meeting (from last meeting)
 
 - [Can you auto push autopilotmega.xml on a schedule to mavlink/mavlink? #375](https://github.com/ArduPilot/mavlink/issues/375)
@@ -41,15 +42,6 @@ Stuff below here placeholder TBD for meeting (from last meeting)
   - Clashes because downstream not in sync https://github.com/mavlink/mavlink/pull/2187
   - AO Hamish to find out who owns the ardupilot dialects - only ardupilotmega.xml and lowerthingy are definitely owned APM.
   - AO James to work on getting upstream sync, either himself or via team
-
-- [#2190 common - GNSS-specific MSL](https://github.com/mavlink/mavlink/pull/2190#top)
-  - Aim is to get this "not wrong" and fix up a few specific cases where we know things are likely wrong.
-  - This requires stakeholder expertise and knowledge and buy in. Too fundamental for me to merge without input.
-  - AO JamesP to get comment from Tridge on whether it is broadly OK and sensible to make these changes.
-  
-
-
-- [Smart battery fun fyi](https://github.com/mavlink/mavlink/pull/2173) - Just an FYI. For now, doing nothing. 
 - [#2158 development.xml: First prototype for multi-GCS operation.](https://github.com/mavlink/mavlink/pull/2158/files#top) - progress update
 - WIP/development that are public or need to be deleted
 
@@ -57,11 +49,7 @@ Stuff below here placeholder TBD for meeting (from last meeting)
     - leave for moment
     - AO HamishW to confirm that these won't cahnge.
 
-
 - WIP/development may need to be deleted:
-
-  - [#2169 development: Remove parameter transaction proposal](https://github.com/mavlink/mavlink/pull/2169#top)
-    Ask Danielle.
 
   In summary, things go into development as a theoretical design, which needs to be validated and tested by prototyping. If that hasn't happened we don't know what was changed in implementation, if anything, or if the software was fit for purpose.
   Upshot, it can't move into common until it has been reviewed, and we reserve the right to remove it even if it is in a release if that is not done.
@@ -91,6 +79,7 @@ JamesP expects to be possibly able to get movement on following in coming months
   - ~[#821 XSD: MAV_CMD missionOnly attribute](https://github.com/ArduPilot/pymavlink/pull/821#top)~
   - [Add altitudeOnly attribute #824](https://github.com/ArduPilot/pymavlink/pull/824#top) (part of [MAV_CMD_DO_GO_AROUND - isAltitude attribute discussion #1994](https://github.com/mavlink/mavlink/pull/1994#top)
 
+-->
 
 <!--
 - Packet loss - needs more discussion
@@ -158,5 +147,5 @@ Updates
   - Note, not done.
 -->
 
-Attendees: HamishW, JamesP - JulianO apologies!
+Attendees: HamishW, JamesP, JulianO
 
