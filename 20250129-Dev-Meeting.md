@@ -6,6 +6,7 @@ General:
 
 ## Agenda
 
+- Suggest benefit in attending ArduPilot dev conf and presenting on MAVSDK/MAVLink. 
 - common.xml > standard.xml then recreate common.xml and kick out non-standards stuff.
   - Agree broadly we'd like to start moving stuff into standard
   - But not do the whole rename common to standard and then push things out.
