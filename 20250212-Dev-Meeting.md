@@ -16,6 +16,8 @@ General:
 - [#2210 Adjust HIGH_LATENCY2 temperature_air field description](https://github.com/mavlink/mavlink/pull/2210/files#top)
 - [#2203 MAV_CMD_DO_LAND_START clarifications](https://github.com/mavlink/mavlink/pull/2203#top)
  and [linked issue](https://github.com/mavlink/mavlink/issues/2201#issuecomment-2638370345)
+- What does PX4 do if no battery heartbeat.
+
 
 <!--
 - Suggest benefit in attending ArduPilot dev conf and presenting on MAVSDK/MAVLink. 
