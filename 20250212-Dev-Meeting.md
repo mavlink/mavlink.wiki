@@ -11,6 +11,11 @@ General:
     - Note, not used by QGC, but might in theory be used by Others.
     - Note, can I update the dialects? I guess I can do so for the dialects in ArduPilot at least.
   - I want to delete all params marked as "Empty" - this implies "you can reuse". Alternative is to remove empty and add `reserved="False"` to all of them.
+- [#2215 common.xml - remove display="bitmask"](https://github.com/mavlink/mavlink/pull/2215#top)
+- [#2213 Added payload types for ModalAI vendor use](https://github.com/mavlink/mavlink/pull/2213#top)
+- [#2210 Adjust HIGH_LATENCY2 temperature_air field description](https://github.com/mavlink/mavlink/pull/2210/files#top)
+- [#2203 MAV_CMD_DO_LAND_START clarifications](https://github.com/mavlink/mavlink/pull/2203#top)
+ and [linked issue](https://github.com/mavlink/mavlink/issues/2201#issuecomment-2638370345)
 
 <!--
 - Suggest benefit in attending ArduPilot dev conf and presenting on MAVSDK/MAVLink. 
