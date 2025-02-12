@@ -13,7 +13,7 @@ General:
   - I want to delete all params marked as "Empty" - this implies "you can reuse". Alternative is to remove empty and add `reserved="False"` to all of them.
 - [#2215 common.xml - remove display="bitmask"](https://github.com/mavlink/mavlink/pull/2215#top)
 - [#2213 Added payload types for ModalAI vendor use](https://github.com/mavlink/mavlink/pull/2213#top)
-- [#2210 Adjust HIGH_LATENCY2 temperature_air field description](https://github.com/mavlink/mavlink/pull/2210/files#top)
+- [#2210 Adjust HIGH_LATENCY2 temperature_air field description](https://github.com/mavlink/mavlink/pull/2210/files#top) - agreed merge
 - [#2203 MAV_CMD_DO_LAND_START clarifications](https://github.com/mavlink/mavlink/pull/2203#top)
  and [linked issue](https://github.com/mavlink/mavlink/issues/2201#issuecomment-2638370345)
 - What does PX4 do if no battery heartbeat.
