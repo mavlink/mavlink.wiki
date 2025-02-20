@@ -7,6 +7,7 @@ General:
 ## Agenda
 
 - Deprecate [path planning protocol](https://mavlink.io/en/services/trajectory.html)?
+- [MAV_MODE_PROPERTY for auto/manual distinquishing #2223](https://github.com/mavlink/mavlink/pull/2223)
 
 <!--
 - XML update proposals from [IamPete discussion/script](https://github.com/mavlink/mavlink/pull/2206#issuecomment-2635483901)
