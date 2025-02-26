@@ -10,7 +10,8 @@ General:
 - Deprecate [path planning protocol](https://mavlink.io/en/services/trajectory.html)?
 - [MAV_MODE_PROPERTY for auto/manual distinquishing #2223](https://github.com/mavlink/mavlink/pull/2223)
 - [RFC-0020 dispersion payload](https://github.com/mavlink/rfcs/pull/26#top)
-#26
+- [#2222 MAV_CMD_NAV_FENCE_POLYGON_VERTEX_ - numbering info](https://github.com/mavlink/mavlink/pull/2222#top)
+
 <!--
 - XML update proposals from [IamPete discussion/script](https://github.com/mavlink/mavlink/pull/2206#issuecomment-2635483901)
   - Remove `display="bitmask"` markup now everything has markup in the enum.
