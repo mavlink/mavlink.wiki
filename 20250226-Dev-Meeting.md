@@ -10,8 +10,16 @@ General:
 - Deprecate [path planning protocol](https://mavlink.io/en/services/trajectory.html)?
 - [MAV_MODE_PROPERTY for auto/manual distinquishing #2223](https://github.com/mavlink/mavlink/pull/2223)
 - [RFC-0020 dispersion payload](https://github.com/mavlink/rfcs/pull/26#top)
-- [#2222 MAV_CMD_NAV_FENCE_POLYGON_VERTEX_ - numbering info](https://github.com/mavlink/mavlink/pull/2222#top)
+  - Sounds sensible. Happy to proceed to PR. Need to set expectations for merging.
+  - Note, may be pushback on using FUEL_STATUS or similar for representing the content to spray.
+
+    HW concerns 
+    - fuel has particular meaning and warnings associated. 
+    - This might work fine for a mavlink sprayer where the fuel tank is associated with the component, but breaks in the case where the autopilot is the sprayer and the fuel tank can't be distinguished from actual fuel.
+   - Design needs to work with common market sprayers, such as https://ardupilot.org/copter/docs/sprayer.html which we already have integrations with.
+- [#2222 MAV_CMD_NAV_FENCE_POLYGON_VERTEX_ - numbering info](https://github.com/mavlink/mavlink/pull/2222#top) - seems OK. Can be merged.
 - [#2224 Add message: MAV_CMD_DO_PREFLIGHT_CS_CHECK](https://github.com/mavlink/mavlink/pull/2224#top)
+  - Makes sense but we don't like the name. Will review properly when is not in draft.
 
 
 <!--
