@@ -6,6 +6,7 @@ General:
 
 ## Agenda
 
+- [#383 Remove legacy attribute: display="bitmask"](https://github.com/ArduPilot/mavlink/pull/383#top)
 - Deprecate [path planning protocol](https://mavlink.io/en/services/trajectory.html)?
 - [MAV_MODE_PROPERTY for auto/manual distinquishing #2223](https://github.com/mavlink/mavlink/pull/2223)
 - [RFC-0020 dispersion payload](https://github.com/mavlink/rfcs/pull/26#top)
