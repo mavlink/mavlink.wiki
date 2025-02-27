@@ -9,7 +9,7 @@ General:
 - [#383 Remove legacy attribute: display="bitmask"](https://github.com/ArduPilot/mavlink/pull/383#top)
   - James to chase up.
 - Deprecate [path planning protocol](https://mavlink.io/en/services/trajectory.html)?
-  - AO HamishW to create a PR
+  - AO HamishW to create a PR https://github.com/mavlink/mavlink/pull/2225
   - AO HamishW to ping James with the one for marking things as superseded.
 - [MAV_MODE_PROPERTY for auto/manual #2223](https://github.com/mavlink/mavlink/pull/2223)
   - Agree to merge, but only the auto/manual flag, not the one for "manual in auto", as this cannot be unambiguous.
