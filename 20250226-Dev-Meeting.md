@@ -10,7 +10,7 @@ General:
   - James to chase up.
 - Deprecate [path planning protocol](https://mavlink.io/en/services/trajectory.html)?
   - AO HamishW to create a PR https://github.com/mavlink/mavlink/pull/2225
-  - AO HamishW to ping James with the one for marking things as superseded.
+  - AO HamishW to ping James with the one for marking things as superseded: [mavschema.xsd: add superseded tag #809](https://github.com/ArduPilot/pymavlink/pull/809)
 - [MAV_MODE_PROPERTY for auto/manual #2223](https://github.com/mavlink/mavlink/pull/2223)
   - Agree to merge, but only the auto/manual flag, not the one for "manual in auto", as this cannot be unambiguous.
 - [RFC-0020 dispersion payload](https://github.com/mavlink/rfcs/pull/26#top)
