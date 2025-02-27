@@ -7,8 +7,12 @@ General:
 ## Agenda
 
 - [#383 Remove legacy attribute: display="bitmask"](https://github.com/ArduPilot/mavlink/pull/383#top)
+  - James to chase up.
 - Deprecate [path planning protocol](https://mavlink.io/en/services/trajectory.html)?
-- [MAV_MODE_PROPERTY for auto/manual distinquishing #2223](https://github.com/mavlink/mavlink/pull/2223)
+  - AO HamishW to create a PR
+  - AO HamishW to ping James with the one for marking things as superseded.
+- [MAV_MODE_PROPERTY for auto/manual #2223](https://github.com/mavlink/mavlink/pull/2223)
+  - Agree to merge, but only the auto/manual flag, not the one for "manual in auto", as this cannot be unambiguous.
 - [RFC-0020 dispersion payload](https://github.com/mavlink/rfcs/pull/26#top)
   - Sounds sensible. Happy to proceed to PR. Need to set expectations for merging.
   - Note, may be pushback on using FUEL_STATUS or similar for representing the content to spray.
@@ -177,6 +181,6 @@ Updates
   - Note, not done.
 -->
 
-Attendees: HamishW, JulianO (JamesP apologies)
+Attendees: HamishW, JamesP (JulianO holiday)
 
 
