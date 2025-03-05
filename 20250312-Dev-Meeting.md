@@ -6,8 +6,6 @@ General:
 
 ## Agenda
 
-- [#383 Remove legacy attribute: display="bitmask"](https://github.com/ArduPilot/mavlink/pull/383#top)
-  - James to chase up.
 - Deprecate path [mavschema.xsd: add superseded tag #809](https://github.com/ArduPilot/pymavlink/pull/809)
 - [#2227 MAV_CMD_ACTUATOR_TEST: more specific description of response](https://github.com/mavlink/mavlink/pull/2227#top)
 - What does reserving a param mean?
