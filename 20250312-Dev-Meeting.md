@@ -167,6 +167,6 @@ Updates
   - Note, not done.
 -->
 
-Attendees: HamishW, JamesP (JulianO holiday)
+Attendees: HamishW, JamesP, JulianO
 
 
