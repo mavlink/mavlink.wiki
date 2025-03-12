@@ -6,10 +6,16 @@ General:
 
 ## Agenda
 
-- Deprecate path [mavschema.xsd: add superseded tag #809](https://github.com/ArduPilot/pymavlink/pull/809)
-- [#2227 MAV_CMD_ACTUATOR_TEST: more specific description of response](https://github.com/mavlink/mavlink/pull/2227#top)
-- What does reserving a param mean?
-- Moving stuff into standard
+- Deprecate path [mavschema.xsd: add superseded tag #809](https://github.com/ArduPilot/pymavlink/pull/809) - James to chase up again.
+- [#2227 MAV_CMD_ACTUATOR_TEST: more specific description of response](https://github.com/mavlink/mavlink/pull/2227#top) - merge.
+- What does reserving a param mean? 
+  - Check what users actually do
+    - MAVSDK - sets to zero ArduPilot, NAN PX4
+    - QGC?
+    - Mission Planner?
+  - Propose modification that matches that.
+- Quick overview of the sprayer stuff - keep on going
+- Moving stuff into standard - didn't discuss
 
 
 <!--
