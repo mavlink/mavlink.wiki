@@ -6,7 +6,8 @@ General:
 
 ## Agenda
 
-- [#2242 [DISCUSSION] Add BOOLEAN enum for true/false cases](https://github.com/mavlink/mavlink/pull/2242#top)
+- [#2242 [DISCUSSION] Add BOOLEAN enum for true/false cases](https://github.com/mavlink/mavlink/pull/2242#top) 
+  - further to this, should we revisit our rule on enum values for 3 or more items?
 - [#389 ardupilotmega.xml - remove empty parameters](https://github.com/ArduPilot/mavlink/pull/389#top) - reserved params - testing in the ArduPilot repo
 
 - FYI upstream now has ardupilot dialects up to date using https://github.com/mavlink/mavlink/blob/master/.github/workflows/fetch_dialect_ardupilotmega.yml
