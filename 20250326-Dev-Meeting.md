@@ -7,24 +7,35 @@ General:
 ## Agenda
 
 - [#2242 [DISCUSSION] Add BOOLEAN enum for true/false cases](https://github.com/mavlink/mavlink/pull/2242#top) 
-  - further to this, should we revisit our rule on enum values for 3 or more items?
-- [#389 ardupilotmega.xml - remove empty parameters](https://github.com/ArduPilot/mavlink/pull/389#top) - reserved params - testing in the ArduPilot repo
+  - Agree this is better. Doesn't break validator. See if we can get Peter Barker to sign off before merging (if not get detail review Julian).
+    <-- further to this, should we revisit our rule on enum values for 3 or more items? -->
+- [#389 ardupilotmega.xml - remove empty parameters](https://github.com/ArduPilot/mavlink/pull/389#top) 
+  - Discussed - James to seek review/discussion/consensus in ArduPilot community.
 - [#2239 Issues with Receiving GIMBAL_DEVICE_ATTITUDE_STATUS Message on MAVLink](https://github.com/mavlink/mavlink/issues/2239#top)
+  - Julian has provided some suggestions
+  - AO Hamish to add some docs on gimbal behaviour/restrictions here.
 - [#2221 common: HIL_ACTUATOR_CONTROLS and HIL_ACTUATOR_CONTROLS_FLAGS enum](https://github.com/mavlink/mavlink/pull/2221#top)
+  - Agree merge
 - [#2217 common: AUTOTUNE_AXIS remove 0 from bitmask](https://github.com/mavlink/mavlink/pull/2217)
+  - This is a necessity for compatibility. AO Hamish Just make a clear note on usage.
 - [#2218 common: remove orphaned FENCE_ACTION enum and refence to MAV_CMD_SET_FENCE_BREACH_ACTION](https://github.com/mavlink/mavlink/pull/2218#top)
+  - This makes sense. We can always revisit if there is a stakeholder.
+  - AO Hamish to accept
 - [#2219 common: remove FIRMWARE_VERSION_TYPE](https://github.com/mavlink/mavlink/pull/2219#top)
+  - This is used/standardized - even if not directly referenced.
+  - AO add an update to refect docs.
 - [#2216 common: FENCE_TYPE remove 0 from bitmask](https://github.com/mavlink/mavlink/pull/2216#top)
-#2216
-
-
-- FYI upstream now has ardupilot dialects up to date using https://github.com/mavlink/mavlink/blob/master/.github/workflows/fetch_dialect_ardupilotmega.yml
+  - Agree. AO Hamish to consider doc change and merge.
 
 ----
+
+Did not cover
 
 - Deprecate path [mavschema.xsd: add superseded tag #809](https://github.com/ArduPilot/pymavlink/pull/809) - James to chase up again.
 - Moving stuff into standard - didn't discuss
 
+
+Attendees: HamishW, JulianO, JamesP (part)
 
 <!--
 - XML update proposals from [IamPete discussion/script](https://github.com/mavlink/mavlink/pull/2206#issuecomment-2635483901)
@@ -181,6 +192,6 @@ Updates
   - Note, not done.
 -->
 
-Attendees: HamishW, JamesP, JulianO
+
 
 
