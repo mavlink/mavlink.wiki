@@ -11,7 +11,7 @@ General:
 - [#389 ardupilotmega.xml - remove empty parameters](https://github.com/ArduPilot/mavlink/pull/389#top) - reserved params - testing in the ArduPilot repo
 - [#2239 Issues with Receiving GIMBAL_DEVICE_ATTITUDE_STATUS Message on MAVLink](https://github.com/mavlink/mavlink/issues/2239#top)
 - [#2221 common: HIL_ACTUATOR_CONTROLS and HIL_ACTUATOR_CONTROLS_FLAGS enum](https://github.com/mavlink/mavlink/pull/2221#top)
-
+- [#2217 common: AUTOTUNE_AXIS remove 0 from bitmask](https://github.com/mavlink/mavlink/pull/2217)
 
 - FYI upstream now has ardupilot dialects up to date using https://github.com/mavlink/mavlink/blob/master/.github/workflows/fetch_dialect_ardupilotmega.yml
 
