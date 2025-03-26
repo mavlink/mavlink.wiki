@@ -14,6 +14,8 @@ General:
 - [#2217 common: AUTOTUNE_AXIS remove 0 from bitmask](https://github.com/mavlink/mavlink/pull/2217)
 - [#2218 common: remove orphaned FENCE_ACTION enum and refence to MAV_CMD_SET_FENCE_BREACH_ACTION](https://github.com/mavlink/mavlink/pull/2218#top)
 - [#2219 common: remove FIRMWARE_VERSION_TYPE](https://github.com/mavlink/mavlink/pull/2219#top)
+- [#2216 common: FENCE_TYPE remove 0 from bitmask](https://github.com/mavlink/mavlink/pull/2216#top)
+#2216
 
 
 - FYI upstream now has ardupilot dialects up to date using https://github.com/mavlink/mavlink/blob/master/.github/workflows/fetch_dialect_ardupilotmega.yml
