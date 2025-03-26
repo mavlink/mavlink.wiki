@@ -12,6 +12,7 @@ General:
 - [#2239 Issues with Receiving GIMBAL_DEVICE_ATTITUDE_STATUS Message on MAVLink](https://github.com/mavlink/mavlink/issues/2239#top)
 - [#2221 common: HIL_ACTUATOR_CONTROLS and HIL_ACTUATOR_CONTROLS_FLAGS enum](https://github.com/mavlink/mavlink/pull/2221#top)
 - [#2217 common: AUTOTUNE_AXIS remove 0 from bitmask](https://github.com/mavlink/mavlink/pull/2217)
+- [#2218 common: remove orphaned FENCE_ACTION enum and refence to MAV_CMD_SET_FENCE_BREACH_ACTION](https://github.com/mavlink/mavlink/pull/2218#top)
 - [#2219 common: remove FIRMWARE_VERSION_TYPE](https://github.com/mavlink/mavlink/pull/2219#top)
 
 
