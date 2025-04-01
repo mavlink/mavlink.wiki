@@ -6,6 +6,7 @@ General:
 
 ## Agenda
 
+- [#2247 MAV_CMD_SET_GLOBAL_ORIGIN supersedes SET_GPS_GLOBAL_ORIGIN](https://github.com/mavlink/mavlink/pull/2247#top)
 - [MANUAL_CONTROL](https://github.com/mavlink/mavlink/pull/1922#discussion_r2020915135) 
   - Old PR to clarify the way the axis map to thrust.
   - Concern that we don't know what we break if we change the definitions.
