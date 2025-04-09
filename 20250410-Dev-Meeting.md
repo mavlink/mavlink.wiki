@@ -11,7 +11,7 @@ General:
 - [MANUAL_CONTROL](https://github.com/mavlink/mavlink/pull/1922#discussion_r2020915135) 
   - Old PR to clarify the way the axis map to thrust.
   - Concern that we don't know what we break if we change the definitions.
-  - Version 2 possible to get this clarified once and for all?
+  - Attempted to capture discussion here https://github.com/mavlink/mavlink/pull/1922#issuecomment-2791172252
 - [#2246 AUTOPILOT_VERSION.flight_sw_version - format info](https://github.com/mavlink/mavlink/pull/2246#top)
   -FYI only
 - [#2242 [DISCUSSION] Add BOOLEAN enum for true/false cases](https://github.com/mavlink/mavlink/pull/2242#top) 
