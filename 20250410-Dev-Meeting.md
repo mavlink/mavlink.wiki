@@ -7,35 +7,31 @@ General:
 ## Agenda
 
 - [#2247 MAV_CMD_SET_GLOBAL_ORIGIN supersedes SET_GPS_GLOBAL_ORIGIN](https://github.com/mavlink/mavlink/pull/2247#top)
+  - OVerthinking this. We can hint at default frame https://github.com/mavlink/mavlink/pull/2247/files#r2036231744
 - [MANUAL_CONTROL](https://github.com/mavlink/mavlink/pull/1922#discussion_r2020915135) 
   - Old PR to clarify the way the axis map to thrust.
   - Concern that we don't know what we break if we change the definitions.
   - Version 2 possible to get this clarified once and for all?
 - [#2246 AUTOPILOT_VERSION.flight_sw_version - format info](https://github.com/mavlink/mavlink/pull/2246#top)
-
-TBD - from last week
-
+  -FYI only
 - [#2242 [DISCUSSION] Add BOOLEAN enum for true/false cases](https://github.com/mavlink/mavlink/pull/2242#top) 
-  - Agree this is better. Doesn't break validator. See if we can get Peter Barker to sign off before merging (if not get detail review Julian).
-    <-- further to this, should we revisit our rule on enum values for 3 or more items? -->
+  - Discussion continues.
 - [#389 ardupilotmega.xml - remove empty parameters](https://github.com/ArduPilot/mavlink/pull/389#top) 
   - Discussed - James to seek review/discussion/consensus in ArduPilot community.
-- [#2239 Issues with Receiving GIMBAL_DEVICE_ATTITUDE_STATUS Message on MAVLink](https://github.com/mavlink/mavlink/issues/2239#top)
-  - Julian has provided some suggestions
-  - AO Hamish to add some docs on gimbal behaviour/restrictions here.
 
-
+Attendees: HamishW, JulianO, JamesP
 ----
+
+
+
+
+<!--
 
 Did not cover
 
 - Deprecate path [mavschema.xsd: add superseded tag #809](https://github.com/ArduPilot/pymavlink/pull/809) - James to chase up again.
 - Moving stuff into standard - didn't discuss
 
-
-? Attendees: HamishW, JulianO, JamesP (part)
-
-<!--
 - XML update proposals from [IamPete discussion/script](https://github.com/mavlink/mavlink/pull/2206#issuecomment-2635483901)
   - Remove `display="bitmask"` markup now everything has markup in the enum.
     - Note, not used by QGC, but might in theory be used by Others.
