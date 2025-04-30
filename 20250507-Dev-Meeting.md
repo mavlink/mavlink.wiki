@@ -7,7 +7,7 @@ General:
 ## Agenda
 
 - [#2255 Boat specific MAVLink](https://github.com/mavlink/mavlink/pull/2255/files#top)
-- [#2254 add: spacecraft vehicle type](https://github.com/mavlink/mavlink/pull/2254#top)
+- [#2260 common.xml - ZOOM_TYPE, FOCUS_TYPE continuous](https://github.com/mavlink/mavlink/pull/2260#top)
 
 From last meeting - may require extra discussion
 
