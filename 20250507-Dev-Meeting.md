@@ -9,6 +9,8 @@ General:
 - [#2255 Boat specific MAVLink](https://github.com/mavlink/mavlink/pull/2255/files#top)
 - [#2260 common.xml - ZOOM_TYPE, FOCUS_TYPE continuous](https://github.com/mavlink/mavlink/pull/2260#top)
 - [#2256 Add EXTERNAL_GLOBAL_POSITION message](https://github.com/mavlink/mavlink/pull/2256#top)
+- [#2269 common.xml-SYSTEM_TIME detail](https://github.com/mavlink/mavlink/pull/2269#top)
+
 
 From last meeting - may require extra discussion
 
