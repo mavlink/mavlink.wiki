@@ -12,6 +12,8 @@ General:
 - [#2269 common.xml-SYSTEM_TIME detail](https://github.com/mavlink/mavlink/pull/2269#top)
 - [#2264 Spacecraft Naming Convention to follow NASA / JPL](https://github.com/mavlink/mavlink/pull/2264#top) - FYI merged, and think we should modify ROCKET too.
 - [#2258 MAV_CMD_PREFLIGHT_REBOOT_SHUTDOWN use of param6](https://github.com/mavlink/mavlink/pull/2258/files#top)
+- [#2271 common: change unit of DO_REPOSITION yaw](https://github.com/mavlink/mavlink/pull/2271#top) - James to check and get back.
+
 
 
 
