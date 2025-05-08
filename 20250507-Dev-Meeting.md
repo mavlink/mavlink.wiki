@@ -10,6 +10,8 @@ General:
 - [#2260 common.xml - ZOOM_TYPE, FOCUS_TYPE continuous](https://github.com/mavlink/mavlink/pull/2260#top) - agreed we can merge. Shouldn't break anything.
 - [#2256 Add EXTERNAL_GLOBAL_POSITION message](https://github.com/mavlink/mavlink/pull/2256#top)
 - [#2269 common.xml-SYSTEM_TIME detail](https://github.com/mavlink/mavlink/pull/2269#top)
+  - We might be overthinking this (James). Simplify?
+  - Hamish - Peter came back with some more information that allows a good compromise. It is very much "if you don't trust your timesource you can use this to improve broad date stamping"
 - [#2264 Spacecraft Naming Convention to follow NASA / JPL](https://github.com/mavlink/mavlink/pull/2264#top) - FYI merged
   - Not really a standard, but there doesn't seem to be one.
   - At least this is extensible though, and the name is better for that reason.
