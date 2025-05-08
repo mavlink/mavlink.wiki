@@ -7,7 +7,7 @@ General:
 ## Agenda
 
 - [#2255 Boat specific MAVLink](https://github.com/mavlink/mavlink/pull/2255/files#top)
-- [#2260 common.xml - ZOOM_TYPE, FOCUS_TYPE continuous](https://github.com/mavlink/mavlink/pull/2260#top)
+- [#2260 common.xml - ZOOM_TYPE, FOCUS_TYPE continuous](https://github.com/mavlink/mavlink/pull/2260#top) - agreed we can merge. Shouldn't break anything.
 - [#2256 Add EXTERNAL_GLOBAL_POSITION message](https://github.com/mavlink/mavlink/pull/2256#top)
 - [#2269 common.xml-SYSTEM_TIME detail](https://github.com/mavlink/mavlink/pull/2269#top)
 - [#2264 Spacecraft Naming Convention to follow NASA / JPL](https://github.com/mavlink/mavlink/pull/2264#top) - FYI merged, and think we should modify ROCKET too.
