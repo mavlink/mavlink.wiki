@@ -10,7 +10,10 @@ General:
 - [#2260 common.xml - ZOOM_TYPE, FOCUS_TYPE continuous](https://github.com/mavlink/mavlink/pull/2260#top) - agreed we can merge. Shouldn't break anything.
 - [#2256 Add EXTERNAL_GLOBAL_POSITION message](https://github.com/mavlink/mavlink/pull/2256#top)
 - [#2269 common.xml-SYSTEM_TIME detail](https://github.com/mavlink/mavlink/pull/2269#top)
-- [#2264 Spacecraft Naming Convention to follow NASA / JPL](https://github.com/mavlink/mavlink/pull/2264#top) - FYI merged, and think we should modify ROCKET too.
+- [#2264 Spacecraft Naming Convention to follow NASA / JPL](https://github.com/mavlink/mavlink/pull/2264#top) - FYI merged
+  - Not really a standard, but there doesn't seem to be one.
+  - At least this is extensible though, and the name is better for that reason.
+  - MAVLink doesn't do much with the type of vehicle so this doesn't matter too much.
 - [#2258 MAV_CMD_PREFLIGHT_REBOOT_SHUTDOWN use of param6](https://github.com/mavlink/mavlink/pull/2258/files#top)
 - [#2271 common: change unit of DO_REPOSITION yaw](https://github.com/mavlink/mavlink/pull/2271#top) - Agreed can merge with broad agreement (Now done)
 
