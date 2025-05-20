@@ -7,6 +7,8 @@ General:
 ## Agenda
 
 - [#2273 add: gyrocopter/helicopter hybrid vehicle type](https://github.com/mavlink/mavlink/pull/2273#top)
+- [#2274 Add Generic 4 Legged Quadruped Rover](https://github.com/mavlink/mavlink/pull/2274#top)
+
 - [#2272 MARSH dialect for crewed flight simulators](https://github.com/mavlink/mavlink/pull/2272) - simulator dialect
   - Thoughts?
   - generic prefix on names for domain specific protocols?
