@@ -22,11 +22,8 @@ General:
   - @Maarrk is going to do this, fix up dependencies, add a summary up the top explaining how it is used, put in all.xml. Tidy up some of the comment history in those docs. When he is ready we will merge it as his own dialect, under his management. 
   - This will help his workflows and make it more visible for possible external adoption.
 
-1-ago meeting - may require extra discussion
-
 - [#2255 Boat specific MAVLink](https://github.com/mavlink/mavlink/pull/2255/files#top)
-
-- [#2269 common.xml-SYSTEM_TIME detail](https://github.com/mavlink/mavlink/pull/2269#top) - check progress.
+  - Still requires discussion between Tomas and James. Pending response from Tomas. 
 
 2-ago meeting - may require extra discussion
 
