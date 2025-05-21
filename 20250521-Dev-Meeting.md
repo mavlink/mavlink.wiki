@@ -16,8 +16,11 @@ General:
   - Looks good. Ask James to then merge.
 - [#2256 Add GLOBAL_POSITION message](https://github.com/mavlink/mavlink/pull/2256#top) - check prog
 - [#2272 MARSH dialect for crewed flight simulators](https://github.com/mavlink/mavlink/pull/2272) - simulator dialect
-  - Thoughts?
-  - generic prefix on names for domain specific protocols?
+  - Perhaps have generic prefix on names for dialects?
+  - This is currently pretty niche, and we can't see broadly what might be common.
+  - Happy to merge it as a dialect for now, but fix up the ranges to use the normal unallocated range.
+  - @Maarrk is going to do this, fix up dependencies, add a summary up the top explaining how it is used, put in all.xml. Tidy up some of the comment history in those docs. When he is ready we will merge it as his own dialect, under his management. 
+  - This will help his workflows and make it more visible for possible external adoption.
 
 1-ago meeting - may require extra discussion
 
