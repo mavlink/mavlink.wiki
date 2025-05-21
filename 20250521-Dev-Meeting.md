@@ -8,7 +8,7 @@ General:
 
 - [#2273 add: gyrocopter/helicopter hybrid vehicle type](https://github.com/mavlink/mavlink/pull/2273#top)
 - [#2274 Add Generic 4 Legged Quadruped Rover](https://github.com/mavlink/mavlink/pull/2274#top)
-
+- [#2256 Add GLOBAL_POSITION message](https://github.com/mavlink/mavlink/pull/2256#top) - check prog
 - [#2272 MARSH dialect for crewed flight simulators](https://github.com/mavlink/mavlink/pull/2272) - simulator dialect
   - Thoughts?
   - generic prefix on names for domain specific protocols?
@@ -16,7 +16,7 @@ General:
 1-ago meeting - may require extra discussion
 
 - [#2255 Boat specific MAVLink](https://github.com/mavlink/mavlink/pull/2255/files#top)
-- [#2256 Add EXTERNAL_GLOBAL_POSITION message](https://github.com/mavlink/mavlink/pull/2256#top) - check prog
+
 - [#2269 common.xml-SYSTEM_TIME detail](https://github.com/mavlink/mavlink/pull/2269#top) - check progress.
 
 2-ago meeting - may require extra discussion
