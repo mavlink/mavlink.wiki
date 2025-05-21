@@ -6,6 +6,7 @@ General:
 
 ## Agenda
 
+- Discuss moving meeting time to allow PeterB to attend.
 - [#2273 add: gyrocopter/helicopter hybrid vehicle type](https://github.com/mavlink/mavlink/pull/2273#top)
   - JO It isn't FW gyro heli - unclear how this works.
   - HW just trying to follow the pattern for "standard quadplane naming"
