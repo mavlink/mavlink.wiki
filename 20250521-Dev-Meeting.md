@@ -12,6 +12,7 @@ General:
   - @Maarrk - it's a gyrodyne https://en.wikipedia.org/wiki/Gyrodyne - comment added
   - We agree this. AO Hamish to fix up proposals.
 - [#2274 Add Generic 4 Legged Quadruped Rover](https://github.com/mavlink/mavlink/pull/2274#top)
+  - Looks good. Ask James to then merge.
 - [#2256 Add GLOBAL_POSITION message](https://github.com/mavlink/mavlink/pull/2256#top) - check prog
 - [#2272 MARSH dialect for crewed flight simulators](https://github.com/mavlink/mavlink/pull/2272) - simulator dialect
   - Thoughts?
