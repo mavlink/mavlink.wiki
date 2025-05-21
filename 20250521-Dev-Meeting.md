@@ -7,6 +7,10 @@ General:
 ## Agenda
 
 - [#2273 add: gyrocopter/helicopter hybrid vehicle type](https://github.com/mavlink/mavlink/pull/2273#top)
+  - JO It isn't FW gyro heli - unclear how this works.
+  - HW just trying to follow the pattern for "standard quadplane naming"
+  - @Maarrk - it's a gyrodyne https://en.wikipedia.org/wiki/Gyrodyne - comment added
+  - We agree this. AO Hamish to fix up proposals.
 - [#2274 Add Generic 4 Legged Quadruped Rover](https://github.com/mavlink/mavlink/pull/2274#top)
 - [#2256 Add GLOBAL_POSITION message](https://github.com/mavlink/mavlink/pull/2256#top) - check prog
 - [#2272 MARSH dialect for crewed flight simulators](https://github.com/mavlink/mavlink/pull/2272) - simulator dialect
@@ -31,12 +35,8 @@ General:
   - Discussed - James to seek review/discussion/consensus in ArduPilot community.
 
 
-Attendees: ?HamishW, JulianO, JamesP
-----
-
-
-
-
+Attendees: HamishW, JulianO, Marek S. Łukasiewicz (@Maarrk) -  apologies JamesP
+ 
 <!--
 
 Did not cover
