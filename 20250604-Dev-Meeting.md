@@ -6,6 +6,7 @@ General:
 
 ## Agenda
 
+- [#2280 common: do reposition and position target: support relative yaw](https://github.com/mavlink/mavlink/pull/2280#top)
 - Criteria for these not to be WIP - IMO common but not standard. Still haven't had that discussion.
   - [Component Metadata Protocol (WIP)](https://mavlink.io/en/services/component_information.html)
   - [Events Interface (WIP)](https://mavlink.io/en/services/events.html)
