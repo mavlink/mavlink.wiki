@@ -9,7 +9,7 @@ General:
 - [#2280 common: do reposition and position target: support relative yaw](https://github.com/mavlink/mavlink/pull/2280#top)
   - Looks OK. HamishW to have a last look (edit, came back, do not like the position target change)
 
-Not covered:
+Not covered: (need JamesP)
 
 - Criteria for these not to be WIP - IMO common but not standard. Still haven't had that discussion.
   - [Component Metadata Protocol (WIP)](https://mavlink.io/en/services/component_information.html)
@@ -35,8 +35,6 @@ history in those docs. When he is ready we will merge it as his own dialect, und
   - This will help his workflows and make it more visible for possible external adoption.
 - [#2255 Boat specific MAVLink](https://github.com/mavlink/mavlink/pull/2255/files#top)
   - Still requires discussion between Tomas and James. Pending response from Tomas. 
--->
-
 
 2-ago meeting - may require extra discussion
 
@@ -48,7 +46,7 @@ history in those docs. When he is ready we will merge it as his own dialect, und
   - Discussion continues.
 - [#389 ardupilotmega.xml - remove empty parameters](https://github.com/ArduPilot/mavlink/pull/389#top) 
   - Discussed - James to seek review/discussion/consensus in ArduPilot community.
-
+-->
 
 
  
