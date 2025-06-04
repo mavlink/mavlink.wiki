@@ -8,6 +8,9 @@ General:
 
 - [#2280 common: do reposition and position target: support relative yaw](https://github.com/mavlink/mavlink/pull/2280#top)
   - Looks OK. HamishW to have a last look (edit, came back, do not like the position target change)
+
+Not covered:
+
 - Criteria for these not to be WIP - IMO common but not standard. Still haven't had that discussion.
   - [Component Metadata Protocol (WIP)](https://mavlink.io/en/services/component_information.html)
   - [Events Interface (WIP)](https://mavlink.io/en/services/events.html)
