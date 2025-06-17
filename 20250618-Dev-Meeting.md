@@ -6,9 +6,10 @@ General:
 
 ## Agenda
 
+- [#922 Mavgen C: Use strncpy instead of memcpy to pack char[n] fields](https://github.com/ArduPilot/pymavlink/pull/922#top) - needs some oomph
 - [#2287 Gripper - support discovery and addressing](https://github.com/mavlink/mavlink/pull/2287#top)
 - [#2280 common: do reposition and position target: support relative yaw](https://github.com/mavlink/mavlink/pull/2280#top)
-  - Looks OK. HamishW to have a last look (edit, came back, do not like the position target change)
+  - FYI merged - only covers reposition now.
 
 Not covered: (need JamesP)
 
