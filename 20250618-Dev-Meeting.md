@@ -12,7 +12,7 @@ General:
   - FYI merged - only covers reposition now.
 - [#1060 XSD: Remove display attribute from fields](https://github.com/ArduPilot/pymavlink/pull/1060#top)
 - [#2242 [DISCUSSION] Add BOOLEAN enum for true/false cases](https://github.com/mavlink/mavlink/pull/2242#top)
-
+- [#2281 common: AIS update and bug fixes](https://github.com/mavlink/mavlink/pull/2281#top)
 
 
 Not covered: (need JamesP)
