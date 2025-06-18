@@ -22,7 +22,6 @@ Not covered: (need JamesP)
 - Criteria for these not to be WIP - IMO common but not standard. Still haven't had that discussion.
   - [Component Metadata Protocol (WIP)](https://mavlink.io/en/services/component_information.html)
   - [Events Interface (WIP)](https://mavlink.io/en/services/events.html)
-- [#2281 common: AIS update and bug fixes](https://github.com/mavlink/mavlink/pull/2281/files#top)
 
 Attendees: ? HamishW, JulianO, JamesP
 
