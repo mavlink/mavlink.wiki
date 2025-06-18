@@ -13,6 +13,8 @@ General:
 - [#1060 XSD: Remove display attribute from fields](https://github.com/ArduPilot/pymavlink/pull/1060#top)
 - [#2242 [DISCUSSION] Add BOOLEAN enum for true/false cases](https://github.com/mavlink/mavlink/pull/2242#top)
 - [#2281 common: AIS update and bug fixes](https://github.com/mavlink/mavlink/pull/2281#top)
+- [#2288 add latency to vision position related message](https://github.com/mavlink/mavlink/pull/2288/files#top) - expertise?
+
 
 
 Not covered: (need JamesP)
