@@ -6,24 +6,36 @@ General:
 
 ## Agenda
 
-- [#922 Mavgen C: Use strncpy instead of memcpy to pack char[n] fields](https://github.com/ArduPilot/pymavlink/pull/922#top) - needs some oomph
-- [#2287 Gripper - support discovery and addressing](https://github.com/mavlink/mavlink/pull/2287#top)
+- [#922 Mavgen C: Use strncpy instead of memcpy to pack char[n] fields](https://github.com/ArduPilot/pymavlink/pull/922#top) - already merged!
+- [#2287 Gripper - support discovery and addressing](https://github.com/mavlink/mavlink/pull/2287#top) - needs format update and the number of FC connected grippers is arbitrary (but OK)
 - [#2280 common: do reposition and position target: support relative yaw](https://github.com/mavlink/mavlink/pull/2280#top)
   - FYI merged - only covers reposition now.
-- [#1060 XSD: Remove display attribute from fields](https://github.com/ArduPilot/pymavlink/pull/1060#top)
-- [#2242 [DISCUSSION] Add BOOLEAN enum for true/false cases](https://github.com/mavlink/mavlink/pull/2242#top)
-- [#2281 common: AIS update and bug fixes](https://github.com/mavlink/mavlink/pull/2281#top)
-- [#2288 add latency to vision position related message](https://github.com/mavlink/mavlink/pull/2288/files#top) - expertise?
-
-
-
-Not covered: (need JamesP)
+- [#1060 XSD: Remove display attribute from fields](https://github.com/ArduPilot/pymavlink/pull/1060#top) - Needs Ardupilot work and review.
+- [#2242 [DISCUSSION] Add BOOLEAN enum for true/false cases](https://github.com/mavlink/mavlink/pull/2242#top) - We're no worse off with this. Question is are we better off. Please get decision/engagement from Tridge.
+- [#2281 common: AIS update and bug fixes](https://github.com/mavlink/mavlink/pull/2281#top) - looks OK but should we fix up the enum values to correct names.
+- [#2288 add latency to vision position related message](https://github.com/mavlink/mavlink/pull/2288/files#top) - request for expertise on this.
 
 - Criteria for these not to be WIP - IMO common but not standard. Still haven't had that discussion.
   - [Component Metadata Protocol (WIP)](https://mavlink.io/en/services/component_information.html)
   - [Events Interface (WIP)](https://mavlink.io/en/services/events.html)
 
-Attendees: ? HamishW, JulianO, JamesP
+  Summary
+  - Component metadata at least already complies with our ways of working, and WIP is meaningless.
+  - James 
+    - is concerned we're still getting things in common that aren't common, and that haven't had broad input from more than one stakeholder.
+    - Also that things get into release without that final "did this meet our requirements" check.
+    - Would prefer these in a PX4.xml
+  - Hamish
+    - Agrees we have failed to block things getting into releases without a final check.
+      We have been blocked from putting proper project management in place by stakeholders.
+    - Disagrees with (all) this stuff being in PX4.xml. The idea is that common.xml is a useful library - what stakeholders should use if they want the functionality. We do need to be more rigorous in getting engagement. BUT this approach is a better result than silo-ing in dialects for stuff that should have broader use.
+    - Where we can add value is strongly restricting standard.xml. We need to start moving stuff in there and making it clear "this is the real/solid standard".
+    
+
+
+  It is frustrating though, because this is common, and common doesn't 
+
+Attendees: HamishW, JamesP - apol JulianO, 
 
 <!--
 
