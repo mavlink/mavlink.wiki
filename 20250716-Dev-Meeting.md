@@ -6,6 +6,7 @@ General:
 
 ## Agenda
 
+- [#2306 Move AUTOPILOT_VERSION to standard.xml](https://github.com/mavlink/mavlink/pull/2306#top) - lets just do it
 - [#2287 Gripper - support discovery and addressing](https://github.com/mavlink/mavlink/pull/2287#top) - needs format update and the number of FC connected grippers is arbitrary (but OK)
 - [#2280 common: do reposition and position target: support relative yaw](https://github.com/mavlink/mavlink/pull/2280#top)
   - FYI merged - only covers reposition now.
