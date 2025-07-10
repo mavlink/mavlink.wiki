@@ -9,7 +9,6 @@ General:
 - [#2306 Move AUTOPILOT_VERSION to standard.xml](https://github.com/mavlink/mavlink/pull/2306#top) - lets just do it
 - [#2224 Add message: MAV_CMD_DO_PREFLIGHT_CS_CHECK](https://github.com/mavlink/mavlink/pull/2224#top)
 
-- [#2287 Gripper - support discovery and addressing](https://github.com/mavlink/mavlink/pull/2287#top) - needs format update and the number of FC connected grippers is arbitrary (but OK)
 - [#2280 common: do reposition and position target: support relative yaw](https://github.com/mavlink/mavlink/pull/2280#top)
   - FYI merged - only covers reposition now.
 - [#1060 XSD: Remove display attribute from fields](https://github.com/ArduPilot/pymavlink/pull/1060#top) - Needs Ardupilot work and review.
