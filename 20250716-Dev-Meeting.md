@@ -7,7 +7,7 @@ General:
 ## Agenda
 
 - [#2306 Move AUTOPILOT_VERSION to standard.xml](https://github.com/mavlink/mavlink/pull/2306#top) - lets just do it
-- [#2224 Add message: MAV_CMD_DO_PREFLIGHT_CS_CHECK](https://github.com/mavlink/mavlink/pull/2224#top)
+- [#2224 command: MAV_CMD_ACTUATOR_GROUP_TEST)](https://github.com/mavlink/mavlink/pull/2224#top)
 
 - [#2280 common: do reposition and position target: support relative yaw](https://github.com/mavlink/mavlink/pull/2280#top)
   - FYI merged - only covers reposition now.
