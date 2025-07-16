@@ -7,33 +7,31 @@ General:
 ## Agenda
 
 - [#2306 Move AUTOPILOT_VERSION to standard.xml](https://github.com/mavlink/mavlink/pull/2306#top) - lets just do it
+  - Seems reasonable, but needs ArduPilot engagement.
+  - Other suggested protocols to move:
+    - Telemetry such as GPS_RAW_INT - need to check what is common
+    - Parameter protocol
+    - Mission protocol - but perhaps first add protocol bits for home in position 1 and support for the partial upload protocol.
+    
 - [#2224 command: MAV_CMD_ACTUATOR_GROUP_TEST)](https://github.com/mavlink/mavlink/pull/2224#top)
+  - Julian approves but needs SOME comment from ArduPilot.
 - [#2303 GitHub Actions: Lint Python code with ruff](https://github.com/mavlink/mavlink/pull/2303#top)
-- [#2280 common: do reposition and position target: support relative yaw](https://github.com/mavlink/mavlink/pull/2280#top)
-  - FYI merged - only covers reposition now.
+  - Just merge.
+- [#2281 common: AIS update and bug fixes](https://github.com/mavlink/mavlink/pull/2281#top) 
+  - looks OK but should we fix up the enum values to correct names.
+  - Action HW to do a tidy and ping Pete
 
-- [#2281 common: AIS update and bug fixes](https://github.com/mavlink/mavlink/pull/2281#top) - looks OK but should we fix up the enum values to correct names.
+
+Did not discuss:
 - [#2288 add latency to vision position related message](https://github.com/mavlink/mavlink/pull/2288/files#top) - request for expertise on this.
 - [#1060 XSD: Remove display attribute from fields](https://github.com/ArduPilot/pymavlink/pull/1060#top) - Needs Ardupilot work and review.
-
 - Criteria for these not to be WIP - IMO common but not standard. Still haven't had that discussion.
   - [Component Metadata Protocol (WIP)](https://mavlink.io/en/services/component_information.html)
   - [Events Interface (WIP)](https://mavlink.io/en/services/events.html)
 
-  Summary
-  - Component metadata at least already complies with our ways of working, and WIP is meaningless.
-  - James 
-    - is concerned we're still getting things in common that aren't common, and that haven't had broad input from more than one stakeholder.
-    - Also that things get into release without that final "did this meet our requirements" check.
-    - Would prefer these in a PX4.xml
-  - Hamish
-    - Agrees we have failed to block things getting into releases without a final check.
-      We have been blocked from putting proper project management in place by stakeholders.
-    - Disagrees with (all) this stuff being in PX4.xml. The idea is that common.xml is a useful library - what stakeholders should use if they want the functionality. We do need to be more rigorous in getting engagement. BUT this approach is a better result than silo-ing in dialects for stuff that should have broader use.
-    - Where we can add value is strongly restricting standard.xml. We need to start moving stuff in there and making it clear "this is the real/solid standard".
-      It is frustrating though, because this is common, and common doesn't 
 
-Attendees: ?HamishW, JamesP, JulianO
+
+Attendees: HamishW, JulianO - not JamesP
 
 <!--
 
