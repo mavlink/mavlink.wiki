@@ -8,7 +8,7 @@ General:
 
 - [#2306 Move AUTOPILOT_VERSION to standard.xml](https://github.com/mavlink/mavlink/pull/2306#top) - lets just do it
 - [#2224 command: MAV_CMD_ACTUATOR_GROUP_TEST)](https://github.com/mavlink/mavlink/pull/2224#top)
-
+- [#2303 GitHub Actions: Lint Python code with ruff](https://github.com/mavlink/mavlink/pull/2303#top)
 - [#2280 common: do reposition and position target: support relative yaw](https://github.com/mavlink/mavlink/pull/2280#top)
   - FYI merged - only covers reposition now.
 - [#1060 XSD: Remove display attribute from fields](https://github.com/ArduPilot/pymavlink/pull/1060#top) - Needs Ardupilot work and review.
