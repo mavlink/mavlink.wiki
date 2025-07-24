@@ -13,7 +13,8 @@ General:
     - Telemetry such as GPS_RAW_INT - need to check what is common
     - Parameter protocol
     - Mission protocol - but perhaps first add protocol bits for home in position 1 and support for the partial upload protocol.
-    
+- [#2318 minimal.xml - PROTOCOL_VERSION is not WIP](https://github.com/mavlink/mavlink/pull/2318#top) + [Ardupilo#412 Align minimal.xml to upstream](https://github.com/ArduPilot/mavlink/pull/412#top)
+
 - [#2224 command: MAV_CMD_ACTUATOR_GROUP_TEST)](https://github.com/mavlink/mavlink/pull/2224#top)
   - Julian approves but needs SOME comment from ArduPilot.
 - [#2303 GitHub Actions: Lint Python code with ruff](https://github.com/mavlink/mavlink/pull/2303#top)
