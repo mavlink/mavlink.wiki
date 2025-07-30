@@ -41,7 +41,7 @@ Did not discuss:
 
 
 
-Attendees: HamishW, JulianO - not JamesP
+Attendees: HamishW, JamesP - not Julian O
 
 <!--
 
