@@ -11,7 +11,10 @@ General:
 - [#2318 minimal.xml - PROTOCOL_VERSION is not WIP](https://github.com/mavlink/mavlink/pull/2318#top) 
   - more investigation required. Is it actually used. How is it used? Action on Hamish
 - Alignment
-  - [APM #412 Align minimal.xml to upstream](https://github.com/ArduPilot/mavlink/pull/412/files#top) - Peter not keen on adding
+  - [APM #412 Align minimal.xml to upstream](https://github.com/ArduPilot/mavlink/pull/412/files#top) 
+    - Peter not keen on adding due to fact not supported in ArduPilot and might be expected to be.
+    - Hamish: Nuts for reasons given in https://github.com/ArduPilot/mavlink/pull/409/files#r2241619487 (i.e. this is a comprehensive block on any movement forward when the solution is that the autopilot reject invalid values.
+    - James. Give Peter time to think on it.
   - [APM #409 Align with upstream common for definitions affected by BOOL to MAV_OPTION (#2317)](https://github.com/ArduPilot/mavlink/pull/409#top) - and specifically command_int defaults https://github.com/ArduPilot/mavlink/pull/409#discussion_r2241619487
   - (merged) [~APM #414 Bring AUTOPILOT_VERSION in-line with mavlink/mavlink~](https://github.com/ArduPilot/mavlink/pull/414/files#top)
 
