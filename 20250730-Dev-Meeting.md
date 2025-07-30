@@ -13,7 +13,7 @@ General:
   - [APM #412 Align minimal.xml to upstream](https://github.com/ArduPilot/mavlink/pull/412/files#top)
 
   - [~APM #414 Bring AUTOPILOT_VERSION in-line with mavlink/mavlink~](https://github.com/ArduPilot/mavlink/pull/414/files#top)
-  - [APM #409 Align with upstream common for definitions affected by BOOL to MAV_OPTION (#2317)](https://github.com/ArduPilot/mavlink/pull/409#top)
+  - [APM #409 Align with upstream common for definitions affected by BOOL to MAV_OPTION (#2317)](https://github.com/ArduPilot/mavlink/pull/409#top) - and specifically command_int defaults https://github.com/ArduPilot/mavlink/pull/409#discussion_r2241619487
 
 - [#2306 Move AUTOPILOT_VERSION to standard.xml](https://github.com/mavlink/mavlink/pull/2306#top) - lets just do it
   - Seems reasonable, but needs ArduPilot engagement.
