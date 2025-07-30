@@ -10,6 +10,7 @@ General:
 - [#2256 Add GLOBAL_POSITION message](https://github.com/mavlink/mavlink/pull/2256#top) - Chase up Tridge please.
 - [#2318 minimal.xml - PROTOCOL_VERSION is not WIP](https://github.com/mavlink/mavlink/pull/2318#top) 
   - more investigation required. Is it actually used. How is it used? Action on Hamish
+- Update governance with rules for migration to standard
 - Alignment
   - [APM #412 Align minimal.xml to upstream](https://github.com/ArduPilot/mavlink/pull/412/files#top) 
     - Waiting on review from Peter.
