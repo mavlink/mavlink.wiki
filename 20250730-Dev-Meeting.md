@@ -25,15 +25,12 @@ General:
     - Telemetry such as GPS_RAW_INT - need to check what is common
     - Parameter protocol
     - Mission protocol - but perhaps first add protocol bits for home in position 1 and support for the partial upload protocol.
-- [#2318 minimal.xml - PROTOCOL_VERSION is not WIP](https://github.com/mavlink/mavlink/pull/2318#top) + [Ardupilo#412 Align minimal.xml to upstream](https://github.com/ArduPilot/mavlink/pull/412#top)
 
-- [#2224 command: MAV_CMD_ACTUATOR_GROUP_TEST)](https://github.com/mavlink/mavlink/pull/2224#top)
-  - Julian approves but needs SOME comment from ArduPilot.
-- [#2303 GitHub Actions: Lint Python code with ruff](https://github.com/mavlink/mavlink/pull/2303#top)
-  - Just merge.
+- [#2224 command: MAV_CMD_ACTUATOR_GROUP_TEST)](https://github.com/mavlink/mavlink/pull/2224#top) - Merged
+- [#2303 GitHub Actions: Lint Python code with ruff](https://github.com/mavlink/mavlink/pull/2303#top) - Merged
 - [#2281 common: AIS update and bug fixes](https://github.com/mavlink/mavlink/pull/2281#top) 
-  - looks OK but should we fix up the enum values to correct names.
-  - Action HW to do a tidy and ping Pete
+  - Looks good. Ping peter for awareness. Perhaps ask in Auterion.
+  - Merge next week.
 
 
 Did not discuss:
@@ -42,8 +39,6 @@ Did not discuss:
 - Criteria for these not to be WIP - IMO common but not standard. Still haven't had that discussion.
   - [Component Metadata Protocol (WIP)](https://mavlink.io/en/services/component_information.html)
   - [Events Interface (WIP)](https://mavlink.io/en/services/events.html)
-
-
 
 Attendees: HamishW, JamesP - not Julian O
 
