@@ -7,6 +7,14 @@ General:
 ## Agenda
 
 - [#2316 common: remove wip tag from MAV_CMD_DO_ORBIT and ORBIT_EXECUTION_STATUS](https://github.com/mavlink/mavlink/pull/2316#top)
+- [#2256 Add GLOBAL_POSITION message](https://github.com/mavlink/mavlink/pull/2256#top)
+- [#2318 minimal.xml - PROTOCOL_VERSION is not WIP](https://github.com/mavlink/mavlink/pull/2318#top)
+- Alignment
+  - [APM #412 Align minimal.xml to upstream](https://github.com/ArduPilot/mavlink/pull/412/files#top)
+
+  - [~APM #414 Bring AUTOPILOT_VERSION in-line with mavlink/mavlink~](https://github.com/ArduPilot/mavlink/pull/414/files#top)
+  - [APM #409 Align with upstream common for definitions affected by BOOL to MAV_OPTION (#2317)](https://github.com/ArduPilot/mavlink/pull/409#top)
+
 - [#2306 Move AUTOPILOT_VERSION to standard.xml](https://github.com/mavlink/mavlink/pull/2306#top) - lets just do it
   - Seems reasonable, but needs ArduPilot engagement.
   - Other suggested protocols to move:
