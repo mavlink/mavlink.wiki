@@ -6,8 +6,8 @@ General:
 
 ## Agenda
 
-- [#2316 common: remove wip tag from MAV_CMD_DO_ORBIT and ORBIT_EXECUTION_STATUS](https://github.com/mavlink/mavlink/pull/2316#top)
-- [#2256 Add GLOBAL_POSITION message](https://github.com/mavlink/mavlink/pull/2256#top)
+- [#2316 common: remove wip tag from MAV_CMD_DO_ORBIT and ORBIT_EXECUTION_STATUS](https://github.com/mavlink/mavlink/pull/2316#top) - merge.
+- [#2256 Add GLOBAL_POSITION message](https://github.com/mavlink/mavlink/pull/2256#top) - Chase up Tridge please.
 - [#2318 minimal.xml - PROTOCOL_VERSION is not WIP](https://github.com/mavlink/mavlink/pull/2318#top)
 - Alignment
   - [APM #412 Align minimal.xml to upstream](https://github.com/ArduPilot/mavlink/pull/412/files#top)
