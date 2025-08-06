@@ -6,8 +6,9 @@ General:
 
 ## Agenda
 
-- [common.xml: Add commands, capability and flag for Moving Target Indicators (MTI)](https://github.com/mavlink/mavlink/pull/2323#top)
-#2323
+- [#2323 common.xml: Add commands, capability and flag for Moving Target Indicators (MTI)](https://github.com/mavlink/mavlink/pull/2323#top)
+- [#2326 common.xml: Add COASTING flag to CAMERA_TRACKING_STATUS_FLAGS](https://github.com/mavlink/mavlink/pull/2326) 
+
 - [#2256 Add GLOBAL_POSITION message](https://github.com/mavlink/mavlink/pull/2256#top) - Lets get this in.
 - [#2318 minimal.xml - PROTOCOL_VERSION is not WIP](https://github.com/mavlink/mavlink/pull/2318#top) 
   - more investigation required. Is it actually used. How is it used? Action on Hamish
