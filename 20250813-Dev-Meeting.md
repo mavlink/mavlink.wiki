@@ -6,13 +6,13 @@ General:
 
 ## Agenda
 
-- [#2323 common.xml: Add commands, capability and flag for Moving Target Indicators (MTI)](https://github.com/mavlink/mavlink/pull/2323#top)
-- [#2326 common.xml: Add COASTING flag to CAMERA_TRACKING_STATUS_FLAGS](https://github.com/mavlink/mavlink/pull/2326) 
-- [#2329 common.xml: Add "Power On" action to MAV_CMD_PREFLIGHT_REBOOT_SHUTDOWN command](https://github.com/mavlink/mavlink/pull/2329#top)
-- [#2318 minimal.xml - PROTOCOL_VERSION is not WIP](https://github.com/mavlink/mavlink/pull/2318#top) 
-  - more investigation required. Is it actually used. How is it used? Action on Hamish
+- [#2323 common.xml: Add commands, capability and flag for Moving Target Indicators (MTI)](https://github.com/mavlink/mavlink/pull/2323#top) = Approve - merge.
+- [#2326 common.xml: Add COASTING flag to CAMERA_TRACKING_STATUS_FLAGS](https://github.com/mavlink/mavlink/pull/2326) - Approve when conflicts resolved.
+- [#2329 common.xml: Add "Power On" action to MAV_CMD_PREFLIGHT_REBOOT_SHUTDOWN command](https://github.com/mavlink/mavlink/pull/2329#top) - Makes sense. Approve/merge.
+- [#2318 minimal.xml - PROTOCOL_VERSION is not WIP](https://github.com/mavlink/mavlink/pull/2318#top) - Agree it should be in common and docs updated appropriately. Action on Hamish
 
----
+
+--
 
 - Update governance with rules for migration to standard
 - Alignment
@@ -31,7 +31,7 @@ Did not discuss:
   - [Component Metadata Protocol (WIP)](https://mavlink.io/en/services/component_information.html)
   - [Events Interface (WIP)](https://mavlink.io/en/services/events.html)
 
-Attendees: HamishW, JamesP - not Julian O
+Attendees: HamishW, JamesP, Julian O
 
 <!--
 
