@@ -24,13 +24,6 @@ General:
     - James. Give Peter time to think on it.
   - (merged) [~APM #414 Bring AUTOPILOT_VERSION in-line with mavlink/mavlink~](https://github.com/ArduPilot/mavlink/pull/414/files#top)
 
-- [#2306 Move AUTOPILOT_VERSION to standard.xml](https://github.com/mavlink/mavlink/pull/2306#top) - lets just do it
-  - Seems reasonable, but needs ArduPilot engagement.
-  - Other suggested protocols to move:
-    - Telemetry such as GPS_RAW_INT - need to check what is common
-    - Parameter protocol
-    - Mission protocol - but perhaps first add protocol bits for home in position 1 and support for the partial upload protocol.
-
 Did not discuss:
 - [#2288 add latency to vision position related message](https://github.com/mavlink/mavlink/pull/2288/files#top) - request for expertise on this.
 - [#1060 XSD: Remove display attribute from fields](https://github.com/ArduPilot/pymavlink/pull/1060#top) - Needs Ardupilot work and review.
