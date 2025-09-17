@@ -7,6 +7,7 @@ General:
 ## Agenda
 
 - [#2347 common: Add COMPUTER_STATUS_FLAGS](https://github.com/mavlink/mavlink/pull/2347#top)
+- [#27 AM32 Mavlink Settings Protocol](https://github.com/mavlink/rfcs/pull/27#top)
 - [#2344 common.xml: add PARAM_ERROR message](https://github.com/mavlink/mavlink/pull/2344#top)
 - [#2338 common.xml: link MANUAL_CONTROL message to its protocol](https://github.com/mavlink/mavlink/pull/2338#top)
 - [#2340 common.xml: Add NOT_IN_CONTROL entry to MAV_RESULT enum](https://github.com/mavlink/mavlink/pull/2340#top)
