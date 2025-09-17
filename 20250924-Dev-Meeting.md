@@ -7,6 +7,9 @@ General:
 ## Agenda
 
 - [#2347 common: Add COMPUTER_STATUS_FLAGS](https://github.com/mavlink/mavlink/pull/2347#top)
+- [#2344 common.xml: add PARAM_ERROR message](https://github.com/mavlink/mavlink/pull/2344#top)
+- [#2338 common.xml: link MANUAL_CONTROL message to its protocol](https://github.com/mavlink/mavlink/pull/2338#top)
+
 
 
 From last meeting:
