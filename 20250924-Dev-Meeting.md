@@ -10,6 +10,7 @@ General:
 - [#2344 common.xml: add PARAM_ERROR message](https://github.com/mavlink/mavlink/pull/2344#top)
 - [#2338 common.xml: link MANUAL_CONTROL message to its protocol](https://github.com/mavlink/mavlink/pull/2338#top)
 - [#2340 common.xml: Add NOT_IN_CONTROL entry to MAV_RESULT enum](https://github.com/mavlink/mavlink/pull/2340#top)
+- [#2339 Modify firmware_version calculations](https://github.com/mavlink/mavlink/pull/2339#top)
 
 
 
