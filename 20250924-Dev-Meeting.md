@@ -12,8 +12,8 @@ General:
 - [#2338 common.xml: link MANUAL_CONTROL message to its protocol](https://github.com/mavlink/mavlink/pull/2338#top)
 - [#2340 common.xml: Add NOT_IN_CONTROL entry to MAV_RESULT enum](https://github.com/mavlink/mavlink/pull/2340#top)
 - [#2339 Modify firmware_version calculations](https://github.com/mavlink/mavlink/pull/2339#top)
-
-
+- [#2350 GLOBAL_POSITION_INT - move from common to standard](https://github.com/mavlink/mavlink/pull/2350#top)
+- [#2346 Add MAV_CMD_NAV_FENCE_HOME_CIRCLE_INCLUSION](https://github.com/mavlink/mavlink/pull/2346#top) - how do we feel about a less-safe failsafe geofence? 
 
 From last meeting:
 
