@@ -7,12 +7,15 @@ General:
 ## Agenda
 
 RFCs
-- [#28 Generic Payload Protocol](https://github.com/mavlink/rfcs/pull/28#top)
-- [#27 AM32 Mavlink Settings Protocol](https://github.com/mavlink/rfcs/pull/27#top)
+- [#28 Generic Payload Protocol](https://github.com/mavlink/rfcs/pull/28#top) - please look, will discuss next meeting
+- [#27 AM32 Mavlink Settings Protocol](https://github.com/mavlink/rfcs/pull/27#top) - please look, will discuss next meeting
 Other
-- [#2347 common: Add COMPUTER_STATUS_FLAGS](https://github.com/mavlink/mavlink/pull/2347#top)
+- [#2347 common: Add COMPUTER_STATUS_FLAGS](https://github.com/mavlink/mavlink/pull/2347#top) - Agree merge
 - [#2344 common.xml: add PARAM_ERROR message](https://github.com/mavlink/mavlink/pull/2344#top)
+  - Not particularly happy that new protocol not being considered, but this is net improvement.
+  - Agree merge.
 - [#2338 common.xml: link MANUAL_CONTROL message to its protocol](https://github.com/mavlink/mavlink/pull/2338#top)
+  - Breaks nothing and useful to have link. Merge.
 - [#2340 common.xml: Add NOT_IN_CONTROL entry to MAV_RESULT enum](https://github.com/mavlink/mavlink/pull/2340#top)
 - [#2339 Modify firmware_version calculations](https://github.com/mavlink/mavlink/pull/2339#top)
 - [#2350 GLOBAL_POSITION_INT - move from common to standard](https://github.com/mavlink/mavlink/pull/2350#top)
@@ -42,7 +45,7 @@ Did not discuss:
   - [Component Metadata Protocol (WIP)](https://mavlink.io/en/services/component_information.html)
   - [Events Interface (WIP)](https://mavlink.io/en/services/events.html)
 
-Attendees: HamishW, JamesP, Julian O
+Attendees: HamishW, JamesP, Julian O, Cobe Lui
 
 <!--
 
