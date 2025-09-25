@@ -6,7 +6,7 @@ General:
 
 ## Agenda
 
-- [#31139 SCurve: Add support for circular arc path segments](https://github.com/ArduPilot/ardupilot/pull/31139#top)
+- [#2357 Common: Add ARC_WAYPOINT Nav Command](https://github.com/mavlink/mavlink/pull/2357#top)
 
 
 Attendees: ?HamishW, JamesP, Julian O, Cobe Lui
