@@ -18,21 +18,20 @@ Other
 - [#2338 common.xml: link MANUAL_CONTROL message to its protocol](https://github.com/mavlink/mavlink/pull/2338#top)
   - Breaks nothing and useful to have link. Merge.
 - [#2340 common.xml: Add NOT_IN_CONTROL entry to MAV_RESULT enum](https://github.com/mavlink/mavlink/pull/2340#top)
-- [#2339 Modify firmware_version calculations](https://github.com/mavlink/mavlink/pull/2339#top)
-- [#2350 GLOBAL_POSITION_INT - move from common to standard](https://github.com/mavlink/mavlink/pull/2350#top)
-- [#2346 Add MAV_CMD_NAV_FENCE_HOME_CIRCLE_INCLUSION](https://github.com/mavlink/mavlink/pull/2346#top) - how do we feel about a less-safe failsafe geofence? 
+  - Hamish and Julian OK with his. Need James comment.
+- [#2346 Add MAV_CMD_NAV_FENCE_HOME_CIRCLE_INCLUSION](https://github.com/mavlink/mavlink/pull/2346#top)
+ - Additional concerns around edge cases
 
 From last meeting:
 
 - [#2318 minimal.xml - PROTOCOL_VERSION is not WIP](https://github.com/mavlink/mavlink/pull/2318#top) - Agree it should be in common and docs updated appropriately. Action on Hamish
-
+- [APM #412 Align minimal.xml to upstream](https://github.com/ArduPilot/mavlink/pull/412/files#top) - merged already
 
 --
 
 - Update governance with rules for migration to standard
 - Alignment
-  - [APM #412 Align minimal.xml to upstream](https://github.com/ArduPilot/mavlink/pull/412/files#top) 
-    - Waiting on review from Peter.
+
   - [APM #409 Align with upstream common for definitions affected by BOOL to MAV_OPTION (#2317)](https://github.com/ArduPilot/mavlink/pull/409#top)
     - Peter not keen on adding due to fact not supported in ArduPilot and might be expected to be.
     - Hamish: Nuts for reasons given in https://github.com/ArduPilot/mavlink/pull/409/files#r2241619487 (i.e. this is a comprehensive block on any movement forward when the solution is that the autopilot reject invalid values.
