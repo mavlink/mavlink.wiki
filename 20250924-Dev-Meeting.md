@@ -9,6 +9,7 @@ General:
 RFCs
 - [#28 Generic Payload Protocol](https://github.com/mavlink/rfcs/pull/28#top) - please look, will discuss next meeting
 - [#27 AM32 Mavlink Settings Protocol](https://github.com/mavlink/rfcs/pull/27#top) - please look, will discuss next meeting
+
 Other
 - [#2347 common: Add COMPUTER_STATUS_FLAGS](https://github.com/mavlink/mavlink/pull/2347#top) 
   - Agree merge
