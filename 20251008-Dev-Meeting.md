@@ -7,33 +7,26 @@ General:
 ## Agenda
 
 - [#2357 Common: Add ARC_WAYPOINT Nav Command](https://github.com/mavlink/mavlink/pull/2357#top)
+RFCs
+- [#28 Generic Payload Protocol](https://github.com/mavlink/rfcs/pull/28#top) - please look, will discuss next meeting
+- [#27 AM32 Mavlink Settings Protocol](https://github.com/mavlink/rfcs/pull/27#top) - please look, will discuss next meeting
+
+Other
+
+- [#2346 Add MAV_CMD_NAV_FENCE_HOME_CIRCLE_INCLUSION](https://github.com/mavlink/mavlink/pull/2346#top)
+
+From prev meeting:
+
+- [#2318 minimal.xml - PROTOCOL_VERSION is not WIP](https://github.com/mavlink/mavlink/pull/2318#top) - Agree it should be in common and docs updated appropriately. Action on Hamish
+
 
 
 Attendees: ?HamishW, JamesP, Julian O, Cobe Lui
 
 <!-- From last week
 
-RFCs
-- [#28 Generic Payload Protocol](https://github.com/mavlink/rfcs/pull/28#top) - please look, will discuss next meeting
-- [#27 AM32 Mavlink Settings Protocol](https://github.com/mavlink/rfcs/pull/27#top) - please look, will discuss next meeting
 
-Other
-- [#2347 common: Add COMPUTER_STATUS_FLAGS](https://github.com/mavlink/mavlink/pull/2347#top) 
-  - Agree merge
-- [#2344 common.xml: add PARAM_ERROR message](https://github.com/mavlink/mavlink/pull/2344#top)
-  - Not particularly happy that new protocol not being considered, but this is net improvement.
-  - Agree merge.
-- [#2338 common.xml: link MANUAL_CONTROL message to its protocol](https://github.com/mavlink/mavlink/pull/2338#top)
-  - Breaks nothing and useful to have link. Merge.
-- [#2340 common.xml: Add NOT_IN_CONTROL entry to MAV_RESULT enum](https://github.com/mavlink/mavlink/pull/2340#top)
-  - Hamish and Julian OK with his. Need James comment.
-- [#2346 Add MAV_CMD_NAV_FENCE_HOME_CIRCLE_INCLUSION](https://github.com/mavlink/mavlink/pull/2346#top)
- - Additional concerns around edge cases
 
-From last meeting:
-
-- [#2318 minimal.xml - PROTOCOL_VERSION is not WIP](https://github.com/mavlink/mavlink/pull/2318#top) - Agree it should be in common and docs updated appropriately. Action on Hamish
-- [APM #412 Align minimal.xml to upstream](https://github.com/ArduPilot/mavlink/pull/412/files#top) - merged already
 
 --
 
