@@ -8,8 +8,14 @@ General:
 
 - [#2357 Common: Add ARC_WAYPOINT Nav Command](https://github.com/mavlink/mavlink/pull/2357#top)
 RFCs
+  - We like it. Happy to approve once stabilised (was told it is WIP)
 - [#28 Generic Payload Protocol](https://github.com/mavlink/rfcs/pull/28#top) - please look, will discuss next meeting
+  - Well designed but too focused on internal requirements. Needs to work in missions. Addresses common flaws in payload designs related to getting feedback.
+  - Waiting on response on that, then can take to broader community.
+  - https://github.com/mavlink/rfcs/pull/28#issuecomment-3383722916
 - [#27 AM32 Mavlink Settings Protocol](https://github.com/mavlink/rfcs/pull/27#top) - please look, will discuss next meeting
+  - Concerns about stability of underlying API and therefore maintenance.
+  - Passthrough approach would not be as UI friendly, but easier to maintain if above is an issue.
 
 Other
 
