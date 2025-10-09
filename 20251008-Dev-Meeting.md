@@ -13,9 +13,10 @@ RFCs
   - Well designed but too focused on internal requirements. Needs to work in missions. Addresses common flaws in payload designs related to getting feedback.
   - Waiting on response on that, then can take to broader community.
   - https://github.com/mavlink/rfcs/pull/28#issuecomment-3383722916
-- [#27 AM32 Mavlink Settings Protocol](https://github.com/mavlink/rfcs/pull/27#top) - please look, will discuss next meeting
+- [#27 AM32 Mavlink Settings Protocol](https://github.com/mavlink/rfcs/pull/27#top)
   - Concerns about stability of underlying API and therefore maintenance.
   - Passthrough approach would not be as UI friendly, but easier to maintain if above is an issue.
+  - Posted query here https://github.com/mavlink/rfcs/pull/27#issuecomment-3383745492
 
 Other
 
