@@ -6,29 +6,34 @@ General:
 
 ## Agenda
 
-- [#2363 Airspeed: move from development to common](https://github.com/mavlink/mavlink/pull/2363#top)
+- [#2363 Airspeed: move from development to common](https://github.com/mavlink/mavlink/pull/2363#top) 
+  - Julian and Hamish this it sux this went into a release while in WIP.
+  - Hamish Approved - any objections to merging?
 - [#2357 Common: Add ARC_WAYPOINT Nav Command](https://github.com/mavlink/mavlink/pull/2357#top)
 RFCs
-  - Are we happy to merge? Suggest hold time be removed. OK for it just to be used in missions at moment.
+  - We think this needs to remove the hold param  but otherwise OK.
 - [#28 Generic Payload Protocol](https://github.com/mavlink/rfcs/pull/28#top) - please look, will discuss next meeting
   - Thomas has accepted command as well for setting.
   - JakeD thinks this would be useful but would like to see GCS and SITL implementation.
   - I am still not sure about bitmask representations https://github.com/mavlink/rfcs/pull/28#discussion_r2434096073
   - What are our preconditions for testing?
   - https://github.com/mavlink/rfcs/pull/28#issuecomment-3383722916
+  - Following discussion we should propose solution to bitmasks. We're not really happy with private testing. The ideal is a MAVSDK server plugin implementation and a QGC implementation. Julian might be sponsored to do this.
 - [#27 AM32 Mavlink Settings Protocol](https://github.com/mavlink/rfcs/pull/27#top)
   - Concerns about stability of underlying API and therefore maintenance.
   - Asked here https://github.com/mavlink/rfcs/pull/27#issuecomment-3383745492 - response is "should be stable but if not burden to track is on GCS". Don seems very supportive.
-  - What do we think? Already prototyped.
-- [generate WIP warnings on the use of WIP messages in C code #240](https://github.com/ArduPilot/pymavlink/pull/240#top) - Came up yet again. Amlicar suggested merge too. Who is willing to press the button.
-
+  - Julian and I think this is good. Need confirmation by James.
+- [generate WIP warnings on the use of WIP messages in C code #240](https://github.com/ArduPilot/pymavlink/pull/240#top) 
+  - Came up yet again. Amlicar suggested merge too. Who is willing to press the button.
+  - Julian pinging Tridge
+  - THIS HAS MERGED. 7 years!!!
 
 From prev meeting:
 
 - [#2318 minimal.xml - PROTOCOL_VERSION is not WIP](https://github.com/mavlink/mavlink/pull/2318#top) - Agree it should be in common and docs updated appropriately. Action on Hamish
 
 
-Attendees: ?HamishW, JamesP, Julian O, Cobe Lui
+Attendees: HamishW, Julian O, Apologies JamesP
 
 <!-- From last week
 
