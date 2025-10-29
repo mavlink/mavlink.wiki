@@ -7,6 +7,8 @@ General:
 ## Agenda
 
 - [#2366 Which encoding should be used in text strings when using mavlink ?](https://github.com/mavlink/mavlink/issues/2366#top)
+- [#2369 Avoid api break](https://github.com/mavlink/mavlink/pull/2369#top)
+
 
 
 Attendees: ? HamishW, Julian O, JamesP
