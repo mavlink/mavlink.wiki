@@ -8,6 +8,10 @@ General:
 
 - [#2366 Which encoding should be used in text strings when using mavlink ?](https://github.com/mavlink/mavlink/issues/2366#top)
 - [#2369 Avoid api break](https://github.com/mavlink/mavlink/pull/2369#top)
+- [#2359 Move SCALED_PRESSURE (and SCALED_PRESSURE2/3) to standard](https://github.com/mavlink/mavlink/pull/2359#issuecomment-3459177057)
+
+  - is [AIRSPEED](https://mavlink.io/en/messages/common.html#AIRSPEED) Implementable on PX4?
+  - Is fused airspeed useful message or should we continue to rely on [`VFR_HUD.airspeed`](https://mavlink.io/en/messages/common.html#VFR_HUD), [CONTROL_SYSTEM_STATE.airspeed](https://mavlink.io/en/messages/common.html#CONTROL_SYSTEM_STATE), [HIGH_LATENCY2.airspeed](https://mavlink.io/en/messages/common.html#HIGH_LATENCY2)
 
 
 
