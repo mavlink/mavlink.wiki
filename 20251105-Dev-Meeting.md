@@ -17,6 +17,9 @@ General:
 
   - Thoughts so far?
 
+- [#27 AM32 Mavlink Settings Protocol](https://github.com/mavlink/rfcs/pull/27#top)
+  - IMO we need consensus on design even if it is not going into ArduPilot now.
+
 Attendees: ? HamishW, Julian O, JamesP
 
 <!--
@@ -33,10 +36,6 @@ RFCs
   - What are our preconditions for testing?
   - https://github.com/mavlink/rfcs/pull/28#issuecomment-3383722916
   - Following discussion we should propose solution to bitmasks. We're not really happy with private testing. The ideal is a MAVSDK server plugin implementation and a QGC implementation. Julian might be sponsored to do this.
-- [#27 AM32 Mavlink Settings Protocol](https://github.com/mavlink/rfcs/pull/27#top)
-  - Concerns about stability of underlying API and therefore maintenance.
-  - Asked here https://github.com/mavlink/rfcs/pull/27#issuecomment-3383745492 - response is "should be stable but if not burden to track is on GCS". Don seems very supportive.
-  - Julian and I think this is good. Need confirmation by James.
 - [generate WIP warnings on the use of WIP messages in C code #240](https://github.com/ArduPilot/pymavlink/pull/240#top) 
   - Came up yet again. Amlicar suggested merge too. Who is willing to press the button.
   - Julian pinging Tridge
