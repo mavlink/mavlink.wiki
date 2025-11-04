@@ -13,7 +13,9 @@ General:
   - is [AIRSPEED](https://mavlink.io/en/messages/common.html#AIRSPEED) Implementable on PX4?
   - Is fused airspeed useful message or should we continue to rely on [`VFR_HUD.airspeed`](https://mavlink.io/en/messages/common.html#VFR_HUD), [CONTROL_SYSTEM_STATE.airspeed](https://mavlink.io/en/messages/common.html#CONTROL_SYSTEM_STATE), [HIGH_LATENCY2.airspeed](https://mavlink.io/en/messages/common.html#HIGH_LATENCY2)
 
+- [#29 Create 0017-fence-altitude.ms](https://github.com/mavlink/rfcs/pull/29/files#top)
 
+  - Thoughts so far?
 
 Attendees: ? HamishW, Julian O, JamesP
 
