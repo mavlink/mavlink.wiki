@@ -8,21 +8,27 @@ General:
 
 - [#2366 Which encoding should be used in text strings when using mavlink ?](https://github.com/mavlink/mavlink/issues/2366#top)
 - [#2369 Avoid api break](https://github.com/mavlink/mavlink/pull/2369#top)
+  - Looks good, but we should hide development.xml by default.
+  - AO hamish to note.
 - [#2359 Move SCALED_PRESSURE (and SCALED_PRESSURE2/3) to standard](https://github.com/mavlink/mavlink/pull/2359#issuecomment-3459177057)
-
   - is [AIRSPEED](https://mavlink.io/en/messages/common.html#AIRSPEED) Implementable on PX4?
   - Is fused airspeed useful message or should we continue to rely on [`VFR_HUD.airspeed`](https://mavlink.io/en/messages/common.html#VFR_HUD), [CONTROL_SYSTEM_STATE.airspeed](https://mavlink.io/en/messages/common.html#CONTROL_SYSTEM_STATE), [HIGH_LATENCY2.airspeed](https://mavlink.io/en/messages/common.html#HIGH_LATENCY2)
+  - AO JulianO to work out if we can usefully output the AIRSPEED
 
 - [#29 Create 0017-fence-altitude.ms](https://github.com/mavlink/rfcs/pull/29/files#top)
-
-  - Thoughts so far?
+  - Looks sane. Some concern future needs might mean these insufficient.
+  - Julian suggested we could also add a command to provide altitude for previous case.
+  - AO: Lets get it into development and see a prototype.
 
 - [#27 AM32 Mavlink Settings Protocol](https://github.com/mavlink/rfcs/pull/27#top)
   - IMO we need consensus on design even if it is not going into ArduPilot now.
+  - Could have been done in other ways. No actual proof of any kind of stability.
+  - Still OK for it to go into development but we are not sure of this.
+
 - [#2376 Deprecated to superseded tagging](https://github.com/mavlink/mavlink/pull/2376#top) - FYI - and protocol version
 
 
-Attendees: ? HamishW, Julian O, JamesP
+Attendees: HamishW, Julian O, JamesP
 
 <!--
 - [#2363 Airspeed: move from development to common](https://github.com/mavlink/mavlink/pull/2363#top) 
