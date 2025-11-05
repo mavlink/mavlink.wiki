@@ -19,6 +19,8 @@ General:
 
 - [#27 AM32 Mavlink Settings Protocol](https://github.com/mavlink/rfcs/pull/27#top)
   - IMO we need consensus on design even if it is not going into ArduPilot now.
+- [#2376 Deprecated to superseded tagging](https://github.com/mavlink/mavlink/pull/2376#top) - FYI - and protocol version
+
 
 Attendees: ? HamishW, Julian O, JamesP
 
