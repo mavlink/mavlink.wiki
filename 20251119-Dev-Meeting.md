@@ -8,8 +8,9 @@ General:
 
 - [#2378 State sharing module](https://github.com/mavlink/mavlink/pull/2378/files#top)
 - [#2313 GCS Operator control updates](https://github.com/mavlink/mavlink/pull/2313#top)
-- [#27 AM32 Mavlink Settings Protocol](https://github.com/mavlink/rfcs/pull/27#top)
-  - Where we are at
+- [#2381  AM32_EEPROM](https://github.com/mavlink/mavlink/pull/2381#top) ([#27 AM32 Mavlink Settings Protocol](https://github.com/mavlink/rfcs/pull/27#top)) 
+  - OK to put into Dev?
+  - Level of opposition
 
 Attendees: ? HamishW, Julian O, JamesP
 
