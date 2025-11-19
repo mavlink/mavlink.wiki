@@ -7,12 +7,20 @@ General:
 ## Agenda
 
 - [#2378 State sharing module](https://github.com/mavlink/mavlink/pull/2378/files#top)
+  - Needs more input - why not use the existing messages for the telemetry
+  - Other commands needed?
 - [#2313 GCS Operator control updates](https://github.com/mavlink/mavlink/pull/2313#top)
+  - Needs engagement from ArduPilot - they are the stakeholder.
 - [#2381  AM32_EEPROM](https://github.com/mavlink/mavlink/pull/2381#top) ([#27 AM32 Mavlink Settings Protocol](https://github.com/mavlink/rfcs/pull/27#top)) 
-  - OK to put into Dev?
-  - Level of opposition
+  - Hamish 
+    - concerned ArduPilot won't take it - not clear if it is "active opposition".
+    - would like to see px4.xml anyway - makes the library of common.xml closer to its stated purpose.
+    - But this does not seem all that risky since Jake has stated the dshot command interface in discussion is unlikely to change, and there is a close relationship.
+  - Julian - doesn't see it as really different than other interfaces we allow into common.
+  - As previously discussed it goes into development.xml and we'll discuss further after testing.
+    
 
-Attendees: ? HamishW, Julian O, JamesP
+Attendees: HamishW, Julian O, - apologies JamesP
 
 <!--
 - [#2366 Which encoding should be used in text strings when using mavlink ?](https://github.com/mavlink/mavlink/issues/2366#top)
