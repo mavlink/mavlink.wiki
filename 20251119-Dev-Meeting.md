@@ -8,7 +8,8 @@ General:
 
 - [#2378 State sharing module](https://github.com/mavlink/mavlink/pull/2378/files#top)
 - [#2313 GCS Operator control updates](https://github.com/mavlink/mavlink/pull/2313#top)
-
+- [#27 AM32 Mavlink Settings Protocol](https://github.com/mavlink/rfcs/pull/27#top)
+  - Where we are at
 
 Attendees: ? HamishW, Julian O, JamesP
 
@@ -24,10 +25,7 @@ Attendees: ? HamishW, Julian O, JamesP
   - Julian suggested we could also add a command to provide altitude for previous case.
   - AO: Lets get it into development and see a prototype.
 
-- [#27 AM32 Mavlink Settings Protocol](https://github.com/mavlink/rfcs/pull/27#top)
-  - IMO we need consensus on design even if it is not going into ArduPilot now.
-  - Could have been done in other ways. No actual proof of any kind of stability.
-  - Still OK for it to go into development but we are not sure of this.
+
 
 - [#2376 Deprecated to superseded tagging](https://github.com/mavlink/mavlink/pull/2376#top) - FYI - and protocol version
 
