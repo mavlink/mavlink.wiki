@@ -11,10 +11,11 @@ Meetings are held every 2 weeks on a Wednesday - [schedule here](https://mavlink
 
 ### Upcoming Meeting
 
-* [20251119](20251119-Dev-Meeting)
+* [20251203](20251203-Dev-Meeting)
 
 ### Previous Meetings
 
+* [20251119](20251119-Dev-Meeting)
 * [20251105](20251105-Dev-Meeting)
 * [20251022](20251022-Dev-Meeting)
 * [20251008](20251008-Dev-Meeting)
