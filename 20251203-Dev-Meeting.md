@@ -6,25 +6,32 @@ General:
 ## Agenda
 
 - [#2386 Remove WIP ESC_STATUS and ESC_INFO](https://github.com/mavlink/mavlink/pull/2386#top)
+  - Julian - Potential to break custom implementations. (Hamish did not understand there were any(
+  - AO Existing messages to be deprecated and non-WIP. New messages to be created as discussed. May be delayed so both things can be done at same time.
 - [#2385 Rename the jamming and spoofing states within GNSS_INTEGRITY for clarity](https://github.com/mavlink/mavlink/pull/2385#top) - merged - any objection to moving into common? What's the trigger? Will be in PX4 v1.17 and author asserts working as expected.
-
-  - PX4 Autopilot: Merged: https://github.com/PX4/PX4-Autopilot/pull/25012
-  - QGroundControl: GCS support is ready and waiting to be merged https://github.com/mavlink/qgroundcontrol/pull/13009
-  - Mission Planner: Implementation is forthcoming.
-  - [ArduPilot: Septentrio: Add GNSS resilience reporting #31040](https://github.com/ArduPilot/ardupilot/pull/31040#top)
-
-
-
+  - Jake: New Ublox feature for this. Thinks this message looks like a good superset.
+    - He will be looking at in new year. We'll hold off removing WIP until Feb and he has had a chance to look at it.
 - DIALECT [#2383Add Messages For Controlling LED Strips Over MAVLink](https://github.com/mavlink/mavlink/pull/2383#top)
+  - No reason really not to merge. We'll discuss standardization when there is an end to end solution.
+- [#2313 GCS Operator control updates](https://github.com/mavlink/mavlink/pull/2313#top)
+  - Needs engagement from ArduPilot - they are the stakeholder.
+  - James unclear why the multi-GCS problem is not orthogonal
+    - HamishW it is because in this case there is no way for components to know what is in control, and late-requirement for the sole-manual controller int the multi GCS case.
+  - AO James to talk to PeterB and/or Tridge and find out whether ArduPilot likely to take the solution, and if so, whether the current design is considered acceptable. 
 
+
+    
+
+Attendees: HamishW, Julian O, JamesP, JakeDahl
+
+<!--
 
 From last meeting TBD
 
 - [#2378 State sharing module](https://github.com/mavlink/mavlink/pull/2378/files#top)
   - Needs more input - why not use the existing messages for the telemetry
   - Other commands needed?
-- [#2313 GCS Operator control updates](https://github.com/mavlink/mavlink/pull/2313#top)
-  - Needs engagement from ArduPilot - they are the stakeholder.
+
 - [#2381  AM32_EEPROM](https://github.com/mavlink/mavlink/pull/2381#top) ([#27 AM32 Mavlink Settings Protocol](https://github.com/mavlink/rfcs/pull/27#top)) 
   - Hamish 
     - concerned ArduPilot won't take it - not clear if it is "active opposition".
@@ -32,11 +39,8 @@ From last meeting TBD
     - But this does not seem all that risky since Jake has stated the dshot command interface in discussion is unlikely to change, and there is a close relationship.
   - Julian - doesn't see it as really different than other interfaces we allow into common.
   - As previously discussed it goes into development.xml and we'll discuss further after testing.
-    
 
-Attendees: HamishW, Julian O, - apologies JamesP
 
-<!--
 - [#2366 Which encoding should be used in text strings when using mavlink ?](https://github.com/mavlink/mavlink/issues/2366#top)
 - [#2359 Move SCALED_PRESSURE (and SCALED_PRESSURE2/3) to standard](https://github.com/mavlink/mavlink/pull/2359#issuecomment-3459177057)
   - is [AIRSPEED](https://mavlink.io/en/messages/common.html#AIRSPEED) Implementable on PX4?
