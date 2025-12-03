@@ -6,7 +6,15 @@ General:
 ## Agenda
 
 - [#2386 Remove WIP ESC_STATUS and ESC_INFO](https://github.com/mavlink/mavlink/pull/2386#top)
-- [#2385 Rename the jamming and spoofing states within GNSS_INTEGRITY for clarity](https://github.com/mavlink/mavlink/pull/2385#top) - merged - any objection to moving into common? What's the trigger for common? This went into PX4 in september and asserts is good. Will be in PX4 v1.17
+- [#2385 Rename the jamming and spoofing states within GNSS_INTEGRITY for clarity](https://github.com/mavlink/mavlink/pull/2385#top) - merged - any objection to moving into common? What's the trigger? Will be in PX4 v1.17 and author asserts working as expected.
+
+  - PX4 Autopilot: Merged: https://github.com/PX4/PX4-Autopilot/pull/25012
+  - QGroundControl: GCS support is ready and waiting to be merged https://github.com/mavlink/qgroundcontrol/pull/13009
+  - Mission Planner: Implementation is forthcoming.
+  - [ArduPilot: Septentrio: Add GNSS resilience reporting #31040](https://github.com/ArduPilot/ardupilot/pull/31040#top)
+
+
+
 - DIALECT [#2383Add Messages For Controlling LED Strips Over MAVLink](https://github.com/mavlink/mavlink/pull/2383#top)
 
 
