@@ -6,7 +6,7 @@ General:
 ## Agenda
 
 - [#2386 Remove WIP ESC_STATUS and ESC_INFO](https://github.com/mavlink/mavlink/pull/2386#top)
-- [#2385 Rename the jamming and spoofing states within GNSS_INTEGRITY for clarity](https://github.com/mavlink/mavlink/pull/2385#top)
+- [#2385 Rename the jamming and spoofing states within GNSS_INTEGRITY for clarity](https://github.com/mavlink/mavlink/pull/2385#top) - merged - any objection to moving into common?
 - DIALECT [#2383Add Messages For Controlling LED Strips Over MAVLink](https://github.com/mavlink/mavlink/pull/2383#top)
 
 
