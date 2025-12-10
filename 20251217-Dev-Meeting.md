@@ -9,6 +9,14 @@ General:
   - [#2390 common.xml: add and use ENGINE_CONTROL_OPTIONS](https://github.com/mavlink/mavlink/pull/2390#top)
   - [#2391 common.xml: add RELAY_STATUS message](https://github.com/mavlink/mavlink/pull/2391#top)
 
+- [#2393 common.xml: revert gripper action renames](https://github.com/mavlink/mavlink/pull/2393#top) - fyi
+- [#2191 Merge STANDARD_MODE_SAFE_RECOVERY and MAV_STANDARD_MODE_RETURN_HOME](https://github.com/mavlink/mavlink/pull/2191#issuecomment-3634742150)
+
+  - Don necrobumping - but is he right?
+- [#1804 Add WATER_CURRENT and DVL messages](https://github.com/mavlink/mavlink/pull/1804#top)
+
+  - FYI stalled, but looks like more BlueRov collaboration. [bazfp](https://github.com/bazfp) hoping to look at it in coming months.
+
 
 
 
