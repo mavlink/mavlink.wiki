@@ -6,6 +6,7 @@ General:
 ## Agenda
 
 - When are we around in next month?
+- [Standard mode safe recovery](https://github.com/mavlink/mavlink/pull/2191#issuecomment-3640424047) - Don wants it to be "Return" or similar
 - Alignment work by PeterB - aligns "common" changes made only in ArduPilot/mavlink circa 2022
   - [#2390 common.xml: add and use ENGINE_CONTROL_OPTIONS](https://github.com/mavlink/mavlink/pull/2390#top)
   - [#2391 common.xml: add RELAY_STATUS message](https://github.com/mavlink/mavlink/pull/2391#top)
