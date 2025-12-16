@@ -11,7 +11,7 @@ General:
 - Alignment work by PeterB - aligns "common" changes made only in ArduPilot/mavlink circa 2022
   - [#2390 common.xml: add and use ENGINE_CONTROL_OPTIONS](https://github.com/mavlink/mavlink/pull/2390#top)
   - [#2391 common.xml: add RELAY_STATUS message](https://github.com/mavlink/mavlink/pull/2391#top)
-
+- [#2395 common.xml: correct SYS_STATUS message description](https://github.com/mavlink/mavlink/pull/2395#top)
 - [#2393 common.xml: revert gripper action renames](https://github.com/mavlink/mavlink/pull/2393#top) - fyi
 - [#2191 Merge STANDARD_MODE_SAFE_RECOVERY and MAV_STANDARD_MODE_RETURN_HOME](https://github.com/mavlink/mavlink/pull/2191#issuecomment-3634742150)
 
