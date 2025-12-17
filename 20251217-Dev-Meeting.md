@@ -5,7 +5,7 @@ General:
 
 ## Agenda
 
-- When are we around in next month?
+- When are we around in next month? Push next meeting to end of Jan
 - [#2564 MAVSDK Fix manual control inverted r (yaw) axis](https://github.com/mavlink/MAVSDK/pull/2564#top)
   - Testing shows APM, PX4, QGC, MAVSDK don't agree with spec. Change spec https://github.com/mavlink/mavlink/pull/2398
 - [Standard mode safe recovery](https://github.com/mavlink/mavlink/pull/2191#issuecomment-3640424047) - Don wants it to be "Return" or similar
