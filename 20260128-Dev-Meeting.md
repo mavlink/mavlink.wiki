@@ -5,8 +5,11 @@ General:
 
 ## Agenda
 
-- [#453 common.xml: specify that TUNE_FORMAT.tune is specifically MML](https://github.com/ArduPilot/mavlink/pull/453#top) - needs attention. APM uses MML, PX4 uses QuickBasic format. QGC assumes QuickBasic and this would make it non-compliant. However PX4 might not be broken by this in current versions, as we support the V2 of the message. Need to check code and raise with Don.
+- [#453 common.xml: specify that TUNE_FORMAT.tune is specifically MML](https://github.com/ArduPilot/mavlink/pull/453#top) 
+  - I don't think so. See https://github.com/ArduPilot/mavlink/pull/453#issuecomment-3716614202 and https://github.com/PX4/PX4-Autopilot/pull/26224 
+  - We should do minium alignment IMO and discuss deprecation path for one of the two play messages.
 - [#2391 common.xml: add RELAY_STATUS message](https://github.com/mavlink/mavlink/pull/2391#top)
+
 - [#2399 [Discussion] MAV_STANDARD_MODE_SAFE_RECOVERY - allow return mode](https://github.com/mavlink/mavlink/pull/2399#top)
 
 
