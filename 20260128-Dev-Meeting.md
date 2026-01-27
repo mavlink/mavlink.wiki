@@ -15,7 +15,7 @@ General:
 - [#2313 GCS Operator control updates](https://github.com/mavlink/mavlink/pull/2313#top) - David ready to give up. This is rubbish.
 - [#2403 Move GLOBAL_POSITION msg from development to common](https://github.com/mavlink/mavlink/pull/2403#top)
   - FYI [#2407 GLOBAL_POSITION: move message from dev to standard](https://github.com/mavlink/mavlink/pull/2407#top) - closed
-
+- Alignment plan quick overview
 
 
 Attendees: ? HamishW, Julian O, JamesP
