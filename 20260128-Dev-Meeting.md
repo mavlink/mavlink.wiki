@@ -11,7 +11,7 @@ General:
 - [#2391 common.xml: add RELAY_STATUS message](https://github.com/mavlink/mavlink/pull/2391#top)
 
 - [#2399 [Discussion] MAV_STANDARD_MODE_SAFE_RECOVERY - allow return mode](https://github.com/mavlink/mavlink/pull/2399#top)
-
+- [Defer moving messages for 2 weeks](https://discord.com/channels/1022170275984457759/1419540117823033464) 
 
 
 Attendees: ? HamishW, Julian O, JamesP
