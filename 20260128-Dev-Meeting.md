@@ -5,11 +5,15 @@ General:
 
 ## Agenda
 
-- [#453 common.xml: specify that TUNE_FORMAT.tune is specifically MML](https://github.com/ArduPilot/mavlink/pull/453#top) 
-  - I don't think so. See https://github.com/ArduPilot/mavlink/pull/453#issuecomment-3716614202 and https://github.com/PX4/PX4-Autopilot/pull/26224 
-  - We should do minium alignment IMO and discuss deprecation path for one of the two play messages.
-- [#2391 common.xml: add RELAY_STATUS message](https://github.com/mavlink/mavlink/pull/2391#top)
+- [#453 common.xml: specify that TUNE_FORMAT.tune is specifically MML](https://github.com/ArduPilot/mavlink/pull/453#top) - see  https://github.com/ArduPilot/mavlink/pull/453#issuecomment-3716614202 and https://github.com/PX4/PX4-Autopilot/pull/26224
+  - PX4 and ArduPilot have very slightly different formats for the supported tune. MAVLink fixed this by adding PLAY_TUNE_V2 and SUPPORTED_TUNES so the format can be specified (and with an easier to process message).
+  - This proposal is to update the original message support the ArduPilot format "MML" as standard.
+  - PeterB argues that there should only be one format and the GCS should do any conversion for formats it wants to support - it was a mistake to add PLAY_TUNE_V2 allowing multiple formats. 
+  - Hamish counters that formats evolve and have more features - the new message allows for this.
+  - JulianO and HamishW agree either way it is worth aligning the PX4 and ArduPilot formats as they are so close.
+  - AO discuss next meeting how we reference this and how we progress updating messages. Preference is to deprecate PLAY_TUNE.
 
+- [#2391 common.xml: add RELAY_STATUS message](https://github.com/mavlink/mavlink/pull/2391#top)
 - [#2399 [Discussion] MAV_STANDARD_MODE_SAFE_RECOVERY - allow return mode](https://github.com/mavlink/mavlink/pull/2399#top)
   - FWIW great points in that. See https://github.com/mavlink/mavlink/pull/2399#issuecomment-3678721048
 - [Defer moving messages for 2 weeks](https://discord.com/channels/1022170275984457759/1419540117823033464) 
@@ -19,7 +23,7 @@ General:
 - Alignment plan quick overview
 - [#2405 development: Added RADIO_RC_CHANNELS_MASKED](https://github.com/mavlink/mavlink/pull/2405#top)
 
-Attendees: ? HamishW, Julian O, JamesP
+Attendees: HamishW, Julian O. Apologies  JamesP - comms issues
 
 <!--
 - When are we around in next month?
