@@ -17,7 +17,7 @@ General:
 - [#2403 Move GLOBAL_POSITION msg from development to common](https://github.com/mavlink/mavlink/pull/2403#top)
   - FYI [#2407 GLOBAL_POSITION: move message from dev to standard](https://github.com/mavlink/mavlink/pull/2407#top) - closed
 - Alignment plan quick overview
-
+- [#2405 development: Added RADIO_RC_CHANNELS_MASKED](https://github.com/mavlink/mavlink/pull/2405#top)
 
 Attendees: ? HamishW, Julian O, JamesP
 
