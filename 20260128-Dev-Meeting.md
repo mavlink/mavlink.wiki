@@ -11,6 +11,7 @@ General:
 - [#2391 common.xml: add RELAY_STATUS message](https://github.com/mavlink/mavlink/pull/2391#top)
 
 - [#2399 [Discussion] MAV_STANDARD_MODE_SAFE_RECOVERY - allow return mode](https://github.com/mavlink/mavlink/pull/2399#top)
+  - FWIW great points in that. See https://github.com/mavlink/mavlink/pull/2399#issuecomment-3678721048
 - [Defer moving messages for 2 weeks](https://discord.com/channels/1022170275984457759/1419540117823033464) 
 - [#2313 GCS Operator control updates](https://github.com/mavlink/mavlink/pull/2313#top) - David ready to give up. This is rubbish.
 - [#2403 Move GLOBAL_POSITION msg from development to common](https://github.com/mavlink/mavlink/pull/2403#top)
