@@ -14,14 +14,30 @@ General:
   - AO discuss next meeting how we reference this and how we progress updating messages. Preference is to deprecate PLAY_TUNE.
 
 - [#2391 common.xml: add RELAY_STATUS message](https://github.com/mavlink/mavlink/pull/2391#top)
+  - Julian and I agree that while this message is not optimal, it is "fine".
+  - AO merge
 - [#2399 [Discussion] MAV_STANDARD_MODE_SAFE_RECOVERY - allow return mode](https://github.com/mavlink/mavlink/pull/2399#top)
   - FWIW great points in that. See https://github.com/mavlink/mavlink/pull/2399#issuecomment-3678721048
+  - HamishW - need to understand why existing standard modes hard to create generic UI for before can progress.
 - [Defer moving messages for 2 weeks](https://discord.com/channels/1022170275984457759/1419540117823033464) 
-- [#2313 GCS Operator control updates](https://github.com/mavlink/mavlink/pull/2313#top) - David ready to give up. This is rubbish.
+  - FYI, this is to support RyanF making MAVROS more robust to MAVLink changes.
+- [#2313 GCS Operator control updates](https://github.com/mavlink/mavlink/pull/2313#top) 
+  - David ready to give up. PeterB putting more work into reviewing this week.
 - [#2403 Move GLOBAL_POSITION msg from development to common](https://github.com/mavlink/mavlink/pull/2403#top)
   - FYI [#2407 GLOBAL_POSITION: move message from dev to standard](https://github.com/mavlink/mavlink/pull/2407#top) - closed
+  - Hamish: Some more feedback added. PeterB not happy it changed unexpectedly.
 - Alignment plan quick overview
+  - Aim is to have 
+    - standard contain truly shared content
+    - common as a library of interfaces implemented in at least one stack that other stacks will take if they implement the use case. No content that the other flight stack explicitly would not take for design approach reasons.
+    - Dialects for single stack implementations that aren't generic, or which other flight stack objects to for architectural/idealogical reasons (such as "has not gone through the MAVLink acceptance process".
+    - This is the original intent of those files as of early MAVLink.
+    - Common is aspirational - we rarely have the review to truly know if both flight stacks would be completely happy with a design. 
+    - Common is necessary - without it there is no difference from standard, and not pipeline for anything to become standard.
+  - This discussion added because Peter is doing a lot of work to align common, and seemed to be under the impression that we want common to be in both flight stacks. That is impossible with the open source stacks we work with. Pragmatically the above approach is the best we can hope for.
+
 - [#2405 development: Added RADIO_RC_CHANNELS_MASKED](https://github.com/mavlink/mavlink/pull/2405#top)
+  - Given this is done on fast link, what is the justification vs additional programming effort?
 
 Attendees: HamishW, Julian O. Apologies  JamesP - comms issues
 
