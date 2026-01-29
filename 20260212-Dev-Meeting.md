@@ -6,7 +6,7 @@ General:
 ## Agenda
 
 
-Items from last meeting that might not be resolve.
+Items to check from last meeting: 
 
 - [#453 common.xml: specify that TUNE_FORMAT.tune is specifically MML](https://github.com/ArduPilot/mavlink/pull/453#top) - see  https://github.com/ArduPilot/mavlink/pull/453#issuecomment-3716614202 and https://github.com/PX4/PX4-Autopilot/pull/26224
   - PX4 and ArduPilot have very slightly different formats for the supported tune. MAVLink fixed this by adding PLAY_TUNE_V2 and SUPPORTED_TUNES so the format can be specified (and with an easier to process message).
