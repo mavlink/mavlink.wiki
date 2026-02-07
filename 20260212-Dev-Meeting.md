@@ -84,6 +84,7 @@ Attendees: ?HamishW, Julian O, JamesP
 - [#2385 Rename the jamming and spoofing states within GNSS_INTEGRITY for clarity](https://github.com/mavlink/mavlink/pull/2385#top) - merged - any objection to moving into common? What's the trigger? Will be in PX4 v1.17 and author asserts working as expected.
   - Jake: New Ublox feature for this. Thinks this message looks like a good superset.
     - He will be looking at in new year. We'll hold off removing WIP until Feb and he has had a chance to look at it.
+- Remove some of the GitHub "installations" such as appveyor and travis?
 
 From last meeting TBD
 
