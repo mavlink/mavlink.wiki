@@ -7,6 +7,8 @@ General:
 
 - [#2409 common: add note regarding LOG_ENTRY id 0/1 base](https://github.com/mavlink/mavlink/pull/2409#top)
 - [#2403 Move GLOBAL_POSITION msg from development to common](https://github.com/mavlink/mavlink/pull/2403/changes#top)
+- [#2411 common.xml: add GIMBAL_DEVICE_CAP_FLAGS_CAN_POINT_LOCATION_GLOBAL](https://github.com/mavlink/mavlink/pull/2411#top)
+
 
 Items to check from last meeting: 
 
