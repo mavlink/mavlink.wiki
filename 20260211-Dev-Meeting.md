@@ -5,6 +5,8 @@ General:
 
 ## Agenda
 
+- [#2409 common: add note regarding LOG_ENTRY id 0/1 base](https://github.com/mavlink/mavlink/pull/2409#top)
+
 
 Items to check from last meeting: 
 
