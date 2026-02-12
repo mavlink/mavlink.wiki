@@ -17,7 +17,7 @@ General:
   - AO Align PX4 either way https://github.com/PX4/PX4-Autopilot/pull/26224 - to merge.
   - NEXT week discuss alignment of messages. Preference is to deprecate PLAY_TUNE.
 - [#2405 development: Added RADIO_RC_CHANNELS_MASKED](https://github.com/mavlink/mavlink/pull/2405#top)
-  - NEEDS to be repositioned
+  - NEEDS to be repositioned - DONE https://github.com/mavlink/mavlink/pull/2405#issuecomment-3888107503
 
 Items not discussed: 
 
