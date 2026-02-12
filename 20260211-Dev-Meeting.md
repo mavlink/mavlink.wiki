@@ -6,19 +6,20 @@ General:
 ## Agenda
 
 - [#2409 common: add note regarding LOG_ENTRY id 0/1 base](https://github.com/mavlink/mavlink/pull/2409#top)
+  - Merged. AO to propose virtual drive for logs and see if we can progress.
+  - DONE https://github.com/mavlink/mavlink-devguide/pull/668
 - [#2403 Move GLOBAL_POSITION msg from development to common](https://github.com/mavlink/mavlink/pull/2403/changes#top)
+  - Still a bit stuck with in between conversation. 
+  - AO hamish to update with as he thinks it should be.
 - [#2411 common.xml: add GIMBAL_DEVICE_CAP_FLAGS_CAN_POINT_LOCATION_GLOBAL](https://github.com/mavlink/mavlink/pull/2411#top)
-
-
-Items to check from last meeting: 
-
+  - Julian to propose fix - there are some issues.
 - [#453 common.xml: specify that TUNE_FORMAT.tune is specifically MML](https://github.com/ArduPilot/mavlink/pull/453#top) - see  https://github.com/ArduPilot/mavlink/pull/453#issuecomment-3716614202 and https://github.com/PX4/PX4-Autopilot/pull/26224
-  - PX4 and ArduPilot have very slightly different formats for the supported tune. MAVLink fixed this by adding PLAY_TUNE_V2 and SUPPORTED_TUNES so the format can be specified (and with an easier to process message).
-  - This proposal is to update the original message support the ArduPilot format "MML" as standard.
-  - PeterB argues that there should only be one format and the GCS should do any conversion for formats it wants to support - it was a mistake to add PLAY_TUNE_V2 allowing multiple formats. 
-  - Hamish counters that formats evolve and have more features - the new message allows for this.
-  - JulianO and HamishW agree either way it is worth aligning the PX4 and ArduPilot formats as they are so close.
-  - AO discuss next meeting how we reference this and how we progress updating messages. Preference is to deprecate PLAY_TUNE.
+  - AO Align PX4 either way https://github.com/PX4/PX4-Autopilot/pull/26224 - to merge.
+  - NEXT week discuss alignment of messages. Preference is to deprecate PLAY_TUNE.
+- [#2405 development: Added RADIO_RC_CHANNELS_MASKED](https://github.com/mavlink/mavlink/pull/2405#top)
+  - NEEDS to be repositioned
+
+Items not discussed: 
 
 
 - [#2399 [Discussion] MAV_STANDARD_MODE_SAFE_RECOVERY - allow return mode](https://github.com/mavlink/mavlink/pull/2399#top)
@@ -41,10 +42,9 @@ Items to check from last meeting:
     - Common is necessary - without it there is no difference from standard, and not pipeline for anything to become standard.
   - This discussion added because Peter is doing a lot of work to align common, and seemed to be under the impression that we want common to be in both flight stacks. That is impossible with the open source stacks we work with. Pragmatically the above approach is the best we can hope for.
 
-- [#2405 development: Added RADIO_RC_CHANNELS_MASKED](https://github.com/mavlink/mavlink/pull/2405#top)
-  - Given this is done on fast link, what is the justification vs additional programming effort?
 
-Attendees: ?HamishW, Julian O, JamesP 
+
+Attendees: ?HamishW, Julian O
 
 <!--
 - When are we around in next month?
