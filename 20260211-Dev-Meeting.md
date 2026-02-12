@@ -12,7 +12,7 @@ General:
   - Still a bit stuck with in between conversation. 
   - AO hamish to update with as he thinks it should be.
 - [#2411 common.xml: add GIMBAL_DEVICE_CAP_FLAGS_CAN_POINT_LOCATION_GLOBAL](https://github.com/mavlink/mavlink/pull/2411#top)
-  - Julian to propose fix - there are some issues.
+  - Julian to propose fix - there are some issues as per https://github.com/mavlink/mavlink/pull/2411#issuecomment-3888115262
 - [#453 common.xml: specify that TUNE_FORMAT.tune is specifically MML](https://github.com/ArduPilot/mavlink/pull/453#top) - see  https://github.com/ArduPilot/mavlink/pull/453#issuecomment-3716614202 and https://github.com/PX4/PX4-Autopilot/pull/26224
   - AO Align PX4 either way https://github.com/PX4/PX4-Autopilot/pull/26224 - to merge.
   - NEXT week discuss alignment of messages. Preference is to deprecate PLAY_TUNE.
