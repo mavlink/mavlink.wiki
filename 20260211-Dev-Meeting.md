@@ -9,7 +9,7 @@ General:
 - [#668 mavftp: Define how virtual drives work](https://github.com/mavlink/mavlink-devguide/pull/668#top) - following on from logs
 
 
-TBD from last wee
+TBD from last meeting
 
 - [#2403 Move GLOBAL_POSITION msg from development to common](https://github.com/mavlink/mavlink/pull/2403/changes#top)
   - Still a bit stuck with in between conversation. 
