@@ -5,12 +5,9 @@ General:
 
 ## Agenda
 
-- [#2415 Supported languages is not up to date](https://github.com/mavlink/mavlink/issues/2415#top)
-- [#668 mavftp: Define how virtual drives work](https://github.com/mavlink/mavlink-devguide/pull/668#top) - following on from logs
-
-
-TBD from last meeting
-
+- [#2409 common: add note regarding LOG_ENTRY id 0/1 base](https://github.com/mavlink/mavlink/pull/2409#top)
+  - Merged. AO to propose virtual drive for logs and see if we can progress.
+  - DONE https://github.com/mavlink/mavlink-devguide/pull/668
 - [#2403 Move GLOBAL_POSITION msg from development to common](https://github.com/mavlink/mavlink/pull/2403/changes#top)
   - Still a bit stuck with in between conversation. 
   - AO hamish to update with as he thinks it should be.
