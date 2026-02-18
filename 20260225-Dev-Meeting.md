@@ -7,6 +7,8 @@ General:
 
 - [#2415 Supported languages is not up to date](https://github.com/mavlink/mavlink/issues/2415#top)
 - [#668 mavftp: Define how virtual drives work](https://github.com/mavlink/mavlink-devguide/pull/668#top) - following on from logs
+- [#2418 Revert PARAM_RESET_CONFIG_DEFAULT to PARAM_RESET_ALL_DEFAULT](https://github.com/mavlink/mavlink/pull/2418#top)
+- [#2405 development: Added RC_CHANNELS_OVERRIDE_V2](https://github.com/mavlink/mavlink/pull/2405#top) - was RADIO_RC_CHANNELS_MASKED
 
 
 TBD from last meeting
@@ -19,8 +21,7 @@ TBD from last meeting
 - [#453 common.xml: specify that TUNE_FORMAT.tune is specifically MML](https://github.com/ArduPilot/mavlink/pull/453#top) - see  https://github.com/ArduPilot/mavlink/pull/453#issuecomment-3716614202 and https://github.com/PX4/PX4-Autopilot/pull/26224
   - AO Align PX4 either way https://github.com/PX4/PX4-Autopilot/pull/26224 - to merge.
   - NEXT week discuss alignment of messages. Preference is to deprecate PLAY_TUNE.
-- [#2405 development: Added RADIO_RC_CHANNELS_MASKED](https://github.com/mavlink/mavlink/pull/2405#top)
-  - NEEDS to be repositioned - DONE https://github.com/mavlink/mavlink/pull/2405#issuecomment-3888107503
+
 
 Items not discussed: 
 
