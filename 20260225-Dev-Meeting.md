@@ -9,13 +9,13 @@ General:
 - [#668 mavftp: Define how virtual drives work](https://github.com/mavlink/mavlink-devguide/pull/668#top) - following on from logs
 - [#2418 Revert PARAM_RESET_CONFIG_DEFAULT to PARAM_RESET_ALL_DEFAULT](https://github.com/mavlink/mavlink/pull/2418#top)
 - [#2405 development: Added RC_CHANNELS_OVERRIDE_V2](https://github.com/mavlink/mavlink/pull/2405#top) - was RADIO_RC_CHANNELS_MASKED
+- [#2403 Move GLOBAL_POSITION msg from development to common](https://github.com/mavlink/mavlink/pull/2403/changes#top)
+  - Been updated
 
 
 TBD from last meeting
 
-- [#2403 Move GLOBAL_POSITION msg from development to common](https://github.com/mavlink/mavlink/pull/2403/changes#top)
-  - Still a bit stuck with in between conversation. 
-  - AO hamish to update with as he thinks it should be.
+
 - [#2411 common.xml: add GIMBAL_DEVICE_CAP_FLAGS_CAN_POINT_LOCATION_GLOBAL](https://github.com/mavlink/mavlink/pull/2411#top)
   - Julian to propose fix - there are some issues as per https://github.com/mavlink/mavlink/pull/2411#issuecomment-3888115262
 - [#453 common.xml: specify that TUNE_FORMAT.tune is specifically MML](https://github.com/ArduPilot/mavlink/pull/453#top) - see  https://github.com/ArduPilot/mavlink/pull/453#issuecomment-3716614202 and https://github.com/PX4/PX4-Autopilot/pull/26224
