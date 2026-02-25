@@ -9,18 +9,22 @@ General:
   - Agree merge
 - [#2418 Revert PARAM_RESET_CONFIG_DEFAULT to PARAM_RESET_ALL_DEFAULT](https://github.com/mavlink/mavlink/pull/2418#top)
   - see https://github.com/PX4/PX4-Autopilot/blob/main/src/modules/commander/Commander.cpp#L1482
-- [ #2424 all.xml-allocate range 53000 to 53999 to Hamish](https://github.com/mavlink/mavlink/pull/2424#top)
+  - General feeling is can revert, using words that are less proscriptive about what is removed - such as factory reset - and definitions that don't make ArduPilot invalid.
+  - AO to update.
+- [#2424 all.xml-allocate range 53000 to 53999 to Hamish](https://github.com/mavlink/mavlink/pull/2424#top)
   - Agree merge, but would prefer the associated dialect is in a public and official repo, even if not in mavlink
-
-- [#2412 Mark message fields as instance/bitmasks, tweak CAN_FORWARD description](https://github.com/mavlink/mavlink/pull/2412#top)
 - [#2415 Supported languages is not up to date](https://github.com/mavlink/mavlink/issues/2415#top)
-- [#668 mavftp: Define how virtual drives work](https://github.com/mavlink/mavlink-devguide/pull/668#top) - following on from logs
+- [#668 mavftp: Define how virtual drives work](https://github.com/mavlink/mavlink-devguide/pull/668#top)
+  - Broadly support - next steps look like check detail of text and prototype.
 - [#2405 development: Added RC_CHANNELS_OVERRIDE_V2](https://github.com/mavlink/mavlink/pull/2405#top) - was RADIO_RC_CHANNELS_MASKED
   - RC_CHANNELS_OVERRIDE gets missused - there are almost no cases where you should not be using MANUAL_CONTROL or offboard control.
   - OK to merge into development - if you can convince the flight stack, it is a better message.
   - https://github.com/mavlink/mavlink/pull/2405#pullrequestreview-3856637389
 - [#2403 Move GLOBAL_POSITION msg from development to common](https://github.com/mavlink/mavlink/pull/2403/changes#top)
-  - Been updated
+  - Agree merge
+
+Did not cover
+- [#2412 Mark message fields as instance/bitmasks, tweak CAN_FORWARD description](https://github.com/mavlink/mavlink/pull/2412#top)
 - [#453 common.xml: specify that TUNE_FORMAT.tune is specifically MML](https://github.com/ArduPilot/mavlink/pull/453#top) - see  https://github.com/ArduPilot/mavlink/pull/453#issuecomment-3716614202 and https://github.com/PX4/PX4-Autopilot/pull/26224
   - AO Align PX4 either way https://github.com/PX4/PX4-Autopilot/pull/26224 - to merge.
   - NEXT week discuss alignment of messages. Preference is to deprecate PLAY_TUNE.
