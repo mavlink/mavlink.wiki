@@ -6,9 +6,9 @@ General:
 ## Agenda
 
 - [#2423 move GLOBAL_POSITION_SENSOR to common](https://github.com/mavlink/mavlink/pull/2423#top)
+- [#2418 Revert PARAM_RESET_CONFIG_DEFAULT to PARAM_RESET_ALL_DEFAULT](https://github.com/mavlink/mavlink/pull/2418#top)
 - [#2415 Supported languages is not up to date](https://github.com/mavlink/mavlink/issues/2415#top)
 - [#668 mavftp: Define how virtual drives work](https://github.com/mavlink/mavlink-devguide/pull/668#top) - following on from logs
-- [#2418 Revert PARAM_RESET_CONFIG_DEFAULT to PARAM_RESET_ALL_DEFAULT](https://github.com/mavlink/mavlink/pull/2418#top)
 - [#2405 development: Added RC_CHANNELS_OVERRIDE_V2](https://github.com/mavlink/mavlink/pull/2405#top) - was RADIO_RC_CHANNELS_MASKED
 - [#2403 Move GLOBAL_POSITION msg from development to common](https://github.com/mavlink/mavlink/pull/2403/changes#top)
   - Been updated
