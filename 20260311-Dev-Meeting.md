@@ -8,6 +8,7 @@ General:
 - [#2420 common.xml: adjust description of MAV_CMD_DO_FLIGHTTERMINATION to loosen constraints](https://github.com/mavlink/mavlink/pull/2420/changes#top)
 - [#2425 Extend Autopilot version with base and fmu ids](https://github.com/mavlink/mavlink/pull/2425#top) - update to standard.xml
 - [#2426 [development.xml]: add RANGING_BEACON message (ID 513)](https://github.com/mavlink/mavlink/pull/2426#top)
+- [#2428 common: document force-save values to PREFLIGHT_CALIBRATION](https://github.com/mavlink/mavlink/pull/2428#top)
 
 ITEMS from last week:
 
