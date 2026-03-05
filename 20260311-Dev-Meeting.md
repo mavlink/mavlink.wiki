@@ -10,10 +10,9 @@ General:
 - [#2426 [development.xml]: add RANGING_BEACON message (ID 513)](https://github.com/mavlink/mavlink/pull/2426#top)
 - [#2428 common: document force-save values to PREFLIGHT_CALIBRATION](https://github.com/mavlink/mavlink/pull/2428#top) - alignment
 - [#2429 common: document NAV_TAKEOFF param3 autopilot-nav requirement](https://github.com/mavlink/mavlink/pull/2429/changes#top) - alignment
+- [#2412 Mark message fields as instance/bitmasks, tweak CAN_FORWARD description](https://github.com/mavlink/mavlink/pull/2412#top)
 
 ITEMS from last week:
-
-
 
 - [#2418 Revert PARAM_RESET_CONFIG_DEFAULT to PARAM_RESET_ALL_DEFAULT](https://github.com/mavlink/mavlink/pull/2418#top)
   - see https://github.com/PX4/PX4-Autopilot/blob/main/src/modules/commander/Commander.cpp#L1482
@@ -28,7 +27,6 @@ ITEMS from last week:
 
 
 Did not cover
-- [#2412 Mark message fields as instance/bitmasks, tweak CAN_FORWARD description](https://github.com/mavlink/mavlink/pull/2412#top)
 - [#453 common.xml: specify that TUNE_FORMAT.tune is specifically MML](https://github.com/ArduPilot/mavlink/pull/453#top) - see  https://github.com/ArduPilot/mavlink/pull/453#issuecomment-3716614202 and https://github.com/PX4/PX4-Autopilot/pull/26224
   - AO Align PX4 either way https://github.com/PX4/PX4-Autopilot/pull/26224 - to merge.
   - NEXT week discuss alignment of messages. Preference is to deprecate PLAY_TUNE.
