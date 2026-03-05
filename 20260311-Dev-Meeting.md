@@ -11,7 +11,6 @@ General:
 - [#2428 common: document force-save values to PREFLIGHT_CALIBRATION](https://github.com/mavlink/mavlink/pull/2428#top) - alignment
 - [#2429 common: document NAV_TAKEOFF param3 autopilot-nav requirement](https://github.com/mavlink/mavlink/pull/2429/changes#top) - alignment
 
-
 ITEMS from last week:
 
 
