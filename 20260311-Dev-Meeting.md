@@ -6,7 +6,7 @@ General:
 ## Agenda
 
 - [#2428 common: document force-save values to PREFLIGHT_CALIBRATION](https://github.com/mavlink/mavlink/pull/2428#top)
-- [#2433 Document sentinel value for missing tslc (time since last communication) in ADSB_VEHICLE and AIS_VESSEL](https://github.com/mavlink/mavlink/issues/2433#top)
+- [#2434 common(update) ADSB_VEHICLE/AIS_VESSEL.tslc set invalid=0](https://github.com/mavlink/mavlink/pull/2434) ([#2433 Document sentinel value for missing tslc (time since last communication) in ADSB_VEHICLE and AIS_VESSEL](https://github.com/mavlink/mavlink/issues/2433#top))
 - Deprecate MAV_COMPONENT [#2431 minimal: Add multiple gcs component ids](https://github.com/mavlink/mavlink/pull/2431#top)#2431
 - [#2420 common.xml: adjust description of MAV_CMD_DO_FLIGHTTERMINATION to loosen constraints](https://github.com/mavlink/mavlink/pull/2420/changes#top)
 - [#2425 Extend Autopilot version with base and fmu ids](https://github.com/mavlink/mavlink/pull/2425#top) - update to standard.xml
