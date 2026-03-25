@@ -5,6 +5,7 @@ General:
 
 ## Agenda
 
+- [#2439 development: Add estimator sensor fusion control command, enum, and status message](https://github.com/mavlink/mavlink/pull/2439#top)
 - [#453 common.xml: specify that TUNE_FORMAT.tune is specifically MML](https://github.com/ArduPilot/mavlink/pull/453#top) - see  https://github.com/ArduPilot/mavlink/pull/453#issuecomment-3716614202 and https://github.com/PX4/PX4-Autopilot/pull/26224
   - AO Align PX4 either way https://github.com/PX4/PX4-Autopilot/pull/26224 - to merge.
   - NEXT week discuss alignment of messages. Preference is to deprecate PLAY_TUNE.
