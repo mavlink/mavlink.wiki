@@ -19,24 +19,18 @@ General:
 FYI only updates:
 - [#2434 common(update) ADSB_VEHICLE/AIS_VESSEL.tslc set invalid=0](https://github.com/mavlink/mavlink/pull/2434) ([#2433 Document sentinel value for missing tslc (time since last communication) in ADSB_VEHICLE and AIS_VESSEL](https://github.com/mavlink/mavlink/issues/2433#top)) - ongoing updates to better match spec via mavlink. Pretty close.
 
-FYI only, merged alignment:
+
+Alignment - FYI ongoing:
+
+- [#2420 common.xml: adjust description of MAV_CMD_DO_FLIGHTTERMINATION to loosen constraints](https://github.com/mavlink/mavlink/pull/2420/changes#top)
+- [#2412 Mark message fields as instance/bitmasks, tweak CAN_FORWARD description](https://github.com/mavlink/mavlink/pull/2412#top)
+
+Alignment - FYI merged:
 - [#2428 common: document force-save values to PREFLIGHT_CALIBRATION](https://github.com/mavlink/mavlink/pull/2428#top)
 - [#2429 common: document NAV_TAKEOFF param3 autopilot-nav requirement](https://github.com/mavlink/mavlink/pull/2429/changes#top)
 
 
-
-Items from last meeting (that was cancelled)
-
-
-- [#2420 common.xml: adjust description of MAV_CMD_DO_FLIGHTTERMINATION to loosen constraints](https://github.com/mavlink/mavlink/pull/2420/changes#top)
-- [#2425 Extend Autopilot version with base and fmu ids](https://github.com/mavlink/mavlink/pull/2425#top) - update to standard.xml
-- [#2412 Mark message fields as instance/bitmasks, tweak CAN_FORWARD description](https://github.com/mavlink/mavlink/pull/2412#top)
-
-TBD from last meeting
-
-
-- [#2411 common.xml: add GIMBAL_DEVICE_CAP_FLAGS_CAN_POINT_LOCATION_GLOBAL](https://github.com/mavlink/mavlink/pull/2411#top)
-  - Julian to propose fix - there are some issues as per https://github.com/mavlink/mavlink/pull/2411#issuecomment-3888115262
+Attendees: ? HamishW, Julian O, JamesP
 
 
 <!-- 
@@ -58,4 +52,4 @@ Items not discussed:
 -->
 
 
-Attendees: ? HamishW, Julian O, JamesP
+
