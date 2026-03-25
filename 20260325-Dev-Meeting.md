@@ -5,14 +5,29 @@ General:
 
 ## Agenda
 
+- [#2426 [development.xml]: add RANGING_BEACON message (ID 513)](https://github.com/mavlink/mavlink/pull/2426#top) - progressing.
+  - Still leaks implementation data. If you need to log that send out of channel
+    - rssi - make general form suggested by Peter or replace with flags.
+    - remove carrier frequency
+    - Update the id of beacon to uint16
+
 - [#2439 development: Add estimator sensor fusion control command, enum, and status message](https://github.com/mavlink/mavlink/pull/2439#top)
+
+
+Attendees: HamishW, MarcoH
+
+----
+
+Did not cover:
+
 - [#453 common.xml: specify that TUNE_FORMAT.tune is specifically MML](https://github.com/ArduPilot/mavlink/pull/453#top) - see  https://github.com/ArduPilot/mavlink/pull/453#issuecomment-3716614202 and https://github.com/PX4/PX4-Autopilot/pull/26224
   - AO Align PX4 either way https://github.com/PX4/PX4-Autopilot/pull/26224 - to merge.
   - NEXT week discuss alignment of messages. Preference is to deprecate PLAY_TUNE.
 - [#2313 GCS Operator control updates](https://github.com/mavlink/mavlink/pull/2313#top) 
   - David ready to give up. 
 - [#668 mavftp: Define how virtual drives work](https://github.com/mavlink/mavlink-devguide/pull/668#top) - FYI merged but no implementations 
-- [#2426 [development.xml]: add RANGING_BEACON message (ID 513)](https://github.com/mavlink/mavlink/pull/2426#top) - progressing.
+
+
 - Deprecate MAV_COMPONENT - to stop stuff like [#2431 minimal: Add multiple gcs component ids](https://github.com/mavlink/mavlink/pull/2431#top)
 
 FYI only updates:
