@@ -12,7 +12,7 @@ General:
     - Update the id of beacon to uint16
 
 - [#2439 development: Add estimator sensor fusion control command, enum, and status message](https://github.com/mavlink/mavlink/pull/2439#top)
-
+  - Marco will add the estimator instance. Peter to confirm which version of sensor instance mechanism is acceptable.
 
 Attendees: HamishW, MarcoH
 
