@@ -14,16 +14,14 @@ General:
 - [#2426 [development.xml]: add RANGING_BEACON message (ID 513)](https://github.com/mavlink/mavlink/pull/2426#top) - progressing.
 - Deprecate MAV_COMPONENT - to stop stuff like [#2431 minimal: Add multiple gcs component ids](https://github.com/mavlink/mavlink/pull/2431#top)
 
-
-
 FYI only updates:
 - [#2434 common(update) ADSB_VEHICLE/AIS_VESSEL.tslc set invalid=0](https://github.com/mavlink/mavlink/pull/2434) ([#2433 Document sentinel value for missing tslc (time since last communication) in ADSB_VEHICLE and AIS_VESSEL](https://github.com/mavlink/mavlink/issues/2433#top)) - ongoing updates to better match spec via mavlink. Pretty close.
 
 
-Alignment - FYI ongoing:
+Alignment 
+- [#2412 Mark message fields as instance/bitmasks, tweak CAN_FORWARD description](https://github.com/mavlink/mavlink/pull/2412#top) - How do we feel about bitmasks?
+- [#2420 common.xml: adjust description of MAV_CMD_DO_FLIGHTTERMINATION to loosen constraints](https://github.com/mavlink/mavlink/pull/2420/changes#top) - nothing to do, just FYI
 
-- [#2420 common.xml: adjust description of MAV_CMD_DO_FLIGHTTERMINATION to loosen constraints](https://github.com/mavlink/mavlink/pull/2420/changes#top)
-- [#2412 Mark message fields as instance/bitmasks, tweak CAN_FORWARD description](https://github.com/mavlink/mavlink/pull/2412#top)
 
 Alignment - FYI merged:
 - [#2428 common: document force-save values to PREFLIGHT_CALIBRATION](https://github.com/mavlink/mavlink/pull/2428#top)
