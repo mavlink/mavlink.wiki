@@ -5,7 +5,14 @@ General:
 
 ## Agenda
 
-- [#2444 Promote MAV_CMD_NAV_ARC_WAYPOINT (36) out of development](https://github.com/mavlink/mavlink/pull/2444#top) - looks OK, but what do we think about comments.
+- [#2420 common.xml: adjust description of MAV_CMD_DO_FLIGHTTERMINATION to loosen constraints](https://github.com/mavlink/mavlink/pull/2420/changes#top)
+  - I think ArduPilot put itself out of compliance.
+  - Flight termination means to me "End flight immediately and permanently but with failsafe actions", as opposed to kill switch "Disable FC and crash", and this definition new definition which means "end flight but you can change your mind".
+  - I'd prefer not to modify this, but we do need to agree how important this ideology is vs alignment.
+  - ... because otherwise its a lot of work to get agreement for somethign I don't particularly agree with.
+
+FYI
+- [#2444 Promote MAV_CMD_NAV_ARC_WAYPOINT (36) out of development](https://github.com/mavlink/mavlink/pull/2444#top) - merged without addressing comments
 
 
 PREVIOUS WEEK STUFF BELOW - not yet sorted
@@ -40,8 +47,7 @@ FYI only updates:
 
 
 Alignment 
-- [#2412 Mark message fields as instance/bitmasks, tweak CAN_FORWARD description](https://github.com/mavlink/mavlink/pull/2412#top) - How do we feel about bitmasks?
-- [#2420 common.xml: adjust description of MAV_CMD_DO_FLIGHTTERMINATION to loosen constraints](https://github.com/mavlink/mavlink/pull/2420/changes#top) - nothing to do, just FYI
+- [#2412 Mark message fields as instance/bitmasks, tweak CAN_FORWARD description](https://github.com/mavlink/mavlink/pull/2412#top) - How do we feel about bitmasks?- nothing to do, just FYI
 
 
 Alignment - FYI merged:
