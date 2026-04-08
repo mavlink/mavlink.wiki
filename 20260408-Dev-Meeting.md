@@ -10,9 +10,10 @@ General:
   - We'd prefer the current words, but we want alignment more.
   - AO HamishW to see if compromise weasel words can be found and suggest them. DONE in https://github.com/mavlink/mavlink/pull/2420/changes#r3054745343
 
-- [#453 common.xml: specify that TUNE_FORMAT.tune is specifically MML](https://github.com/ArduPilot/mavlink/pull/453#top) - see  https://github.com/ArduPilot/mavlink/pull/453#issuecomment-3716614202 and https://github.com/PX4/PX4-Autopilot/pull/26224
-  - AO Align PX4 either way https://github.com/PX4/PX4-Autopilot/pull/26224 - to merge.
-  - NEXT week discuss alignment of messages. Preference is to deprecate PLAY_TUNE.
+- [#453 common.xml: specify that TUNE_FORMAT.tune is specifically MML](https://github.com/ArduPilot/mavlink/pull/453#top) 
+  - see https://github.com/ArduPilot/mavlink/pull/453#issuecomment-3716614202 and https://github.com/PX4/PX4-Autopilot/pull/26224
+  - No we won't accept update to this. Mostly because we want ArduPilot to update to new messages.
+  - AO HamishW to make that clear. 
 - [#2313 GCS Operator control updates](https://github.com/mavlink/mavlink/pull/2313#top) 
   - David ready to give up. 
 - [#668 mavftp: Define how virtual drives work](https://github.com/mavlink/mavlink-devguide/pull/668#top) - FYI merged but no implementations 
