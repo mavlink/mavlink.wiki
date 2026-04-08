@@ -6,11 +6,9 @@ General:
 ## Agenda
 
 - [#2420 common.xml: adjust description of MAV_CMD_DO_FLIGHTTERMINATION to loosen constraints](https://github.com/mavlink/mavlink/pull/2420/changes#top)
-  - I think ArduPilot put itself out of compliance.
-  - Flight termination means to me "End flight immediately and permanently but with failsafe actions", as opposed to kill switch "Disable FC and crash", and this definition new definition which means "end flight but you can change your mind".
-  - I'd prefer not to modify this, but we do need to agree how important this ideology is vs alignment.
-  - ... because otherwise its a lot of work to get agreement for somethign I don't particularly agree with.
-
+  - ArduPilot put itself out of compliance - termination prior to the change was always assumed to mean "End flight immediately and permanently but with failsafe actions", as opposed to kill switch "Disable FC and crash"
+  - We'd prefer the current words, but we want alignment more.
+  - AO HamishW to see if compromise weasel words can be found and suggest them. DONE in https://github.com/mavlink/mavlink/pull/2420/changes#r3054745343
 
 - [#453 common.xml: specify that TUNE_FORMAT.tune is specifically MML](https://github.com/ArduPilot/mavlink/pull/453#top) - see  https://github.com/ArduPilot/mavlink/pull/453#issuecomment-3716614202 and https://github.com/PX4/PX4-Autopilot/pull/26224
   - AO Align PX4 either way https://github.com/PX4/PX4-Autopilot/pull/26224 - to merge.
