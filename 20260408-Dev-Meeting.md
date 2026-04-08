@@ -11,26 +11,6 @@ General:
   - I'd prefer not to modify this, but we do need to agree how important this ideology is vs alignment.
   - ... because otherwise its a lot of work to get agreement for somethign I don't particularly agree with.
 
-FYI
-- [#2444 Promote MAV_CMD_NAV_ARC_WAYPOINT (36) out of development](https://github.com/mavlink/mavlink/pull/2444#top) - merged without addressing comments
-
-
-PREVIOUS WEEK STUFF BELOW - not yet sorted
-
-- [#2426 [development.xml]: add RANGING_BEACON message (ID 513)](https://github.com/mavlink/mavlink/pull/2426#top) - progressing.
-  - Still leaks implementation data. If you need to log that send out of channel
-    - rssi - make general form suggested by Peter or replace with flags.
-    - remove carrier frequency
-    - Update the id of beacon to uint16
-
-- [#2439 development: Add estimator sensor fusion control command, enum, and status message](https://github.com/mavlink/mavlink/pull/2439#top)
-  - Marco will add the estimator instance. Peter to confirm which version of sensor instance mechanism is acceptable.
-
-Attendees: HamishW, MarcoH
-
-----
-
-Did not cover:
 
 - [#453 common.xml: specify that TUNE_FORMAT.tune is specifically MML](https://github.com/ArduPilot/mavlink/pull/453#top) - see  https://github.com/ArduPilot/mavlink/pull/453#issuecomment-3716614202 and https://github.com/PX4/PX4-Autopilot/pull/26224
   - AO Align PX4 either way https://github.com/PX4/PX4-Autopilot/pull/26224 - to merge.
@@ -50,12 +30,19 @@ Alignment
 - [#2412 Mark message fields as instance/bitmasks, tweak CAN_FORWARD description](https://github.com/mavlink/mavlink/pull/2412#top) - How do we feel about bitmasks?- nothing to do, just FYI
 
 
-Alignment - FYI merged:
-- [#2428 common: document force-save values to PREFLIGHT_CALIBRATION](https://github.com/mavlink/mavlink/pull/2428#top)
-- [#2429 common: document NAV_TAKEOFF param3 autopilot-nav requirement](https://github.com/mavlink/mavlink/pull/2429/changes#top)
+FYI
+- [#2444 Promote MAV_CMD_NAV_ARC_WAYPOINT (36) out of development](https://github.com/mavlink/mavlink/pull/2444#top) - merged without addressing comments
+- [#2426 [development.xml]: add RANGING_BEACON message (ID 513)](https://github.com/mavlink/mavlink/pull/2426#top) - accepted some shortcomings.
+- [#2439 development: Add estimator sensor fusion control command, enum, and status message](https://github.com/mavlink/mavlink/pull/2439#top) - high level
+
+PREVIOUS WEEK STUFF BELOW - not yet sorted
+
 
 
 Attendees: ? HamishW, Julian O, JamesP
+
+
+
 
 
 <!-- 
