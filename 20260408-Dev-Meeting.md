@@ -16,17 +16,21 @@ General:
   - AO HamishW to make that clear. 
 - [#2313 GCS Operator control updates](https://github.com/mavlink/mavlink/pull/2313#top) 
   - David ready to give up. 
-- [#668 mavftp: Define how virtual drives work](https://github.com/mavlink/mavlink-devguide/pull/668#top) - FYI merged but no implementations 
+  - James added note to get this in. 
+  - AO Hamish to re-review, confirm wiith DavidS, merge.
+- [#668 mavftp: Define how virtual drives work](https://github.com/mavlink/mavlink-devguide/pull/668#top) 
+  - FYI merged but no implementations 
+  - Julian added to list.
 
-
-- Deprecate MAV_COMPONENT - to stop stuff like [#2431 minimal: Add multiple gcs component ids](https://github.com/mavlink/mavlink/pull/2431#top)
-
-FYI only updates:
-- [#2434 common(update) ADSB_VEHICLE/AIS_VESSEL.tslc set invalid=0](https://github.com/mavlink/mavlink/pull/2434) ([#2433 Document sentinel value for missing tslc (time since last communication) in ADSB_VEHICLE and AIS_VESSEL](https://github.com/mavlink/mavlink/issues/2433#top)) - ongoing updates to better match spec via mavlink. Pretty close.
-
+- Deprecate MAV_COMPONENT
+  - to stop stuff like [#2431 minimal: Add multiple gcs component ids](https://github.com/mavlink/mavlink/pull/2431#top)
+  - Agreed it is a pain, but a lot of entrenched technical debt here.
+  - Doing nothing for now, but will resist additions.
 
 Alignment 
-- [#2412 Mark message fields as instance/bitmasks, tweak CAN_FORWARD description](https://github.com/mavlink/mavlink/pull/2412#top) - How do we feel about bitmasks?- nothing to do, just FYI
+- [#2412 Mark message fields as instance/bitmasks, tweak CAN_FORWARD description](https://github.com/mavlink/mavlink/pull/2412#top)
+  - How do we feel about bitmasks?
+  - Accepting this.
 
 
 FYI
@@ -34,11 +38,11 @@ FYI
 - [#2426 [development.xml]: add RANGING_BEACON message (ID 513)](https://github.com/mavlink/mavlink/pull/2426#top) - accepted some shortcomings.
 - [#2439 development: Add estimator sensor fusion control command, enum, and status message](https://github.com/mavlink/mavlink/pull/2439#top) - high level
 
-PREVIOUS WEEK STUFF BELOW - not yet sorted
+FYI only updates:
+- [#2434 common(update) ADSB_VEHICLE/AIS_VESSEL.tslc set invalid=0](https://github.com/mavlink/mavlink/pull/2434) ([#2433 Document sentinel value for missing tslc (time since last communication) in ADSB_VEHICLE and AIS_VESSEL](https://github.com/mavlink/mavlink/issues/2433#top)) - ongoing updates to better match spec via mavlink. Pretty close.
 
 
-
-Attendees: ? HamishW, Julian O, JamesP
+Attendees: HamishW, Julian O, JamesP
 
 
 
