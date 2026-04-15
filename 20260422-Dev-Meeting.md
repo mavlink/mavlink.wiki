@@ -10,7 +10,7 @@ General:
 
 ? Attendees: HamishW, Julian O, JamesP
 
-<-- Previous week not yet reviewed
+<!-- Previous week might need to be included
 
 - [#2420 common.xml: adjust description of MAV_CMD_DO_FLIGHTTERMINATION to loosen constraints](https://github.com/mavlink/mavlink/pull/2420/changes#top)
   - ArduPilot put itself out of compliance - termination prior to the change was always assumed to mean "End flight immediately and permanently but with failsafe actions", as opposed to kill switch "Disable FC and crash"
@@ -49,9 +49,6 @@ FYI only updates:
 - [#2434 common(update) ADSB_VEHICLE/AIS_VESSEL.tslc set invalid=0](https://github.com/mavlink/mavlink/pull/2434) ([#2433 Document sentinel value for missing tslc (time since last communication) in ADSB_VEHICLE and AIS_VESSEL](https://github.com/mavlink/mavlink/issues/2433#top)) - ongoing updates to better match spec via mavlink. Pretty close.
 
 -->
-
-
-
 
 
 
