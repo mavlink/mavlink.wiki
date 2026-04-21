@@ -10,7 +10,7 @@ General:
 
 Attendees: ?HamishW, Julian O, JamesP
 
-<!-- stuff from last week, possibly to carry over -->
+<!-- stuff from last week, possibly to carry over 
 
 - [#2461 development.xml: GPS:Add granular noise and jamming fields](https://github.com/mavlink/mavlink/pull/2461/changes#top)
   - Closed, but does point out flaws in current approach
@@ -41,9 +41,7 @@ Attendees: ?HamishW, Julian O, JamesP
   - FYI new contributor doing good work, but which consumes review time.
   - Contribution is important. A): Support as much as you can.
 
-
-
-
+-->
 <!-- 
 Items not discussed: 
 
