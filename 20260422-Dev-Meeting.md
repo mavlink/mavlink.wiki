@@ -21,6 +21,12 @@ General:
   - Julian - move it into PYmavlink
   - Suggest: https://github.com/mavlink/mavlink/pull/2455#issuecomment-4292347559
 
+- [#32860 AP_Filesystem: add @MAV_LOG virtual path for FTP log download](https://github.com/ArduPilot/ardupilot/pull/32860#top) - and related PX4 and QGC changes
+  - Julian added support for virutal path FTP log. Discovered that ArduPilot does not use date-named files, and that dates are not provided by MAVFTP, making a compatible implementation with current log interface challenging.
+  - Agreed that there is general benefit in adding support to MAVFTP for getting the date/timestamp in lists, and the safest way to do this is with a new opcode.
+  - Julian to look into
+
+
 Attendees: HamishW, Julian O, JamesP
 
 
