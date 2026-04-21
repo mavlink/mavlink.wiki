@@ -6,10 +6,13 @@ General:
 ## Agenda
 
 - [#2461 development.xml: GPS:Add granular noise and jamming fields](https://github.com/mavlink/mavlink/pull/2461/changes#top)
+  - Closed, but does point out flaws in current approach
+  - JamesP - suggest Jake/ARK and Sam/Auterion collaborate.
+  - Done https://github.com/mavlink/mavlink/pull/2461#issuecomment-4292281901
 - [#2420 common.xml: adjust description of MAV_CMD_DO_FLIGHTTERMINATION to loosen constraints](https://github.com/mavlink/mavlink/pull/2420/changes#top)
-  - ArduPilot put itself out of compliance - termination prior to the change was always assumed to mean "End flight immediately and permanently but with failsafe actions", as opposed to kill switch "Disable FC and crash"
-  - We'd prefer the current words, but we want alignment more.
-  - AO HamishW to see if compromise weasel words can be found and suggest them. DONE in https://github.com/mavlink/mavlink/pull/2420/changes#r3054745343
+  - Not a fan of current suggestions.
+  - JamesP to discuss options with Peter/Tridge out of this in coming weeks.
+
 - [#2313 GCS Operator control updates](https://github.com/mavlink/mavlink/pull/2313#top) - FYI
 
 
