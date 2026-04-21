@@ -10,7 +10,8 @@ General:
   - JamesP - suggest Jake/ARK and Sam/Auterion collaborate.
   - Done https://github.com/mavlink/mavlink/pull/2461#issuecomment-4292281901
 - [#2420 common.xml: adjust description of MAV_CMD_DO_FLIGHTTERMINATION to loosen constraints](https://github.com/mavlink/mavlink/pull/2420/changes#top)
-  - Not a fan of current suggestions.
+  - Not a fan of new alias commands
+  - Added a few notes https://github.com/mavlink/mavlink/pull/2420#discussion_r3120673495
   - JamesP to discuss options with Peter/Tridge out of this in coming weeks.
 
 - [#2313 GCS Operator control updates](https://github.com/mavlink/mavlink/pull/2313#top) - FYI
