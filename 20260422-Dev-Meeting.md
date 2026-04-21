@@ -14,6 +14,10 @@ General:
   - Added a few notes https://github.com/mavlink/mavlink/pull/2420#discussion_r3120673495
   - JamesP to discuss options with Peter/Tridge out of this in coming weeks.
 
+- [#2458 common.xml: add COMMAND_ACK.command_opaque_id](https://github.com/mavlink/mavlink/pull/2458#top)#2458[common.xml: add COMMAND_ACK.command_opaque_id](https://github.com/mavlink/mavlink/pull/2458#top)
+  - How do we unblock this?
+  - Suggestion: https://github.com/mavlink/mavlink/pull/2458#issuecomment-4292535519
+
 - [#2313 GCS Operator control updates](https://github.com/mavlink/mavlink/pull/2313#top) 
   - FYI David and Peter are now in discussion on this. Better late that never.
 
@@ -29,6 +33,8 @@ General:
 - [#694 docs: clarify SET_MESSAGE_INTERVAL stream rate config per serial port](https://github.com/mavlink/mavlink-devguide/pull/694#top)
   - FYI new contributor doing good work, but which consumes review time.
   - Contribution is important. A): Support as much as you can.
+
+---
 
 Attendees: HamishW, Julian O, JamesP
 
