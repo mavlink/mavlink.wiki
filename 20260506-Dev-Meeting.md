@@ -1,0 +1,57 @@
+General:
+
+* Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
+* Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
+
+## Agenda
+
+
+---
+
+Attendees: ?HamishW, Julian O, JamesP
+
+<!-- stuff from last week, possibly to carry over -->
+
+- [#2461 development.xml: GPS:Add granular noise and jamming fields](https://github.com/mavlink/mavlink/pull/2461/changes#top)
+  - Closed, but does point out flaws in current approach
+  - JamesP - suggest Jake/ARK and Sam/Auterion collaborate.
+  - Done https://github.com/mavlink/mavlink/pull/2461#issuecomment-4292281901
+- [#2420 common.xml: adjust description of MAV_CMD_DO_FLIGHTTERMINATION to loosen constraints](https://github.com/mavlink/mavlink/pull/2420/changes#top)
+  - Not a fan of new alias commands
+  - Added a few notes https://github.com/mavlink/mavlink/pull/2420#discussion_r3120673495
+  - JamesP to discuss options with Peter/Tridge out of this in coming weeks.
+
+- [#2458 common.xml: add COMMAND_ACK.command_opaque_id](https://github.com/mavlink/mavlink/pull/2458#top)#2458[common.xml: add COMMAND_ACK.command_opaque_id](https://github.com/mavlink/mavlink/pull/2458#top)
+  - How do we unblock this?
+  - Suggestion: https://github.com/mavlink/mavlink/pull/2458#issuecomment-4292535519
+
+- [#2313 GCS Operator control updates](https://github.com/mavlink/mavlink/pull/2313#top) 
+  - FYI David and Peter are now in discussion on this. Better late that never.
+
+- [#2455 Add multi-vehicle sysid disambiguation example](https://github.com/mavlink/mavlink/pull/2455#top)
+  - Julian - move it into PYmavlink
+  - Suggest: https://github.com/mavlink/mavlink/pull/2455#issuecomment-4292347559
+
+- [#32860 AP_Filesystem: add @MAV_LOG virtual path for FTP log download](https://github.com/ArduPilot/ardupilot/pull/32860#top) - and related PX4 and QGC changes
+  - Julian added support for virutal path FTP log. Discovered that ArduPilot does not use date-named files, and that dates are not provided by MAVFTP, making a compatible implementation with current log interface challenging.
+  - Agreed that there is general benefit in adding support to MAVFTP for getting the date/timestamp in lists, and the safest way to do this is with a new opcode.
+  - Julian to look into
+
+- [#694 docs: clarify SET_MESSAGE_INTERVAL stream rate config per serial port](https://github.com/mavlink/mavlink-devguide/pull/694#top)
+  - FYI new contributor doing good work, but which consumes review time.
+  - Contribution is important. A): Support as much as you can.
+
+
+
+
+<!-- 
+Items not discussed: 
+
+- [#2399 [Discussion] MAV_STANDARD_MODE_SAFE_RECOVERY - allow return mode](https://github.com/mavlink/mavlink/pull/2399#top)
+  - FWIW great points in that. See https://github.com/mavlink/mavlink/pull/2399#issuecomment-3678721048
+  - HamishW - need to understand why existing standard modes hard to create generic UI for before can progress.
+
+-->
+
+
+
