@@ -14,10 +14,14 @@ General:
   - Added a few notes https://github.com/mavlink/mavlink/pull/2420#discussion_r3120673495
   - JamesP to discuss options with Peter/Tridge out of this in coming weeks.
 
-- [#2313 GCS Operator control updates](https://github.com/mavlink/mavlink/pull/2313#top) - FYI
+- [#2313 GCS Operator control updates](https://github.com/mavlink/mavlink/pull/2313#top) 
+  - FYI David and Peter are now in discussion on this. Better late that never.
 
+- [#2455 Add multi-vehicle sysid disambiguation example](https://github.com/mavlink/mavlink/pull/2455#top)
+  - Julian - move it into PYmavlink
+  - Suggest: https://github.com/mavlink/mavlink/pull/2455#issuecomment-4292347559
 
-? Attendees: HamishW, Julian O, JamesP
+Attendees: HamishW, Julian O, JamesP
 
 
 <!-- 
