@@ -26,6 +26,9 @@ General:
   - Agreed that there is general benefit in adding support to MAVFTP for getting the date/timestamp in lists, and the safest way to do this is with a new opcode.
   - Julian to look into
 
+- [#694 docs: clarify SET_MESSAGE_INTERVAL stream rate config per serial port](https://github.com/mavlink/mavlink-devguide/pull/694#top)
+  - FYI new contributor doing good work, but which consumes review time.
+  - Contribution is important. A): Support as much as you can.
 
 Attendees: HamishW, Julian O, JamesP
 
