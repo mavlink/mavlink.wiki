@@ -5,6 +5,7 @@ General:
 
 ## Agenda
 
+- [#2470 Common: mav-cmd-nav-land alt clarification for multicopters](https://github.com/mavlink/mavlink/pull/2470#top)
 
 ---
 
