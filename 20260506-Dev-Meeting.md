@@ -9,6 +9,7 @@ General:
 - [#2477 update(common): Extend CELLULAR_STATUS](https://github.com/mavlink/mavlink/pull/2477#top)
 - [#2476 development: extend ACTUATOR_TEST_GROUP with thrust actuators](https://github.com/mavlink/mavlink/pull/2476#top)
 - [#2470 Common: mav-cmd-nav-land alt clarification for multicopters](https://github.com/mavlink/mavlink/pull/2470#top)
+- [#2471 fix(development): BATTERY_STATUS_V2 proposed changes](https://github.com/mavlink/mavlink/pull/2471#top)
 
 ---
 
