@@ -5,6 +5,7 @@ General:
 
 ## Agenda
 
+- [#2475 common: add GLOBAL_POSITION_SRC_LEO to GLOBAL_POSITION_SRC enum](https://github.com/mavlink/mavlink/pull/2475#top)
 - [#2470 Common: mav-cmd-nav-land alt clarification for multicopters](https://github.com/mavlink/mavlink/pull/2470#top)
 
 ---
