@@ -6,14 +6,20 @@ General:
 ## Agenda
 
 - [#2475 common: add GLOBAL_POSITION_SRC_LEO to GLOBAL_POSITION_SRC enum](https://github.com/mavlink/mavlink/pull/2475#top)
+  - Makes sense. Merging.
 - [#2477 update(common): Extend CELLULAR_STATUS](https://github.com/mavlink/mavlink/pull/2477#top)
+  - Depends on whether this is used for more than logging. 
 - [#2476 development: extend ACTUATOR_TEST_GROUP with thrust actuators](https://github.com/mavlink/mavlink/pull/2476#top)
+  - Makes sense but let's get buy in/review.
 - [#2470 Common: mav-cmd-nav-land alt clarification for multicopters](https://github.com/mavlink/mavlink/pull/2470#top)
+  - No, because the landing point is useful.
 - [#2471 fix(development): BATTERY_STATUS_V2 proposed changes](https://github.com/mavlink/mavlink/pull/2471#top)
+  - SoC makes sense but need ArduPilot review
+  - Need more broad consideration of system level battery - new message?
 
 ---
 
-Attendees: ?HamishW, Julian O, JamesP
+Attendees: HamishW, Julian O, MatthiasG. Apologies JamesP
 
 <!-- stuff from last week, possibly to carry over 
 
