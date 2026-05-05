@@ -6,6 +6,8 @@ General:
 ## Agenda
 
 - [#2475 common: add GLOBAL_POSITION_SRC_LEO to GLOBAL_POSITION_SRC enum](https://github.com/mavlink/mavlink/pull/2475#top)
+- [#2477 update(common): Extend CELLULAR_STATUS](https://github.com/mavlink/mavlink/pull/2477#top)
+- [#2476 development: extend ACTUATOR_TEST_GROUP with thrust actuators](https://github.com/mavlink/mavlink/pull/2476#top)
 - [#2470 Common: mav-cmd-nav-land alt clarification for multicopters](https://github.com/mavlink/mavlink/pull/2470#top)
 
 ---
