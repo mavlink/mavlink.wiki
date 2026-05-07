@@ -5,8 +5,8 @@ General:
 
 ## Agenda
 
-- [#2420 common.xml: adjust description of MAV_CMD_DO_FLIGHTTERMINATION to loosen constraints](https://github.com/mavlink/mavlink/pull/2420/changes#top)
-  - New proposed wording
+- [#2420 common.xml: adjust description of MAV_CMD_DO_FLIGHTTERMINATION to loosen constraints](https://github.com/mavlink/mavlink/pull/2420/changes#top) and [#2479 common.xml: allow for FLIGHTTERMINATION to be reversible](https://github.com/mavlink/mavlink/pull/2479#top)
+  - New proposed wording OR new flag
 
 
 Attendees: ? HamishW, Julian O, MatthiasG. Apologies JamesP
