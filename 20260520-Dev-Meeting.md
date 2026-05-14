@@ -8,6 +8,7 @@ General:
 - [#2420 common.xml: adjust description of MAV_CMD_DO_FLIGHTTERMINATION to loosen constraints](https://github.com/mavlink/mavlink/pull/2420/changes#top) and [#2479 common.xml: allow for FLIGHTTERMINATION to be reversible](https://github.com/mavlink/mavlink/pull/2479#top)
   - New proposed wording OR new flag
 - [#2480 bug(common): MAV_CMD_DO_SET_ACTUATOR can't be used in missions or cmd_int reliably](https://github.com/mavlink/mavlink/issues/2480#top)
+- [#2487 development: add MAV_CMD_DO_CHANGE_COURSE command](https://github.com/mavlink/mavlink/pull/2487#top)
 
 
 
