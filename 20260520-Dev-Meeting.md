@@ -6,9 +6,9 @@ General:
 ## Agenda
 
 - [#2492 common.xml: remove reference to specific-leave-angle from LOITER_TURNS commands](https://github.com/mavlink/mavlink/pull/2492#top)
+  - JamesP: Yes, but first do due diligence on poster: DoNE https://github.com/mavlink/mavlink/pull/2492#discussion_r3270108826
 - [#2477 update(common): Extend CELLULAR_STATUS](https://github.com/mavlink/mavlink/pull/2477/changes#top) 
-  - new message, break message, extensions?
-  - Fields OK.
+  - new message is OK. Polite ping to Peter - DONE https://github.com/mavlink/mavlink/pull/2477#issuecomment-4492774511
 - [#2493 feat(common): move MAV_CMD_GUIDED_CHANGE_HEADING to common](https://github.com/mavlink/mavlink/pull/2493#top)
 - [#2420 common.xml: adjust description of MAV_CMD_DO_FLIGHTTERMINATION to loosen constraints](https://github.com/mavlink/mavlink/pull/2420/changes#top) and [#2479 common.xml: allow for FLIGHTTERMINATION to be reversible](https://github.com/mavlink/mavlink/pull/2479#top)
   - New proposed wording OR new flag
@@ -17,7 +17,7 @@ General:
 - [#2489 feat(common): Add WHEP to VIDEO_STREAM_TYPE enum](https://github.com/mavlink/mavlink/pull/2489#top)#2489[feat(common): Add WHEP to VIDEO_STREAM_TYPE enum](https://github.com/mavlink/mavlink/pull/2489#top)
 - [#2485 update(common): extend EFI_STATUS](https://github.com/mavlink/mavlink/pull/2485#top) - OK? Thoughts?
 
-Attendees: ? HamishW, Julian O, MatthiasG. Apologies JamesP
+Attendees: HamishW, Julian O, MatthiasG, JamesP
 
 <!--
 - [#2475 common: add GLOBAL_POSITION_SRC_LEO to GLOBAL_POSITION_SRC enum](https://github.com/mavlink/mavlink/pull/2475#top)
