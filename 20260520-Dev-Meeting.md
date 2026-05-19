@@ -5,6 +5,7 @@ General:
 
 ## Agenda
 
+- [#2492 common.xml: remove reference to specific-leave-angle from LOITER_TURNS commands](https://github.com/mavlink/mavlink/pull/2492#top)
 - [#2477 update(common): Extend CELLULAR_STATUS](https://github.com/mavlink/mavlink/pull/2477/changes#top) 
   - new message, break message, extensions?
   - Fields OK.
