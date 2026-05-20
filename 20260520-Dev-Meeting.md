@@ -22,8 +22,6 @@ General:
 
 Did not discuss:
 
-- [#2476 development: extend ACTUATOR_TEST_GROUP with thrust actuators](https://github.com/mavlink/mavlink/pull/2476#top)
-  - Makes sense but let's get buy in/review.
 - [#2470 Common: mav-cmd-nav-land alt clarification for multicopters](https://github.com/mavlink/mavlink/pull/2470#top)
   - No, because the landing point is useful.
 - [#2471 fix(development): BATTERY_STATUS_V2 proposed changes](https://github.com/mavlink/mavlink/pull/2471#top)
