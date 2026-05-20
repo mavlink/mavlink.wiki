@@ -13,6 +13,7 @@ General:
   - Looks good - confirm Peter OK too https://github.com/mavlink/mavlink/pull/2493/changes#r3270296076
 - [#2420 common.xml: adjust description of MAV_CMD_DO_FLIGHTTERMINATION to loosen constraints](https://github.com/mavlink/mavlink/pull/2420/changes#top) and [#2479 common.xml: allow for FLIGHTTERMINATION to be reversible](https://github.com/mavlink/mavlink/pull/2479#top)
   - New proposed wording OR new flag
+  - Agreed we prefer #2420. JamesP to adjust wording.
 - FYI [#2480 bug(common): MAV_CMD_DO_SET_ACTUATOR can't be used in missions or cmd_int reliably](https://github.com/mavlink/mavlink/issues/2480#top)
   - Agreed makes sense
 - [#2489 feat(common): Add WHEP to VIDEO_STREAM_TYPE enum](https://github.com/mavlink/mavlink/pull/2489#top)#2489[feat(common): Add WHEP to VIDEO_STREAM_TYPE enum](https://github.com/mavlink/mavlink/pull/2489#top)
