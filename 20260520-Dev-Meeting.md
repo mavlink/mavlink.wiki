@@ -17,15 +17,11 @@ General:
   - Agreed makes sense
 - [#2489 feat(common): Add WHEP to VIDEO_STREAM_TYPE enum](https://github.com/mavlink/mavlink/pull/2489#top)#2489[feat(common): Add WHEP to VIDEO_STREAM_TYPE enum](https://github.com/mavlink/mavlink/pull/2489#top)
   - Makes sense - approve/merge
-- [#2485 update(common): extend EFI_STATUS](https://github.com/mavlink/mavlink/pull/2485#top) - OK? Thoughts?
+- [#2485 update(common): extend EFI_STATUS](https://github.com/mavlink/mavlink/pull/2485#top)
+ - JamesP - perhaps mixing performance and status. Could have separate message.
 
-Attendees: HamishW, Julian O, MatthiasG, JamesP
+Did not discuss:
 
-<!--
-- [#2475 common: add GLOBAL_POSITION_SRC_LEO to GLOBAL_POSITION_SRC enum](https://github.com/mavlink/mavlink/pull/2475#top)
-  - Makes sense. Merging.
-- [#2477 update(common): Extend CELLULAR_STATUS](https://github.com/mavlink/mavlink/pull/2477#top)
-  - Depends on whether this is used for more than logging. 
 - [#2476 development: extend ACTUATOR_TEST_GROUP with thrust actuators](https://github.com/mavlink/mavlink/pull/2476#top)
   - Makes sense but let's get buy in/review.
 - [#2470 Common: mav-cmd-nav-land alt clarification for multicopters](https://github.com/mavlink/mavlink/pull/2470#top)
@@ -34,7 +30,8 @@ Attendees: HamishW, Julian O, MatthiasG, JamesP
   - SoC makes sense but need ArduPilot review
   - Need more broad consideration of system level battery - new message?
 
--->
+
+Attendees: HamishW, Julian O, MatthiasG, JamesP
 
 
 
