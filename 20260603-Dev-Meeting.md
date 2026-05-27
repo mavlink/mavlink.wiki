@@ -7,6 +7,9 @@ General:
 
 - [#2491 ftp: add ListDirectoryWithTime with change time](https://github.com/mavlink/mavlink/pull/2491#top)
 - [#2478 common: add MAG_CAL_BAD_OFFSETS/BAD_DIAG_SCALING/BAD_FITNESS to MAG_CAL_STATUS](https://github.com/mavlink/mavlink/pull/2478#top)
+- [#2499 Proposal: extend OpenDroneID classification framework for China GB 46750](https://github.com/mavlink/mavlink/issues/2499#top)
+  - Initial work done. Right people to include
+
 
 Attendees: ?HamishW, Julian O, MatthiasG, JamesP
 
