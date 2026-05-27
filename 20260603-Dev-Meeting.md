@@ -12,6 +12,8 @@ General:
   - Initial work done. Right people to include
 - [#2493 feat(common): move MAV_CMD_GUIDED_CHANGE_HEADING to common](https://github.com/mavlink/mavlink/pull/2493#issuecomment-4541673397) - Buzz comment on the other two messages - FYI
 
+- [#2497 feat(scripts): add MAV_CMD param validation and wire xml_consistency_check.py into CI](https://github.com/mavlink/mavlink/pull/2497#top) - FYI
+
 Attendees: ?HamishW, Julian O, MatthiasG, JamesP
 
 <!-- TBD from lst week
