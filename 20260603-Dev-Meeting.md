@@ -7,10 +7,10 @@ General:
 
 - [#2490 Allow identifying Illuminators with IDs](https://github.com/mavlink/mavlink/pull/2490/changes#top)
   - Format matches current ways of working. Need concrete proposal alternative.
-  - DONE https://github.com/mavlink/mavlink/pull/2490#issuecomment-4607909548
-
-- [#2491 ftp: add ListDirectoryWithTime with change time](https://github.com/mavlink/mavlink/pull/2491#top)
+  - DONE Respond https://github.com/mavlink/mavlink/pull/2490#issuecomment-4607909548
+- [#2491 ftp: add ListDirectoryWithTime with change time](https://github.com/mavlink/mavlink/pull/2491#top) - FYI update
 - [#2478 common: add MAG_CAL_BAD_OFFSETS/BAD_DIAG_SCALING/BAD_FITNESS to MAG_CAL_STATUS](https://github.com/mavlink/mavlink/pull/2478#top)
+  - Looks great - merge.
 - [#2499 Proposal: extend OpenDroneID classification framework for China GB 46750](https://github.com/mavlink/mavlink/issues/2499#top)
   - Initial work done. Right people to include
 - [#2493 feat(common): move MAV_CMD_GUIDED_CHANGE_HEADING to common](https://github.com/mavlink/mavlink/pull/2493#issuecomment-4541673397) - Buzz comment on the other two messages - FYI
