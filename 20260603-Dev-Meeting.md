@@ -16,6 +16,9 @@ General:
 
 - Terrain data query https://discord.com/channels/1022170275984457759/1022185868317966458
 - [#2504 Add TRACKING_MESSAGE (id 11045) — companion-computer visual tracking error](https://github.com/mavlink/mavlink/pull/2504#top)
+- [#2511 Clarify meaning of time_usec in many messages.](https://github.com/mavlink/mavlink/issues/2511#top)
+
+
 
 Attendees: ?HamishW, Julian O, MatthiasG, JamesP
 
