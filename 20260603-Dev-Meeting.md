@@ -5,22 +5,26 @@ General:
 
 ## Agenda
 
-- [#2490 Allow identifying Illuminators with IDs](https://github.com/mavlink/mavlink/pull/2490/changes#top) - OK?
+- [#2490 Allow identifying Illuminators with IDs](https://github.com/mavlink/mavlink/pull/2490/changes#top)
+  - Format matches current ways of working. Need concrete proposal alternative.
+  - DONE https://github.com/mavlink/mavlink/pull/2490#issuecomment-4607909548
+
 - [#2491 ftp: add ListDirectoryWithTime with change time](https://github.com/mavlink/mavlink/pull/2491#top)
 - [#2478 common: add MAG_CAL_BAD_OFFSETS/BAD_DIAG_SCALING/BAD_FITNESS to MAG_CAL_STATUS](https://github.com/mavlink/mavlink/pull/2478#top)
 - [#2499 Proposal: extend OpenDroneID classification framework for China GB 46750](https://github.com/mavlink/mavlink/issues/2499#top)
   - Initial work done. Right people to include
 - [#2493 feat(common): move MAV_CMD_GUIDED_CHANGE_HEADING to common](https://github.com/mavlink/mavlink/pull/2493#issuecomment-4541673397) - Buzz comment on the other two messages - FYI
 - [#2497 feat(scripts): add MAV_CMD param validation and wire xml_consistency_check.py into CI](https://github.com/mavlink/mavlink/pull/2497#top) - FYI
-
 - Terrain data query https://discord.com/channels/1022170275984457759/1022185868317966458
 - [#2504 Add TRACKING_MESSAGE (id 11045) — companion-computer visual tracking error](https://github.com/mavlink/mavlink/pull/2504#top)
 - [#2511 Clarify meaning of time_usec in many messages.](https://github.com/mavlink/mavlink/issues/2511#top)
-- [#2504 Add TRACKING_MESSAGE (id 11045) — companion-computer visual tracking error](https://github.com/mavlink/mavlink/pull/2504#top)
 - [#2508 URML (substrate-neutral robot intent language) — RFC requesting feedback on MAVLink protocol-substrate manifest mapping](https://github.com/mavlink/mavlink/issues/2508#top)
 
+- FTP URL format : [#2484Component Metadata Parameter "type" enum](https://github.com/mavlink/mavlink/issues/2484#top)
+  - Proposals https://github.com/mavlink/mavlink/issues/2484#issuecomment-4607329871
 
-Attendees: ?HamishW, Julian O, MatthiasG, JamesP
+
+Attendees: HamishW, Julian O, MatthiasG, JamesP
 
 <!-- TBD from lst week
 - [#2492 common.xml: remove reference to specific-leave-angle from LOITER_TURNS commands](https://github.com/mavlink/mavlink/pull/2492#top)
