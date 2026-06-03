@@ -27,7 +27,9 @@ General:
 - FTP URL format : [#2484Component Metadata Parameter "type" enum](https://github.com/mavlink/mavlink/issues/2484#top)
   - Proposals https://github.com/mavlink/mavlink/issues/2484#issuecomment-4607329871
 - [#2497 feat(scripts): add MAV_CMD param validation and wire xml_consistency_check.py into CI](https://github.com/mavlink/mavlink/pull/2497#top) - FYI
-- Terrain data query https://discord.com/channels/1022170275984457759/1022185868317966458 - did not look at
+
+Did not look at
+- Terrain data query https://discord.com/channels/1022170275984457759/1022185868317966458 
 
 Attendees: HamishW, Julian O, MatthiasG, JamesP
 
