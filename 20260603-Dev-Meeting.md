@@ -16,17 +16,18 @@ General:
   - Initial work done.
   - AO let it play out some more.
 - [#2493 feat(common): move MAV_CMD_GUIDED_CHANGE_HEADING to common](https://github.com/mavlink/mavlink/pull/2493#issuecomment-4541673397) - Buzz comment on the other two messages - FYI
-- [#2497 feat(scripts): add MAV_CMD param validation and wire xml_consistency_check.py into CI](https://github.com/mavlink/mavlink/pull/2497#top) - FYI
-- Terrain data query https://discord.com/channels/1022170275984457759/1022185868317966458
 - [#2504 Add TRACKING_MESSAGE (id 11045) — companion-computer visual tracking error](https://github.com/mavlink/mavlink/pull/2504#top)
+  - Jonas has responded. Author has not.
+  - Add note that will close if there is no further discussion/response. DONE.
 - [#2511 Clarify meaning of time_usec in many messages.](https://github.com/mavlink/mavlink/issues/2511#top)
+  - Propose fix https://github.com/mavlink/mavlink/issues/2511
 - [#2508 URML (substrate-neutral robot intent language) — RFC requesting feedback on MAVLink protocol-substrate manifest mapping](https://github.com/mavlink/mavlink/issues/2508#top)
   - Hard to understand
   - AO HamishW add response with what we know. DONE
-
 - FTP URL format : [#2484Component Metadata Parameter "type" enum](https://github.com/mavlink/mavlink/issues/2484#top)
   - Proposals https://github.com/mavlink/mavlink/issues/2484#issuecomment-4607329871
-
+- [#2497 feat(scripts): add MAV_CMD param validation and wire xml_consistency_check.py into CI](https://github.com/mavlink/mavlink/pull/2497#top) - FYI
+- Terrain data query https://discord.com/channels/1022170275984457759/1022185868317966458 - did not look at
 
 Attendees: HamishW, Julian O, MatthiasG, JamesP
 
