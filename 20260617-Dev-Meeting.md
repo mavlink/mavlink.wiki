@@ -8,13 +8,12 @@ General:
 - [#509 MOve MAV_CMD_GUIDED_CHANGE_{SPEED/ALTITUDE} to common.xml](https://github.com/ArduPilot/mavlink/pull/509#top)
 - [#2506Some dialect XML files are unmaintained and should be clearly marked](https://github.com/mavlink/mavlink/issues/2506#top)
 - [Rally plan - VTOL FW approach loiter points](https://github.com/mavlink/mavlink-devguide/pull/712#top)#712
-
+- [#2490 Allow identifying Illuminators with IDs](https://github.com/mavlink/mavlink/pull/2490/changes#top)
+  - [Try to hedge our bets?](https://github.com/mavlink/mavlink/pull/2490#issuecomment-4619457473)
 
 LAST MEETING- UNSORTED - Filter before next meeting
 
-- [#2490 Allow identifying Illuminators with IDs](https://github.com/mavlink/mavlink/pull/2490/changes#top)
-  - Format matches current ways of working. Need concrete proposal alternative.
-  - DONE Respond https://github.com/mavlink/mavlink/pull/2490#issuecomment-4607909548
+
 - [#2491 ftp: add ListDirectoryWithTime with change time](https://github.com/mavlink/mavlink/pull/2491#top) - FYI update
 - [#2478 common: add MAG_CAL_BAD_OFFSETS/BAD_DIAG_SCALING/BAD_FITNESS to MAG_CAL_STATUS](https://github.com/mavlink/mavlink/pull/2478#top)
   - Looks great - merge.
