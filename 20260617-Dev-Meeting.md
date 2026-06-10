@@ -5,6 +5,7 @@ General:
 
 ## Agenda
 
+- [#2518 fix(matrixpilot): Remove dialect and references](https://github.com/mavlink/mavlink/pull/2518#top)#2518[fix(matrixpilot): Remove dialect and references](https://github.com/mavlink/mavlink/pull/2518#top)
 - [#2513 feat: added new device_ID reservations](https://github.com/mavlink/mavlink/pull/2513#top) - no brainer
 - [#2485 update(development): add EFI_PERFORMANCE](https://github.com/mavlink/mavlink/pull/2485/changes#top)
 - [#2514 common.xml: document invalid values for GPS_INPUT fields](https://github.com/mavlink/mavlink/pull/2514#top)
