@@ -5,6 +5,7 @@ General:
 
 ## Agenda
 
+- [#2485 update(development): add EFI_PERFORMANCE](https://github.com/mavlink/mavlink/pull/2485/changes#top)
 - [#509 MOve MAV_CMD_GUIDED_CHANGE_{SPEED/ALTITUDE} to common.xml](https://github.com/ArduPilot/mavlink/pull/509#top)
 - [#2506Some dialect XML files are unmaintained and should be clearly marked](https://github.com/mavlink/mavlink/issues/2506#top)
 - [Rally plan - VTOL FW approach loiter points](https://github.com/mavlink/mavlink-devguide/pull/712#top)#712
