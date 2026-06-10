@@ -5,6 +5,7 @@ General:
 
 ## Agenda
 
+- [#2513 feat: added new device_ID reservations](https://github.com/mavlink/mavlink/pull/2513#top) - no brainer
 - [#2485 update(development): add EFI_PERFORMANCE](https://github.com/mavlink/mavlink/pull/2485/changes#top)
 - [#2514 common.xml: document invalid values for GPS_INPUT fields](https://github.com/mavlink/mavlink/pull/2514#top)
 - [#509 MOve MAV_CMD_GUIDED_CHANGE_{SPEED/ALTITUDE} to common.xml](https://github.com/ArduPilot/mavlink/pull/509#top)
