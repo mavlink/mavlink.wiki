@@ -5,6 +5,7 @@ General:
 
 ## Agenda
 
+- [#33196 Investigation: Support upcoming MAVLink BATTERY_STATUS_V2 (369) message](https://github.com/ArduPilot/ardupilot/issues/33196#top)
 - [#2518 fix(matrixpilot): Remove dialect and references](https://github.com/mavlink/mavlink/pull/2518#top)#2518[fix(matrixpilot): Remove dialect and references](https://github.com/mavlink/mavlink/pull/2518#top)
 - [#2513 feat: added new device_ID reservations](https://github.com/mavlink/mavlink/pull/2513#top) - no brainer
 - [#2485 update(development): add EFI_PERFORMANCE](https://github.com/mavlink/mavlink/pull/2485/changes#top)
