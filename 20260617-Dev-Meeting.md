@@ -17,6 +17,7 @@ General:
   - [Try to hedge our bets?](https://github.com/mavlink/mavlink/pull/2490#issuecomment-4619457473)
 - [#2516 MAV_CMD_NAV_TAKEOFF spec clarifications](https://github.com/mavlink/mavlink/pull/2516#top) FYI clarificaitons
 - [#2504 Add TRACKING_MESSAGE (id 11045) — companion-computer visual tracking error](https://github.com/mavlink/mavlink/pull/2504#top)
+- [#1216 mavgen_c: Helper functions to get MAV_CMD metadata and range check params](https://github.com/ArduPilot/pymavlink/pull/1216#top)
 
 LAST MEETING- UNSORTED - Filter before next meeting
 
