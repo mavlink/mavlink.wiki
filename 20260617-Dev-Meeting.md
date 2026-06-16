@@ -6,22 +6,34 @@ General:
 ## Agenda
 
 - [#2522 update(common): Move MAV_CMD_GUIDED_CHANGE_{SPEED/ALTITUDE} from ardupilotmega](https://github.com/mavlink/mavlink/pull/2522#top)
+  - Agree, makes sense.
 - [#33196 Investigation: Support upcoming MAVLink BATTERY_STATUS_V2 (369) message](https://github.com/ArduPilot/ardupilot/issues/33196#top)
 - [#2518 fix(matrixpilot): Remove dialect and references](https://github.com/mavlink/mavlink/pull/2518#top)#2518[fix(matrixpilot): Remove dialect and references](https://github.com/mavlink/mavlink/pull/2518#top)
-- [#2513 feat: added new device_ID reservations](https://github.com/mavlink/mavlink/pull/2513#top) - no brainer
+- [#2513 feat: added new device_ID reservations](https://github.com/mavlink/mavlink/pull/2513#top) 
+  - Just FYI
 - [#2485 update(development): add EFI_PERFORMANCE](https://github.com/mavlink/mavlink/pull/2485/changes#top)
+  - AO Quick review, merged. Ask Silvan for comment. Also James and Hamish to follow up with Tridge.
 - [#2514 common.xml: document invalid values for GPS_INPUT fields](https://github.com/mavlink/mavlink/pull/2514#top)
-- [#509 MOve MAV_CMD_GUIDED_CHANGE_{SPEED/ALTITUDE} to common.xml](https://github.com/ArduPilot/mavlink/pull/509#top)
 - [#2516 MAV_CMD_NAV_TAKEOFF spec clarifications](https://github.com/mavlink/mavlink/pull/2516/changes#top)
 - [#2506Some dialect XML files are unmaintained and should be clearly marked](https://github.com/mavlink/mavlink/issues/2506#top)
 - [Rally plan - VTOL FW approach loiter points](https://github.com/mavlink/mavlink-devguide/pull/712#top)#712
 - [#2490 Allow identifying Illuminators with IDs](https://github.com/mavlink/mavlink/pull/2490/changes#top)
   - [Try to hedge our bets?](https://github.com/mavlink/mavlink/pull/2490#issuecomment-4619457473)
-- [#2516 MAV_CMD_NAV_TAKEOFF spec clarifications](https://github.com/mavlink/mavlink/pull/2516#top) FYI clarificaitons
-- [#2504 Add TRACKING_MESSAGE (id 11045) — companion-computer visual tracking error](https://github.com/mavlink/mavlink/pull/2504#top)
+- [#2516 MAV_CMD_NAV_TAKEOFF spec clarifications](https://github.com/mavlink/mavlink/pull/2516#top) 
+  - FYI clarifications
+  - General support for the idea of clarifying these things.
 - [#1216 mavgen_c: Helper functions to get MAV_CMD metadata and range check params](https://github.com/ArduPilot/pymavlink/pull/1216#top)
 - [#2497 feat(scripts): add MAV_CMD param validation and wire xml_consistency_check.py into CI](https://github.com/mavlink/mavlink/pull/2497#top) - some questions.
 - [#2524 fix(failure injection): change default for all instances](https://github.com/mavlink/mavlink/pull/2524#top)
+  - No, cant change the instance value - affects code
+  - Matthias to suggest bitmask selection
+
+Not discussed:
+- [#2504 Add TRACKING_MESSAGE (id 11045) — companion-computer visual tracking error](https://github.com/mavlink/mavlink/pull/2504#top)
+
+
+Attendees: HamishW, Julian O, MatthiasG, JamesP
+
 
 LAST MEETING- UNSORTED - Filter before next meeting
 
@@ -33,7 +45,6 @@ LAST MEETING- UNSORTED - Filter before next meeting
 - [#2499 Proposal: extend OpenDroneID classification framework for China GB 46750](https://github.com/mavlink/mavlink/issues/2499#top)
   - Initial work done.
   - AO let it play out some more.
-
  
 - [#2504 Add TRACKING_MESSAGE (id 11045) — companion-computer visual tracking error](https://github.com/mavlink/mavlink/pull/2504#top)
   - Jonas has responded. Author has not.
@@ -49,7 +60,6 @@ LAST MEETING- UNSORTED - Filter before next meeting
 Did not look at
 - Terrain data query https://discord.com/channels/1022170275984457759/1022185868317966458 
 
-Attendees: HamishW, Julian O, MatthiasG, JamesP
 
 <!-- TBD from lst week
 - [#2492 common.xml: remove reference to specific-leave-angle from LOITER_TURNS commands](https://github.com/mavlink/mavlink/pull/2492#top)
