@@ -21,6 +21,7 @@ General:
 - [#2504 Add TRACKING_MESSAGE (id 11045) — companion-computer visual tracking error](https://github.com/mavlink/mavlink/pull/2504#top)
 - [#1216 mavgen_c: Helper functions to get MAV_CMD metadata and range check params](https://github.com/ArduPilot/pymavlink/pull/1216#top)
 - [#2497 feat(scripts): add MAV_CMD param validation and wire xml_consistency_check.py into CI](https://github.com/mavlink/mavlink/pull/2497#top) - some questions.
+- [#2524 fix(failure injection): change default for all instances](https://github.com/mavlink/mavlink/pull/2524#top)
 
 LAST MEETING- UNSORTED - Filter before next meeting
 
