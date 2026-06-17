@@ -44,9 +44,6 @@ LAST MEETING- UNSORTED - Filter before next meeting
 
 
 - [#2491 ftp: add ListDirectoryWithTime with change time](https://github.com/mavlink/mavlink/pull/2491#top) - FYI update
-- [#2478 common: add MAG_CAL_BAD_OFFSETS/BAD_DIAG_SCALING/BAD_FITNESS to MAG_CAL_STATUS](https://github.com/mavlink/mavlink/pull/2478#top)
-  - Looks great - merge.
-  - Also updated the autopilot GCS group.
 - [#2499 Proposal: extend OpenDroneID classification framework for China GB 46750](https://github.com/mavlink/mavlink/issues/2499#top)
   - Initial work done.
   - AO let it play out some more.
