@@ -8,6 +8,8 @@ General:
 - [#2522 update(common): Move MAV_CMD_GUIDED_CHANGE_{SPEED/ALTITUDE} from ardupilotmega](https://github.com/mavlink/mavlink/pull/2522#top)
   - Agree, makes sense.
 - [#33196 Investigation: Support upcoming MAVLink BATTERY_STATUS_V2 (369) message](https://github.com/ArduPilot/ardupilot/issues/33196#top)
+  - AO Make it clear this is a battery message, not a synthesized battery. Strip out the capacity messages. Look at SYS_STATUS for more robust size.
+  - AO havming Propose a system power message.
 - [#2518 fix(matrixpilot): Remove dialect and references](https://github.com/mavlink/mavlink/pull/2518#top)#2518[fix(matrixpilot): Remove dialect and references](https://github.com/mavlink/mavlink/pull/2518#top)
 - [#2513 feat: added new device_ID reservations](https://github.com/mavlink/mavlink/pull/2513#top) 
   - Just FYI
@@ -17,6 +19,8 @@ General:
 - [#2516 MAV_CMD_NAV_TAKEOFF spec clarifications](https://github.com/mavlink/mavlink/pull/2516/changes#top)
 - [#2506Some dialect XML files are unmaintained and should be clearly marked](https://github.com/mavlink/mavlink/issues/2506#top)
 - [Rally plan - VTOL FW approach loiter points](https://github.com/mavlink/mavlink-devguide/pull/712#top)#712
+  - We don't hate the approach, just prefer it gets agreed first.
+  - https://github.com/mavlink/mavlink-devguide/pull/712#issuecomment-4724868982
 - [#2490 Allow identifying Illuminators with IDs](https://github.com/mavlink/mavlink/pull/2490/changes#top)
   - [Try to hedge our bets?](https://github.com/mavlink/mavlink/pull/2490#issuecomment-4619457473)
 - [#2516 MAV_CMD_NAV_TAKEOFF spec clarifications](https://github.com/mavlink/mavlink/pull/2516#top) 
