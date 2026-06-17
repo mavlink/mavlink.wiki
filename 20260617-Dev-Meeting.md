@@ -1,19 +1,11 @@
+
+
 General:
 
 * Update from relevant [previous calls](https://github.com/mavlink/mavlink/wiki#previous-meetings)
 * Tagged: [issues](https://github.com/mavlink/mavlink/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Call%22), [PR](https://github.com/mavlink/mavlink/pulls?q=is%3Apr+is%3Aopen+label%3A%22Dev+Call%22).
 
 ## Agenda
-
-- [#2525 Post-quantum authenticated COMMAND_LONG / SET_POSITION_TARGET — does MAVLink have a PQC roadmap?](https://github.com/mavlink/mavlink/issues/2525#top)
-- [#2497 feat(scripts): add MAV_CMD param validation and wire xml_consistency_check.py into CI](https://github.com/mavlink/mavlink/pull/2497#top) 
-  - Julian FOR YOU https://github.com/mavlink/mavlink/pull/2497#issuecomment-4677126022
-
-
-
-? Attendees: HamishW, Julian O, MatthiasG, JamesP
-
-<!--
 
 - [#2522 update(common): Move MAV_CMD_GUIDED_CHANGE_{SPEED/ALTITUDE} from ardupilotmega](https://github.com/mavlink/mavlink/pull/2522#top)
   - Agree, makes sense.
@@ -31,7 +23,7 @@ General:
   - FYI clarifications
   - General support for the idea of clarifying these things.
 - [#1216 mavgen_c: Helper functions to get MAV_CMD metadata and range check params](https://github.com/ArduPilot/pymavlink/pull/1216#top)
-
+- [#2497 feat(scripts): add MAV_CMD param validation and wire xml_consistency_check.py into CI](https://github.com/mavlink/mavlink/pull/2497#top) - some questions.
 - [#2524 fix(failure injection): change default for all instances](https://github.com/mavlink/mavlink/pull/2524#top)
   - No, cant change the instance value - affects code
   - Matthias to suggest bitmask selection
@@ -47,7 +39,7 @@ Not discussed:
 - [#2504 Add TRACKING_MESSAGE (id 11045) — companion-computer visual tracking error](https://github.com/mavlink/mavlink/pull/2504#top)
 
 
-
+Attendees: HamishW, Julian O, MatthiasG, JamesP
 
 
 LAST MEETING- UNSORTED - Filter before next meeting
@@ -143,6 +135,5 @@ Items not discussed:
   - HamishW - need to understand why existing standard modes hard to create generic UI for before can progress.
 
 -->
-
 
 
