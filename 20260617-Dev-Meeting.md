@@ -6,6 +6,10 @@ General:
 ## Agenda
 
 - [#2525 Post-quantum authenticated COMMAND_LONG / SET_POSITION_TARGET — does MAVLink have a PQC roadmap?](https://github.com/mavlink/mavlink/issues/2525#top)
+- [#2497 feat(scripts): add MAV_CMD param validation and wire xml_consistency_check.py into CI](https://github.com/mavlink/mavlink/pull/2497#top) 
+  - Julian FOR YOU https://github.com/mavlink/mavlink/pull/2497#issuecomment-4677126022
+
+
 
 ? Attendees: HamishW, Julian O, MatthiasG, JamesP
 
@@ -27,7 +31,7 @@ General:
   - FYI clarifications
   - General support for the idea of clarifying these things.
 - [#1216 mavgen_c: Helper functions to get MAV_CMD metadata and range check params](https://github.com/ArduPilot/pymavlink/pull/1216#top)
-- [#2497 feat(scripts): add MAV_CMD param validation and wire xml_consistency_check.py into CI](https://github.com/mavlink/mavlink/pull/2497#top) - some questions.
+
 - [#2524 fix(failure injection): change default for all instances](https://github.com/mavlink/mavlink/pull/2524#top)
   - No, cant change the instance value - affects code
   - Matthias to suggest bitmask selection
