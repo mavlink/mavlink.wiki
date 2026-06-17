@@ -12,7 +12,6 @@ General:
   - AO havming Propose a system power message.
 - [#2485 update(development): add EFI_PERFORMANCE](https://github.com/mavlink/mavlink/pull/2485/changes#top)
   - AO Quick review, merged. Ask Silvan for comment. Also James and Hamish to follow up with Tridge.
-- [#2516 MAV_CMD_NAV_TAKEOFF spec clarifications](https://github.com/mavlink/mavlink/pull/2516/changes#top)
 - [Rally plan - VTOL FW approach loiter points](https://github.com/mavlink/mavlink-devguide/pull/712#top)#712
   - We don't hate the approach, just prefer it gets agreed first.
   - https://github.com/mavlink/mavlink-devguide/pull/712#issuecomment-4724868982
