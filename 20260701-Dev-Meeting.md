@@ -8,8 +8,8 @@ General:
 - [#2525 Post-quantum authenticated COMMAND_LONG / SET_POSITION_TARGET — does MAVLink have a PQC roadmap?](https://github.com/mavlink/mavlink/issues/2525#top)
 - [#2497 feat(scripts): add MAV_CMD param validation and wire xml_consistency_check.py into CI](https://github.com/mavlink/mavlink/pull/2497#top) 
   - Julian FOR YOU https://github.com/mavlink/mavlink/pull/2497#issuecomment-4677126022
-
-
+- [#33493 Add option bit to accept commands to any system, change default to ignoring](https://github.com/ArduPilot/ardupilot/pull/33493#top)
+- [#2526 update(development): BATTERY_STATUS_V2 remove capacity fields](https://github.com/mavlink/mavlink/pull/2526#top)
 
 ? Attendees: HamishW, Julian O, MatthiasG, JamesP
 
