@@ -23,6 +23,7 @@ General:
   - Are we happy to merge/what testing do we need?
 
 - [#2530 MAV_CMD_DO_SET_GLOBAL_ORIGIN: clarify frame is int](https://github.com/mavlink/mavlink/pull/2530/changes#top)
+- [#1773 MAV_PROTOCOL_CAPABILITY_SET_POSITION_TARGET_LOCAL_NED etc - more precise](https://github.com/mavlink/mavlink/pull/1773#top) - minor clarifications
 
 FYI
 - [#2485 update(development): add EFI_PERFORMANCE](https://github.com/mavlink/mavlink/pull/2485/changes#top)
