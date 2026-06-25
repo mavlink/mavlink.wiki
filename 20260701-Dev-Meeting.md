@@ -11,7 +11,8 @@ General:
 - [#33493 Add option bit to accept commands to any system, change default to ignoring](https://github.com/ArduPilot/ardupilot/pull/33493#top)
 - [#2526 update(development): BATTERY_STATUS_V2 remove capacity fields](https://github.com/mavlink/mavlink/pull/2526#top)
   - Discuss "not a synthesised battery" requirement.
-
+- [#2490 Allow identifying Illuminators with IDs](https://github.com/mavlink/mavlink/pull/2490#top)
+  - The pattern.
 - [#2524 fix(failure injection): change default for all instances](https://github.com/mavlink/mavlink/pull/2524#top)
   - Has bitmask. We OK with it?
 
