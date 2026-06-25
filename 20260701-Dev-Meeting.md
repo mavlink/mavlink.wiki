@@ -10,18 +10,20 @@ General:
   - Julian FOR YOU https://github.com/mavlink/mavlink/pull/2497#issuecomment-4677126022
 - [#33493 Add option bit to accept commands to any system, change default to ignoring](https://github.com/ArduPilot/ardupilot/pull/33493#top)
 - [#2526 update(development): BATTERY_STATUS_V2 remove capacity fields](https://github.com/mavlink/mavlink/pull/2526#top)
+  - Discuss "not a synthesised battery" requirement.
+
+- [#2524 fix(failure injection): change default for all instances](https://github.com/mavlink/mavlink/pull/2524#top)
+  - Has bitmask. We OK with it?
+
+FYI
+- [#2485 update(development): add EFI_PERFORMANCE](https://github.com/mavlink/mavlink/pull/2485/changes#top)
+  - Waiting on response from Phil - thanks to PeterB for getting some reviewers.
+
+
 
 ? Attendees: HamishW, Julian O, MatthiasG, JamesP
 
-<!--
 
-- [#2522 update(common): Move MAV_CMD_GUIDED_CHANGE_{SPEED/ALTITUDE} from ardupilotmega](https://github.com/mavlink/mavlink/pull/2522#top)
-  - Agree, makes sense.
-- [#33196 Investigation: Support upcoming MAVLink BATTERY_STATUS_V2 (369) message](https://github.com/ArduPilot/ardupilot/issues/33196#top)
-  - AO Make it clear this is a battery message, not a synthesized battery. Strip out the capacity messages. Look at SYS_STATUS for more robust size.
-  - AO havming Propose a system power message.
-- [#2485 update(development): add EFI_PERFORMANCE](https://github.com/mavlink/mavlink/pull/2485/changes#top)
-  - AO Quick review, merged. Ask Silvan for comment. Also James and Hamish to follow up with Tridge.
 - [Rally plan - VTOL FW approach loiter points](https://github.com/mavlink/mavlink-devguide/pull/712#top)#712
   - We don't hate the approach, just prefer it gets agreed first.
   - https://github.com/mavlink/mavlink-devguide/pull/712#issuecomment-4724868982
@@ -32,9 +34,7 @@ General:
   - General support for the idea of clarifying these things.
 - [#1216 mavgen_c: Helper functions to get MAV_CMD metadata and range check params](https://github.com/ArduPilot/pymavlink/pull/1216#top)
 
-- [#2524 fix(failure injection): change default for all instances](https://github.com/mavlink/mavlink/pull/2524#top)
-  - No, cant change the instance value - affects code
-  - Matthias to suggest bitmask selection
+
 
 For awareness
 - [#2514 common.xml: document invalid values for GPS_INPUT fields](https://github.com/mavlink/mavlink/pull/2514#top)
