@@ -15,8 +15,9 @@ General:
   - The pattern.
 - [#2524 fix(failure injection): change default for all instances](https://github.com/mavlink/mavlink/pull/2524#top)
   - Has bitmask. We OK with it?
+- [#33493 Add option bit to accept commands to any system, change default to ignoring](https://github.com/ArduPilot/ardupilot/pull/33493#top) - what is insane and where is it defined.
 
-[#2500 feat(common): add China GB 46750 Remote ID classification definitions](https://github.com/mavlink/mavlink/pull/2500/changes#top) (following [#2499 Proposal: extend OpenDroneID classification framework for China GB 46750](https://github.com/mavlink/mavlink/issues/2499#top)).
+- [#2500 feat(common): add China GB 46750 Remote ID classification definitions](https://github.com/mavlink/mavlink/pull/2500/changes#top) (following [#2499 Proposal: extend OpenDroneID classification framework for China GB 46750](https://github.com/mavlink/mavlink/issues/2499#top)).
   - Extends ODID messages to allow them to be sent to a China-compliant remote module.
     Not that from the module the behaviours are quite different, but the MAVLink information can be conveyed in common messages.
   - Are we happy to merge/what testing do we need?
