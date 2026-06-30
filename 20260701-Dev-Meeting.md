@@ -6,11 +6,18 @@ General:
 ## Agenda
 
 - [#2525 Post-quantum authenticated COMMAND_LONG / SET_POSITION_TARGET — does MAVLink have a PQC roadmap?](https://github.com/mavlink/mavlink/issues/2525#top)
+  - No we don't, but we can't carry the signature data of this size, or necessarily process it. We don't think it is needed either.
+  - AO close issue. Done.
 - [#2497 feat(scripts): add MAV_CMD param validation and wire xml_consistency_check.py into CI](https://github.com/mavlink/mavlink/pull/2497#top) 
   - Julian FOR YOU https://github.com/mavlink/mavlink/pull/2497#issuecomment-4677126022
+  - AO hamish to check if this needs further mods
 - [#33493 Add option bit to accept commands to any system, change default to ignoring](https://github.com/ArduPilot/ardupilot/pull/33493#top)
+  - AO Hamish to modify and sent to team to review.
 - [#2526 update(development): BATTERY_STATUS_V2 remove capacity fields](https://github.com/mavlink/mavlink/pull/2526#top)
-  - Discuss "not a synthesised battery" requirement.
+  - Much discussion about needs - system energy status vs individual supply status, configuration on different systems means different needs, generic energy vs specific mechanisms, important info vs debug info, functions that we need to convey - such as purpose of energy systems. What does the user need.
+  - Hierarchy of messages discussed POWER_STATUS (system), ENERGY_STATUS (generic single-source), BATTERY_STATUS | FUEL_STATUS | ETC, BATTERY_CELL_STATUS (debug). 
+  - Hamish concerned that this hierarchy transmits a lot more data - we've been worried about 2 bytes on a battery status, are we willing to send all this? Also going around in circles. Again.
+  - AO PeterB going to propose some concrete messages.
 - [#2490 Allow identifying Illuminators with IDs](https://github.com/mavlink/mavlink/pull/2490#top)
   - The pattern.
 - [#2524 fix(failure injection): change default for all instances](https://github.com/mavlink/mavlink/pull/2524#top)
