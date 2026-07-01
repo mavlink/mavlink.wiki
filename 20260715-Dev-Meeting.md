@@ -6,7 +6,10 @@ General:
 ## Agenda
 
 New, might be already closed
-- [#2220 scripts: xml consistency check: updates ](https://github.com/mavlink/mavlink/pull/2220#top) - Peter, what can I ignore. 
+- [#2029 common.xml: MISSION_CURRENT progress notification](https://github.com/mavlink/mavlink/pull/2029#issuecomment-4850671439)
+  - NAV_CONTROLLER_PROGRESS vs MISSION_CURRENT.
+  - Its a great idea, but we need a stakeholder. Can we get one?
+- [#2220 scripts: xml consistency check: updates](https://github.com/mavlink/mavlink/pull/2220#top) - Peter, what can I ignore. 
   - THEN do [#2497 feat(scripts): add MAV_CMD param validation and wire xml_consistency_check.py into CI](https://github.com/mavlink/mavlink/pull/2497#top)
 - [#725 Routing: Tidy and remove unknown component processing rule](https://github.com/mavlink/mavlink-devguide/pull/725#top)
 - [#2532 rough out energy_status](https://github.com/mavlink/mavlink/pull/2532#top) - PeterB proposal
