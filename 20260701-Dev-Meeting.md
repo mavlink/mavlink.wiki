@@ -19,29 +19,19 @@ General:
   - Hierarchy of messages discussed POWER_STATUS (system), ENERGY_STATUS (generic single-source), BATTERY_STATUS | FUEL_STATUS | ETC, BATTERY_CELL_STATUS (debug). 
   - Hamish concerned that this hierarchy transmits a lot more data - we've been worried about 2 bytes on a battery status, are we willing to send all this? Also going around in circles. Again.
   - AO PeterB going to propose some concrete messages: https://github.com/mavlink/mavlink/pull/2532
-- [#2490 Allow identifying Illuminators with IDs](https://github.com/mavlink/mavlink/pull/2490#top)
-  - The pattern.
-- [#2524 fix(failure injection): change default for all instances](https://github.com/mavlink/mavlink/pull/2524#top)
-  - Has bitmask. We OK with it?
-- [#33493 Add option bit to accept commands to any system, change default to ignoring](https://github.com/ArduPilot/ardupilot/pull/33493#top) - what is insane and where is it defined.
 
+Not addressed:
+
+- [#2485 update(development): add EFI_PERFORMANCE](https://github.com/mavlink/mavlink/pull/2485/changes#top)
+  - Waiting on response from Phil - thanks to PeterB for getting some reviewers.
 - [#2500 feat(common): add China GB 46750 Remote ID classification definitions](https://github.com/mavlink/mavlink/pull/2500/changes#top) (following [#2499 Proposal: extend OpenDroneID classification framework for China GB 46750](https://github.com/mavlink/mavlink/issues/2499#top)).
   - Extends ODID messages to allow them to be sent to a China-compliant remote module.
     Not that from the module the behaviours are quite different, but the MAVLink information can be conveyed in common messages.
   - Are we happy to merge/what testing do we need?
-
-- [#2530 MAV_CMD_DO_SET_GLOBAL_ORIGIN: clarify frame is int](https://github.com/mavlink/mavlink/pull/2530/changes#top)
-- [#1773 MAV_PROTOCOL_CAPABILITY_SET_POSITION_TARGET_LOCAL_NED etc - more precise](https://github.com/mavlink/mavlink/pull/1773#top) - minor clarifications
-- [#1871 Jump commands - can only be used in missions](https://github.com/mavlink/mavlink/pull/1871#top)
-  - First use of missionOnly attribute. Use or lose.
-- [#2034 Is it worth qualifying "telemetry" or "published", and if so how?](https://github.com/mavlink/mavlink/pull/2034#top)#2034[Is it worth qualifying "telemetry" or "published", and if so how?](https://github.com/mavlink/mavlink/pull/2034#top)
-
-FYI
-- [#2485 update(development): add EFI_PERFORMANCE](https://github.com/mavlink/mavlink/pull/2485/changes#top)
-  - Waiting on response from Phil - thanks to PeterB for getting some reviewers.
-
-? Attendees: HamishW, Julian O, MatthiasG, JamesP, PeterB
-
+- [#2490 Allow identifying Illuminators with IDs](https://github.com/mavlink/mavlink/pull/2490#top)
+  - The pattern.
+- [#2524 fix(failure injection): change default for all instances](https://github.com/mavlink/mavlink/pull/2524#top)
+  - Has bitmask. We OK with it?
 
 - [Rally plan - VTOL FW approach loiter points](https://github.com/mavlink/mavlink-devguide/pull/712#top)#712
   - We don't hate the approach, just prefer it gets agreed first.
@@ -52,29 +42,16 @@ FYI
   - FYI clarifications
   - General support for the idea of clarifying these things.
 - [#1216 mavgen_c: Helper functions to get MAV_CMD metadata and range check params](https://github.com/ArduPilot/pymavlink/pull/1216#top)
+- [#1773 MAV_PROTOCOL_CAPABILITY_SET_POSITION_TARGET_LOCAL_NED etc - more precise](https://github.com/mavlink/mavlink/pull/1773#top) - minor clarifications
+- [#2034 Is it worth qualifying "telemetry" or "published", and if so how?](https://github.com/mavlink/mavlink/pull/2034#top)#2034[Is it worth qualifying "telemetry" or "published", and if so how?](https://github.com/mavlink/mavlink/pull/2034#top)
 
 
+Attendees: HamishW, Julian O, MatthiasG, JamesP, PeterB, JamesB
 
-For awareness
-- [#2514 common.xml: document invalid values for GPS_INPUT fields](https://github.com/mavlink/mavlink/pull/2514#top)
-- [#2513 feat: added new device_ID reservations](https://github.com/mavlink/mavlink/pull/2513#top) 
-- [#2518 fix(matrixpilot): Remove dialect and references](https://github.com/mavlink/mavlink/pull/2518#top)#2518[fix(matrixpilot): Remove dialect and references](https://github.com/mavlink/mavlink/pull/2518#top)
-
-Not discussed:
-- [#2490 Allow identifying Illuminators with IDs](https://github.com/mavlink/mavlink/pull/2490/changes#top)
-  - [Try to hedge our bets?](https://github.com/mavlink/mavlink/pull/2490#issuecomment-4619457473)
-- [#2504 Add TRACKING_MESSAGE (id 11045) — companion-computer visual tracking error](https://github.com/mavlink/mavlink/pull/2504#top)
-
-
-
-
+<!--
 
 LAST MEETING- UNSORTED - Filter before next meeting
 
-
-- [#2491 ftp: add ListDirectoryWithTime with change time](https://github.com/mavlink/mavlink/pull/2491#top) - FYI update
-
- 
 - [#2504 Add TRACKING_MESSAGE (id 11045) — companion-computer visual tracking error](https://github.com/mavlink/mavlink/pull/2504#top)
   - Jonas has responded. Author has not.
   - Add note that will close if there is no further discussion/response. DONE.
