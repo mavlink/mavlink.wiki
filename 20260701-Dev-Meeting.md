@@ -13,6 +13,7 @@ General:
   - AO hamish to check if this needs further mods
 - [#33493 Add option bit to accept commands to any system, change default to ignoring](https://github.com/ArduPilot/ardupilot/pull/33493#top)
   - AO Hamish to modify and sent to team to review.
+  - Done https://github.com/mavlink/mavlink-devguide/pull/725
 - [#2526 update(development): BATTERY_STATUS_V2 remove capacity fields](https://github.com/mavlink/mavlink/pull/2526#top)
   - Much discussion about needs - system energy status vs individual supply status, configuration on different systems means different needs, generic energy vs specific mechanisms, important info vs debug info, functions that we need to convey - such as purpose of energy systems. What does the user need.
   - Hierarchy of messages discussed POWER_STATUS (system), ENERGY_STATUS (generic single-source), BATTERY_STATUS | FUEL_STATUS | ETC, BATTERY_CELL_STATUS (debug). 
