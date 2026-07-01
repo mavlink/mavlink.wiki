@@ -18,7 +18,7 @@ General:
   - Much discussion about needs - system energy status vs individual supply status, configuration on different systems means different needs, generic energy vs specific mechanisms, important info vs debug info, functions that we need to convey - such as purpose of energy systems. What does the user need.
   - Hierarchy of messages discussed POWER_STATUS (system), ENERGY_STATUS (generic single-source), BATTERY_STATUS | FUEL_STATUS | ETC, BATTERY_CELL_STATUS (debug). 
   - Hamish concerned that this hierarchy transmits a lot more data - we've been worried about 2 bytes on a battery status, are we willing to send all this? Also going around in circles. Again.
-  - AO PeterB going to propose some concrete messages.
+  - AO PeterB going to propose some concrete messages: https://github.com/mavlink/mavlink/pull/2532
 - [#2490 Allow identifying Illuminators with IDs](https://github.com/mavlink/mavlink/pull/2490#top)
   - The pattern.
 - [#2524 fix(failure injection): change default for all instances](https://github.com/mavlink/mavlink/pull/2524#top)
