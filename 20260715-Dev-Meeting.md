@@ -6,6 +6,7 @@ General:
 ## Agenda
 
 New, might be already closed
+- [#2536 update(common): Move MAV_CMD_DO_SET_GLOBAL_ORIGIN to common.xml](https://github.com/mavlink/mavlink/pull/2536#top)
 - [#2029 common.xml: MISSION_CURRENT progress notification](https://github.com/mavlink/mavlink/pull/2029#issuecomment-4850671439)
   - NAV_CONTROLLER_PROGRESS vs MISSION_CURRENT.
   - Its a great idea, but we need a stakeholder. Can we get one?
