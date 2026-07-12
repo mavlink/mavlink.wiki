@@ -5,6 +5,8 @@ General:
 
 ## Agenda
 
+- [#2540 feat(development): add MANUAL_CONTROL_STATUS message](https://github.com/mavlink/mavlink/pull/2540#top)
+
 New, might be already closed
 - [#2536 update(common): Move MAV_CMD_DO_SET_GLOBAL_ORIGIN to common.xml](https://github.com/mavlink/mavlink/pull/2536#top)
 - [#2029 common.xml: MISSION_CURRENT progress notification](https://github.com/mavlink/mavlink/pull/2029#issuecomment-4850671439)
