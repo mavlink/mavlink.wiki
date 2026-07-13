@@ -22,7 +22,7 @@ New, might be already closed
 - [#725 Routing: Tidy and remove unknown component processing rule](https://github.com/mavlink/mavlink-devguide/pull/725#top)
 - [#2532 rough out energy_status](https://github.com/mavlink/mavlink/pull/2532#top) - PeterB proposal
   - [#2526 update(development): BATTERY_STATUS_V2 remove capacity fields](https://github.com/mavlink/mavlink/pull/2526#top)
-
+- [MAV_BOOL - shape: #2220 scripts: xml consistency check: updates](https://github.com/mavlink/mavlink/pull/2220#issuecomment-4867460485)
 ### Previous meeting below
 
 Not addressed:
