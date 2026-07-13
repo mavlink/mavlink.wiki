@@ -5,6 +5,10 @@ General:
 
 ## Agenda
 
+- [#2500 feat(common): add China GB 46750 Remote ID classification definitions](https://github.com/mavlink/mavlink/pull/2500/changes#top) (following [#2499 Proposal: extend OpenDroneID classification framework for China GB 46750](https://github.com/mavlink/mavlink/issues/2499#top)).
+  - Extends ODID messages to allow them to be sent to a China-compliant remote module.
+    Not that from the module the behaviours are quite different, but the MAVLink information can be conveyed in common messages.
+  - Are we happy to merge/what testing do we need?
 - [#2540 feat(development): add MANUAL_CONTROL_STATUS message](https://github.com/mavlink/mavlink/pull/2540#top)
 
 New, might be already closed
@@ -24,10 +28,7 @@ Not addressed:
 
 - [#2485 update(development): add EFI_PERFORMANCE](https://github.com/mavlink/mavlink/pull/2485/changes#top)
   - Waiting on response from Phil - thanks to PeterB for getting some reviewers.
-- [#2500 feat(common): add China GB 46750 Remote ID classification definitions](https://github.com/mavlink/mavlink/pull/2500/changes#top) (following [#2499 Proposal: extend OpenDroneID classification framework for China GB 46750](https://github.com/mavlink/mavlink/issues/2499#top)).
-  - Extends ODID messages to allow them to be sent to a China-compliant remote module.
-    Not that from the module the behaviours are quite different, but the MAVLink information can be conveyed in common messages.
-  - Are we happy to merge/what testing do we need?
+
 - [#2490 Allow identifying Illuminators with IDs](https://github.com/mavlink/mavlink/pull/2490#top)
   - The pattern.
 - [#2524 fix(failure injection): change default for all instances](https://github.com/mavlink/mavlink/pull/2524#top)
