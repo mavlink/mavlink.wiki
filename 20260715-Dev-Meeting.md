@@ -53,7 +53,7 @@ Not addressed:
 - [#2034 Is it worth qualifying "telemetry" or "published", and if so how?](https://github.com/mavlink/mavlink/pull/2034#top)#2034[Is it worth qualifying "telemetry" or "published", and if so how?](https://github.com/mavlink/mavlink/pull/2034#top)
 
 
-? Attendees: HamishW, Julian O, MatthiasG, JamesP, PeterB, JamesB
+Attendees: HamishW, Julian O, MatthiasG, JamesP, PeterB, RomanBapst
 
 <!--
 
