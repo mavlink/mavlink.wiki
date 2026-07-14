@@ -10,6 +10,7 @@ General:
     Not that from the module the behaviours are quite different, but the MAVLink information can be conveyed in common messages.
   - Are we happy to merge/what testing do we need?
 - [#2540 feat(development): add MANUAL_CONTROL_STATUS message](https://github.com/mavlink/mavlink/pull/2540#top)
+- [#2542 common: add SYS_STATUS extended bits for 3rd and 4th IMUs](https://github.com/mavlink/mavlink/pull/2542#top)
 
 New, might be already closed
 - [#2543 feat(failure injection): add traffic avoidance systems to failure_unit](https://github.com/mavlink/mavlink/pull/2543#top)#2543[feat(failure injection): add traffic avoidance systems to failure_unit](https://github.com/mavlink/mavlink/pull/2543#top)
