@@ -24,14 +24,17 @@ New, might be already closed
   - [#2526 update(development): BATTERY_STATUS_V2 remove capacity fields](https://github.com/mavlink/mavlink/pull/2526#top)
 - [MAV_BOOL - shape: #2220 scripts: xml consistency check: updates](https://github.com/mavlink/mavlink/pull/2220#issuecomment-4867460485)
 ### Previous meeting below
-
-Not addressed:
-
+- [#728MAVFTP Payload Format doc: data byte index off-by-one](https://github.com/mavlink/mavlink-devguide/issues/728#top)
+- [#2490 Allow identifying Illuminators with IDs](https://github.com/mavlink/mavlink/pull/2490#top)
+  - The pattern.
 - [#2485 update(development): add EFI_PERFORMANCE](https://github.com/mavlink/mavlink/pull/2485/changes#top)
   - Waiting on response from Phil - thanks to PeterB for getting some reviewers.
 
-- [#2490 Allow identifying Illuminators with IDs](https://github.com/mavlink/mavlink/pull/2490#top)
-  - The pattern.
+Not addressed:
+
+
+
+
 - [#2524 fix(failure injection): change default for all instances](https://github.com/mavlink/mavlink/pull/2524#top)
   - Has bitmask. We OK with it?
 
