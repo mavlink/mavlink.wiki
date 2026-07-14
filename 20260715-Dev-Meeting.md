@@ -30,6 +30,7 @@ New, might be already closed
   - The pattern.
 - [#2485 update(development): add EFI_PERFORMANCE](https://github.com/mavlink/mavlink/pull/2485/changes#top)
   - Waiting on response from Phil - thanks to PeterB for getting some reviewers.
+- [#2537 common.xml: remove PREFLIGHT_STORAGE_MISSION_ACTION and its use](https://github.com/mavlink/mavlink/pull/2537#top)
 
 Not addressed:
 
