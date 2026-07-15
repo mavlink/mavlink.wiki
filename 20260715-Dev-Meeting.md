@@ -13,8 +13,10 @@ General:
   
 - [#2540 feat(development): add MANUAL_CONTROL_STATUS message](https://github.com/mavlink/mavlink/pull/2540#top)
 - [#2542 common: add SYS_STATUS extended bits for 3rd and 4th IMUs](https://github.com/mavlink/mavlink/pull/2542#top)
-- Julian Pymavlink issues for PeterB
-  - [#1226 mavlink_helpers: clamp payload zero-fill to MAVLINK_MAX_PAYLOAD_LEN](https://github.com/ArduPilot/pymavlink/pull/1226#top)
+  - Agree, but fix the order of instance in description (DONE by Julian)
+- Pymavlink issues for PeterB: [#1226 mavlink_helpers: clamp payload zero-fill to MAVLINK_MAX_PAYLOAD_LEN](https://github.com/ArduPilot/pymavlink/pull/1226#top)
+- ArduPilot MAVLink issue for PeterB [#33290 GCS_MAVLink: add support for ListDirectoryWithTime](https://github.com/ArduPilot/ardupilot/pull/33290/changes#top)
+
   
 New, might be already closed
 - [#2543 feat(failure injection): add traffic avoidance systems to failure_unit](https://github.com/mavlink/mavlink/pull/2543#top)#2543[feat(failure injection): add traffic avoidance systems to failure_unit](https://github.com/mavlink/mavlink/pull/2543#top)
