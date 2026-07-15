@@ -18,8 +18,8 @@ New, might be already closed
 - [#2543 feat(failure injection): add traffic avoidance systems to failure_unit](https://github.com/mavlink/mavlink/pull/2543#top)#2543[feat(failure injection): add traffic avoidance systems to failure_unit](https://github.com/mavlink/mavlink/pull/2543#top)
 - [#2536 update(common): Move MAV_CMD_DO_SET_GLOBAL_ORIGIN to common.xml](https://github.com/mavlink/mavlink/pull/2536#top)
 - [#2029 common.xml: MISSION_CURRENT progress notification](https://github.com/mavlink/mavlink/pull/2029#issuecomment-4850671439)
-  - NAV_CONTROLLER_PROGRESS vs MISSION_CURRENT.
-  - Its a great idea, but we need a stakeholder. Can we get one?
+  - Good idea. Create development.xml version for discussion over next 2 weeks.
+  - DONE [#2546 dev(NAV_CONTROLLER_PROGRESS) - proposal](https://github.com/mavlink/mavlink/pull/2546#top)
 - [#2220 scripts: xml consistency check: updates](https://github.com/mavlink/mavlink/pull/2220#top) - Peter, what can I ignore. 
   - THEN do [#2497 feat(scripts): add MAV_CMD param validation and wire xml_consistency_check.py into CI](https://github.com/mavlink/mavlink/pull/2497#top)
 - [#725 Routing: Tidy and remove unknown component processing rule](https://github.com/mavlink/mavlink-devguide/pull/725#top)
