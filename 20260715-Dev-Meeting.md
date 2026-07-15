@@ -20,11 +20,11 @@ General:
   - Pymavlink issue for PeterB to look at
 - [#33290 GCS_MAVLink: add support for ListDirectoryWithTime](https://github.com/ArduPilot/ardupilot/pull/33290/changes#top)
   - ArduPilot MAVLink issue for PeterB to look at
-
+- [#2543 feat(failure injection): add traffic avoidance systems to failure_unit](https://github.com/mavlink/mavlink/pull/2543#top)#2543[feat(failure injection): add traffic avoidance systems to failure_unit](https://github.com/mavlink/mavlink/pull/2543#top)
+  - Fix up DRIFT explanation and merge. DONE>
   
 New, might be already closed
-- [#2543 feat(failure injection): add traffic avoidance systems to failure_unit](https://github.com/mavlink/mavlink/pull/2543#top)#2543[feat(failure injection): add traffic avoidance systems to failure_unit](https://github.com/mavlink/mavlink/pull/2543#top)
-- [#2536 update(common): Move MAV_CMD_DO_SET_GLOBAL_ORIGIN to common.xml](https://github.com/mavlink/mavlink/pull/2536#top)
+
 - [#2029 common.xml: MISSION_CURRENT progress notification](https://github.com/mavlink/mavlink/pull/2029#issuecomment-4850671439)
   - Good idea. Create development.xml version for discussion over next 2 weeks.
   - DONE [#2546 dev(NAV_CONTROLLER_PROGRESS) - proposal](https://github.com/mavlink/mavlink/pull/2546#top)
