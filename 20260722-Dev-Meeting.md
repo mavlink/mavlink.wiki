@@ -5,6 +5,8 @@ General:
 
 ## Agenda
 
+- [RFC#30 - Improve GNSS integrity information reporting ](https://github.com/mavlink/rfcs/pull/30#top)
+
 - [#2546 dev(NAV_CONTROLLER_PROGRESS) - proposal](https://github.com/mavlink/mavlink/pull/2546#top)
 - [#2540 feat(development): add MANUAL_CONTROL_STATUS message](https://github.com/mavlink/mavlink/pull/2540#top)
   - Update from Matthias and Roman? (see https://github.com/mavlink/mavlink/pull/2540#pullrequestreview-4700241798)
