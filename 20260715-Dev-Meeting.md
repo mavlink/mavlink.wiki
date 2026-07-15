@@ -22,31 +22,29 @@ New, might be already closed
   - DONE [#2546 dev(NAV_CONTROLLER_PROGRESS) - proposal](https://github.com/mavlink/mavlink/pull/2546#top)
 - [#2220 scripts: xml consistency check: updates](https://github.com/mavlink/mavlink/pull/2220#top) - Peter, what can I ignore. 
   - THEN do [#2497 feat(scripts): add MAV_CMD param validation and wire xml_consistency_check.py into CI](https://github.com/mavlink/mavlink/pull/2497#top)
-- [#725 Routing: Tidy and remove unknown component processing rule](https://github.com/mavlink/mavlink-devguide/pull/725#top)
 - [#2532 rough out energy_status](https://github.com/mavlink/mavlink/pull/2532#top) - PeterB proposal
   - [#2526 update(development): BATTERY_STATUS_V2 remove capacity fields](https://github.com/mavlink/mavlink/pull/2526#top)
 - [MAV_BOOL - shape: #2220 scripts: xml consistency check: updates](https://github.com/mavlink/mavlink/pull/2220#issuecomment-4867460485)
-### Previous meeting below
+
 - [#728MAVFTP Payload Format doc: data byte index off-by-one](https://github.com/mavlink/mavlink-devguide/issues/728#top)
-- [#2490 Allow identifying Illuminators with IDs](https://github.com/mavlink/mavlink/pull/2490#top)
-  - The pattern.
+  - Fixed by Julian
+
 - [#2485 update(development): add EFI_PERFORMANCE](https://github.com/mavlink/mavlink/pull/2485/changes#top)
-  - Waiting on response from Phil - thanks to PeterB for getting some reviewers.
-- [#2537 common.xml: remove PREFLIGHT_STORAGE_MISSION_ACTION and its use](https://github.com/mavlink/mavlink/pull/2537#top)
+  - Peter says has responded.
+
+
 
 Not addressed:
-
-
-
-
-- [#2524 fix(failure injection): change default for all instances](https://github.com/mavlink/mavlink/pull/2524#top)
-  - Has bitmask. We OK with it?
+- [#2490 Allow identifying Illuminators with IDs](https://github.com/mavlink/mavlink/pull/2490#top)
+  - The pattern.
+- [#2537 common.xml: remove PREFLIGHT_STORAGE_MISSION_ACTION and its use](https://github.com/mavlink/mavlink/pull/2537#top)
+- [#2506 Some dialect XML files are unmaintained and should be clearly marked](https://github.com/mavlink/mavlink/issues/2506#top)
+  - AO JamesP - chase icarous
 
 - [Rally plan - VTOL FW approach loiter points](https://github.com/mavlink/mavlink-devguide/pull/712#top)#712
   - We don't hate the approach, just prefer it gets agreed first.
   - https://github.com/mavlink/mavlink-devguide/pull/712#issuecomment-4724868982
-- [#2506 Some dialect XML files are unmaintained and should be clearly marked](https://github.com/mavlink/mavlink/issues/2506#top)
-  - AO JamesP - chase icarous
+
 - [#2516 MAV_CMD_NAV_TAKEOFF spec clarifications](https://github.com/mavlink/mavlink/pull/2516#top) 
   - FYI clarifications
   - General support for the idea of clarifying these things.
@@ -107,11 +105,6 @@ Did not discuss:
 
 
 <!-- stuff from last week, possibly to carry over 
-
-- [#2461 development.xml: GPS:Add granular noise and jamming fields](https://github.com/mavlink/mavlink/pull/2461/changes#top)
-  - Closed, but does point out flaws in current approach
-  - JamesP - suggest Jake/ARK and Sam/Auterion collaborate.
-  - Done https://github.com/mavlink/mavlink/pull/2461#issuecomment-4292281901
 - [#2420 common.xml: adjust description of MAV_CMD_DO_FLIGHTTERMINATION to loosen constraints](https://github.com/mavlink/mavlink/pull/2420/changes#top)
   - Not a fan of new alias commands
   - Added a few notes https://github.com/mavlink/mavlink/pull/2420#discussion_r3120673495
@@ -144,7 +137,6 @@ Items not discussed:
 - [#2399 [Discussion] MAV_STANDARD_MODE_SAFE_RECOVERY - allow return mode](https://github.com/mavlink/mavlink/pull/2399#top)
   - FWIW great points in that. See https://github.com/mavlink/mavlink/pull/2399#issuecomment-3678721048
   - HamishW - need to understand why existing standard modes hard to create generic UI for before can progress.
-
 -->
 
 
