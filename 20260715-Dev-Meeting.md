@@ -22,27 +22,24 @@ General:
   - ArduPilot MAVLink issue for PeterB to look at
 - [#2543 feat(failure injection): add traffic avoidance systems to failure_unit](https://github.com/mavlink/mavlink/pull/2543#top)#2543[feat(failure injection): add traffic avoidance systems to failure_unit](https://github.com/mavlink/mavlink/pull/2543#top)
   - Fix up DRIFT explanation and merge. DONE>
-  
-New, might be already closed
-
 - [#2029 common.xml: MISSION_CURRENT progress notification](https://github.com/mavlink/mavlink/pull/2029#issuecomment-4850671439)
   - Good idea. Create development.xml version for discussion over next 2 weeks.
   - DONE [#2546 dev(NAV_CONTROLLER_PROGRESS) - proposal](https://github.com/mavlink/mavlink/pull/2546#top)
-- [#2220 scripts: xml consistency check: updates](https://github.com/mavlink/mavlink/pull/2220#top) - Peter, what can I ignore. 
-  - THEN do [#2497 feat(scripts): add MAV_CMD param validation and wire xml_consistency_check.py into CI](https://github.com/mavlink/mavlink/pull/2497#top)
 - [#2532 rough out energy_status](https://github.com/mavlink/mavlink/pull/2532#top) - PeterB proposal
   - [#2526 update(development): BATTERY_STATUS_V2 remove capacity fields](https://github.com/mavlink/mavlink/pull/2526#top)
-- [MAV_BOOL - shape: #2220 scripts: xml consistency check: updates](https://github.com/mavlink/mavlink/pull/2220#issuecomment-4867460485)
-
+  - Feels stalled - battery status v2 at least had clear vision.
+  - PeterB can't use batter status v2 unless it allows using sum batteries. If we remove that can be taken, but then we won't address this more fully.
+  - Matthias - prefers continue looking at Peter's suggestion.
+  - AO Add back to next week's agenda - Homework for reivewers.
 - [#728MAVFTP Payload Format doc: data byte index off-by-one](https://github.com/mavlink/mavlink-devguide/issues/728#top)
   - Fixed by Julian
-
 - [#2485 update(development): add EFI_PERFORMANCE](https://github.com/mavlink/mavlink/pull/2485/changes#top)
   - Peter says has responded.
 
-
-
 Not addressed:
+- [MAV_BOOL - shape: #2220 scripts: xml consistency check: updates](https://github.com/mavlink/mavlink/pull/2220#issuecomment-4867460485)
+  - MAV_BOOL in between bitmask and enum.
+
 - [#2490 Allow identifying Illuminators with IDs](https://github.com/mavlink/mavlink/pull/2490#top)
   - The pattern.
 - [#2537 common.xml: remove PREFLIGHT_STORAGE_MISSION_ACTION and its use](https://github.com/mavlink/mavlink/pull/2537#top)
