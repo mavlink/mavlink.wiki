@@ -5,6 +5,7 @@ General:
 
 ## Agenda
 
+- [#33734 MAVLink: support mavlink 2.1 32 bit system IDs](https://github.com/ArduPilot/ardupilot/pull/33734#top)
 - [#2547 common: CAMERA_TRACKING_STATUS_FLAGS_COASTING and MTI not WIP](https://github.com/mavlink/mavlink/pull/2547#top)
 - [RFC#30 - Improve GNSS integrity information reporting ](https://github.com/mavlink/rfcs/pull/30#top)
 - [#2537 common.xml: remove PREFLIGHT_STORAGE_MISSION_ACTION and its use](https://github.com/mavlink/mavlink/pull/2537#top)
