@@ -10,12 +10,16 @@ General:
     Note that from the module the behaviours are quite different, but the MAVLink information can be conveyed in common messages.
   - Enum needs to be removed from the item, and WIP added.
   - Prefer not to merge until tested.
-  
 - [#2540 feat(development): add MANUAL_CONTROL_STATUS message](https://github.com/mavlink/mavlink/pull/2540#top)
+  - Several issues - RC overrides have mixed control, there may be multiple RCs or different abstractions.
+  - Matthias wondering if we can provide a better mapping between the inputs and actual outputs as part of this.
+  - AO Matthias and Roman to discuss over next few weeks https://github.com/mavlink/mavlink/pull/2540#pullrequestreview-4700241798
 - [#2542 common: add SYS_STATUS extended bits for 3rd and 4th IMUs](https://github.com/mavlink/mavlink/pull/2542#top)
   - Agree, but fix the order of instance in description (DONE by Julian)
-- Pymavlink issues for PeterB: [#1226 mavlink_helpers: clamp payload zero-fill to MAVLINK_MAX_PAYLOAD_LEN](https://github.com/ArduPilot/pymavlink/pull/1226#top)
-- ArduPilot MAVLink issue for PeterB [#33290 GCS_MAVLink: add support for ListDirectoryWithTime](https://github.com/ArduPilot/ardupilot/pull/33290/changes#top)
+- [#1226 mavlink_helpers: clamp payload zero-fill to MAVLINK_MAX_PAYLOAD_LEN](https://github.com/ArduPilot/pymavlink/pull/1226#top)
+  - Pymavlink issue for PeterB to look at
+- [#33290 GCS_MAVLink: add support for ListDirectoryWithTime](https://github.com/ArduPilot/ardupilot/pull/33290/changes#top)
+  - ArduPilot MAVLink issue for PeterB to look at
 
   
 New, might be already closed
