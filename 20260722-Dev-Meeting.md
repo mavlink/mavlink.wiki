@@ -5,6 +5,7 @@ General:
 
 ## Agenda
 
+- [#2551 feat: add DISTANCE_SENSOR_INFO and DISTANCE_SENSOR_V2 messages for ra…](https://github.com/mavlink/mavlink/pull/2551#top)
 - [#33734 MAVLink: support mavlink 2.1 32 bit system IDs](https://github.com/ArduPilot/ardupilot/pull/33734#top)
 - [#2547 common: CAMERA_TRACKING_STATUS_FLAGS_COASTING and MTI not WIP](https://github.com/mavlink/mavlink/pull/2547#top)
 - [RFC#30 - Improve GNSS integrity information reporting ](https://github.com/mavlink/rfcs/pull/30#top)
