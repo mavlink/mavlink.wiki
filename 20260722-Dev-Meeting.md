@@ -5,6 +5,7 @@ General:
 
 ## Agenda
 
+- [#2556 Add marine dialect](https://github.com/mavlink/mavlink/pull/2556#top)
 - [#2557 update(common): AVAILABLE_MODES.seq](https://github.com/mavlink/mavlink/pull/2557#top)
 - [#2551 feat: add DISTANCE_SENSOR_INFO and DISTANCE_SENSOR_V2 messages for ra…](https://github.com/mavlink/mavlink/pull/2551#top)
 - [#33734 MAVLink: support mavlink 2.1 32 bit system IDs](https://github.com/ArduPilot/ardupilot/pull/33734#top)
