@@ -11,22 +11,17 @@ General:
 - [#33734 MAVLink: support mavlink 2.1 32 bit system IDs](https://github.com/ArduPilot/ardupilot/pull/33734#top)
 - [RFC#30 - Improve GNSS integrity information reporting ](https://github.com/mavlink/rfcs/pull/30#top)
 - [#2537 common.xml: remove PREFLIGHT_STORAGE_MISSION_ACTION and its use](https://github.com/mavlink/mavlink/pull/2537#top)
-
-
 - [#2546 dev(NAV_CONTROLLER_PROGRESS) - proposal](https://github.com/mavlink/mavlink/pull/2546#top)
 - [#2540 feat(development): add MANUAL_CONTROL_STATUS message](https://github.com/mavlink/mavlink/pull/2540#top)
   - Update from Matthias and Roman? (see https://github.com/mavlink/mavlink/pull/2540#pullrequestreview-4700241798)
 - [#2532 rough out energy_status](https://github.com/mavlink/mavlink/pull/2532#top) - PeterB proposal
   - Homework from last week.
 
+Attendees: ? HamishW, Julian O, MatthiasG, JamesP, PeterB, RomanBapst
 
 PREVIOUS WEEK STUFF TO MINE
 
-- [#2500 feat(common): add China GB 46750 Remote ID classification definitions](https://github.com/mavlink/mavlink/pull/2500/changes#top) (following [#2499 Proposal: extend OpenDroneID classification framework for China GB 46750](https://github.com/mavlink/mavlink/issues/2499#top)).
-  - Extends ODID messages to allow them to be sent to a China-compliant remote module.
-    Note that from the module the behaviours are quite different, but the MAVLink information can be conveyed in common messages.
-  - Enum needs to be removed from the item, and WIP added.
-  - Prefer not to merge until tested.
+
 
 - [#1226 mavlink_helpers: clamp payload zero-fill to MAVLINK_MAX_PAYLOAD_LEN](https://github.com/ArduPilot/pymavlink/pull/1226#top)
   - Pymavlink issue for PeterB to look at
@@ -57,9 +52,15 @@ Not addressed:
 - [#2034 Is it worth qualifying "telemetry" or "published", and if so how?](https://github.com/mavlink/mavlink/pull/2034#top)#2034[Is it worth qualifying "telemetry" or "published", and if so how?](https://github.com/mavlink/mavlink/pull/2034#top)
 
 
-Attendees: HamishW, Julian O, MatthiasG, JamesP, PeterB, RomanBapst
+
 
 <!--
+
+- [#2500 feat(common): add China GB 46750 Remote ID classification definitions](https://github.com/mavlink/mavlink/pull/2500/changes#top) (following [#2499 Proposal: extend OpenDroneID classification framework for China GB 46750](https://github.com/mavlink/mavlink/issues/2499#top)).
+  - Extends ODID messages to allow them to be sent to a China-compliant remote module.
+    Note that from the module the behaviours are quite different, but the MAVLink information can be conveyed in common messages.
+  - Enum needs to be removed from the item, and WIP added.
+  - Prefer not to merge until tested.
 
 LAST MEETING- UNSORTED - Filter before next meeting
 
