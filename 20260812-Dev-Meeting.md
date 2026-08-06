@@ -5,6 +5,7 @@ General:
 
 ## Agenda
 
+- [#2562 feat(failure injection): add datalink and bus failure units](https://github.com/mavlink/mavlink/pull/2562#top)
 - [#1994 isAltitude, hasLocation, isDestination discussion and application](https://github.com/mavlink/mavlink/pull/1994#top) - old issue closing down
 
 ? Attendees: HamishW, Julian O, MatthiasG, JamesP, JamesB, RomanBapst - absent PeterB
