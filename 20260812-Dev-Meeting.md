@@ -15,7 +15,7 @@ General:
   - AO James to get Tridge involvement as is needed to unblock. 
 - [#33290 GCS_MAVLink: add support for ListDirectoryWithTime](https://github.com/ArduPilot/ardupilot/pull/33290/changes#top)
   - ArduPilot MAVLink issue for PeterB to look at ... please!
-
+- TEMPERATURE - how do we broadly feel about it?
 - [#2546 dev(NAV_CONTROLLER_PROGRESS) - proposal](https://github.com/mavlink/mavlink/pull/2546#top)
 
 - [#2485 update(development): add EFI_PERFORMANCE](https://github.com/mavlink/mavlink/pull/2485/changes#top)
