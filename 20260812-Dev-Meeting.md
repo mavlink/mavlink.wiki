@@ -17,6 +17,7 @@ General:
   - ArduPilot MAVLink issue for PeterB to look at ... please!
 - TEMPERATURE - how do we broadly feel about it?
 - [#2546 dev(NAV_CONTROLLER_PROGRESS) - proposal](https://github.com/mavlink/mavlink/pull/2546#top)
+- [#2565 Gimbal Manager V2: It would be nice to know gimbal maximum (and minimum) roll/pitch/yaw rates](https://github.com/mavlink/mavlink/issues/2565#top)
 
 - [#2485 update(development): add EFI_PERFORMANCE](https://github.com/mavlink/mavlink/pull/2485/changes#top)
   - Check status
