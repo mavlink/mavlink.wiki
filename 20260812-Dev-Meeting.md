@@ -5,9 +5,9 @@ General:
 
 ## Agenda
 
-- [#2560 common: add SYS_STATUS extended bits for 3rd and 4th magnetometers](https://github.com/mavlink/mavlink/pull/2560#top)
-- [#2562 feat(failure injection): add datalink and bus failure units](https://github.com/mavlink/mavlink/pull/2562#top)
-- [#1994 isAltitude, hasLocation, isDestination discussion and application](https://github.com/mavlink/mavlink/pull/1994#top) - old issue closing down
+- [#2560 common: add SYS_STATUS extended bits for 3rd and 4th magnetometers](https://github.com/mavlink/mavlink/pull/2560#top) - Merge
+- [#2562 feat(failure injection): add datalink and bus failure units](https://github.com/mavlink/mavlink/pull/2562#top) - Add note that datalink fail can also be specific.
+- [#1994 isAltitude, hasLocation, isDestination discussion and application](https://github.com/mavlink/mavlink/pull/1994#top) - Merge.
 - [#2551 feat: add DISTANCE_SENSOR_INFO and DISTANCE_SENSOR_V2 messages for ra…](https://github.com/mavlink/mavlink/pull/2551#top)
   - Result of discussion on "is this worth the churn"?
 - [#2557 update(common): AVAILABLE_MODES.seq](https://github.com/mavlink/mavlink/pull/2557#top) - Beat said good. Plan to merge.
