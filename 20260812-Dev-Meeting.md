@@ -9,7 +9,9 @@ General:
 - [#2562 feat(failure injection): add datalink and bus failure units](https://github.com/mavlink/mavlink/pull/2562#top) - Add note that datalink fail can also be specific.
 - [#1994 isAltitude, hasLocation, isDestination discussion and application](https://github.com/mavlink/mavlink/pull/1994#top) - Merge.
 - [#2551 feat: add DISTANCE_SENSOR_INFO and DISTANCE_SENSOR_V2 messages for ra…](https://github.com/mavlink/mavlink/pull/2551#top)
-  - Result of discussion on "is this worth the churn"?
+  - Agree go forward with this design
+  - AO Hamish to clean this up as discussed (DONE)
+  - A few open questions, mostly to be tested.
 - [#2557 update(common): AVAILABLE_MODES.seq](https://github.com/mavlink/mavlink/pull/2557#top) - Beat said good. Plan to merge.
 - [RFC#30 - Improve GNSS integrity information reporting ](https://github.com/mavlink/rfcs/pull/30#top)
   - AO James to get Tridge involvement as is needed to unblock. 
