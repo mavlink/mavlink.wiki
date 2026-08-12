@@ -5,6 +5,10 @@ General:
 
 ## Agenda
 
+- [#33734 MAVLink: support mavlink 2.1 32 bit system IDs](https://github.com/ArduPilot/ardupilot/pull/33734#top)
+  - Interest also from PX4
+  - Does not include splitting out CRC in half yet. Tested but needs more implementations.
+  - Julian considering a MAVSDK implementation.
 - [#2560 common: add SYS_STATUS extended bits for 3rd and 4th magnetometers](https://github.com/mavlink/mavlink/pull/2560#top) - Merge
 - [#2562 feat(failure injection): add datalink and bus failure units](https://github.com/mavlink/mavlink/pull/2562#top) - Add note that datalink fail can also be specific.
 - [#1994 isAltitude, hasLocation, isDestination discussion and application](https://github.com/mavlink/mavlink/pull/1994#top) - Merge.
@@ -12,43 +16,41 @@ General:
   - Agree go forward with this design
   - AO Hamish to clean this up as discussed (DONE)
   - A few open questions, mostly to be tested.
-- [#2557 update(common): AVAILABLE_MODES.seq](https://github.com/mavlink/mavlink/pull/2557#top) - Beat said good. Plan to merge.
+- [#2557 update(common): AVAILABLE_MODES.seq](https://github.com/mavlink/mavlink/pull/2557#top)
+  - Merge. Beat said good. 
 - [RFC#30 - Improve GNSS integrity information reporting ](https://github.com/mavlink/rfcs/pull/30#top)
   - AO James to get Tridge involvement as is needed to unblock. 
 - [#33290 GCS_MAVLink: add support for ListDirectoryWithTime](https://github.com/ArduPilot/ardupilot/pull/33290/changes#top)
-  - ArduPilot MAVLink issue for PeterB to look at ... please!
-- TEMPERATURE - how do we broadly feel about it?
-- [#2546 dev(NAV_CONTROLLER_PROGRESS) - proposal](https://github.com/mavlink/mavlink/pull/2546#top)
-- [#2565 Gimbal Manager V2: It would be nice to know gimbal maximum (and minimum) roll/pitch/yaw rates](https://github.com/mavlink/mavlink/issues/2565#top)
-
+  - Discussions around bugs and whether tabs are supported in filenames and so on. JulianOes to consider.
+- [TEMPERATURE message proposal](https://discord.com/channels/674039678562861068/1534867275813748837) - as discussed in ArduPilot discord 
+  - it is more a logging/integration message - hard to standardize
+  - AO: Hamish to check marine dialect and suggest maybe use that for the water info (DONE)
 - [#2485 update(development): add EFI_PERFORMANCE](https://github.com/mavlink/mavlink/pull/2485/changes#top)
-  - Check status
+  - AO Hamish to do final checks and merge.
 - [MAV_BOOL - shape: #2220 scripts: xml consistency check: updates](https://github.com/mavlink/mavlink/pull/2220#issuecomment-4867460485)
-  - MAV_BOOL in between bitmask and enum.
+  - Remove bitmask. Minimum churn.
+  - AO HamishW
+
+Homework
+- [#2546 dev(NAV_CONTROLLER_PROGRESS) - proposal](https://github.com/mavlink/mavlink/pull/2546#top)
 - [#2532 rough out energy_status](https://github.com/mavlink/mavlink/pull/2532#top) - PeterB proposal
   - Homework from last week.
   - HamishW: 
     - Proposal doesn't resolve the system level stuff.
     - Make energy_status just have time/% and warning status + a purpose - then use purpose to aggregate the battery/status messages.
 
+Not looked at
+- [#2565 Gimbal Manager V2: It would be nice to know gimbal maximum (and minimum) roll/pitch/yaw rates](https://github.com/mavlink/mavlink/issues/2565#top)
+- FYI [#2540 feat(development): add MANUAL_CONTROL_STATUS message](https://github.com/mavlink/mavlink/pull/2540#top) - merged to development
 
 
 
-FYI
-- [#2556 Add marine dialect](https://github.com/mavlink/mavlink/pull/2556#top) - closed, no response from poster.
-- [#2540 feat(development): add MANUAL_CONTROL_STATUS message](https://github.com/mavlink/mavlink/pull/2540#top) - merged to development
-
-
-
-? Attendees: HamishW, Julian O, MatthiasG, JamesP, JamesB, RomanBapst - absent PeterB
+? Attendees: HamishW, Julian O, JamesP, JamesB, PeterB
 
 <!-- Last meeting stuff to mine
 
   
 
-
-- [#33734 MAVLink: support mavlink 2.1 32 bit system IDs](https://github.com/ArduPilot/ardupilot/pull/33734#top)
-  - Broad support from PX4 (but no action yet)
 
 
 ----
