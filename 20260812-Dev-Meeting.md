@@ -29,7 +29,7 @@ General:
   - AO Hamish to do final checks and merge.
 - [MAV_BOOL - shape: #2220 scripts: xml consistency check: updates](https://github.com/mavlink/mavlink/pull/2220#issuecomment-4867460485)
   - Remove bitmask. Minimum churn.
-  - AO HamishW
+  - AO HamishW https://github.com/mavlink/mavlink/pull/2568
 
 Homework
 - [#2546 dev(NAV_CONTROLLER_PROGRESS) - proposal](https://github.com/mavlink/mavlink/pull/2546#top)
