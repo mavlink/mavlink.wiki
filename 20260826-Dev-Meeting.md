@@ -8,7 +8,8 @@ General:
 
 - [#2566 altitudeOnly: MAV_CMD_NAV_CONTINUE_AND_CHANGE_ALT MAV_CMD_CONDITION_CHANGE_ALT](https://github.com/mavlink/mavlink/pull/2566#top) and [#824 XSD Add altitudeOnly attribute](https://github.com/ArduPilot/pymavlink/pull/824#top)
 - [#2572 common: added reboot to mass storage option](https://github.com/mavlink/mavlink/pull/2572#top)
-
+- [#2551 feat: add DISTANCE_SENSOR_INFO and DISTANCE_SENSOR_V2 messages for ra…](https://github.com/mavlink/mavlink/pull/2551#top)
+  - PeterB - quaternion discussion resolution?
 
 ? Attendees: HamishW, Julian O, JamesP, JamesB, PeterB
 
@@ -22,10 +23,6 @@ General:
 - [#2560 common: add SYS_STATUS extended bits for 3rd and 4th magnetometers](https://github.com/mavlink/mavlink/pull/2560#top) - Merge
 - [#2562 feat(failure injection): add datalink and bus failure units](https://github.com/mavlink/mavlink/pull/2562#top) - Add note that datalink fail can also be specific.
 - [#1994 isAltitude, hasLocation, isDestination discussion and application](https://github.com/mavlink/mavlink/pull/1994#top) - Merge.
-- [#2551 feat: add DISTANCE_SENSOR_INFO and DISTANCE_SENSOR_V2 messages for ra…](https://github.com/mavlink/mavlink/pull/2551#top)
-  - Agree go forward with this design
-  - AO Hamish to clean this up as discussed (DONE)
-  - A few open questions, mostly to be tested.
 - [#2557 update(common): AVAILABLE_MODES.seq](https://github.com/mavlink/mavlink/pull/2557#top)
   - Merge. Beat said good. 
 - [RFC#30 - Improve GNSS integrity information reporting ](https://github.com/mavlink/rfcs/pull/30#top)
