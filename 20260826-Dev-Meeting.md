@@ -7,6 +7,7 @@ General:
 
 
 - [#2566 altitudeOnly: MAV_CMD_NAV_CONTINUE_AND_CHANGE_ALT MAV_CMD_CONDITION_CHANGE_ALT](https://github.com/mavlink/mavlink/pull/2566#top) and [#824 XSD Add altitudeOnly attribute](https://github.com/ArduPilot/pymavlink/pull/824#top)
+- [#2572 common: added reboot to mass storage option](https://github.com/mavlink/mavlink/pull/2572#top)
 
 
 ? Attendees: HamishW, Julian O, JamesP, JamesB, PeterB
