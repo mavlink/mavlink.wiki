@@ -5,6 +5,8 @@ General:
 
 ## Agenda
 
+- [RFC#30 - Improve GNSS integrity information reporting](https://github.com/mavlink/rfcs/pull/30#top)
+  - Jake added bigger context. How do we move this forward? 
 - [#2571 Proposal: MAV_TUNNEL_PAYLOAD_TYPE value for command authorization credentials](https://github.com/mavlink/mavlink/issues/2571#top)
 - [#2573 dialect(ualberta): Remove inactive MAVLink1 dialect](https://github.com/mavlink/mavlink/pull/2573#top)
 - [#2566 hasAltitudeOnly: MAV_CMD_NAV_CONTINUE_AND_CHANGE_ALT MAV_CMD_CONDITION_CHANGE_ALT](https://github.com/mavlink/mavlink/pull/2566#top) and [#824 XSD Add hasAltitudeOnly attribute](https://github.com/ArduPilot/pymavlink/pull/824#top)
@@ -26,8 +28,6 @@ General:
 - [#1994 isAltitude, hasLocation, isDestination discussion and application](https://github.com/mavlink/mavlink/pull/1994#top) - Merge.
 - [#2557 update(common): AVAILABLE_MODES.seq](https://github.com/mavlink/mavlink/pull/2557#top)
   - Merge. Beat said good. 
-- [RFC#30 - Improve GNSS integrity information reporting ](https://github.com/mavlink/rfcs/pull/30#top)
-  - AO James to get Tridge involvement as is needed to unblock. 
 - [#33290 GCS_MAVLink: add support for ListDirectoryWithTime](https://github.com/ArduPilot/ardupilot/pull/33290/changes#top)
   - Discussions around bugs and whether tabs are supported in filenames and so on. JulianOes to consider.
 - [TEMPERATURE message proposal](https://discord.com/channels/674039678562861068/1534867275813748837) - as discussed in ArduPilot discord 
