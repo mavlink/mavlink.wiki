@@ -7,7 +7,7 @@ General:
 
 - [#2571 Proposal: MAV_TUNNEL_PAYLOAD_TYPE value for command authorization credentials](https://github.com/mavlink/mavlink/issues/2571#top)
 - [#2573 dialect(ualberta): Remove inactive MAVLink1 dialect](https://github.com/mavlink/mavlink/pull/2573#top)
-- [#2566 altitudeOnly: MAV_CMD_NAV_CONTINUE_AND_CHANGE_ALT MAV_CMD_CONDITION_CHANGE_ALT](https://github.com/mavlink/mavlink/pull/2566#top) and [#824 XSD Add altitudeOnly attribute](https://github.com/ArduPilot/pymavlink/pull/824#top)
+- [#2566 hasAltitudeOnly: MAV_CMD_NAV_CONTINUE_AND_CHANGE_ALT MAV_CMD_CONDITION_CHANGE_ALT](https://github.com/mavlink/mavlink/pull/2566#top) and [#824 XSD Add hasAltitudeOnly attribute](https://github.com/ArduPilot/pymavlink/pull/824#top)
 - [#2572 common: added reboot to mass storage option](https://github.com/mavlink/mavlink/pull/2572#top)
 - [#2551 feat: add DISTANCE_SENSOR_INFO and DISTANCE_SENSOR_V2 messages for ra…](https://github.com/mavlink/mavlink/pull/2551#top)
   - PeterB - quaternion discussion resolution?
