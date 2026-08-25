@@ -8,6 +8,8 @@ General:
 - [RFC#30 - Improve GNSS integrity information reporting](https://github.com/mavlink/rfcs/pull/30#top)
   - Jake added bigger context. How do we move this forward? 
 - [#2571 Proposal: MAV_TUNNEL_PAYLOAD_TYPE value for command authorization credentials](https://github.com/mavlink/mavlink/issues/2571#top)
+  - No, we don't use tunnels for standard things.
+  - What do they use it for.
 - [#2573 dialect(ualberta): Remove inactive MAVLink1 dialect](https://github.com/mavlink/mavlink/pull/2573#top)
 - [#2566 hasAltitudeOnly: MAV_CMD_NAV_CONTINUE_AND_CHANGE_ALT MAV_CMD_CONDITION_CHANGE_ALT](https://github.com/mavlink/mavlink/pull/2566#top) and [#824 XSD Add hasAltitudeOnly attribute](https://github.com/ArduPilot/pymavlink/pull/824#top)
 - [#2572 common: added reboot to mass storage option](https://github.com/mavlink/mavlink/pull/2572#top)
