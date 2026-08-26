@@ -14,13 +14,12 @@ Not covered last meeting
 
 - [#33734 MAVLink: support mavlink 2.1 32 bit system IDs](https://github.com/ArduPilot/ardupilot/pull/33734#top)
   - Any updates?
-
 - [#33290 GCS_MAVLink: add support for ListDirectoryWithTime](https://github.com/ArduPilot/ardupilot/pull/33290/changes#top)
   - Discussions around bugs and whether tabs are supported in filenames and so on. JulianOes to consider.
 Not looked at
 - [#2565 Gimbal Manager V2: It would be nice to know gimbal maximum (and minimum) roll/pitch/yaw rates](https://github.com/mavlink/mavlink/issues/2565#top)
 
-Attendees: ?HamishW, MatthiasG, JamesP, PeterB
+? Attendees: ?HamishW, MatthiasG, JamesP, PeterB
 
 
 <!-- Last meeting stuff to mine
