@@ -8,22 +8,21 @@ General:
 - [#2532 rough out energy_status](https://github.com/mavlink/mavlink/pull/2532#top) - PeterB proposal
   - Proposal interesting. Worth prototyping.
   - AO hamish to update the PR so this works. 
-
 - [RFC#30 - Improve GNSS integrity information reporting](https://github.com/mavlink/rfcs/pull/30#top)
-  - Jake added bigger context. How do we move this forward? 
+  - Jake added bigger context. How do we move this forward? We really need Tridge to engage or not block.
+  - Update PRs and create implementations to prototype. Peter will seek review from ArduPilot partners.
+
 - [#2571 Proposal: MAV_TUNNEL_PAYLOAD_TYPE value for command authorization credentials](https://github.com/mavlink/mavlink/issues/2571#top)
   - No, we don't use tunnels for standard things.
   - Added in [Arm authorization messages](https://github.com/mavlink/mavlink/pull/768#top)#768
   - PX4 use this to query system in param [COM_ARM_AUTH_ID](https://docs.px4.io/main/en/advanced_config/parameter_reference#COM_ARM_AUTH_ID) and then conditions arm immediate behaviour on `.COM_ARM_AUTH_MET`.
    Note, emitted by PX4, not gated.
   - What do they use it for.
-- [#2573 dialect(ualberta): Remove inactive MAVLink1 dialect](https://github.com/mavlink/mavlink/pull/2573#top)
 - [#2566 hasAltitudeOnly: MAV_CMD_NAV_CONTINUE_AND_CHANGE_ALT MAV_CMD_CONDITION_CHANGE_ALT](https://github.com/mavlink/mavlink/pull/2566#top) and [#824 XSD Add hasAltitudeOnly attribute](https://github.com/ArduPilot/pymavlink/pull/824#top)
-- [#2572 common: added reboot to mass storage option](https://github.com/mavlink/mavlink/pull/2572#top)
-
-Homework
+  - Merge.
+NOt covered. 
 - [#2546 dev(NAV_CONTROLLER_PROGRESS) - proposal](https://github.com/mavlink/mavlink/pull/2546#top)
-
+- [#2572 common: added reboot to mass storage option](https://github.com/mavlink/mavlink/pull/2572#top)
 
 ---
 
@@ -35,35 +34,10 @@ Homework
 Not looked at
 - [#2565 Gimbal Manager V2: It would be nice to know gimbal maximum (and minimum) roll/pitch/yaw rates](https://github.com/mavlink/mavlink/issues/2565#top)
 
-? Attendees: HamishW, Julian O, JamesP, JamesB, PeterB
-
-
-<!-- To data mine
-
-
-
-
-
-
-
-
--->
-
+Attendees: HamishW, MatthiasG, JamesP, PeterB
 
 
 <!-- Last meeting stuff to mine
-
-  
-
-
-
-----
-
-PREVIOUS WEEK STUFF - Not addressed
-
-
-
-
 
 Not addressed:
 
@@ -83,8 +57,6 @@ Not addressed:
 - [#1216 mavgen_c: Helper functions to get MAV_CMD metadata and range check params](https://github.com/ArduPilot/pymavlink/pull/1216#top)
 - [#1773 MAV_PROTOCOL_CAPABILITY_SET_POSITION_TARGET_LOCAL_NED etc - more precise](https://github.com/mavlink/mavlink/pull/1773#top) - minor clarifications
 - [#2034 Is it worth qualifying "telemetry" or "published", and if so how?](https://github.com/mavlink/mavlink/pull/2034#top)#2034[Is it worth qualifying "telemetry" or "published", and if so how?](https://github.com/mavlink/mavlink/pull/2034#top)
-
-
 
 -->
 <!--
