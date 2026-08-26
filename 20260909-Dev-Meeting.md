@@ -5,7 +5,7 @@ General:
 
 ## Agenda
 
-
+- [#2580 Add MAV_AUTOPILOT_FLIX](https://github.com/mavlink/mavlink/pull/2580#top)
 - CHORE [#2582 fix(common): Apply hasLocation etc as expected](https://github.com/mavlink/mavlink/pull/2582#top)
 
 ---
