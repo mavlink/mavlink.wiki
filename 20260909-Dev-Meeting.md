@@ -10,6 +10,7 @@ General:
 - [#2580 Add MAV_AUTOPILOT_FLIX](https://github.com/mavlink/mavlink/pull/2580#top)
 - [#2576 add enum for describing bitmask for FOLLOW_TARGET.est_capabilities](https://github.com/mavlink/mavlink/pull/2576#top)
 - CHORE [#2582 fix(common): Apply hasLocation etc as expected](https://github.com/mavlink/mavlink/pull/2582#top)
+- Discuss how we deal with big picture fixes needed.
 
 ---
 
