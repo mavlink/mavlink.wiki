@@ -14,16 +14,16 @@ General:
 
 WIP move/remove
 
-* [#2596 Move MAV_CMD_EXTERNAL_WIND_ESTIMATE from development.xml to common.xml](https://github.com/mavlink/mavlink/pull/2596#top)(https://github.com/mavlink/mavlink/pull/2596#top)
-* [#2595 Move RADIO_RC_CHANNELS from development.xml to common.xml](https://github.com/mavlink/mavlink/pull/2595#top)(https://github.com/mavlink/mavlink/pull/2595#top)
-* [#2594 Move SET_VELOCITY_LIMITS and VELOCITY_LIMITS from development.xml to common.xml](https://github.com/mavlink/mavlink/pull/2594#top)(https://github.com/mavlink/mavlink/pull/2594#top)
-* [#2593 common.xml: Remove WIP from TIME_ESTIMATE_TO_TARGET](https://github.com/mavlink/mavlink/pull/2593#top)](https://github.com/mavlink/mavlink/pull/2593#top)
-* [#2592 common.xml: Remove WIP from BATTERY_INFO](https://github.com/mavlink/mavlink/pull/2592#top)](https://github.com/mavlink/mavlink/pull/2592#top)
+* [#2596 Move MAV_CMD_EXTERNAL_WIND_ESTIMATE from development.xml to common.xml](https://github.com/mavlink/mavlink/pull/2596#top)
+* [#2595 Move RADIO_RC_CHANNELS from development.xml to common.xml](https://github.com/mavlink/mavlink/pull/2595#top)
+* [#2594 Move SET_VELOCITY_LIMITS and VELOCITY_LIMITS from development.xml to common.xml](https://github.com/mavlink/mavlink/pull/2594#top)
+* [#2593 common.xml: Remove WIP from TIME_ESTIMATE_TO_TARGET](https://github.com/mavlink/mavlink/pull/2593#top)
+* [#2592 common.xml: Remove WIP from BATTERY_INFO](https://github.com/mavlink/mavlink/pull/2592#top)
 * [#2591 common.xml: Remove WIP from PARAM_ERROR](https://github.com/mavlink/mavlink/pull/2591#top)](https://github.com/mavlink/mavlink/pull/2591#top)
-* [#2590 common.xml: Remove WIP from ESC_INFO and ESC_STATUS](https://github.com/mavlink/mavlink/pull/2590#top)](https://github.com/mavlink/mavlink/pull/2590#top)
-* [#2589 common.xml: Remove WIP from LINK_NODE_STATUS](https://github.com/mavlink/mavlink/pull/2589#top)](https://github.com/mavlink/mavlink/pull/2589#top)
-* [#2588 common.xml: Remove WIP from MAV_CMD_CONDITION_GATE](https://github.com/mavlink/mavlink/pull/2588#top)](https://github.com/mavlink/mavlink/pull/2588#top)
-* [#2585 feat(common): specify packed parameters at @PARAM/param.pck](https://github.com/mavlink/mavlink/pull/2585#top)](https://github.com/mavlink/mavlink/pull/2585#top)
+* [#2590 common.xml: Remove WIP from ESC_INFO and ESC_STATUS](https://github.com/mavlink/mavlink/pull/2590#top)
+* [#2589 common.xml: Remove WIP from LINK_NODE_STATUS](https://github.com/mavlink/mavlink/pull/2589#top)
+* [#2588 common.xml: Remove WIP from MAV_CMD_CONDITION_GATE](https://github.com/mavlink/mavlink/pull/2588#top)
+* [#2585 feat(common): specify packed parameters at @PARAM/param.pck](https://github.com/mavlink/mavlink/pull/2585#top)]
 
 
 
