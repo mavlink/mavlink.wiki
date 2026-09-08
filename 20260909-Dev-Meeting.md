@@ -12,6 +12,7 @@ General:
 - [#2576 add enum for describing bitmask for FOLLOW_TARGET.est_capabilities](https://github.com/mavlink/mavlink/pull/2576#top)
 - CHORE [#2582 fix(common): Apply hasLocation etc as expected](https://github.com/mavlink/mavlink/pull/2582#top)
 - Discuss how we deal with big picture fixes needed.
+- [#2602 common.xml: specify character encoding for parameter id fields](https://github.com/mavlink/mavlink/pull/2602#top)
 
 WIP move/remove
 
