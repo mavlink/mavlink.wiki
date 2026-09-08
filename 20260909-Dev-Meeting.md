@@ -8,7 +8,6 @@ General:
 - [#2601 all.xml: add loweheiser to all.xml, resolve ID range conflict](https://github.com/mavlink/mavlink/pull/2601#top)
 - [#2571 Proposal: MAV_TUNNEL_PAYLOAD_TYPE value for command authorization credentials](https://github.com/mavlink/mavlink/issues/2571#top)
 - [Add missionOnly="true" attribute to fence cases](https://github.com/mavlink/mavlink/pull/2005#top)#2005
-- [#2580 Add MAV_AUTOPILOT_FLIX](https://github.com/mavlink/mavlink/pull/2580#top)
 - [#2576 add enum for describing bitmask for FOLLOW_TARGET.est_capabilities](https://github.com/mavlink/mavlink/pull/2576#top)
 - CHORE [#2582 fix(common): Apply hasLocation etc as expected](https://github.com/mavlink/mavlink/pull/2582#top)
 - Discuss how we deal with big picture fixes needed.
