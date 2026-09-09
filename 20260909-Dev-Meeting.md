@@ -6,14 +6,31 @@ General:
 ## Agenda
 
 - [#2601 all.xml: add loweheiser to all.xml, resolve ID range conflict](https://github.com/mavlink/mavlink/pull/2601#top)
+  - AO hamish to check. Also contact vendor (DONE)
+  - Note, we can't know private usage, so can't generally just shrink these.
 - [#2571 Proposal: MAV_TUNNEL_PAYLOAD_TYPE value for command authorization credentials](https://github.com/mavlink/mavlink/issues/2571#top)
+  - We still don't really understand the use case - AO Hamish to ask
+  - This would be done as a message with an ACK.
+  - PeterB concerned about conflicts and needs vs existing auth message and internally discussed trustpilot model. Needs to investigate.
+    Once resolved, he is happy to review PR.
 - [Add missionOnly="true" attribute to fence cases](https://github.com/mavlink/mavlink/pull/2005#top)#2005
-- [#2576 add enum for describing bitmask for FOLLOW_TARGET.est_capabilities](https://github.com/mavlink/mavlink/pull/2576#top)
+  - PeterB to review XSD changes, after which ^^ can be updated and merged.
 - CHORE [#2582 fix(common): Apply hasLocation etc as expected](https://github.com/mavlink/mavlink/pull/2582#top)
-- Discuss how we deal with big picture fixes needed.
 - [#2602 common.xml: specify character encoding for parameter id fields](https://github.com/mavlink/mavlink/pull/2602#top)
+  - Check, merged, update linked item. Thanks @JamesB
+- Discuss how we deal with big picture fixes needed.
+  - Huge architecture changes like MAVLink3 are too much.
+  - Specific cases are how to manage accumulated cruft
+    - How to get changes into Mission Planner so we can start the long tail of deprecation
+    - Co-ordinating new thing introduction and old thing deprecation as early as possible.
+    - PX4 in particular needs a new process.
+- [#33734 MAVLink: support mavlink 2.1 32 bit system IDs](https://github.com/ArduPilot/ardupilot/pull/33734#top)
+  - Julian Oes to take on end to end test with MAVSDK and initial docs in dev guide.
+- [#33290 GCS_MAVLink: add support for ListDirectoryWithTime](https://github.com/ArduPilot/ardupilot/pull/33290/changes#top)
+  - Peter B to have another look.
 
-WIP move/remove
+
+WIP move/remove actions - AO Hamish and Peter to work though offline - if you have opinions on these please add comments.
 
 * [#2596 Move MAV_CMD_EXTERNAL_WIND_ESTIMATE from development.xml to common.xml](https://github.com/mavlink/mavlink/pull/2596#top)
 * [#2595 Move RADIO_RC_CHANNELS from development.xml to common.xml](https://github.com/mavlink/mavlink/pull/2595#top)
@@ -24,22 +41,19 @@ WIP move/remove
 * [#2590 common.xml: Remove WIP from ESC_INFO and ESC_STATUS](https://github.com/mavlink/mavlink/pull/2590#top)
 * [#2589 common.xml: Remove WIP from LINK_NODE_STATUS](https://github.com/mavlink/mavlink/pull/2589#top)
 * [#2588 common.xml: Remove WIP from MAV_CMD_CONDITION_GATE](https://github.com/mavlink/mavlink/pull/2588#top)
+
+Not discussed:
 * [#2585 feat(common): specify packed parameters at @PARAM/param.pck](https://github.com/mavlink/mavlink/pull/2585#top)]
 
 
 
 ---
 
-Not covered last meeting
+Not covered
 
-- [#33734 MAVLink: support mavlink 2.1 32 bit system IDs](https://github.com/ArduPilot/ardupilot/pull/33734#top)
-  - Any updates?
-- [#33290 GCS_MAVLink: add support for ListDirectoryWithTime](https://github.com/ArduPilot/ardupilot/pull/33290/changes#top)
-  - Discussions around bugs and whether tabs are supported in filenames and so on. JulianOes to consider.
-Not looked at
 - [#2565 Gimbal Manager V2: It would be nice to know gimbal maximum (and minimum) roll/pitch/yaw rates](https://github.com/mavlink/mavlink/issues/2565#top)
 
-? Attendees: ?HamishW, MatthiasG, JamesP, PeterB
+Attendees: HamishW, JamesP, JulianOes, PeterBarker, JamesBotwina
 
 
 <!-- Last meeting stuff to mine
