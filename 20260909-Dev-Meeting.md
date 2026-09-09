@@ -39,7 +39,7 @@ WIP move/remove actions - AO Hamish and Peter to work though offline - if you ha
 * [#2592 common.xml: Remove WIP from BATTERY_INFO](https://github.com/mavlink/mavlink/pull/2592#top)
 * [#2591 common.xml: Remove WIP from PARAM_ERROR](https://github.com/mavlink/mavlink/pull/2591#top)](https://github.com/mavlink/mavlink/pull/2591#top)
 * [#2590 common.xml: Remove WIP from ESC_INFO and ESC_STATUS](https://github.com/mavlink/mavlink/pull/2590#top)
-* [#2589 common.xml: Remove WIP from LINK_NODE_STATUS](https://github.com/mavlink/mavlink/pull/2589#top)
+* [#2589 common.xml: Remove WIP from LINK_NODE_STATUS](https://github.com/mavlink/mavlink/pull/2589#top) - State: common WIP and in PX4v1.12+ but maybe not used
 * [#2588 common.xml: Remove WIP from MAV_CMD_CONDITION_GATE](https://github.com/mavlink/mavlink/pull/2588#top)
 
 Not discussed:
