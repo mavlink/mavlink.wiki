@@ -32,7 +32,10 @@ Progress updates?
 
 FYI
 
-* [#2585 feat(common): specify packed parameters at @PARAM/param.pck](https://github.com/mavlink/mavlink/pull/2585#top) - still in draft
+- [#2585 feat(common): specify packed parameters at @PARAM/param.pck](https://github.com/mavlink/mavlink/pull/2585#top) - still in draft
+- [#2608common(removal): MAV_CMD_NAV_FOLLOW never used/superseded](https://github.com/mavlink/mavlink/pull/2608#top) - First removal in a long time
+
+
 
 Attendees: ? HamishW, JamesP, JulianOes, PeterBarker, JamesBotwina
 
