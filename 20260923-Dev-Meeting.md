@@ -9,6 +9,7 @@ General:
   - Looks good but no response from vendor and claude says they could be using the range privately. Merge anyway?
 - [#2571 Proposal: MAV_TUNNEL_PAYLOAD_TYPE value for command authorization credentials](https://github.com/mavlink/mavlink/issues/2571#top)
   - PeterB - reminder on this. See https://github.com/mavlink/mavlink/issues/2571#issuecomment-5690239444
+- [#2608 common(removal): MAV_CMD_NAV_FOLLOW never used/superseded](https://github.com/mavlink/mavlink/pull/2608#top) - propose delete
 
 
 - [#2565 Gimbal Manager V2: It would be nice to know gimbal maximum (and minimum) roll/pitch/yaw rates](https://github.com/mavlink/mavlink/issues/2565#top)
