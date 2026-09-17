@@ -12,6 +12,9 @@ General:
 - [#2608 common(removal): MAV_CMD_NAV_FOLLOW never used/superseded](https://github.com/mavlink/mavlink/pull/2608#top) - propose delete
 - [#2609 common(mav_cmd): Add fence/rally/mission/command usage attributes](https://github.com/mavlink/mavlink/pull/2609#top)
 - [#2565 Gimbal Manager V2: It would be nice to know gimbal maximum (and minimum) roll/pitch/yaw rates](https://github.com/mavlink/mavlink/issues/2565#top)
+- [#1284 Add opt-in compile-time diagnostics for WIP/deprecated/superseded MAV_CMD and enum entries](https://github.com/ArduPilot/pymavlink/pull/1284/changes#top)
+- [#761 Mission item - separate out to own doc](https://github.com/mavlink/mavlink-devguide/pull/761#top) - should be possible to review now Peter
+
 
 
 
