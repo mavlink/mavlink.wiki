@@ -16,6 +16,7 @@ General:
 - [#1284 Add opt-in compile-time diagnostics for WIP/deprecated/superseded MAV_CMD and enum entries](https://github.com/ArduPilot/pymavlink/pull/1284/changes#top)
 - [#761 Mission item - separate out to own doc](https://github.com/mavlink/mavlink-devguide/pull/761#top) - should be possible to review now Peter
 
+- [#2615 Add SRT video stream type](https://github.com/mavlink/mavlink/pull/2615#top) - FYI
 
 
 
