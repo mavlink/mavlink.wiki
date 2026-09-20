@@ -5,6 +5,7 @@ General:
 
 ## Agenda
 
+- [#2587 common(update): Remove WIP from Events protocol](https://github.com/mavlink/mavlink/pull/2587#top)
 - [#2601 all.xml: add loweheiser to all.xml, resolve ID range conflict](https://github.com/mavlink/mavlink/pull/2601#top)
   - Looks good but no response from vendor and claude says they could be using the range privately. Merge anyway?
 - [#2571 Proposal: MAV_TUNNEL_PAYLOAD_TYPE value for command authorization credentials](https://github.com/mavlink/mavlink/issues/2571#top)
