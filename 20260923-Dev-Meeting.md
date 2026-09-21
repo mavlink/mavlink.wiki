@@ -18,7 +18,7 @@ General:
 - [#761 Mission item - separate out to own doc](https://github.com/mavlink/mavlink-devguide/pull/761#top) - should be possible to review now Peter
 
 - [#2615 Add SRT video stream type](https://github.com/mavlink/mavlink/pull/2615#top) - FYI
-
+- [#2610 Add CLAUDE.md](https://github.com/mavlink/mavlink/pull/2610#top)
 
 
 Progress updates?
