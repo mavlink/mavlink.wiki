@@ -6,49 +6,46 @@ General:
 ## Agenda
 
 - [#2587 common(update): Remove WIP from Events protocol](https://github.com/mavlink/mavlink/pull/2587#top)
-- [#2616 common: let gimbal devices accept ROI location commands](https://github.com/mavlink/mavlink/pull/2616#top)
 - [#2601 all.xml: add loweheiser to all.xml, resolve ID range conflict](https://github.com/mavlink/mavlink/pull/2601#top)
   - Looks good but no response from vendor and claude says they could be using the range privately. Merge anyway?
-- [#2571 Proposal: MAV_TUNNEL_PAYLOAD_TYPE value for command authorization credentials](https://github.com/mavlink/mavlink/issues/2571#top)
-  - PeterB - reminder on this. See https://github.com/mavlink/mavlink/issues/2571#issuecomment-5690239444
-- [#2608 common(removal): MAV_CMD_NAV_FOLLOW never used/superseded](https://github.com/mavlink/mavlink/pull/2608#top) - propose delete
-- [#2609 common(mav_cmd): Add fence/rally/mission/command usage attributes](https://github.com/mavlink/mavlink/pull/2609#top)
 - [#2565 Gimbal Manager V2: It would be nice to know gimbal maximum (and minimum) roll/pitch/yaw rates](https://github.com/mavlink/mavlink/issues/2565#top)
 - [#1284 Add opt-in compile-time diagnostics for WIP/deprecated/superseded MAV_CMD and enum entries](https://github.com/ArduPilot/pymavlink/pull/1284/changes#top)
 - [#761 Mission item - separate out to own doc](https://github.com/mavlink/mavlink-devguide/pull/761#top) - should be possible to review now Peter
-
 - [#2615 Add SRT video stream type](https://github.com/mavlink/mavlink/pull/2615#top) - FYI
 - [#2610 Add CLAUDE.md](https://github.com/mavlink/mavlink/pull/2610#top)
+- [#2608 common(removal): MAV_CMD_NAV_FOLLOW never used/superseded](https://github.com/mavlink/mavlink/pull/2608#top) - FYI deleted. Won't do it again.
 
+- WIP move/remove actions - UPdate
 
+  - [#2595 Move RADIO_RC_CHANNELS from development.xml to common.xml](https://github.com/mavlink/mavlink/pull/2595#top)  - OK to merge?
+  - [#2589 common.xml: Remove WIP from LINK_NODE_STATUS](https://github.com/mavlink/mavlink/pull/2589#top) - State: common WIP and in PX4v1.12+ but no evidence of use. No evidence of use. Plan on marking as deprecated.
+  - [#2596 Move MAV_CMD_EXTERNAL_WIND_ESTIMATE from development.xml to common.xml](https://github.com/mavlink/mavlink/pull/2596#top) - PeterB - specific concerns.
+  - [#2592 common.xml: Remove WIP from BATTERY_INFO](https://github.com/mavlink/mavlink/pull/2592#top) - I'd quite like this in. We're not going to change it at this point.
+
+  - [#2593 common.xml: Remove WIP from TIME_ESTIMATE_TO_TARGET](https://github.com/mavlink/mavlink/pull/2593#top) - Waiting on HamishW to read response.
 Progress updates?
+  - [#2594 Move SET_VELOCITY_LIMITS and VELOCITY_LIMITS from development.xml to common.xml](https://github.com/mavlink/mavlink/pull/2594#top) - waiting on MatthiasG - dev compiled out but released in v1.16. 
 
+- [#2616 common: let gimbal devices accept ROI location commands](https://github.com/mavlink/mavlink/pull/2616#top)
 - [#33734 MAVLink: support mavlink 2.1 32 bit system IDs](https://github.com/ArduPilot/ardupilot/pull/33734#top)
   - Julian Oes to take on end to end test with MAVSDK and initial docs in dev guide.
+- [#2571 Proposal: MAV_TUNNEL_PAYLOAD_TYPE value for command authorization credentials](https://github.com/mavlink/mavlink/issues/2571#top)
+  - PeterB - reminder on this. See https://github.com/mavlink/mavlink/issues/2571#issuecomment-5690239444
+- [#2609 common(mav_cmd): Add fence/rally/mission/command usage attributes](https://github.com/mavlink/mavlink/pull/2609#top)
 
-- WIP move/remove actions - AO Hamish and Peter to work though offline - if you have opinions on these please add comments.
 
-  - [#2595 Move RADIO_RC_CHANNELS from development.xml to common.xml](https://github.com/mavlink/mavlink/pull/2595#top)  - Waiting on HamishW to read response.
-  - [#2593 common.xml: Remove WIP from TIME_ESTIMATE_TO_TARGET](https://github.com/mavlink/mavlink/pull/2593#top) - Waiting on HamishW to read response.
-  - [#2589 common.xml: Remove WIP from LINK_NODE_STATUS](https://github.com/mavlink/mavlink/pull/2589#top) - State: common WIP and in PX4v1.12+ but no evidence of use. What do we do?
-  - [#2590 common.xml: Remove WIP from ESC_INFO and ESC_STATUS](https://github.com/mavlink/mavlink/pull/2590#top) - waiting on review from PeterB
-  - [#2592 common.xml: Remove WIP from BATTERY_INFO](https://github.com/mavlink/mavlink/pull/2592#top) - Waiting on review from PeterB
-  - [#2594 Move SET_VELOCITY_LIMITS and VELOCITY_LIMITS from development.xml to common.xml](https://github.com/mavlink/mavlink/pull/2594#top) - waiting on MatthiasG - dev compiled out but released in v1.16. 
-  - [#2596 Move MAV_CMD_EXTERNAL_WIND_ESTIMATE from development.xml to common.xml](https://github.com/mavlink/mavlink/pull/2596#top) - In use and well tested. Waiting on PeterB to confirm specific concerns.
 
 FYI
 
 - [#2585 feat(common): specify packed parameters at @PARAM/param.pck](https://github.com/mavlink/mavlink/pull/2585#top) - still in draft
 - [#2608common(removal): MAV_CMD_NAV_FOLLOW never used/superseded](https://github.com/mavlink/mavlink/pull/2608#top) - First removal in a long time
-
+- [#2590 common.xml: Remove WIP from ESC_INFO and ESC_STATUS](https://github.com/mavlink/mavlink/pull/2590#top) - waiting on review from PeterB
 
 
 Attendees: ? HamishW, JamesP, JulianOes, PeterBarker, JamesBotwina
 
 <!-- TO DATA MINE from last meeting
 
-- [Add missionOnly="true" attribute to fence cases](https://github.com/mavlink/mavlink/pull/2005#top)#2005
-  - PeterB to review XSD changes, after which ^^ can be updated and merged.
 - Discuss how we deal with big picture fixes needed.
   - Huge architecture changes like MAVLink3 are too much.
   - Specific cases are how to manage accumulated cruft
