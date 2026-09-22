@@ -12,9 +12,11 @@ General:
   - Peter to check
   - Look at other consumer options
 - [#761 Mission item - separate out to own doc](https://github.com/mavlink/mavlink-devguide/pull/761#top) - should be possible to review now Peter
-- [#2615 Add SRT video stream type](https://github.com/mavlink/mavlink/pull/2615#top) - FYI
-- [#2610 Add CLAUDE.md](https://github.com/mavlink/mavlink/pull/2610#top)
-- [#2608 common(removal): MAV_CMD_NAV_FOLLOW never used/superseded](https://github.com/mavlink/mavlink/pull/2608#top) - FYI deleted. Won't do it again.
+- [#2615 Add SRT video stream type](https://github.com/mavlink/mavlink/pull/2615#top)
+  - Peter going to scan this.
+  - JulianO - Codec level stuff too complicated. This is right level 
+- [#2610 Add CLAUDE.md](https://github.com/mavlink/mavlink/pull/2610#top) - merge
+
 
 - WIP move/remove actions - UPdate
 
@@ -41,7 +43,7 @@ FYI
 - [#2585 feat(common): specify packed parameters at @PARAM/param.pck](https://github.com/mavlink/mavlink/pull/2585#top) - still in draft
 - [#2608common(removal): MAV_CMD_NAV_FOLLOW never used/superseded](https://github.com/mavlink/mavlink/pull/2608#top) - First removal in a long time
 - [#2590 common.xml: Remove WIP from ESC_INFO and ESC_STATUS](https://github.com/mavlink/mavlink/pull/2590#top) - waiting on review from PeterB
-
+- [#2608 common(removal): MAV_CMD_NAV_FOLLOW never used/superseded](https://github.com/mavlink/mavlink/pull/2608#top) - FYI deleted. Won't do it again.
 
 Attendees: HamishW, JamesP, JulianOes, PeterBarker, FredAI
 
