@@ -16,7 +16,8 @@ General:
   - Peter going to scan this.
   - JulianO - Codec level stuff too complicated. This is right level 
 - [#2610 Add CLAUDE.md](https://github.com/mavlink/mavlink/pull/2610#top) - merge
-
+- [#2616 common: let gimbal devices accept ROI location commands](https://github.com/mavlink/mavlink/pull/2616#top)
+  - Discussed. Agreed fixes gap.
 
 - WIP move/remove actions - UPdate
 
@@ -28,9 +29,12 @@ General:
   - [#2593 common.xml: Remove WIP from TIME_ESTIMATE_TO_TARGET](https://github.com/mavlink/mavlink/pull/2593#top) - Waiting on HamishW to read response.
   - [#2594 Move SET_VELOCITY_LIMITS and VELOCITY_LIMITS from development.xml to common.xml](https://github.com/mavlink/mavlink/pull/2594#top) - waiting on MatthiasG - dev compiled out but released in v1.16. 
 
+
+
+
 Progress updates?
 
-- [#2616 common: let gimbal devices accept ROI location commands](https://github.com/mavlink/mavlink/pull/2616#top)
+
 - [#33734 MAVLink: support mavlink 2.1 32 bit system IDs](https://github.com/ArduPilot/ardupilot/pull/33734#top)
   - Julian Oes to take on end to end test with MAVSDK and initial docs in dev guide.
 - [#2571 Proposal: MAV_TUNNEL_PAYLOAD_TYPE value for command authorization credentials](https://github.com/mavlink/mavlink/issues/2571#top)
