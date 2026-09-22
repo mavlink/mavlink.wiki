@@ -22,7 +22,8 @@ General:
 
   - [#2595 Move RADIO_RC_CHANNELS from development.xml to common.xml](https://github.com/mavlink/mavlink/pull/2595#top)  - OK to merge?
   - [#2589 common.xml: Remove WIP from LINK_NODE_STATUS](https://github.com/mavlink/mavlink/pull/2589#top) - State: common WIP and in PX4v1.12+ but no evidence of use. No evidence of use. Plan on marking as deprecated.
-  - [#2596 Move MAV_CMD_EXTERNAL_WIND_ESTIMATE from development.xml to common.xml](https://github.com/mavlink/mavlink/pull/2596#top) - PeterB - specific concerns.
+  - [#2596 Move MAV_CMD_EXTERNAL_WIND_ESTIMATE from development.xml to common.xml](https://github.com/mavlink/mavlink/pull/2596#top)
+    - This is deployed. Any changes need to be compatible - can be made now as suggestions, or we can merge and then make suggestions. See https://github.com/mavlink/mavlink/pull/2596#issuecomment-5786213116
   - [#2592 common.xml: Remove WIP from BATTERY_INFO](https://github.com/mavlink/mavlink/pull/2592#top) - I'd quite like this in. We're not going to change it at this point.
   - [#2593 common.xml: Remove WIP from TIME_ESTIMATE_TO_TARGET](https://github.com/mavlink/mavlink/pull/2593#top) - Waiting on HamishW to read response.
   - [#2594 Move SET_VELOCITY_LIMITS and VELOCITY_LIMITS from development.xml to common.xml](https://github.com/mavlink/mavlink/pull/2594#top) - waiting on MatthiasG - dev compiled out but released in v1.16. 
