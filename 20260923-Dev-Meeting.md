@@ -5,11 +5,12 @@ General:
 
 ## Agenda
 
-- [#2587 common(update): Remove WIP from Events protocol](https://github.com/mavlink/mavlink/pull/2587#top)
-- [#2601 all.xml: add loweheiser to all.xml, resolve ID range conflict](https://github.com/mavlink/mavlink/pull/2601#top)
-  - Looks good but no response from vendor and claude says they could be using the range privately. Merge anyway?
+- [#2587 common(update): Remove WIP from Events protocol](https://github.com/mavlink/mavlink/pull/2587#top) - agreed
+- [#2601 all.xml: add loweheiser to all.xml, resolve ID range conflict](https://github.com/mavlink/mavlink/pull/2601#top) - agreed
 
 - [#1284 Add opt-in compile-time diagnostics for WIP/deprecated/superseded MAV_CMD and enum entries](https://github.com/ArduPilot/pymavlink/pull/1284/changes#top)
+  - Peter to check
+  - Look at other consumer options
 - [#761 Mission item - separate out to own doc](https://github.com/mavlink/mavlink-devguide/pull/761#top) - should be possible to review now Peter
 - [#2615 Add SRT video stream type](https://github.com/mavlink/mavlink/pull/2615#top) - FYI
 - [#2610 Add CLAUDE.md](https://github.com/mavlink/mavlink/pull/2610#top)
@@ -42,7 +43,7 @@ FYI
 - [#2590 common.xml: Remove WIP from ESC_INFO and ESC_STATUS](https://github.com/mavlink/mavlink/pull/2590#top) - waiting on review from PeterB
 
 
-Attendees: ? HamishW, JamesP, JulianOes, PeterBarker, JamesBotwina
+Attendees: HamishW, JamesP, JulianOes, PeterBarker, FredAI
 
 <!-- TO DATA MINE from last meeting
 
