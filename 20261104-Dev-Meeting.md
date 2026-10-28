@@ -5,6 +5,7 @@ General:
 
 ## Agenda
 
+- [#2660 feat(common): mode estimator sensor fusion status to common](https://github.com/mavlink/mavlink/pull/2660#top)
 - [Betaflight](https://github.com/mavlink/mavlink/pull/2652) - top 10 things we hope will be different in 5 years and what we'd like to do now
 - [#2643 Move TARGET_ABSOLUTE and TARGET_RELATIVE from development to common](https://github.com/mavlink/mavlink/pull/2643/changes#top)
 - [#2642 common: add setpoint fields to NAV_CONTROLLER_OUTPUT](https://github.com/mavlink/mavlink/pull/2642#top)
@@ -12,8 +13,8 @@ General:
 
 - [#1284 Add opt-in compile-time diagnostics for WIP/deprecated/superseded MAV_CMD and enum entries](https://github.com/ArduPilot/pymavlink/pull/1284/changes#top)
   - Peter to check - ???
-- [common: MAV_CMD_NAV_TAKEOFF yaw param range and fixed-wing course note](https://github.com/mavlink/mavlink/pull/2641#top)
-#2641
+- [#2641 common: MAV_CMD_NAV_TAKEOFF yaw param range and fixed-wing course note](https://github.com/mavlink/mavlink/pull/2641#top)
+
 
 Previous meeting content for discussion
 
