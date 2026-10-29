@@ -19,6 +19,7 @@ General:
 - Energy systems - what next
   - [#2526 update(development): ENERGY_SYSTEM BATTERY and FUEL v2 proposal](https://github.com/mavlink/mavlink/pull/2526#top)
   - [#755 Energy Systems Protocol page (WIP)](https://github.com/mavlink/mavlink-devguide/pull/755#top)
+- [#2646 [RFC] Flight corridor graph](https://github.com/mavlink/mavlink/issues/2646#top)
 
 
 Previous meeting content for discussion
