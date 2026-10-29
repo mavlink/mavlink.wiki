@@ -16,6 +16,11 @@ General:
 - [#2641 common: MAV_CMD_NAV_TAKEOFF yaw param range and fixed-wing course note](https://github.com/mavlink/mavlink/pull/2641#top)
 
 
+- Energy systems - what next
+  - [#2526 update(development): ENERGY_SYSTEM BATTERY and FUEL v2 proposal](https://github.com/mavlink/mavlink/pull/2526#top)
+  - [#755 Energy Systems Protocol page (WIP)](https://github.com/mavlink/mavlink-devguide/pull/755#top)
+
+
 Previous meeting content for discussion
 
 
