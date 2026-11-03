@@ -6,7 +6,7 @@ General:
 ## Agenda
 
 - [#2643 Move TARGET_ABSOLUTE and TARGET_RELATIVE from development to common](https://github.com/mavlink/mavlink/pull/2643/changes#top)
-  - Peter to clarify what he wants. Hamish to review. Cycle quickly.
+  - Replace custom frame with MAV_FRAME, Add invalid values. Run claud review. Done.
 - [#2642 common: add setpoint fields to NAV_CONTROLLER_OUTPUT](https://github.com/mavlink/mavlink/pull/2642#top)
   - Progressing. Changes to fields not allowed.
 - [#2648 common: clarify MISSION_START behaviour](https://github.com/mavlink/mavlink/pull/2648#top)
