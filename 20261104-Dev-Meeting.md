@@ -5,21 +5,27 @@ General:
 
 ## Agenda
 
-- [#2660 feat(common): mode estimator sensor fusion status to common](https://github.com/mavlink/mavlink/pull/2660#top)
-- [Betaflight](https://github.com/mavlink/mavlink/pull/2652) - top 10 things we hope will be different in 5 years and what we'd like to do now
 - [#2643 Move TARGET_ABSOLUTE and TARGET_RELATIVE from development to common](https://github.com/mavlink/mavlink/pull/2643/changes#top)
 - [#2642 common: add setpoint fields to NAV_CONTROLLER_OUTPUT](https://github.com/mavlink/mavlink/pull/2642#top)
-- [#761 Mission item - separate out to own doc](https://github.com/mavlink/mavlink-devguide/pull/761#top) - Needs review
+
+
+
+- [#2660 feat(common): mode estimator sensor fusion status to common](https://github.com/mavlink/mavlink/pull/2660#top)
+- [Betaflight](https://github.com/mavlink/mavlink/pull/2652) - top 10 things we hope will be different in 5 years and what we'd like to do now
 - [#2648 common: clarify MISSION_START behaviour](https://github.com/mavlink/mavlink/pull/2648#top)
 - [#1284 Add opt-in compile-time diagnostics for WIP/deprecated/superseded MAV_CMD and enum entries](https://github.com/ArduPilot/pymavlink/pull/1284/changes#top)
   - Peter to check - ???
+- [#2646 [RFC] Flight corridor graph](https://github.com/mavlink/mavlink/issues/2646#top)
+
+Didn't cover 
+- [#761 Mission item - separate out to own doc](https://github.com/mavlink/mavlink-devguide/pull/761#top) - Needs review
 - [#2655 common: put the arm authorization reason in COMMAND_ACK.progress](https://github.com/mavlink/mavlink/pull/2655#top)
 - [#2641 common: MAV_CMD_NAV_TAKEOFF yaw param range and fixed-wing course note](https://github.com/mavlink/mavlink/pull/2641#top)
 
 - Energy systems - what next
   - [#2526 update(development): ENERGY_SYSTEM BATTERY and FUEL v2 proposal](https://github.com/mavlink/mavlink/pull/2526#top)
   - [#755 Energy Systems Protocol page (WIP)](https://github.com/mavlink/mavlink-devguide/pull/755#top)
-- [#2646 [RFC] Flight corridor graph](https://github.com/mavlink/mavlink/issues/2646#top)
+
 
 
 Previous meeting content for discussion
@@ -49,8 +55,7 @@ FYI
 - [#2585 feat(common): specify packed parameters at @PARAM/param.pck](https://github.com/mavlink/mavlink/pull/2585#top) - still in draft
 - [#2590 common.xml: Remove WIP from ESC_INFO and ESC_STATUS](https://github.com/mavlink/mavlink/pull/2590#top) - waiting on review from PeterB
 
-
-Attendees: ? HamishW, JamesP, JulianOes, PeterBarker, FredAI
+Attendees: HamishW, JulianOes, PeterBarker, AnilK. Apologies JamesP
 
 <!-- TO DATA MINE from last meeting
 
