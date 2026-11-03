@@ -6,18 +6,25 @@ General:
 ## Agenda
 
 - [#2643 Move TARGET_ABSOLUTE and TARGET_RELATIVE from development to common](https://github.com/mavlink/mavlink/pull/2643/changes#top)
+  - Peter to clarify what he wants. Hamish to review. Cycle quickly.
 - [#2642 common: add setpoint fields to NAV_CONTROLLER_OUTPUT](https://github.com/mavlink/mavlink/pull/2642#top)
+  - Progressing. Changes to fields not allowed.
+- [#2648 common: clarify MISSION_START behaviour](https://github.com/mavlink/mavlink/pull/2648#top)
+  - Agree with wording broadly. Hamish to check and confirm invalid values. This is what PX4 does now.
+  - Deprecating this would be a separate PR.
+- [#1284 Add opt-in compile-time diagnostics for WIP/deprecated/superseded MAV_CMD and enum entries](https://github.com/ArduPilot/pymavlink/pull/1284/changes#top)
+  - Discussion progressing.
+- [#2646 [RFC] Flight corridor graph](https://github.com/mavlink/mavlink/issues/2646#top)
+  - Has merit. Worth progressing.
+  - Suggestions for Anil to consider. Action to 
+    - provide some more imagery/video
+    - Confirm expected implementation and tested. 
+    - Should be sufficient to validate that what is explained is delivered, to confirm how it will be tested.
+    - Confirm that what is proposed can be implemented by another FC/GCS given the provided docs compatibily.
 
-
-
+Didn't cover
 - [#2660 feat(common): mode estimator sensor fusion status to common](https://github.com/mavlink/mavlink/pull/2660#top)
 - [Betaflight](https://github.com/mavlink/mavlink/pull/2652) - top 10 things we hope will be different in 5 years and what we'd like to do now
-- [#2648 common: clarify MISSION_START behaviour](https://github.com/mavlink/mavlink/pull/2648#top)
-- [#1284 Add opt-in compile-time diagnostics for WIP/deprecated/superseded MAV_CMD and enum entries](https://github.com/ArduPilot/pymavlink/pull/1284/changes#top)
-  - Peter to check - ???
-- [#2646 [RFC] Flight corridor graph](https://github.com/mavlink/mavlink/issues/2646#top)
-
-Didn't cover 
 - [#761 Mission item - separate out to own doc](https://github.com/mavlink/mavlink-devguide/pull/761#top) - Needs review
 - [#2655 common: put the arm authorization reason in COMMAND_ACK.progress](https://github.com/mavlink/mavlink/pull/2655#top)
 - [#2641 common: MAV_CMD_NAV_TAKEOFF yaw param range and fixed-wing course note](https://github.com/mavlink/mavlink/pull/2641#top)
@@ -26,29 +33,19 @@ Didn't cover
   - [#2526 update(development): ENERGY_SYSTEM BATTERY and FUEL v2 proposal](https://github.com/mavlink/mavlink/pull/2526#top)
   - [#755 Energy Systems Protocol page (WIP)](https://github.com/mavlink/mavlink-devguide/pull/755#top)
 
-
-
-Previous meeting content for discussion
-
-
-
 - WIP move/remove actions - UPdate
-
 
   - [#2592 common.xml: Remove WIP from BATTERY_INFO](https://github.com/mavlink/mavlink/pull/2592#top) - We might be able to break this.
   - [#2593 common.xml: Remove WIP from TIME_ESTIMATE_TO_TARGET](https://github.com/mavlink/mavlink/pull/2593#top) - Waiting on HamishW to read response.
   - [#2594 Move SET_VELOCITY_LIMITS and VELOCITY_LIMITS from development.xml to common.xml](https://github.com/mavlink/mavlink/pull/2594#top) - waiting on MatthiasG - dev compiled out but released in v1.16. 
 
-
-Progress updates?
-
+Progress updates: Not covered.
 
 - [#33734 MAVLink: support mavlink 2.1 32 bit system IDs](https://github.com/ArduPilot/ardupilot/pull/33734#top)
   - Julian Oes to take on end to end test with MAVSDK and initial docs in dev guide.
 - [#2571 Proposal: MAV_TUNNEL_PAYLOAD_TYPE value for command authorization credentials](https://github.com/mavlink/mavlink/issues/2571#top)
   - PeterB - reminder on this. See https://github.com/mavlink/mavlink/issues/2571#issuecomment-5690239444
 - [#2565 Gimbal Manager V2: It would be nice to know gimbal maximum (and minimum) roll/pitch/yaw rates](https://github.com/mavlink/mavlink/issues/2565#top)
-
 
 FYI
 
