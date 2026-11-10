@@ -5,6 +5,7 @@ General:
 
 ## Agenda
 
+- [#2665 common.xml: BATTERY_STATUS voltages_ext receiver guidance](https://github.com/mavlink/mavlink/pull/2665#top) - any objections?
 - [#2663 common: ESTIMATOR_STATUS: add ESTIMATOR_UNINITIALIZED flag](https://github.com/mavlink/mavlink/pull/2663/changes#top)
 
 
