@@ -12,7 +12,7 @@ General:
   - AO PeterB review
 - [#2641 common: MAV_CMD_NAV_TAKEOFF yaw param range and fixed-wing course note](https://github.com/mavlink/mavlink/pull/2641#top)
   - What does ArduPilot do with the command?
-  - AO MatthiasG What are the use cases? (Follow up Mahima/Silvan)
+  - AO MatthiasG What are the use cases? (Follow up Mahima/Silvan) - see https://github.com/mavlink/mavlink/pull/2641#issuecomment-6963783904
 - [#2665 common.xml: BATTERY_STATUS voltages_ext receiver guidance](https://github.com/mavlink/mavlink/pull/2665#top)
   - PeterB to check
 - [#2643 Move TARGET_ABSOLUTE and TARGET_RELATIVE from development to common](https://github.com/mavlink/mavlink/pull/2643/changes#top)
