@@ -15,7 +15,8 @@ General:
   - AO MatthiasG What are the use cases? (Follow up Mahima/Silvan)
 - [#2665 common.xml: BATTERY_STATUS voltages_ext receiver guidance](https://github.com/mavlink/mavlink/pull/2665#top)
   - PeterB to check
-- [#2643 Move TARGET_ABSOLUTE and TARGET_RELATIVE from development to common](https://github.com/mavlink/mavlink/pull/2643/changes#top) - [looks ready?](https://github.com/mavlink/mavlink/pull/2643#issuecomment-6959292918)
+- [#2643 Move TARGET_ABSOLUTE and TARGET_RELATIVE from development to common](https://github.com/mavlink/mavlink/pull/2643/changes#top)
+  - Peter continuing to work with Jonas to converge.
 - [#2642 common: add setpoint fields to NAV_CONTROLLER_OUTPUT](https://github.com/mavlink/mavlink/pull/2642#top)
   - AO Peter, 
     - needs clarification on your last point https://github.com/mavlink/mavlink/pull/2642#issuecomment-6813320268
@@ -27,6 +28,11 @@ General:
   - Peter says latest suggestion to add volume accepted. Needs tweaking but should soon be good to get into dev.
   - Hamish says - confirm how you want it tested.
 - [#2660 feat(common): mode estimator sensor fusion status to common](https://github.com/mavlink/mavlink/pull/2660#top)
+  - PeterB to check the discussions and confirm for himself whether it can fit with ArduPilot
+  - Confirm next steps. 
+
+Note covered:
+
 - [Betaflight](https://github.com/mavlink/mavlink/pull/2652) - top 10 things we hope will be different in 5 years and what we'd like to do now
 - [#2655 common: put the arm authorization reason in COMMAND_ACK.progress](https://github.com/mavlink/mavlink/pull/2655#top)
 - Energy systems - what next
