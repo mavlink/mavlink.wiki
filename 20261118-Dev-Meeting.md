@@ -5,39 +5,35 @@ General:
 
 ## Agenda
 
+- Been a busy 2 weeks! 
+  - [#1284 Add opt-in compile-time diagnostics for WIP/deprecated/superseded MAV_CMD and enum entries](https://github.com/ArduPilot/pymavlink/pull/1284/changes#top)
+  - All empty values standard text and meaning (no worse off, but path forward documented)
+  - What next?
+- [#761 Mission item - separate out to own doc](https://github.com/mavlink/mavlink-devguide/pull/761#top) - Needs review
+- [#2641 common: MAV_CMD_NAV_TAKEOFF yaw param range and fixed-wing course note](https://github.com/mavlink/mavlink/pull/2641#top)
 - [#2665 common.xml: BATTERY_STATUS voltages_ext receiver guidance](https://github.com/mavlink/mavlink/pull/2665#top) - any objections?
-- [#2663 common: ESTIMATOR_STATUS: add ESTIMATOR_UNINITIALIZED flag](https://github.com/mavlink/mavlink/pull/2663/changes#top)
-
-
-PREVIOUS WEEK CONTENT TO EDIT BEFORE MEETING
-
-- [#2643 Move TARGET_ABSOLUTE and TARGET_RELATIVE from development to common](https://github.com/mavlink/mavlink/pull/2643/changes#top)
-  - Replace custom frame with MAV_FRAME, Add invalid values. Run claud review. Done.
+- [#2643 Move TARGET_ABSOLUTE and TARGET_RELATIVE from development to common](https://github.com/mavlink/mavlink/pull/2643/changes#top) - looks ready?
 - [#2642 common: add setpoint fields to NAV_CONTROLLER_OUTPUT](https://github.com/mavlink/mavlink/pull/2642#top)
-  - Progressing. Changes to fields not allowed.
+  - Peter, needs clarification on your last point https://github.com/mavlink/mavlink/pull/2642#issuecomment-6813320268
 - [#2648 common: clarify MISSION_START behaviour](https://github.com/mavlink/mavlink/pull/2648#top)
-  - Agree with wording broadly. Hamish to check and confirm invalid values. This is what PX4 does now.
+  - How we might progress this: https://github.com/mavlink/mavlink/pull/2648#discussion_r4462659239
   - Deprecating this would be a separate PR.
-- [#1284 Add opt-in compile-time diagnostics for WIP/deprecated/superseded MAV_CMD and enum entries](https://github.com/ArduPilot/pymavlink/pull/1284/changes#top)
-  - Discussion progressing.
 - [#2646 [RFC] Flight corridor graph](https://github.com/mavlink/mavlink/issues/2646#top)
-  - Has merit. Worth progressing.
-  - Suggestions for Anil to consider. Action to 
-    - provide some more imagery/video
-    - Confirm expected implementation and tested. 
-    - Should be sufficient to validate that what is explained is delivered, to confirm how it will be tested.
-    - Confirm that what is proposed can be implemented by another FC/GCS given the provided docs compatibily.
-
-Didn't cover
+  - Where are we at?
 - [#2660 feat(common): mode estimator sensor fusion status to common](https://github.com/mavlink/mavlink/pull/2660#top)
 - [Betaflight](https://github.com/mavlink/mavlink/pull/2652) - top 10 things we hope will be different in 5 years and what we'd like to do now
-- [#761 Mission item - separate out to own doc](https://github.com/mavlink/mavlink-devguide/pull/761#top) - Needs review
 - [#2655 common: put the arm authorization reason in COMMAND_ACK.progress](https://github.com/mavlink/mavlink/pull/2655#top)
-- [#2641 common: MAV_CMD_NAV_TAKEOFF yaw param range and fixed-wing course note](https://github.com/mavlink/mavlink/pull/2641#top)
-
 - Energy systems - what next
   - [#2526 update(development): ENERGY_SYSTEM BATTERY and FUEL v2 proposal](https://github.com/mavlink/mavlink/pull/2526#top)
   - [#755 Energy Systems Protocol page (WIP)](https://github.com/mavlink/mavlink-devguide/pull/755#top)
+
+PREVIOUS WEEK CONTENT TO EDIT BEFORE MEETING
+
+Didn't cover
+
+
+
+
 
 - WIP move/remove actions - UPdate
 
