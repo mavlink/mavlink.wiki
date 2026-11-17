@@ -5,21 +5,27 @@ General:
 
 ## Agenda
 
-- Been a busy 2 weeks! 
+- FYI Been a busy 2 weeks! 
   - [#1284 Add opt-in compile-time diagnostics for WIP/deprecated/superseded MAV_CMD and enum entries](https://github.com/ArduPilot/pymavlink/pull/1284/changes#top)
   - All empty values standard text and meaning (no worse off, but path forward documented)
-  - What next?
-- [#761 Mission item - separate out to own doc](https://github.com/mavlink/mavlink-devguide/pull/761#top) - Needs review
+- [#761 Mission item - separate out to own doc](https://github.com/mavlink/mavlink-devguide/pull/761#top)
+  - AO PeterB review
 - [#2641 common: MAV_CMD_NAV_TAKEOFF yaw param range and fixed-wing course note](https://github.com/mavlink/mavlink/pull/2641#top)
-- [#2665 common.xml: BATTERY_STATUS voltages_ext receiver guidance](https://github.com/mavlink/mavlink/pull/2665#top) - any objections?
+  - What does ArduPilot do with the command?
+  - AO MatthiasG What are the use cases? (Follow up Mahima/Silvan)
+- [#2665 common.xml: BATTERY_STATUS voltages_ext receiver guidance](https://github.com/mavlink/mavlink/pull/2665#top)
+  - PeterB to check
 - [#2643 Move TARGET_ABSOLUTE and TARGET_RELATIVE from development to common](https://github.com/mavlink/mavlink/pull/2643/changes#top) - [looks ready?](https://github.com/mavlink/mavlink/pull/2643#issuecomment-6959292918)
 - [#2642 common: add setpoint fields to NAV_CONTROLLER_OUTPUT](https://github.com/mavlink/mavlink/pull/2642#top)
-  - Peter, needs clarification on your last point https://github.com/mavlink/mavlink/pull/2642#issuecomment-6813320268
+  - AO Peter, 
+    - needs clarification on your last point https://github.com/mavlink/mavlink/pull/2642#issuecomment-6813320268
+    - Specify exactly what you want from this.
 - [#2648 common: clarify MISSION_START behaviour](https://github.com/mavlink/mavlink/pull/2648#top)
-  - How we might progress this: https://github.com/mavlink/mavlink/pull/2648#discussion_r4462659239
-  - Deprecating this would be a separate PR.
+  - Julian/Matthias don't see much use as defined. Might remove from PX4. Is used by ArduPilot in VTOL.
+  - AO Julian to add comment to improve it.
 - [#2646 [RFC] Flight corridor graph](https://github.com/mavlink/mavlink/issues/2646#top)
-  - Where are we at?
+  - Peter says latest suggestion to add volume accepted. Needs tweaking but should soon be good to get into dev.
+  - Hamish says - confirm how you want it tested.
 - [#2660 feat(common): mode estimator sensor fusion status to common](https://github.com/mavlink/mavlink/pull/2660#top)
 - [Betaflight](https://github.com/mavlink/mavlink/pull/2652) - top 10 things we hope will be different in 5 years and what we'd like to do now
 - [#2655 common: put the arm authorization reason in COMMAND_ACK.progress](https://github.com/mavlink/mavlink/pull/2655#top)
