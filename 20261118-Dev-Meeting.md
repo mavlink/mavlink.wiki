@@ -27,6 +27,12 @@ General:
   - [#2526 update(development): ENERGY_SYSTEM BATTERY and FUEL v2 proposal](https://github.com/mavlink/mavlink/pull/2526#top)
   - [#755 Energy Systems Protocol page (WIP)](https://github.com/mavlink/mavlink-devguide/pull/755#top)
 
+
+Attendees: HamishW, JulianOes, PeterBarker, JamesP, Ben
+
+
+<!-- TO DATA MINE from last meeting
+
 PREVIOUS WEEK CONTENT TO EDIT BEFORE MEETING
 
 Didn't cover
@@ -54,9 +60,9 @@ FYI
 - [#2585 feat(common): specify packed parameters at @PARAM/param.pck](https://github.com/mavlink/mavlink/pull/2585#top) - still in draft
 - [#2590 common.xml: Remove WIP from ESC_INFO and ESC_STATUS](https://github.com/mavlink/mavlink/pull/2590#top) - waiting on review from PeterB
 
-Attendees: HamishW, JulianOes, PeterBarker, AnilK. Apologies JamesP
 
-<!-- TO DATA MINE from last meeting
+
+
 
 - Discuss how we deal with big picture fixes needed.
   - Huge architecture changes like MAVLink3 are too much.
