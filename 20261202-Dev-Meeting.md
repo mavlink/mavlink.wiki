@@ -10,6 +10,9 @@ General:
   - PeterB to check the discussions and confirm for himself whether it can fit with ArduPilot
   - Confirm next steps. 
   - Counter proposal https://github.com/mavlink/mavlink/pull/2660#discussion_r4622484539
+- [#2681 common: add a fence level for pre-geofence areas](https://github.com/mavlink/mavlink/pull/2681#top) ([PX4#29764 feat(navigator): add drawn pre-geofence areas](https://github.com/PX4/PX4-Autopilot/pull/29764#top))
+
+
 
 BELOW IS LAST MEETING NOTES.
 TO BE REVIEWED FOR RELEVANCE BEFORE NEXT MEETING.
