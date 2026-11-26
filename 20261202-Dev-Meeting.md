@@ -13,6 +13,7 @@ General:
   - Counter proposal https://github.com/mavlink/mavlink/pull/2660#discussion_r4622484539
 - [#2681 common: add a fence level for pre-geofence areas](https://github.com/mavlink/mavlink/pull/2681#top) ([PX4#29764 feat(navigator): add drawn pre-geofence areas](https://github.com/PX4/PX4-Autopilot/pull/29764#top))
 
+- [#761 Mission item - separate out to own doc](https://github.com/mavlink/mavlink-devguide/pull/761#top) - Gate preference. What do we do to get this in
 
 
 BELOW IS LAST MEETING NOTES.
