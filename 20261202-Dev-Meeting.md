@@ -5,6 +5,7 @@ General:
 
 ## Agenda
 
+- [#2594 Move SET_VELOCITY_LIMITS and VELOCITY_LIMITS from development.xml to common.xml](https://github.com/mavlink/mavlink/pull/2594#top) - waiting on MatthiasG says is tested so can we merge?
 - [#453 common.xml: specify that TUNE_FORMAT.tune is specifically MML](https://github.com/ArduPilot/mavlink/pull/453#top)
 - [#2648 common: clarify MISSION_START behaviour](https://github.com/mavlink/mavlink/pull/2648#top) - add `_V2` command?
 - [#2660 feat(common): mode estimator sensor fusion status to common](https://github.com/mavlink/mavlink/pull/2660#top)
@@ -69,7 +70,7 @@ Didn't cover
 
   - [#2592 common.xml: Remove WIP from BATTERY_INFO](https://github.com/mavlink/mavlink/pull/2592#top) - We might be able to break this.
   - [#2593 common.xml: Remove WIP from TIME_ESTIMATE_TO_TARGET](https://github.com/mavlink/mavlink/pull/2593#top) - Waiting on HamishW to read response.
-  - [#2594 Move SET_VELOCITY_LIMITS and VELOCITY_LIMITS from development.xml to common.xml](https://github.com/mavlink/mavlink/pull/2594#top) - waiting on MatthiasG - dev compiled out but released in v1.16. 
+
 
 Progress updates: Not covered.
 
