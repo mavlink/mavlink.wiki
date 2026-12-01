@@ -8,13 +8,31 @@ General:
 - [#2693 common: add REBOOT_SHUTDOWN_ACTION_REBOOT_TO_ROM_BOOTLOADER](https://github.com/mavlink/mavlink/pull/2693#top)
   - Agreed, great idea, but force arming allow/disallow should be at discretion of the flight stack (OK to reject as long as NACK command).
 
-- [#2594 Move SET_VELOCITY_LIMITS and VELOCITY_LIMITS from development.xml to common.xml](https://github.com/mavlink/mavlink/pull/2594#top) - waiting on MatthiasG says is tested so can we merge?
+- [#2594 Move SET_VELOCITY_LIMITS and VELOCITY_LIMITS from development.xml to common.xml](https://github.com/mavlink/mavlink/pull/2594#top)
+  - If needed, potential for some change but not desirable.
+  - PeterB to check with Leon and if OK merge.
+
 - [#453 common.xml: specify that TUNE_FORMAT.tune is specifically MML](https://github.com/ArduPilot/mavlink/pull/453#top)
-- [#2648 common: clarify MISSION_START behaviour](https://github.com/mavlink/mavlink/pull/2648#top) - add `_V2` command?
+  - HamishW/Julian strongly prefer that ArduPilot update to the PLAY_TUNE_V2.
+  - Essentially it was an agreed path forward, and we want to deprecate the old message
+  - AO PeterB to take the PLAY_TUNE_V2 discussion to ArduPilot dev call.
+  - AO HamishW to update the MAVLink guide to include the tune definition from PX4 and link.
+    If done, then linking this PR becomes more palatable.
+
+- [#2648 common: clarify MISSION_START behaviour](https://github.com/mavlink/mavlink/pull/2648#top) 
+  - Agreed path is for PX4 to remove use and command to be updated to ArduPilot behaviour.
+
+- Discussion around TAKEOFF_AND_ARM and MISSION_AND_ARM commands
+  - IFF someone wants to stakeholder that, create a PR and we'll add it to the agenda
+
 - [#2660 feat(common): mode estimator sensor fusion status to common](https://github.com/mavlink/mavlink/pull/2660#top)
-  - PeterB to check the discussions and confirm for himself whether it can fit with ArduPilot
-  - Confirm next steps. 
-  - Counter proposal https://github.com/mavlink/mavlink/pull/2660#discussion_r4622484539
+  - PeterB agrees ArduPilot does not need this, but he can see that some flight stacks might conceivably want it.
+  - Hamish agrees that it woudl be better if it was in PX4.xml (if such exists).
+    It's not "awful" in comon though.
+  - Minimally it needs an apply flag - that's a safety issue.
+  - Propose modification to "Option 4" which uses apply bit and bitmask to set sensor instances. This is better as it reduces number of commands that have to be sent by the number of instances you migth set at once.
+  - AO for BenP to see if Marco is amenable to Option 4
+
 - [#2681 common: add a fence level for pre-geofence areas](https://github.com/mavlink/mavlink/pull/2681#top) ([PX4#29764 feat(navigator): add drawn pre-geofence areas](https://github.com/PX4/PX4-Autopilot/pull/29764#top))
 
 - [#761 Mission item - separate out to own doc](https://github.com/mavlink/mavlink-devguide/pull/761#top) - Gate preference. What do we do to get this in
