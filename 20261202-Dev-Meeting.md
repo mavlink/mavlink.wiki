@@ -5,6 +5,9 @@ General:
 
 ## Agenda
 
+- [#2693 common: add REBOOT_SHUTDOWN_ACTION_REBOOT_TO_ROM_BOOTLOADER](https://github.com/mavlink/mavlink/pull/2693#top)
+  - Agreed, great idea, but force arming allow/disallow should be at discretion of the flight stack (OK to reject as long as NACK command).
+
 - [#2594 Move SET_VELOCITY_LIMITS and VELOCITY_LIMITS from development.xml to common.xml](https://github.com/mavlink/mavlink/pull/2594#top) - waiting on MatthiasG says is tested so can we merge?
 - [#453 common.xml: specify that TUNE_FORMAT.tune is specifically MML](https://github.com/ArduPilot/mavlink/pull/453#top)
 - [#2648 common: clarify MISSION_START behaviour](https://github.com/mavlink/mavlink/pull/2648#top) - add `_V2` command?
@@ -44,7 +47,7 @@ TO BE REVIEWED FOR RELEVANCE BEFORE NEXT MEETING.
   - Peter says latest suggestion to add volume accepted. Needs tweaking but should soon be good to get into dev.
   - Hamish says - confirm how you want it tested.
 
-Note covered:
+Not covered:
 
 - [Betaflight](https://github.com/mavlink/mavlink/pull/2652) - top 10 things we hope will be different in 5 years and what we'd like to do now
 - [#2655 common: put the arm authorization reason in COMMAND_ACK.progress](https://github.com/mavlink/mavlink/pull/2655#top)
@@ -53,7 +56,7 @@ Note covered:
   - [#755 Energy Systems Protocol page (WIP)](https://github.com/mavlink/mavlink-devguide/pull/755#top)
 
 
-Attendees: HamishW, JulianOes, PeterBarker, JamesP, Ben
+Attendees: HamishW, JulianOes, PeterBarker, Ben - applogies JamesP
 
 
 <!-- TO DATA MINE from last meeting
