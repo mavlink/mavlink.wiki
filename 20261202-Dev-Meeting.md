@@ -35,22 +35,19 @@ General:
   - AO for BenP to see if Marco is amenable to Option 4
 
 - [#2681 common: add a fence level for pre-geofence areas](https://github.com/mavlink/mavlink/pull/2681#top) ([PX4#29764 feat(navigator): add drawn pre-geofence areas](https://github.com/PX4/PX4-Autopilot/pull/29764#top))
+  - Looks good. Agree in principle. Needs more review.
+
+DID NOT COVER
 
 - [#761 Mission item - separate out to own doc](https://github.com/mavlink/mavlink-devguide/pull/761#top) - Gate preference. What do we do to get this in
-- [#2690 development.xml: remove orphaned GROUP_START and GROUP_END messages](https://github.com/mavlink/mavlink/pull/2690#top)
 
 
-BELOW IS LAST MEETING NOTES.
-TO BE REVIEWED FOR RELEVANCE BEFORE NEXT MEETING.
+
+PREVIEW MEETING NOTES
 
 - FYI Been a busy 2 weeks! 
   - [#1284 Add opt-in compile-time diagnostics for WIP/deprecated/superseded MAV_CMD and enum entries](https://github.com/ArduPilot/pymavlink/pull/1284/changes#top)
   - All empty values standard text and meaning (no worse off, but path forward documented)
-- [#761 Mission item - separate out to own doc](https://github.com/mavlink/mavlink-devguide/pull/761#top)
-  - AO PeterB review
-- [#2641 common: MAV_CMD_NAV_TAKEOFF yaw param range and fixed-wing course note](https://github.com/mavlink/mavlink/pull/2641#top)
-  - What does ArduPilot do with the command?
-  - AO MatthiasG What are the use cases? (Follow up Mahima/Silvan) - see https://github.com/mavlink/mavlink/pull/2641#issuecomment-6963783904
 - [#2665 common.xml: BATTERY_STATUS voltages_ext receiver guidance](https://github.com/mavlink/mavlink/pull/2665#top)
   - PeterB to check
 - [#2643 Move TARGET_ABSOLUTE and TARGET_RELATIVE from development to common](https://github.com/mavlink/mavlink/pull/2643/changes#top)
@@ -59,9 +56,6 @@ TO BE REVIEWED FOR RELEVANCE BEFORE NEXT MEETING.
   - AO Peter, 
     - needs clarification on your last point https://github.com/mavlink/mavlink/pull/2642#issuecomment-6813320268
     - Specify exactly what you want from this.
-- [#2648 common: clarify MISSION_START behaviour](https://github.com/mavlink/mavlink/pull/2648#top)
-  - Julian/Matthias don't see much use as defined. Might remove from PX4. Is used by ArduPilot in VTOL.
-  - AO Julian to add comment to improve it.
 - [#2646 [RFC] Flight corridor graph](https://github.com/mavlink/mavlink/issues/2646#top)
   - Peter says latest suggestion to add volume accepted. Needs tweaking but should soon be good to get into dev.
   - Hamish says - confirm how you want it tested.
