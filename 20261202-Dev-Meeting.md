@@ -22,6 +22,7 @@ General:
 
 - [#2648 common: clarify MISSION_START behaviour](https://github.com/mavlink/mavlink/pull/2648#top) 
   - Agreed path is for PX4 to remove use and command to be updated to ArduPilot behaviour.
+  - Removal https://github.com/PX4/PX4-Autopilot/pull/30010
 
 - Discussion around TAKEOFF_AND_ARM and MISSION_AND_ARM commands
   - IFF someone wants to stakeholder that, create a PR and we'll add it to the agenda
