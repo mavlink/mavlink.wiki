@@ -7,6 +7,7 @@ General:
 
 - [#2693 common: add REBOOT_SHUTDOWN_ACTION_REBOOT_TO_ROM_BOOTLOADER](https://github.com/mavlink/mavlink/pull/2693#top)
   - Agreed, great idea, but force arming allow/disallow should be at discretion of the flight stack (OK to reject as long as NACK command).
+  - Merged
 
 - [#2594 Move SET_VELOCITY_LIMITS and VELOCITY_LIMITS from development.xml to common.xml](https://github.com/mavlink/mavlink/pull/2594#top)
   - If needed, potential for some change but not desirable.
