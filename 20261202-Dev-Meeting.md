@@ -17,7 +17,7 @@ General:
   - Essentially it was an agreed path forward, and we want to deprecate the old message
   - AO PeterB to take the PLAY_TUNE_V2 discussion to ArduPilot dev call.
   - AO HamishW to update the MAVLink guide to include the tune definition from PX4 and link.
-    If done, then linking this PR becomes more palatable.
+    If done, then linking this PR becomes more palatable: [#807 Add Tune Protocol (Buzzer) service page](https://github.com/mavlink/mavlink-devguide/pull/807#top)
 
 - [#2648 common: clarify MISSION_START behaviour](https://github.com/mavlink/mavlink/pull/2648#top) 
   - Agreed path is for PX4 to remove use and command to be updated to ArduPilot behaviour.
