@@ -11,10 +11,11 @@ Meetings are held every 2 weeks on a Wednesday - [schedule here](https://mavlink
 
 ### Upcoming Meeting
 
-* [20261202](20261202-Dev-Meeting)
+* [20261216](20261216-Dev-Meeting)
 
 ### Previous Meetings
 
+* [20261202](20261202-Dev-Meeting)
 * [20261118](20261118-Dev-Meeting)
 * [20261104](20261104-Dev-Meeting)
 * 20261021 - Touch base MatthiasG/Hamish
