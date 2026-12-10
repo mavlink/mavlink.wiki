@@ -11,7 +11,12 @@ General:
 - [#2643 Move TARGET_ABSOLUTE and TARGET_RELATIVE from development to common](https://github.com/mavlink/mavlink/pull/2643/changes#top)
   - Peter - is this converged? (there is one tracked issue)
 - [#2689 ATTITUDE_QUATERNION - move from common to standard](https://github.com/mavlink/mavlink/pull/2689#top)
-
+- [#453 common.xml: specify that TUNE_FORMAT.tune is specifically MML](https://github.com/ArduPilot/mavlink/pull/453#top)
+  - HamishW/Julian strongly prefer that ArduPilot update to the PLAY_TUNE_V2.
+  - Essentially it was an agreed path forward, and we want to deprecate the old message
+  - PeterB tooo the PLAY_TUNE_V2 discussion to ArduPilot dev call with a full implementation.
+  - Link PLAY_TUNE to the new definition (HW says yes).
+  - Do we move back to PLAY_TUNE or have both?
 
 FROM PREVIOUS WEEK TO REVIEW
 
@@ -23,12 +28,7 @@ FROM PREVIOUS WEEK TO REVIEW
   - If needed, potential for some change but not desirable.
   - PeterB to check with Leon and if OK merge.
 
-- [#453 common.xml: specify that TUNE_FORMAT.tune is specifically MML](https://github.com/ArduPilot/mavlink/pull/453#top)
-  - HamishW/Julian strongly prefer that ArduPilot update to the PLAY_TUNE_V2.
-  - Essentially it was an agreed path forward, and we want to deprecate the old message
-  - AO PeterB to take the PLAY_TUNE_V2 discussion to ArduPilot dev call.
-  - AO HamishW to update the MAVLink guide to include the tune definition from PX4 and link.
-    If done, then linking this PR becomes more palatable: [#807 Add Tune Protocol (Buzzer) service page](https://github.com/mavlink/mavlink-devguide/pull/807#top)
+
 
 - [#2648 common: clarify MISSION_START behaviour](https://github.com/mavlink/mavlink/pull/2648#top) 
   - Agreed path is for PX4 to remove use and command to be updated to ArduPilot behaviour.
