@@ -19,6 +19,7 @@ General:
   - Do we move back to PLAY_TUNE or have both?
 
 - [#805 Camera definition: actions, texts and groups among <parameters>](https://github.com/mavlink/mavlink-devguide/issues/805#top)
+- [#2707 common: describe MAV_CMD_NAV_WAYPOINT param3 as the leg extension ArduPlane implements](https://github.com/mavlink/mavlink/pull/2707#top)
 
 
 FROM PREVIOUS WEEK TO REVIEW
