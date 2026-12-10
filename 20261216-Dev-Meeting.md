@@ -18,6 +18,9 @@ General:
   - Link PLAY_TUNE to the new definition (HW says yes).
   - Do we move back to PLAY_TUNE or have both?
 
+- [#805 Camera definition: actions, texts and groups among <parameters>](https://github.com/mavlink/mavlink-devguide/issues/805#top)
+
+
 FROM PREVIOUS WEEK TO REVIEW
 
 - [#2693 common: add REBOOT_SHUTDOWN_ACTION_REBOOT_TO_ROM_BOOTLOADER](https://github.com/mavlink/mavlink/pull/2693#top)
