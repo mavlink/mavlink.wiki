@@ -18,12 +18,15 @@ General:
   - There are use cases but this design is not very user friendly in that the subset of notifications are small, and the mechanism to publish to end users is not defined in the command (but in practise is a STATUSTEXT).
   - AO: Hamish to merge as is.
   - AO: Julian to add update on statustext.
+- [#2709 common: clarify SCALED_PRESSURE/2/3 descriptions and invalid values](https://github.com/mavlink/mavlink/pull/2709#top)
+  - AO HW - merge as is as reflects current behaviour.
+  - AO HW - create new PR to consider migration to using NAN as well for values.
+- [#2643 Move TARGET_ABSOLUTE and TARGET_RELATIVE from development to common](https://github.com/mavlink/mavlink/pull/2643/changes#top)
+  - AO Matthias to confirm these are not used in Auterion
+
 
 ---
 
-- [#2709 common: clarify SCALED_PRESSURE/2/3 descriptions and invalid values](https://github.com/mavlink/mavlink/pull/2709#top)
-- [#2643 Move TARGET_ABSOLUTE and TARGET_RELATIVE from development to common](https://github.com/mavlink/mavlink/pull/2643/changes#top)
-  - Peter - is this converged? (there is one tracked issue)
 - [#2689 ATTITUDE_QUATERNION - move from common to standard](https://github.com/mavlink/mavlink/pull/2689#top)
 - [#453 common.xml: specify that TUNE_FORMAT.tune is specifically MML](https://github.com/ArduPilot/mavlink/pull/453#top)
   - HamishW/Julian strongly prefer that ArduPilot update to the PLAY_TUNE_V2.
