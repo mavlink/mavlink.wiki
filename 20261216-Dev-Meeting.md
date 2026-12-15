@@ -23,47 +23,25 @@ General:
 - [#805 Camera definition: actions, texts and groups among <parameters>](https://github.com/mavlink/mavlink-devguide/issues/805#top)
 - [#2707 common: describe MAV_CMD_NAV_WAYPOINT param3 as the leg extension ArduPlane implements](https://github.com/mavlink/mavlink/pull/2707#top)
 
-
-FROM PREVIOUS WEEK TO REVIEW
-
-- [#2693 common: add REBOOT_SHUTDOWN_ACTION_REBOOT_TO_ROM_BOOTLOADER](https://github.com/mavlink/mavlink/pull/2693#top)
-  - Agreed, great idea, but force arming allow/disallow should be at discretion of the flight stack (OK to reject as long as NACK command).
-  - Merged
-
 - [#2594 Move SET_VELOCITY_LIMITS and VELOCITY_LIMITS from development.xml to common.xml](https://github.com/mavlink/mavlink/pull/2594#top)
   - If needed, potential for some change but not desirable.
   - PeterB to check with Leon and if OK merge.
 
-- [#453 common.xml: specify that TUNE_FORMAT.tune is specifically MML](https://github.com/ArduPilot/mavlink/pull/453#top)
-  - HamishW/Julian strongly prefer that ArduPilot update to the PLAY_TUNE_V2.
-  - Essentially it was an agreed path forward, and we want to deprecate the old message
-  - AO PeterB to take the PLAY_TUNE_V2 discussion to ArduPilot dev call.
-  - AO HamishW to update the MAVLink guide to include the tune definition from PX4 and link.
-    If done, then linking this PR becomes more palatable: [#807 Add Tune Protocol (Buzzer) service page](https://github.com/mavlink/mavlink-devguide/pull/807#top)
-
 - [#2648 common: clarify MISSION_START behaviour](https://github.com/mavlink/mavlink/pull/2648#top) 
-  - Agreed path is for PX4 to remove use and command to be updated to ArduPilot behaviour.
-  - Removal https://github.com/PX4/PX4-Autopilot/pull/30010
-  - https://github.com/mavlink/mavlink/pull/2648 updated to reflect ardupilot
+  - FYI Removed from PX4. Needs another look in update
 
-- Discussion around TAKEOFF_AND_ARM and MISSION_AND_ARM commands
-  - IFF someone wants to stakeholder that, create a PR and we'll add it to the agenda
+What happened to these
+
 
 - [#2660 feat(common): mode estimator sensor fusion status to common](https://github.com/mavlink/mavlink/pull/2660#top)
-  - PeterB agrees ArduPilot does not need this, but he can see that some flight stacks might conceivably want it.
-  - Hamish agrees that it woudl be better if it was in PX4.xml (if such exists).
-    It's not "awful" in comon though.
-  - Minimally it needs an apply flag - that's a safety issue.
-  - Propose modification to "Option 4" which uses apply bit and bitmask to set sensor instances. This is better as it reduces number of commands that have to be sent by the number of instances you migth set at once.
-  - AO for BenP to see if Marco is amenable to Option 4
+  - What happened with this? AO for BenP to see if Marco is amenable to Option 4
 
 - [#2681 common: add a fence level for pre-geofence areas](https://github.com/mavlink/mavlink/pull/2681#top) ([PX4#29764 feat(navigator): add drawn pre-geofence areas](https://github.com/PX4/PX4-Autopilot/pull/29764#top))
   - Looks good. Agree in principle. Needs more review.
-
-DID NOT COVER
-
 - [#761 Mission item - separate out to own doc](https://github.com/mavlink/mavlink-devguide/pull/761#top) - Gate preference. What do we do to get this in
-
+- [#2646 [RFC] Flight corridor graph](https://github.com/mavlink/mavlink/issues/2646#top)
+  - Peter says latest suggestion to add volume accepted. Needs tweaking but should soon be good to get into dev.
+  - Hamish says - confirm how you want it tested.
 
 
 PREVIEW MEETING NOTES
@@ -77,9 +55,7 @@ PREVIEW MEETING NOTES
   - AO Peter, 
     - needs clarification on your last point https://github.com/mavlink/mavlink/pull/2642#issuecomment-6813320268
     - Specify exactly what you want from this.
-- [#2646 [RFC] Flight corridor graph](https://github.com/mavlink/mavlink/issues/2646#top)
-  - Peter says latest suggestion to add volume accepted. Needs tweaking but should soon be good to get into dev.
-  - Hamish says - confirm how you want it tested.
+
 
 Not covered:
 
