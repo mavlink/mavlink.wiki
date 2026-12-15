@@ -5,7 +5,9 @@ General:
 
 ## Agenda
 
-- [#2642 common: add setpoint fields to NAV_CONTROLLER_OUTPUT](https://github.com/mavlink/mavlink/pull/2642#top) - FTLOG
+- [#2642 common: add setpoint fields to NAV_CONTROLLER_OUTPUT](https://github.com/mavlink/mavlink/pull/2642#top) and [#2711 development: add NAV_CONTROLLER_OUTPUT_V2](https://github.com/mavlink/mavlink/pull/2711#top)
+
+  - FTLOG
 - [#2655 common: put the arm authorization reason in COMMAND_ACK.progress](https://github.com/mavlink/mavlink/pull/2655#top)
 - [#2709 common: clarify SCALED_PRESSURE/2/3 descriptions and invalid values](https://github.com/mavlink/mavlink/pull/2709#top)
 - [#2643 Move TARGET_ABSOLUTE and TARGET_RELATIVE from development to common](https://github.com/mavlink/mavlink/pull/2643/changes#top)
