@@ -5,10 +5,22 @@ General:
 
 ## Agenda
 
-- [#2642 common: add setpoint fields to NAV_CONTROLLER_OUTPUT](https://github.com/mavlink/mavlink/pull/2642#top) and [#2711 development: add NAV_CONTROLLER_OUTPUT_V2](https://github.com/mavlink/mavlink/pull/2711#top)
+- [#2702 Add px4.xml](https://github.com/mavlink/mavlink/pull/2702#issuecomment-7753383411)
+  - Good idea for things that "can never migrate to standard.xml
+  - AO Matthias to confirm in PX4 dev call is OK.
 
-  - FTLOG
+- [#2642 common: add setpoint fields to NAV_CONTROLLER_OUTPUT](https://github.com/mavlink/mavlink/pull/2642#top) and [#2711 development: add NAV_CONTROLLER_OUTPUT_V2](https://github.com/mavlink/mavlink/pull/2711#top)
+  - ArduPilot prefer extensions
+  - AO Hamish to fix up the types to uints and cdegs.
+  - Final vew this evening.
+
 - [#2655 common: put the arm authorization reason in COMMAND_ACK.progress](https://github.com/mavlink/mavlink/pull/2655#top)
+  - There are use cases but this design is not very user friendly in that the subset of notifications are small, and the mechanism to publish to end users is not defined in the command (but in practise is a STATUSTEXT).
+  - AO: Hamish to merge as is.
+  - AO: Julian to add update on statustext.
+
+---
+
 - [#2709 common: clarify SCALED_PRESSURE/2/3 descriptions and invalid values](https://github.com/mavlink/mavlink/pull/2709#top)
 - [#2643 Move TARGET_ABSOLUTE and TARGET_RELATIVE from development to common](https://github.com/mavlink/mavlink/pull/2643/changes#top)
   - Peter - is this converged? (there is one tracked issue)
