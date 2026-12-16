@@ -27,7 +27,7 @@ General:
   - AO Jonas to confirm testing
   - AO Hamish After ^^^ commit changes to development PR then push new PR to common.
 - [#2689 ATTITUDE_QUATERNION - move from common to standard](https://github.com/mavlink/mavlink/pull/2689#top)
-
+  - Aggreed
 - [#453 common.xml: specify that TUNE_FORMAT.tune is specifically MML](https://github.com/ArduPilot/mavlink/pull/453#top)
   - AO HamishW to create PR to update PLAY_TUNE to link to https://mavlink.io/en/services/tune.html#mavlink_qbasic_play as per PLAY_TUNE_V2
   - AO HamishW to create PR to deprecate PLAY_TUNE_V2. If agreed, Julian will move to PLAY_TUNE in MAVSDK.
