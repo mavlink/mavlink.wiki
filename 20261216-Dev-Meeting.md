@@ -22,8 +22,10 @@ General:
   - AO HW - merge as is as reflects current behaviour.
   - AO HW - create new PR to consider migration to using NAN as well for values.
 - [#2643 Move TARGET_ABSOLUTE and TARGET_RELATIVE from development to common](https://github.com/mavlink/mavlink/pull/2643/changes#top)
+  - NOTE, these are good. We'd like to take them. We just need testing confirmation and confirmation that nothign will be broken: https://github.com/mavlink/mavlink/pull/2643
   - AO Matthias to confirm these are not used in Auterion
-
+  - AO Jonas to confirm testing
+  - AO Hamish After ^^^ commit changes to development PR then push new PR to common.
 
 ---
 
