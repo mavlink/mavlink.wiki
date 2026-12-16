@@ -26,17 +26,11 @@ General:
   - AO Matthias to confirm these are not used in Auterion
   - AO Jonas to confirm testing
   - AO Hamish After ^^^ commit changes to development PR then push new PR to common.
-
----
-
 - [#2689 ATTITUDE_QUATERNION - move from common to standard](https://github.com/mavlink/mavlink/pull/2689#top)
-- [#453 common.xml: specify that TUNE_FORMAT.tune is specifically MML](https://github.com/ArduPilot/mavlink/pull/453#top)
-  - HamishW/Julian strongly prefer that ArduPilot update to the PLAY_TUNE_V2.
-  - Essentially it was an agreed path forward, and we want to deprecate the old message
-  - PeterB tooo the PLAY_TUNE_V2 discussion to ArduPilot dev call with a full implementation.
-  - Link PLAY_TUNE to the new definition (HW says yes).
-  - Do we move back to PLAY_TUNE or have both?
 
+- [#453 common.xml: specify that TUNE_FORMAT.tune is specifically MML](https://github.com/ArduPilot/mavlink/pull/453#top)
+  - AO HamishW to create PR to update PLAY_TUNE to link to https://mavlink.io/en/services/tune.html#mavlink_qbasic_play as per PLAY_TUNE_V2
+  - AO HamishW to create PR to deprecate PLAY_TUNE_V2. If agreed, Julian will move to PLAY_TUNE in MAVSDK.
 - [#805 Camera definition: actions, texts and groups among <parameters>](https://github.com/mavlink/mavlink-devguide/issues/805#top)
 - [#2707 common: describe MAV_CMD_NAV_WAYPOINT param3 as the leg extension ArduPlane implements](https://github.com/mavlink/mavlink/pull/2707#top)
 
