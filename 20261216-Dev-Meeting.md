@@ -56,6 +56,8 @@ What happened to these (did not cover)
   - Peter says latest suggestion to add volume accepted. Needs tweaking but should soon be good to get into dev.
   - Hamish says - confirm how you want it tested.
 
+Attendees: HamishW, JulianOes, PeterBarker, MatthiasG
+
 
 <!-- TO DATA MINE from last meeting
 
@@ -70,7 +72,7 @@ Not covered:
   - [#755 Energy Systems Protocol page (WIP)](https://github.com/mavlink/mavlink-devguide/pull/755#top)
 
 
-Attendees: HamishW, JulianOes, PeterBarker, MatthiasG
+
 
 
 
