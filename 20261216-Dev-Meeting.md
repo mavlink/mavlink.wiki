@@ -5,6 +5,7 @@ General:
 
 ## Agenda
 
+- Next call Jan 6
 - [#2702 Add px4.xml](https://github.com/mavlink/mavlink/pull/2702#issuecomment-7753383411)
   - Good idea for things that "can never migrate to standard.xml
   - AO Matthias to confirm in PX4 dev call is OK.
