@@ -30,18 +30,24 @@ General:
   - Aggreed
 - [#453 common.xml: specify that TUNE_FORMAT.tune is specifically MML](https://github.com/ArduPilot/mavlink/pull/453#top)
   - AO HamishW to create PR to update PLAY_TUNE to link to https://mavlink.io/en/services/tune.html#mavlink_qbasic_play as per PLAY_TUNE_V2
+    - https://github.com/mavlink/mavlink-devguide/pull/812
+    - https://github.com/mavlink/mavlink/pull/2717
   - AO HamishW to create PR to deprecate PLAY_TUNE_V2. If agreed, Julian will move to PLAY_TUNE in MAVSDK.
-- [#805 Camera definition: actions, texts and groups among <parameters>](https://github.com/mavlink/mavlink-devguide/issues/805#top)
+    - ?
+
 - [#2707 common: describe MAV_CMD_NAV_WAYPOINT param3 as the leg extension ArduPlane implements](https://github.com/mavlink/mavlink/pull/2707#top)
 
 - [#2594 Move SET_VELOCITY_LIMITS and VELOCITY_LIMITS from development.xml to common.xml](https://github.com/mavlink/mavlink/pull/2594#top)
   - If needed, potential for some change but not desirable.
   - PeterB to check with Leon and if OK merge.
 
+Did not cover:
+
+- [#805 Camera definition: actions, texts and groups among <parameters>](https://github.com/mavlink/mavlink-devguide/issues/805#top)
 - [#2648 common: clarify MISSION_START behaviour](https://github.com/mavlink/mavlink/pull/2648#top) 
   - FYI Removed from PX4. Needs another look in update
 
-What happened to these
+What happened to these (did not cover)
 
 - [#2681 common: add a fence level for pre-geofence areas](https://github.com/mavlink/mavlink/pull/2681#top) ([PX4#29764 feat(navigator): add drawn pre-geofence areas](https://github.com/PX4/PX4-Autopilot/pull/29764#top))
   - Looks good. Agree in principle. Needs more review.
@@ -51,17 +57,8 @@ What happened to these
   - Hamish says - confirm how you want it tested.
 
 
-PREVIEW MEETING NOTES
+<!-- TO DATA MINE from last meeting
 
-- FYI Been a busy 2 weeks! 
-  - [#1284 Add opt-in compile-time diagnostics for WIP/deprecated/superseded MAV_CMD and enum entries](https://github.com/ArduPilot/pymavlink/pull/1284/changes#top)
-  - All empty values standard text and meaning (no worse off, but path forward documented)
-- [#2665 common.xml: BATTERY_STATUS voltages_ext receiver guidance](https://github.com/mavlink/mavlink/pull/2665#top)
-  - PeterB to check
-- [#2642 common: add setpoint fields to NAV_CONTROLLER_OUTPUT](https://github.com/mavlink/mavlink/pull/2642#top)
-  - AO Peter, 
-    - needs clarification on your last point https://github.com/mavlink/mavlink/pull/2642#issuecomment-6813320268
-    - Specify exactly what you want from this.
 
 
 Not covered:
@@ -73,10 +70,10 @@ Not covered:
   - [#755 Energy Systems Protocol page (WIP)](https://github.com/mavlink/mavlink-devguide/pull/755#top)
 
 
-Attendees: HamishW, JulianOes, PeterBarker, Ben - applogies JamesP
+Attendees: HamishW, JulianOes, PeterBarker, MatthiasG
 
 
-<!-- TO DATA MINE from last meeting
+
 
 PREVIOUS WEEK CONTENT TO EDIT BEFORE MEETING
 
