@@ -6,6 +6,7 @@ General:
 ## Agenda
 
 - [#2718 common: move SCALED_PRESSURE/2/3 to standard invalid values (NaN, INT16_MAX)](https://github.com/mavlink/mavlink/pull/2718/changes#top)
+- [#2714 feat(parachute): add enums and message for parachute status and triggers](https://github.com/mavlink/mavlink/pull/2714/changes#top) (and [#811 docs(parachute): add parachute protocol page](https://github.com/mavlink/mavlink-devguide/pull/811#top))
 
 
 
