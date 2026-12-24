@@ -12,7 +12,8 @@ General:
 - [#2704 common: document that text fields might not be NULL terminated](https://github.com/mavlink/mavlink/pull/2704#top)
 - Message to get mission/command support is now potentially feasible - https://github.com/mavlink/mavlink/pull/2698/changes#r4779177557
   - Shall we?
-
+- [Clarify ESTIMATOR_STATUS heading ratio description](https://github.com/mavlink/mavlink/pull/2727#top)
+#2727
 
 
 BELOW IS FROM PREVIOUS MEETING - FOR DATA MINE
